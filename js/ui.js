@@ -10,7 +10,7 @@ export function store(key, value) {
   return null;
 }
 
-export const credit = '<footer class="credit">Wykonanie: <b class="husk">huSk</b></footer>';
+export const credit = '<footer class="credit">Wykonanie: <img class="on-light" src="img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="img/husk-lockup-light.svg" alt="huSk"></footer>';
 
 const BULBS = 24;
 export const lights = () => `<div class="lights" aria-hidden="true">${'<i></i>'.repeat(BULBS)}</div>`;

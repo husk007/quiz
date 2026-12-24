@@ -54,6 +54,9 @@ try {
   await shot(host, 'ustawienia');
   await host.click('#toLobby'); // jedno kliknięcie tuż po wpisaniu liczby musi zadziałać
 
+  await host.waitForLoadState('networkidle');
+  assert.ok(await host.$$eval('.credit img', (l) => l.every((i) => i.naturalWidth > 0)), 'brak logo huSk');
+
   // Kod QR odczytany z ekranu, tak jak zrobi to aparat telefonu
   const png = PNG.sync.read(await host.locator('#qr').screenshot());
   const qr = jsQR(new Uint8ClampedArray(png.data), png.width, png.height);

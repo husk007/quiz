@@ -48,6 +48,7 @@ function sendState() {
     // treść odpowiedzi dopiero w fazie pytania, a poprawna – dopiero po jej zakończeniu
     options: playing && S.screen !== 'read' ? q.options : null,
     correct: S.screen === 'reveal' ? q.correct : null,
+    note: S.screen === 'reveal' ? BY_ID.get(q.id).note : null,
     players: Object.entries(S.players).map(([pid, p]) => [pid, p.name, p.score, p.delta, S.answers[pid] ? S.answers[pid].c : null]),
   });
 }

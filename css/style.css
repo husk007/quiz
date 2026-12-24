@@ -157,3 +157,13 @@ dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--
 .phone .wait .q{font-size:clamp(1.4rem,6.5vw,2.4rem);max-width:40rem}
 @media (max-height:500px){.phone .q{font-size:1.1rem;padding-bottom:.4rem}.phone .pick{gap:.5rem}.phone .status{margin:.4rem 0 0}}
 @media (max-width:340px) and (orientation:portrait){.phone .q{font-size:1.05rem;padding-bottom:.35rem}.pick{gap:.4rem}.pick button{font-size:1rem;padding:.35rem .7rem;line-height:1.2}.status{margin:.4rem 0 0}}
+
+.nr{margin:0;padding:0 .3rem;color:var(--mist);font-weight:800;font-size:.95rem}.wait .nr{font-size:1.15rem}
+.result{flex:1;display:flex;flex-direction:column;gap:.8rem;justify-content:center;width:100%;max-width:44rem;margin:0 auto;padding-bottom:1rem}
+.result h2{font-size:clamp(1.7rem,7vw,2.6rem);color:var(--gold);text-align:center}
+.result p{margin:0}.result small{display:block;font-size:.85rem;font-weight:700;opacity:.85}
+.right{background:#237046;border-radius:18px;padding:.8rem 1.1rem;font-size:1.35rem;font-weight:800}
+.fact{background:var(--snow);color:var(--ink);border-radius:18px;padding:.8rem 1.1rem;font-size:1.1rem}
+.yours{text-align:center;color:var(--mist)}
+@media (max-width:340px) and (orientation:portrait){.pick button{padding:.2rem .7rem}.nr{font-size:.85rem}}
+@media (max-height:500px){.phone .nr{font-size:.85rem;line-height:1.2}.result{gap:.45rem}.result h2{font-size:1.5rem}.right{font-size:1.1rem;padding:.5rem 1rem}.fact{font-size:1rem;padding:.5rem 1rem}}

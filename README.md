@@ -10,7 +10,7 @@ Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub 
 2. Ustawia liczbę pytań i czas. Pytania mogą być losowe albo zaznaczone z listy.
 3. Udostępnia ekran telefonu na telewizor (najlepiej poziomo).
 4. Gracze skanują kod QR i wpisują imię.
-5. Mistrz klika **Start!**. Gdy wszyscy odpowiedzą albo minie czas, pojawia się wynik.
+5. Mistrz klika **Start!**. Gdy wszyscy odpowiedzą albo minie czas, pojawia się wynik. Gracze widzą wtedy u siebie poprawną odpowiedź i ciekawostkę.
 
 Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.
 W jednej grze żadne pytanie się nie powtarza. Każda nowa gra korzysta znowu z całej puli.

@@ -73,6 +73,10 @@ function tick() {
 
 const message = (icon, title, text = '') => `<main class="wait"><div class="icon" aria-hidden="true">${icon}</div><h1>${title}</h1><p>${text}</p></main>`;
 
+// Brak treści = mistrz gry ma na telefonie starą wersję strony
+const question = () => state.question || 'Pytanie jest na dużym ekranie. (Mistrz gry: odśwież stronę u siebie)';
+const counter = () => `<p class="nr">Pytanie ${state.qi + 1} z ${state.qn}</p>`;
+
 function body() {
   if (!state) return Date.now() - opened > 12000
     ? message('📡', net ? 'Nie słychać mistrza gry' : 'Brak połączenia', net ? 'Sprawdź, czy kod jest dobry i czy ekran z pytaniami jest włączony.' : 'Sprawdź internet. Jeśli Wi-Fi blokuje połączenie, przełącz się na dane komórkowe.')
@@ -86,17 +90,21 @@ function body() {
   const top = `<header class="me"><b>${esc(name)}</b><span>${state.phase === 'lobby' ? '' : `${score} pkt · ${place}. miejsce`}</span></header>`;
   switch (state.phase) {
     case 'lobby': return top + message('🎄', 'Jesteś w grze!', 'Czekamy, aż mistrz gry kliknie Start.') + credit;
-    case 'read': return top + `<main class="wait"><p>Pytanie ${state.qi + 1} z ${state.qn}</p><h1 class="q">${esc(state.question)}</h1><p>Zaraz pojawią się odpowiedzi…</p></main>`;
+    case 'read': return top + `<main class="wait">${counter()}<h1 class="q">${esc(question())}</h1><p>Zaraz pojawią się odpowiedzi…</p></main>`;
     case 'question': {
       const late = Date.now() >= deadline;
       const tf = state.options.length === 2;
-      return `${top}<h1 class="q">${esc(state.question)}</h1><main class="pick ${tf ? 'tf' : 'abcd'}">${state.options.map((o, i) => `<button class="o${i} ${answer ? (answer.c === i ? 'mine' : 'dim') : ''}" data-c="${i}" ${answer || late ? 'disabled' : ''}><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
+      return `${top}${counter()}<h1 class="q">${esc(question())}</h1><main class="pick ${tf ? 'tf' : 'abcd'}">${state.options.map((o, i) => `<button class="o${i} ${answer ? (answer.c === i ? 'mine' : 'dim') : ''}" data-c="${i}" ${answer || late ? 'disabled' : ''}><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
         <p class="status" role="status">${answer ? 'Odpowiedź wysłana. Czekamy na resztę.' : late ? 'Czas minął!' : 'Wybierz odpowiedź'}</p>`;
     }
     case 'reveal': {
-      const right = esc(state.options[state.correct]);
-      if (chosen === state.correct) return top + message('🎁', 'Dobrze!', `+${delta} punktów`);
-      return top + message(chosen === null ? '⏳' : '🧦', chosen === null ? 'Bez odpowiedzi' : 'Tym razem nie', `Poprawna odpowiedź: <b>${right}</b>`);
+      const good = chosen === state.correct;
+      const none = chosen === null;
+      return `${top}${counter()}<h1 class="q">${esc(question())}</h1><main class="result">
+        <h2><span aria-hidden="true">${good ? '🎁' : none ? '⏳' : '🧦'}</span> ${good ? `Dobrze! +${delta} pkt` : none ? 'Bez odpowiedzi' : 'Tym razem nie'}</h2>
+        <p class="right"><small>Poprawna odpowiedź</small>${esc(state.options[state.correct])}</p>
+        ${good || none ? '' : `<p class="yours">Twoja odpowiedź: ${esc(state.options[chosen])}</p>`}
+        ${state.note ? `<p class="fact"><small>Ciekawostka</small>${esc(state.note)}</p>` : ''}</main>`;
     }
     case 'end': return `${top}<main class="card end"><h1>${place === 1 ? '🏆 Wygrana!' : `${place}. miejsce`}</h1><ol class="final">${rows.map((p) => `<li class="${p.pid === me.pid ? 'self' : ''}"><b>${p.place}.</b><span>${esc(p.name)}</span><strong>${p.score} pkt</strong></li>`).join('')}</ol></main>${credit}`;
     default: return message('🔔', 'Łączymy…');

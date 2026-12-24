@@ -106,6 +106,8 @@ try {
         const labels = await p.locator('.pick span').allTextContents();
         assert.deepEqual(labels, (await host.locator('.opts li span').allTextContents()), 'inne odpowiedzi na telefonie');
         assert.equal(await p.locator('h1.q').textContent(), q.q, 'inne pytanie na telefonie');
+        assert.equal(await p.locator('.nr').textContent(), `Pytanie ${i + 1} z ${count}`);
+        assert.ok(!(await p.content()).includes(q.note), 'ciekawostka zdradzona przed czasem');
         const cut = await p.evaluate(() => Math.max(document.documentElement.scrollHeight - innerHeight, ...[...document.querySelectorAll('.pick button')].map((b) => b.scrollHeight - b.clientHeight)));
         assert.ok(cut <= 1, `${name}: treść nie mieści się na ekranie (${cut}px)`);
         await noOverflow(p, name);
@@ -129,6 +131,10 @@ try {
         total[name] = now[name];
         const p = players[name];
         await p.getByText(plan[name](i) ? 'Dobrze!' : 'Tym razem nie').waitFor();
+        assert.ok((await p.locator('.right').textContent()).endsWith(right), 'zła poprawna odpowiedź na telefonie');
+        assert.ok((await p.locator('.fact').textContent()).endsWith(q.note), 'brak ciekawostki na telefonie');
+        assert.equal(await p.locator('.nr').textContent(), `Pytanie ${i + 1} z ${count}`);
+        await noOverflow(p, name);
         assert.ok((await p.locator('.me').textContent()).includes(`${now[name]} pkt`), 'inny wynik na telefonie');
       }
       await noOverflow(host, 'mistrz');
@@ -167,6 +173,7 @@ try {
   await host.locator('.game.question').waitFor();
   await host.locator('.game.reveal').waitFor();
   await players.Ala.getByText('Bez odpowiedzi').waitFor();
+  assert.ok(await players.Ala.locator('.right').isVisible() && await players.Ala.locator('.fact').isVisible(), 'brak wyjaśnienia po upływie czasu');
   assert.deepEqual(await board(host), { Ala: 0, Bartek: 0, Celina: 0 });
   console.log('✓ koniec czasu bez odpowiedzi = 0 punktów');
 

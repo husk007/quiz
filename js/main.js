@@ -2,6 +2,21 @@ import { app, credit, lights, snow, store, $ } from './ui.js';
 import { cleanCode } from './logic.js';
 
 snow();
+// Po aktualizacji gry telefon sam przechodzi na nową wersję (stan gry jest zapisany, więc nic nie ginie).
+const VERSION = new URL(import.meta.url).searchParams.get('v');
+async function checkVersion() {
+  try {
+    const html = await (await fetch(location.pathname, { cache: 'no-store' })).text();
+    const latest = html.match(/main\.js\?v=(\d+)/)?.[1];
+    if (latest && latest !== VERSION && sessionStorage.getItem('husk-updated') !== latest) {
+      sessionStorage.setItem('husk-updated', latest); // najwyżej jedna próba, bez pętli odświeżania
+      location.reload();
+    }
+  } catch { /* brak sieci – gramy na tym, co jest */ }
+}
+checkVersion();
+document.addEventListener('visibilitychange', () => { if (!document.hidden) checkVersion(); });
+
 const params = new URLSearchParams(location.search);
 const go = (changes) => {
   const p = new URLSearchParams(location.search);

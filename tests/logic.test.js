@@ -6,8 +6,8 @@ import { cleanCode, makeCode, pickQuestions, points, prepare, rank, uniqueName }
 
 const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
-test('baza ma dokładnie 400 poprawnie zbudowanych pytań', () => {
-  assert.equal(QUESTIONS.length, 400);
+test('baza ma dokładnie 800 poprawnie zbudowanych pytań', () => {
+  assert.equal(QUESTIONS.length, 800);
   for (const q of QUESTIONS) {
     assert.ok(q.q && q.cat && q.note && [1, 2, 3].includes(q.level), q.id);
     assert.equal(q.options.length, q.type === 'tf' ? 2 : 4, q.q);
@@ -18,11 +18,11 @@ test('baza ma dokładnie 400 poprawnie zbudowanych pytań', () => {
 });
 
 test('pytania i identyfikatory się nie powtarzają', () => {
-  assert.equal(new Set(QUESTIONS.map((q) => q.id)).size, 400);
-  assert.equal(new Set(QUESTIONS.map((q) => norm(q.q))).size, 400);
+  assert.equal(new Set(QUESTIONS.map((q) => q.id)).size, 800);
+  assert.equal(new Set(QUESTIONS.map((q) => norm(q.q))).size, 800);
   // brak prawie identycznych treści
   const words = QUESTIONS.map((q) => new Set(norm(q.q).split(' ').filter((w) => w.length > 3)));
-  for (let i = 0; i < 400; i++) for (let j = 0; j < i; j++) {
+  for (let i = 0; i < 800; i++) for (let j = 0; j < i; j++) {
     const same = [...words[i]].filter((w) => words[j].has(w)).length;
     const all = new Set([...words[i], ...words[j]]).size;
     assert.ok(same / all < 0.6, `${QUESTIONS[i].q} / ${QUESTIONS[j].q}`);
@@ -30,7 +30,7 @@ test('pytania i identyfikatory się nie powtarzają', () => {
 });
 
 test('losowanie: bez powtórek w grze, każda gra ma całą pulę', () => {
-  for (const count of [1, 15, 400]) for (let g = 0; g < 5; g++) {
+  for (const count of [1, 15, 800]) for (let g = 0; g < 5; g++) {
     const game = pickQuestions(QUESTIONS, { mode: 'random', count, picked: [] });
     assert.equal(game.length, count);
     assert.equal(new Set(game.map((q) => q.id)).size, count);

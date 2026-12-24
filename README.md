@@ -15,7 +15,7 @@ Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub 
 Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.
 W jednej grze żadne pytanie się nie powtarza. Każda nowa gra korzysta znowu z całej puli.
 
-Lista 400 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/questions.js` i `js/questions2.js`.
+Lista 800 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/questions.js`, `js/questions2.js` i `js/questions3.js`.
 
 ## Uruchomienie na GitHub Pages
 

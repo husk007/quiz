@@ -55,7 +55,6 @@ input[type=checkbox]{width:1.35rem;height:1.35rem;accent-color:var(--red);flex:n
 .list{max-height:46dvh;overflow:auto;border:2px solid #d5dfd6;border-radius:14px}
 .list label{display:flex;gap:.7rem;padding:.7rem .8rem;border-bottom:1px solid #e3e9e1;align-items:flex-start}
 .list small,.list em{display:block;font-size:.85rem;font-style:normal;color:#4d6259}.list em{color:#1b6b40;font-weight:800}
-.list .was{opacity:.55}
 .sticky{position:sticky;bottom:.6rem;margin-top:1rem}.sticky .btn{width:100%}
 
 .code{letter-spacing:.14em;font-weight:900}
@@ -152,3 +151,7 @@ dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--
   .ask h1.long{line-height:1.1}
 }
 @media (max-height:380px){.ask h1,.ask h1.long{font-size:1.05rem;line-height:1.15}.game{gap:.2rem .8rem}.lights{height:20px}}
+.phone .q{font:800 clamp(1.15rem,min(5vw,3.4vh),1.9rem)/1.25 Nunito,system-ui,sans-serif;color:var(--snow);padding:.2rem .3rem .7rem}
+.phone .wait .q{font-size:clamp(1.4rem,6.5vw,2.4rem);max-width:40rem}
+@media (max-height:500px){.phone .q{font-size:1.1rem;padding-bottom:.4rem}.phone .pick{gap:.5rem}.phone .status{margin:.4rem 0 0}}
+@media (max-width:340px) and (orientation:portrait){.phone .q{font-size:1.05rem;padding-bottom:.35rem}.pick{gap:.4rem}.pick button{font-size:1rem;padding:.35rem .7rem;line-height:1.2}.status{margin:.4rem 0 0}}

@@ -1,6 +1,6 @@
 # 🎄 Świąteczny quiz
 
-Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub na telewizorze), odpowiedzi A/B/C/D i prawda/fałsz na telefonach graczy. Bez instalowania i zakładania kont.
+Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub na telewizorze), na telefonach graczy pytanie i odpowiedzi A/B/C/D lub prawda/fałsz. Bez instalowania i zakładania kont.
 
 **Gra: https://husk007.github.io/quiz/**
 
@@ -13,9 +13,9 @@ Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub 
 5. Mistrz klika **Start!**. Gdy wszyscy odpowiedzą albo minie czas, pojawia się wynik.
 
 Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.
-Pytania z poprzednich gier nie wracają, dopóki mistrz nie kliknie **Przywróć wszystkie** (historia jest zapisana w jego przeglądarce).
+W jednej grze żadne pytanie się nie powtarza. Każda nowa gra korzysta znowu z całej puli.
 
-Lista 200 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/questions.js`.
+Lista 400 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/questions.js` i `js/questions2.js`.
 
 ## Uruchomienie na GitHub Pages
 

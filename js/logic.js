@@ -16,12 +16,19 @@ export function shuffle(list, rnd = Math.random) {
   return a;
 }
 
-/** Losuje pytania do gry z całej puli. W jednej grze żadne się nie powtarza. */
-export function pickQuestions(all, { mode, count, picked }, rnd = Math.random) {
-  const wanted = new Set(picked);
-  const pool = all.filter((q) => mode === 'random' || wanted.has(q.id));
-  const chosen = shuffle(pool, rnd);
-  return mode === 'random' ? chosen.slice(0, count) : chosen;
+/**
+ * Losuje pytania do gry. Losowo: najpierw te, których jeszcze nie było (`used` = zagrane, od najdawniejszego);
+ * dopiero gdy ich zabraknie, dokłada najdawniej zagrane. Ręcznie: dokładnie zaznaczone.
+ */
+export function pickQuestions(all, { mode, count, picked }, used = [], rnd = Math.random) {
+  if (mode !== 'random') {
+    const wanted = new Set(picked);
+    return shuffle(all.filter((q) => wanted.has(q.id)), rnd);
+  }
+  const age = new Map(used.map((id, i) => [id, i]));
+  const fresh = shuffle(all.filter((q) => !age.has(q.id)), rnd);
+  const old = all.filter((q) => age.has(q.id)).sort((a, b) => age.get(a.id) - age.get(b.id));
+  return [...fresh, ...old].slice(0, count);
 }
 
 /** Przygotowuje pytanie do gry: miesza odpowiedzi ABCD, prawda/fałsz zostawia w stałej kolejności. */

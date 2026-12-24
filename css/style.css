@@ -167,3 +167,5 @@ dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--
 .yours{text-align:center;color:var(--mist)}
 @media (max-width:340px) and (orientation:portrait){.pick button{padding:.2rem .7rem}.nr{font-size:.85rem}}
 @media (max-height:500px){.phone .nr{font-size:.85rem;line-height:1.2}.result{gap:.45rem}.result h2{font-size:1.5rem}.right{font-size:1.1rem;padding:.5rem 1rem}.fact{font-size:1rem;padding:.5rem 1rem}}
+
+.link{background:none;border:0;padding:.4rem 0;font:inherit;font-weight:800;color:inherit;text-decoration:underline;cursor:pointer}

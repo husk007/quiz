@@ -167,8 +167,9 @@ try {
   await playGame(COUNT, 1);
   await shot(host, 'koniec'); await shot(players.Celina, 'gracz-koniec');
 
-  // Druga gra: pytania wybrane ręcznie; pula znowu jest pełna
+  // Druga gra: pytania wybrane ręcznie; lista zawsze pokazuje całą pulę
   await host.click('#again');
+  await host.getByText(`Zostało ${QUESTIONS.length - COUNT} z ${QUESTIONS.length} pytań`).waitFor();
   await host.locator('.seg span', { hasText: 'Wybieram' }).click();
   assert.equal(await host.locator('#list input:not(:disabled)').count(), QUESTIONS.length);
   const ids = await host.$$eval('#list input:not(:disabled)', (l) => l.map((x) => x.value));
@@ -181,15 +182,30 @@ try {
   // Trzecia gra: brak odpowiedzi – czas musi się sam skończyć
   await host.click('#again');
   await host.locator('.seg span', { hasText: 'Losowo' }).click();
+  // zostało tylko jedno niezagrane pytanie – losowanie musi trafić właśnie w nie
+  const only = QUESTIONS[Math.floor(Math.random() * QUESTIONS.length)];
+  await host.evaluate((ids) => localStorage.setItem('husk-used', JSON.stringify({ at: Date.now(), ids })), QUESTIONS.filter((q) => q !== only).map((q) => q.id));
   await host.fill('#count', '1'); await host.fill('#time', '5');
   await host.click('#toLobby');
   await host.click('#start');
   await host.locator('.game.question').waitFor();
+  assert.equal(await host.locator('.ask h1').textContent(), only.q, 'powtórzone pytanie mimo niezagranego w puli');
   await host.locator('.game.reveal').waitFor();
   await players.Ala.getByText('Bez odpowiedzi').waitFor();
   assert.ok(await players.Ala.locator('.right').isVisible() && await players.Ala.locator('.fact').isVisible(), 'brak wyjaśnienia po upływie czasu');
   assert.deepEqual(await board(host), { Ala: 0, Bartek: 0, Celina: 0 });
   console.log('✓ koniec czasu bez odpowiedzi = 0 punktów');
+
+  // pamięć pytań przetrwa zamknięcie pokoju, a przycisk ją czyści
+  await host.click('#next');
+  await host.click('#quit');
+  await host.waitForURL((u) => !u.searchParams.has('host'));
+  await host.goto(`${base}?host=1${extra}`);
+  await host.getByText(`Zostało 0 z ${QUESTIONS.length} pytań`).waitFor();
+  await shot(host, 'pula');
+  await host.click('#resetUsed');
+  await host.getByText(`W puli jest ${QUESTIONS.length} pytań`).waitFor();
+  console.log('✓ kolejne gry i nowy pokój bez powtórek');
 
   assert.deepEqual(errors, []);
   console.log('✓ bez błędów JavaScript');

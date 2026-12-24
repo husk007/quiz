@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
 import { QUESTIONS } from '../js/questions.js';
 import { cleanCode, makeCode, pickQuestions, points, prepare, rank, uniqueName } from '../js/logic.js';
 
@@ -71,4 +72,11 @@ test('imiona i kody', () => {
   assert.equal(uniqueName('', []), 'Gracz');
   assert.match(makeCode(), /^[A-Z2-9]{6}$/);
   assert.equal(cleanCode('ab-c 234'), 'ABC234');
+});
+
+test('wszystkie pliki js i css mają w index.html ten sam numer wersji', () => {
+  const root = new URL('../', import.meta.url);
+  const html = readFileSync(new URL('index.html', root), 'utf8');
+  for (const f of readdirSync(new URL('js/', root))) assert.match(html, new RegExp(`js/${f.replace('.', '\\.')}\\?v=\\d+`), f);
+  assert.equal(new Set(html.match(/\?v=\d+/g)).size, 1);
 });

@@ -38,4 +38,6 @@ npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
 
 `LIVE=1 npm run e2e` gra przez prawdziwe publiczne brokery. Wykorzystane biblioteki: [MQTT.js](https://github.com/mqttjs/MQTT.js) (MIT), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT); kroje Nunito i Berkshire Swash (OFL).
 
-Wykonanie: **huSk**
+Wykonanie:
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="img/husk-lockup-light.svg"><img src="img/husk-lockup-dark.svg" alt="huSk" width="200"></picture>

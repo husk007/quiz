@@ -21,6 +21,13 @@ const seen = {}; // pid -> czas ostatniego sygnału
 const filter = { text: '', cat: '', answers: false };
 
 const save = () => store('husk-game', S);
+// Pytania zagrane na tym telefonie. Pamiętane także po zamknięciu pokoju, zapominane po 12 godzinach przerwy.
+const USED_MS = 12 * 3600 * 1000;
+function used() {
+  const u = store('husk-used');
+  return u && Date.now() - u.at < USED_MS ? u.ids : [];
+}
+const markUsed = (id) => store('husk-used', { at: Date.now(), ids: [...used().filter((x) => x !== id), id] });
 const current = () => S.order[S.qi];
 const totalMs = () => S.cfg.time * 1000;
 const online = (pid) => Date.now() - (seen[pid] || 0) < OFFLINE_MS;
@@ -80,7 +87,7 @@ function setScreen(screen) {
 }
 
 function startGame() {
-  const order = pickQuestions(QUESTIONS, S.cfg).map((q) => prepare(q));
+  const order = pickQuestions(QUESTIONS, S.cfg, used()).map((q) => prepare(q));
   if (!order.length || !Object.keys(S.players).length) return;
   Object.assign(S, { order, qi: -1, gid: makeCode(8) });
   for (const p of Object.values(S.players)) Object.assign(p, { score: 0, delta: 0, right: 0 });
@@ -90,6 +97,7 @@ function startGame() {
 function nextQuestion() {
   if (S.qi + 1 >= S.order.length) { S.answers = {}; setScreen('end'); return; }
   S.qi++;
+  markUsed(current().id);
   S.answers = {};
   for (const p of Object.values(S.players)) p.delta = 0;
   S.readUntil = Date.now() + READ_MS;
@@ -153,6 +161,12 @@ function qrSvg() {
 
 const nextLabel = (n) => `Dalej: zaproś graczy (${n} ${plural(n, 'pytanie', 'pytania', 'pytań')})`;
 
+function poolHint() {
+  const played = used().filter((id) => BY_ID.has(id)).length, left = QUESTIONS.length - played;
+  if (!played) return `<p class="hint">W puli jest ${QUESTIONS.length} pytań. Przy losowaniu nie powtórzą się także w kolejnych grach.</p>`;
+  return `<p class="hint">Zostało ${left} z ${QUESTIONS.length} pytań, których jeszcze nie było. Losowane są najpierw one. <button class="link" id="resetUsed">Przywróć całą pulę</button></p>`;
+}
+
 function setup() {
   const c = S.cfg;
   const n = c.mode === 'random' ? c.count : c.picked.length;
@@ -165,7 +179,7 @@ function setup() {
     ${c.mode === 'random' ? `<label class="field">Liczba pytań <input id="count" type="number" inputmode="numeric" min="1" max="${QUESTIONS.length}" value="${n}"></label>` : ''}
     <label class="field">Czas na odpowiedź (sekundy) <input id="time" type="number" inputmode="numeric" min="5" max="120" value="${c.time}"></label>
     <label class="check"><input id="auto" type="checkbox" ${c.auto ? 'checked' : ''}> Przechodź do następnego pytania automatycznie</label>
-    <p class="hint">W puli jest ${QUESTIONS.length} pytań. W jednej grze żadne się nie powtórzy, a każda nowa gra korzysta znowu z całej puli.</p>
+    ${poolHint()}
     ${c.mode === 'manual' ? picker() : ''}
     <div class="sticky"><button class="btn gold big" id="toLobby" ${n ? '' : 'disabled'}>${n ? nextLabel(n) : 'Zaznacz co najmniej jedno pytanie'}</button></div>
     ${credit}</main>`;
@@ -261,6 +275,7 @@ function bind() {
     $('#toLobby').disabled = !n;
     $('#toLobby').textContent = n ? nextLabel(n) : 'Zaznacz co najmniej jedno pytanie';
   });
+  on('#resetUsed', 'onclick', () => { localStorage.removeItem('husk-used'); render(); });
   on('#toLobby', 'onclick', () => setScreen('lobby'));
   on('#back', 'onclick', () => setScreen('setup'));
   on('#start', 'onclick', startGame);

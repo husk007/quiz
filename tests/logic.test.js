@@ -29,7 +29,24 @@ test('pytania i identyfikatory się nie powtarzają', () => {
   }
 });
 
-test('losowanie: bez powtórek w grze, każda gra ma całą pulę', () => {
+test('kolejne gry: bez powtórek, aż skończy się pula; potem wracają najdawniejsze', () => {
+  let used = [];
+  for (let g = 0; g < 20; g++) { // 20 gier × 40 = cała pula
+    const ids = pickQuestions(QUESTIONS, { mode: 'random', count: 40, picked: [] }, used).map((q) => q.id);
+    assert.equal(ids.length, 40);
+    assert.ok(ids.every((id) => !used.includes(id)), `powtórka w grze ${g + 1}`);
+    used.push(...ids);
+  }
+  assert.equal(new Set(used).size, 800);
+  const next = pickQuestions(QUESTIONS, { mode: 'random', count: 40, picked: [] }, used).map((q) => q.id);
+  assert.deepEqual(next, used.slice(0, 40));
+  // mała reszta: najpierw wszystkie nowe, potem najdawniejsze
+  const mixed = pickQuestions(QUESTIONS, { mode: 'random', count: 5, picked: [] }, used.slice(0, 797)).map((q) => q.id);
+  assert.deepEqual(mixed.slice(0, 3).sort(), used.slice(797).sort());
+  assert.deepEqual(mixed.slice(3), used.slice(0, 2));
+});
+
+test('losowanie: bez powtórek w obrębie jednej gry', () => {
   for (const count of [1, 15, 800]) for (let g = 0; g < 5; g++) {
     const game = pickQuestions(QUESTIONS, { mode: 'random', count, picked: [] });
     assert.equal(game.length, count);

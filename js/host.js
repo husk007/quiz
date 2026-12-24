@@ -20,7 +20,6 @@ let S, room, net = 0, startedAt;
 const seen = {}; // pid -> czas ostatniego sygnału
 const filter = { text: '', cat: '', answers: false };
 
-const used = () => store('husk-used') || [];
 const save = () => store('husk-game', S);
 const current = () => S.order[S.qi];
 const totalMs = () => S.cfg.time * 1000;
@@ -45,6 +44,7 @@ function sendState() {
     seq: S.seq, gid: S.gid, phase: S.screen === 'setup' ? 'lobby' : S.screen, kicked: S.kicked,
     qi: S.qi, qn: S.order.length, total: totalMs(),
     left: S.screen === 'question' ? Math.max(0, S.deadline - Date.now()) : 0,
+    question: playing ? BY_ID.get(q.id).q : null,
     // treść odpowiedzi dopiero w fazie pytania, a poprawna – dopiero po jej zakończeniu
     options: playing && S.screen !== 'read' ? q.options : null,
     correct: S.screen === 'reveal' ? q.correct : null,
@@ -79,7 +79,7 @@ function setScreen(screen) {
 }
 
 function startGame() {
-  const order = pickQuestions(QUESTIONS, S.cfg, used()).map((q) => prepare(q));
+  const order = pickQuestions(QUESTIONS, S.cfg).map((q) => prepare(q));
   if (!order.length || !Object.keys(S.players).length) return;
   Object.assign(S, { order, qi: -1, gid: makeCode(8) });
   for (const p of Object.values(S.players)) Object.assign(p, { score: 0, delta: 0, right: 0 });
@@ -91,7 +91,6 @@ function nextQuestion() {
   S.qi++;
   S.answers = {};
   for (const p of Object.values(S.players)) p.delta = 0;
-  store('husk-used', [...new Set([...used(), current().id])]);
   S.readUntil = Date.now() + READ_MS;
   setScreen('read');
 }
@@ -155,23 +154,19 @@ const nextLabel = (n) => `Dalej: zaproś graczy (${n} ${plural(n, 'pytanie', 'py
 
 function setup() {
   const c = S.cfg;
-  const usedIds = new Set(used());
-  const free = QUESTIONS.length - usedIds.size;
-  const picked = c.picked.filter((id) => !usedIds.has(id)).length;
-  const n = c.mode === 'random' ? Math.min(c.count, free) : picked;
+  const n = c.mode === 'random' ? c.count : c.picked.length;
   return `${lights()}<main class="card setup">
     <h1>Przygotuj quiz</h1>${netWarning}
     <fieldset><legend>Skąd wziąć pytania?</legend><div class="seg">
       <label><input type="radio" name="mode" value="random" ${c.mode === 'random' ? 'checked' : ''}><span>Losowo</span></label>
       <label><input type="radio" name="mode" value="manual" ${c.mode === 'manual' ? 'checked' : ''}><span>Wybieram sam(a)</span></label>
     </div></fieldset>
-    ${c.mode === 'random' ? `<label class="field">Liczba pytań <input id="count" type="number" inputmode="numeric" min="1" max="${Math.max(1, free)}" value="${n || 1}"></label>` : ''}
+    ${c.mode === 'random' ? `<label class="field">Liczba pytań <input id="count" type="number" inputmode="numeric" min="1" max="${QUESTIONS.length}" value="${n}"></label>` : ''}
     <label class="field">Czas na odpowiedź (sekundy) <input id="time" type="number" inputmode="numeric" min="5" max="120" value="${c.time}"></label>
     <label class="check"><input id="auto" type="checkbox" ${c.auto ? 'checked' : ''}> Przechodź do następnego pytania automatycznie</label>
-    <p class="hint">Niewykorzystane pytania: <b id="free">${free}</b> z ${QUESTIONS.length}. Pytania z poprzednich gier się nie powtórzą.
-      ${usedIds.size ? '<button class="link" id="reset">Przywróć wszystkie</button>' : ''}</p>
+    <p class="hint">W puli jest ${QUESTIONS.length} pytań. W jednej grze żadne się nie powtórzy, a każda nowa gra korzysta znowu z całej puli.</p>
     ${c.mode === 'manual' ? picker() : ''}
-    <div class="sticky"><button class="btn gold big" id="toLobby" ${n ? '' : 'disabled'}>${n ? nextLabel(n) : free ? 'Zaznacz co najmniej jedno pytanie' : 'Brak nowych pytań – przywróć wszystkie'}</button></div>
+    <div class="sticky"><button class="btn gold big" id="toLobby" ${n ? '' : 'disabled'}>${n ? nextLabel(n) : 'Zaznacz co najmniej jedno pytanie'}</button></div>
     ${credit}</main>`;
 }
 
@@ -185,12 +180,9 @@ function picker() {
     <div id="list" class="list">${pickerList()}</div></section>`;
 }
 function pickerList() {
-  const usedIds = new Set(used()), picked = new Set(S.cfg.picked), t = filter.text.toLowerCase();
-  return QUESTIONS.filter((q) => (!filter.cat || q.cat === filter.cat) && q.q.toLowerCase().includes(t)).map((q) => {
-    const was = usedIds.has(q.id);
-    return `<label class="${was ? 'was' : ''}"><input type="checkbox" value="${q.id}" ${was ? 'disabled' : picked.has(q.id) ? 'checked' : ''}>
-      <span>${esc(q.q)}${filter.answers ? `<em>${esc(q.options[q.correct])}</em>` : ''}<small>${esc(q.cat)} · ${q.type === 'tf' ? 'prawda/fałsz' : 'ABCD'} · ${['łatwe', 'średnie', 'trudne'][q.level - 1]}${was ? ' · już było' : ''}</small></span></label>`;
-  }).join('') || '<p class="hint">Nic nie pasuje do wyszukiwania.</p>';
+  const picked = new Set(S.cfg.picked), t = filter.text.toLowerCase();
+  return QUESTIONS.filter((q) => (!filter.cat || q.cat === filter.cat) && q.q.toLowerCase().includes(t)).map((q) => `<label><input type="checkbox" value="${q.id}" ${picked.has(q.id) ? 'checked' : ''}>
+      <span>${esc(q.q)}${filter.answers ? `<em>${esc(q.options[q.correct])}</em>` : ''}<small>${esc(q.cat)} · ${q.type === 'tf' ? 'prawda/fałsz' : 'ABCD'} · ${['łatwe', 'średnie', 'trudne'][q.level - 1]}</small></span></label>`).join('') || '<p class="hint">Nic nie pasuje do wyszukiwania.</p>';
 }
 
 function lobby() {
@@ -252,11 +244,9 @@ function bind() {
     on(sel, 'oninput', (e) => { S.cfg[key] = int(e, lo, hi); save(); if (key === 'count') $('#toLobby').textContent = nextLabel(S.cfg.count); });
     on(sel, 'onchange', (e) => { e.target.value = S.cfg[key]; });
   };
-  const free = QUESTIONS.length - used().length;
-  if (free) number('#count[type=number]', 'count', 1, free);
+  number('#count[type=number]', 'count', 1, QUESTIONS.length);
   number('#time', 'time', 5, 120);
   on('#auto', 'onchange', (e) => { S.cfg.auto = e.target.checked; save(); });
-  on('#reset', 'onclick', () => { if (confirm('Przywrócić wszystkie pytania? Te, które już były, będą mogły pojawić się ponownie.')) { store('husk-used', []); render(); } });
   const list = () => { $('#list').innerHTML = pickerList(); };
   on('#search', 'oninput', (e) => { filter.text = e.target.value; list(); });
   on('#cat', 'onchange', (e) => { filter.cat = e.target.value; list(); });
@@ -266,7 +256,7 @@ function bind() {
     set[e.target.checked ? 'add' : 'delete'](e.target.value);
     S.cfg.picked = [...set];
     save();
-    const usedIds = new Set(used()), n = S.cfg.picked.filter((id) => !usedIds.has(id)).length;
+    const n = S.cfg.picked.length;
     $('#toLobby').disabled = !n;
     $('#toLobby').textContent = n ? nextLabel(n) : 'Zaznacz co najmniej jedno pytanie';
   });

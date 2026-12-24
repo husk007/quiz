@@ -16,11 +16,10 @@ export function shuffle(list, rnd = Math.random) {
   return a;
 }
 
-/** Losuje pytania do gry, pomijając już użyte. Nigdy nie zwraca powtórek. */
-export function pickQuestions(all, { mode, count, picked }, used, rnd = Math.random) {
-  const usedSet = new Set(used);
+/** Losuje pytania do gry z całej puli. W jednej grze żadne się nie powtarza. */
+export function pickQuestions(all, { mode, count, picked }, rnd = Math.random) {
   const wanted = new Set(picked);
-  const pool = all.filter((q) => !usedSet.has(q.id) && (mode === 'random' || wanted.has(q.id)));
+  const pool = all.filter((q) => mode === 'random' || wanted.has(q.id));
   const chosen = shuffle(pool, rnd);
   return mode === 'random' ? chosen.slice(0, count) : chosen;
 }

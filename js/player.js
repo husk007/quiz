@@ -86,11 +86,11 @@ function body() {
   const top = `<header class="me"><b>${esc(name)}</b><span>${state.phase === 'lobby' ? '' : `${score} pkt · ${place}. miejsce`}</span></header>`;
   switch (state.phase) {
     case 'lobby': return top + message('🎄', 'Jesteś w grze!', 'Czekamy, aż mistrz gry kliknie Start.') + credit;
-    case 'read': return top + message('👀', `Pytanie ${state.qi + 1} z ${state.qn}`, 'Przeczytaj je na dużym ekranie.');
+    case 'read': return top + `<main class="wait"><p>Pytanie ${state.qi + 1} z ${state.qn}</p><h1 class="q">${esc(state.question)}</h1><p>Zaraz pojawią się odpowiedzi…</p></main>`;
     case 'question': {
       const late = Date.now() >= deadline;
       const tf = state.options.length === 2;
-      return `${top}<main class="pick ${tf ? 'tf' : 'abcd'}">${state.options.map((o, i) => `<button class="o${i} ${answer ? (answer.c === i ? 'mine' : 'dim') : ''}" data-c="${i}" ${answer || late ? 'disabled' : ''}><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
+      return `${top}<h1 class="q">${esc(state.question)}</h1><main class="pick ${tf ? 'tf' : 'abcd'}">${state.options.map((o, i) => `<button class="o${i} ${answer ? (answer.c === i ? 'mine' : 'dim') : ''}" data-c="${i}" ${answer || late ? 'disabled' : ''}><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
         <p class="status" role="status">${answer ? 'Odpowiedź wysłana. Czekamy na resztę.' : late ? 'Czas minął!' : 'Wybierz odpowiedź'}</p>`;
     }
     case 'reveal': {

@@ -77,8 +77,8 @@ try {
   await shot(host, 'lobby'); await shot(players.Ala, 'gracz-lobby');
   console.log('✓ trzech graczy dołączyło');
 
-  const seenQuestions = [];
   async function playGame(count, tag) {
+    const seenQuestions = []; // powtórki są zabronione w obrębie jednej gry
     await host.click('#start');
     const total = { Ala: 0, Bartek: 0, Celina: 0 };
     for (let i = 0; i < count; i++) {
@@ -102,7 +102,9 @@ try {
         await p.locator('.pick').waitFor();
         const labels = await p.locator('.pick span').allTextContents();
         assert.deepEqual(labels, (await host.locator('.opts li span').allTextContents()), 'inne odpowiedzi na telefonie');
-        assert.ok(!(await p.content()).includes(q.q), 'treść pytania ma być tylko na ekranie mistrza');
+        assert.equal(await p.locator('h1.q').textContent(), q.q, 'inne pytanie na telefonie');
+        const cut = await p.evaluate(() => Math.max(document.documentElement.scrollHeight - innerHeight, ...[...document.querySelectorAll('.pick button')].map((b) => b.scrollHeight - b.clientHeight)));
+        assert.ok(cut <= 1, `${name}: treść nie mieści się na ekranie (${cut}px)`);
         await noOverflow(p, name);
         if (i === 0 && tag === 1) await shot(p, `gracz-${name}`);
       }));
@@ -142,10 +144,10 @@ try {
   await playGame(COUNT, 1);
   await shot(host, 'koniec'); await shot(players.Celina, 'gracz-koniec');
 
-  // Druga gra: pytania wybrane ręcznie; wykorzystane są zablokowane
+  // Druga gra: pytania wybrane ręcznie; pula znowu jest pełna
   await host.click('#again');
   await host.locator('.seg span', { hasText: 'Wybieram' }).click();
-  assert.equal(await host.locator('#list input:disabled').count(), COUNT);
+  assert.equal(await host.locator('#list input:not(:disabled)').count(), QUESTIONS.length);
   const ids = await host.$$eval('#list input:not(:disabled)', (l) => l.map((x) => x.value));
   for (const id of [ids[0], ids.at(-1)]) await host.locator(`#list input[value=${id}]`).check();
   assert.match(await host.locator('#toLobby').textContent(), /2 pytania/);

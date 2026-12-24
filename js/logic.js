@@ -1,0 +1,55 @@
+// Czysta logika gry – bez DOM i sieci, testowana w tests/logic.test.js
+export const LETTERS = ['A', 'B', 'C', 'D'];
+const ALPHABET = 'ABCDEFGHJKLMNPRSTUWXYZ23456789'; // bez znaków łatwych do pomylenia
+
+export const makeCode = (n = 6) =>
+  Array.from(crypto.getRandomValues(new Uint32Array(n)), (x) => ALPHABET[x % ALPHABET.length]).join('');
+
+export const cleanCode = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+
+export function shuffle(list, rnd = Math.random) {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Losuje pytania do gry, pomijając już użyte. Nigdy nie zwraca powtórek. */
+export function pickQuestions(all, { mode, count, picked }, used, rnd = Math.random) {
+  const usedSet = new Set(used);
+  const wanted = new Set(picked);
+  const pool = all.filter((q) => !usedSet.has(q.id) && (mode === 'random' || wanted.has(q.id)));
+  const chosen = shuffle(pool, rnd);
+  return mode === 'random' ? chosen.slice(0, count) : chosen;
+}
+
+/** Przygotowuje pytanie do gry: miesza odpowiedzi ABCD, prawda/fałsz zostawia w stałej kolejności. */
+export function prepare(q, rnd = Math.random) {
+  if (q.type === 'tf') return { id: q.id, options: q.options, correct: q.correct };
+  const order = shuffle(q.options.map((_, i) => i), rnd);
+  return { id: q.id, options: order.map((i) => q.options[i]), correct: order.indexOf(q.correct) };
+}
+
+/** 500 pkt za poprawną odpowiedź + do 500 za szybkość. */
+export const points = (ms, total) =>
+  500 + Math.round((500 * (1 - Math.min(Math.max(ms, 0), total) / total)) / 10) * 10;
+
+/** Ranking malejąco; remis = to samo miejsce (1, 1, 3). */
+export function rank(players) {
+  const sorted = [...players].sort((a, b) => b.score - a.score || a.name.localeCompare(b.name, 'pl'));
+  let place = 0;
+  return sorted.map((p, i) => {
+    if (i === 0 || p.score !== sorted[i - 1].score) place = i + 1;
+    return { ...p, place };
+  });
+}
+
+export function uniqueName(name, taken) {
+  const base = String(name || '').replace(/\s+/g, ' ').trim().slice(0, 16) || 'Gracz';
+  const low = new Set(taken.map((t) => t.toLowerCase()));
+  let out = base;
+  for (let i = 2; low.has(out.toLowerCase()); i++) out = `${base} ${i}`;
+  return out;
+}

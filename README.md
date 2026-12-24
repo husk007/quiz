@@ -1,1 +1,41 @@
-# quiz
+# 🎄 Świąteczny quiz
+
+Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub na telewizorze), odpowiedzi A/B/C/D i prawda/fałsz na telefonach graczy. Bez instalowania i zakładania kont.
+
+**Gra: https://husk007.github.io/quiz/**
+
+## Jak grać
+
+1. Mistrz gry otwiera stronę i wybiera **Prowadzę grę**.
+2. Ustawia liczbę pytań i czas. Pytania mogą być losowe albo zaznaczone z listy.
+3. Udostępnia ekran telefonu na telewizor (najlepiej poziomo).
+4. Gracze skanują kod QR i wpisują imię.
+5. Mistrz klika **Start!**. Gdy wszyscy odpowiedzą albo minie czas, pojawia się wynik.
+
+Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.
+Pytania z poprzednich gier nie wracają, dopóki mistrz nie kliknie **Przywróć wszystkie** (historia jest zapisana w jego przeglądarce).
+
+Lista 200 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/questions.js`.
+
+## Uruchomienie na GitHub Pages
+
+*Settings → Pages → Source: Deploy from a branch → `main`, `/ (root)` → Save*. Po minucie lub dwóch strona działa.
+
+## Dobrze wiedzieć
+
+- Mistrz gry musi mieć stronę otwartą na wierzchu. Odświeżenie strony nie przerywa gry.
+- Każdy telefon potrzebuje internetu. Jeśli Wi-Fi blokuje połączenie, pomagają dane komórkowe.
+- Telefony porozumiewają się przez darmowe publiczne brokery MQTT, przez kilka naraz na wypadek awarii jednego. Wiadomości są szyfrowane kluczem z kodu gry. Kto zna kod, może dołączyć.
+
+## Dla programistów
+
+```
+npm install
+npm start      # http://localhost:8080
+npm test       # baza pytań i logika
+npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
+```
+
+`LIVE=1 npm run e2e` gra przez prawdziwe publiczne brokery. Wykorzystane biblioteki: [MQTT.js](https://github.com/mqttjs/MQTT.js) (MIT), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT); kroje Nunito i Berkshire Swash (OFL).
+
+Wykonanie: **huSk**

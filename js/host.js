@@ -7,7 +7,7 @@ const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
 const READ_MS = 4000;      // sam tekst pytania, zanim odsłonią się odpowiedzi
 const GRACE_MS = 1200;     // zapas na odpowiedzi wysłane w ostatniej chwili
 const AUTO_MS = 8000;
-const OFFLINE_MS = 12000;
+const OFFLINE_MS = 20000; // tyle ciszy, zanim przestaniemy czekać na odpowiedź gracza
 const MAX_PLAYERS = 60;
 
 const fresh = () => ({

@@ -2,7 +2,7 @@ import { LETTERS, rank } from './logic.js';
 import { openRoom } from './net.js';
 import { $, app, credit, esc, keepAwake, lights, setLights, store } from './ui.js';
 
-let me, room, roomCode, state = null, net = 0, lastState = 0, view = '';
+let me, room, roomCode, state = null, net = 0, view = '';
 let deadline = 0, answer = null, opened = 0;
 
 export function startPlayer(code) {
@@ -25,7 +25,7 @@ export function startPlayer(code) {
 async function enter(code) {
   roomCode = code;
   keepAwake();
-  opened = lastState = Date.now();
+  opened = Date.now();
   draw();
   room = await openRoom(code, 'player', onState, (n) => { net = n; if (n) send(); draw(); });
   let beat = 0;
@@ -34,7 +34,6 @@ async function enter(code) {
     const row = mine();
     const pending = !row || (answer && state.phase === 'question' && row[4] === null);
     if (pending || ++beat % 3 === 0) send();
-    if (!document.hidden && Date.now() - lastState > 14000) { lastState = Date.now(); room.restart(); }
     draw();
   }, 1000);
   setInterval(tick, 150);
@@ -52,7 +51,6 @@ function onState(s) {
     if (!answer || answer.gid !== s.gid || answer.qi !== s.qi) answer = row && row[4] !== null ? { gid: s.gid, qi: s.qi, c: row[4], ms: 0 } : null;
   }
   state = s;
-  lastState = Date.now();
   if (!mine() && !s.kicked.includes(me.pid)) send();
   draw();
 }
@@ -95,7 +93,7 @@ function body() {
       const late = Date.now() >= deadline;
       const tf = state.options.length === 2;
       return `${top}${counter()}<h1 class="q">${esc(question())}</h1><main class="pick ${tf ? 'tf' : 'abcd'}">${state.options.map((o, i) => `<button class="o${i} ${answer ? (answer.c === i ? 'mine' : 'dim') : ''}" data-c="${i}" ${answer || late ? 'disabled' : ''}><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
-        <p class="status" role="status">${answer ? 'Odpowiedź wysłana. Czekamy na resztę.' : late ? 'Czas minął!' : 'Wybierz odpowiedź'}</p>`;
+        <p class="status" role="status">${answer ? (chosen === null ? 'Wysyłamy odpowiedź…' : 'Odpowiedź przyjęta. Czekamy na resztę.') : late ? 'Czas minął!' : 'Wybierz odpowiedź'}</p>`;
     }
     case 'reveal': {
       const good = chosen === state.correct;

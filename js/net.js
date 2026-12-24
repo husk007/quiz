@@ -30,31 +30,57 @@ export async function openRoom(code, role, onMessage, onStatus) {
   const topics = { host: `husk-quiz/1/${room}/h`, player: `husk-quiz/1/${room}/p` };
   const outTopic = topics[role];
   const inTopic = topics[role === 'host' ? 'player' : 'host'];
-  let clients = [];
+  let links = [];
   let closed = false;
-  const connected = () => clients.filter((c) => c.connected).length;
 
-  function connect() {
-    clients = urls.map((url) => {
-      const c = window.mqtt.connect(url, {
-        clientId: 'hq' + toB64(crypto.getRandomValues(new Uint8Array(12))).replace(/\W/g, 'x'),
-        clean: true, keepalive: 20, reconnectPeriod: 2500, connectTimeout: 10000, queueQoSZero: false,
-      });
-      c.on('connect', () => c.subscribe(inTopic, { qos: 0 }, () => onStatus(connected())));
-      c.on('close', () => onStatus(connected()));
-      c.on('error', () => {});
-      c.on('message', async (_t, payload) => {
-        try {
-          const raw = fromB64(payload.toString());
-          const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, key, raw.slice(12));
-          if (!closed) onMessage(JSON.parse(dec.decode(plain)));
-        } catch { /* cudza lub uszkodzona wiadomość */ }
-      });
-      return c;
+  const isHost = role === 'host';
+  const status = () => onStatus(links.filter((l) => l.c.connected && (l.heardAt || !isHost)).length);
+
+  // Samo „połączono” nie wystarcza: broker może przyjmować nasze wiadomości, a zgubić subskrypcję.
+  // Dlatego pilnujemy, czy na kanale odbiorczym każdego łącza naprawdę coś słychać: gracz słyszy
+  // stan gry co 2 s, a mistrz wysyła na swój kanał sygnał do siebie. Głuche łącze zestawiamy od nowa.
+  function open(url) {
+    const id = 'hq' + toB64(crypto.getRandomValues(new Uint8Array(12))).replace(/\W/g, 'x');
+    const c = window.mqtt.connect(url, {
+      clientId: id, clean: true, keepalive: 20, reconnectPeriod: 2500, connectTimeout: 10000, queueQoSZero: false, resubscribe: false,
     });
+    const link = { url, c, since: 0, heardAt: 0, ping: () => isHost && c.publish(inTopic, 'echo', { qos: 0 }) };
+    c.on('connect', () => {
+      link.since = Date.now();
+      link.heardAt = 0;
+      c.subscribe(inTopic, { qos: 0 }, (err) => { if (!err && c.connected) link.ping(); });
+      status();
+    });
+    c.on('close', status);
+    c.on('error', () => {});
+    c.on('message', async (_topic, payload) => {
+      const first = !link.heardAt;
+      link.heardAt = Date.now();
+      if (first) status();
+      const text = payload.toString();
+      if (text === 'echo') return;
+      try {
+        const raw = fromB64(text);
+        const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, key, raw.slice(12));
+        if (!closed) onMessage(JSON.parse(dec.decode(plain)));
+      } catch { /* cudza lub uszkodzona wiadomość */ }
+    });
+    return link;
   }
-  const drop = () => clients.forEach((c) => { c.removeAllListeners('close'); c.end(true); });
+  const shut = (l) => { l.c.removeAllListeners('close'); l.c.end(true); };
+  const connect = () => { links = urls.map(open); };
+  const drop = () => links.forEach(shut);
   const restart = () => { if (!closed) { drop(); connect(); onStatus(0); } };
+  setInterval(() => {
+    if (closed || document.hidden) return;
+    const now = Date.now();
+    // gdy milczą wszystkie łącza gracza, pewnie to mistrz jest nieobecny – wtedy próbujemy rzadziej
+    const limit = isHost || links.some((l) => now - l.heardAt < 5000) ? 9000 : 16000;
+    links.forEach((l, i) => {
+      if (!l.c.connected) return; // biblioteka sama ponawia połączenie
+      if (now - Math.max(l.since, l.heardAt) > limit) { shut(l); links[i] = open(l.url); } else l.ping();
+    });
+  }, 1500);
   connect();
 
   // Po odblokowaniu telefonu stare połączenia bywają martwe – zestawiamy je od nowa.
@@ -65,7 +91,6 @@ export async function openRoom(code, role, onMessage, onStatus) {
   });
 
   return {
-    restart,
     close() { closed = true; drop(); },
     async send(obj) {
       const iv = crypto.getRandomValues(new Uint8Array(12));
@@ -73,7 +98,7 @@ export async function openRoom(code, role, onMessage, onStatus) {
       const packet = new Uint8Array(12 + body.length);
       packet.set(iv); packet.set(body, 12);
       const text = toB64(packet);
-      for (const c of clients) if (c.connected) c.publish(outTopic, text, { qos: 0 });
+      for (const { c } of links) if (c.connected) c.publish(outTopic, text, { qos: 0 });
     },
   };
 }

@@ -1,6 +1,7 @@
 // Test całej gry w prawdziwej przeglądarce: mistrz + 3 graczy na osobnych „telefonach”.
 //   node tests/e2e.js                 – lokalny broker (szybki, bez internetu)
 //   LIVE=1 node tests/e2e.js          – prawdziwe publiczne brokery
+//   FLAKY=1 node tests/e2e.js         – zawodny broker: gubi subskrypcje i wiadomości
 //   LIVE=1 BASE_URL=https://… node …  – opublikowana strona
 //   SHOTS=katalog                     – zapis zrzutów ekranu
 import assert from 'node:assert/strict';
@@ -14,28 +15,41 @@ const { chromium } = require('playwright');
 const jsQR = require('jsqr');
 const { PNG } = require('pngjs');
 const LIVE = !!process.env.LIVE;
+const PORT = +process.env.PORT || 8090;
 const BY_TEXT = new Map(QUESTIONS.map((q) => [q.q, q]));
 
 const cleanup = [];
 let base = process.env.BASE_URL;
-if (!base) { cleanup.push(await serve(8090)); base = 'http://localhost:8090/'; }
+if (!base) { cleanup.push(await serve(PORT)); base = `http://localhost:${PORT}/`; }
 let extra = '';
 if (!LIVE) {
   const aedes = await require('aedes').Aedes.createBroker();
   const { WebSocketServer, createWebSocketStream } = require('ws');
-  const http = createServer().listen(8091, '127.0.0.1');
+  const http = createServer().listen(PORT + 1, '127.0.0.1');
   new WebSocketServer({ server: http }).on('connection', (ws) => aedes.handle(createWebSocketStream(ws)));
-  extra = '&broker=ws://localhost:8091';
+  extra = `&broker=ws://localhost:${PORT + 1}`;
+  if (process.env.FLAKY) {
+    const subs = {};
+    // co druga subskrypcja danego kanału przepada bez śladu, a co piąta wiadomość ginie
+    aedes.authorizeSubscribe = (_c, sub, cb) => {
+      const kind = sub.topic.split('/')[3];
+      subs[kind] = (subs[kind] || 0) + 1;
+      if ('hp'.includes(kind) && subs[kind] % 2) return; // brak odpowiedzi
+      cb(null, sub);
+    };
+    aedes.authorizePublish = (_c, packet, cb) => { if (Math.random() < 0.2) packet.topic = 'zgubione'; cb(null); };
+  }
 }
 
+const pages = {};
 const browser = await chromium.launch();
 const errors = [];
 async function device(name, viewport, mobile = true) {
   const ctx = await browser.newContext({ viewport, hasTouch: mobile, isMobile: mobile, locale: 'pl-PL' });
-  const page = await ctx.newPage();
+  const page = pages[name] = await ctx.newPage();
   page.on('pageerror', (e) => errors.push(`${name}: ${e.message}`));
   page.on('dialog', (d) => d.accept());
-  page.setDefaultTimeout(LIVE ? 45000 : 15000);
+  page.setDefaultTimeout(LIVE || process.env.FLAKY ? 45000 : 15000);
   return page;
 }
 const shot = (page, name) => process.env.SHOTS && page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });
@@ -179,6 +193,10 @@ try {
 
   assert.deepEqual(errors, []);
   console.log('✓ bez błędów JavaScript');
+} catch (e) {
+  // co widać na ekranach w chwili błędu
+  for (const [name, p] of Object.entries(pages)) console.log(`--- ${name}:`, (await p.locator('#app').innerText().catch(() => '?')).replace(/\n+/g, ' | '));
+  throw e;
 } finally {
   await browser.close();
   cleanup.forEach((s) => s.close());

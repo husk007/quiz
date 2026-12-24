@@ -1,0 +1,29 @@
+name: Testy
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        broker: [lokalny, publiczny]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - run: npx playwright install --with-deps chromium
+      - name: Dostępność publicznych brokerów
+        if: matrix.broker == 'publiczny'
+        run: node tests/brokers.js
+      - name: Cała gra, mistrz i 3 graczy
+        run: npm run e2e
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}

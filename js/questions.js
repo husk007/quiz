@@ -1,4 +1,5 @@
 import { ABCD2, TF2 } from './questions2.js';
+import { ABCD3, TF3 } from './questions3.js';
 
 // Baza pytań. ABCD: [kategoria, trudność 1-3, pytanie, POPRAWNA, błędna, błędna, błędna, ciekawostka]
 // Kolejność odpowiedzi jest losowana dopiero w grze.
@@ -222,4 +223,4 @@ const build = (abcd, tf, pa, pt) => [
   ...abcd.map(([cat, level, q, ok, b, c, d, note], i) => ({ id: slug(pa, i), type: 'abcd', cat, level, q, options: [ok, b, c, d], correct: 0, note })),
   ...tf.map(([cat, level, q, ok, note], i) => ({ id: slug(pt, i), type: 'tf', cat, level, q, options: ['Prawda', 'Fałsz'], correct: ok ? 0 : 1, note })),
 ];
-export const QUESTIONS = [...build(ABCD, TF, 'a', 't'), ...build(ABCD2, TF2, 'b', 'u')];
+export const QUESTIONS = [...build(ABCD, TF, 'a', 't'), ...build(ABCD2, TF2, 'b', 'u'), ...build(ABCD3, TF3, 'c', 'v')];

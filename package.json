@@ -6,6 +6,7 @@
     "start": "node tests/server.js",
     "test": "node --test tests/logic.test.js",
     "e2e": "node tests/e2e.js",
+    "e2e:gram": "node tests/e2e-play.js",
     "lista": "node tests/make-list.js"
   },
   "devDependencies": {

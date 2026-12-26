@@ -52,6 +52,16 @@ export function rank(players) {
   });
 }
 
+/** Klasyfikacja wieczoru: najpierw liczba wygranych gier, potem suma punktów. Pełny remis = to samo miejsce. */
+export function rankEvening(players) {
+  const sorted = [...players].sort((a, b) => b.wins - a.wins || b.total - a.total || a.name.localeCompare(b.name, 'pl'));
+  let place = 0;
+  return sorted.map((p, i) => {
+    if (i === 0 || p.wins !== sorted[i - 1].wins || p.total !== sorted[i - 1].total) place = i + 1;
+    return { ...p, place };
+  });
+}
+
 export function uniqueName(name, taken) {
   const base = String(name || '').replace(/\s+/g, ' ').trim().slice(0, 16) || 'Gracz';
   const low = new Set(taken.map((t) => t.toLowerCase()));

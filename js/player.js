@@ -1,9 +1,19 @@
-import { LETTERS, rank } from './logic.js';
+import { LETTERS, rank, rankEvening } from './logic.js';
 import { openRoom } from './net.js';
-import { $, app, credit, esc, keepAwake, lights, setLights, store } from './ui.js';
+import { $, app, credit, esc, eveningTable, eveningTitle, finalTable, keepAwake, lights, setLights, store } from './ui.js';
 
 let me, room, roomCode, state = null, net = 0, view = '';
-let deadline = 0, answer = null, opened = 0;
+let deadline = 0, answer = null, opened = 0, nextAt = 0;
+let extras = null; // sterowanie dokładane, gdy na tym telefonie gra też mistrz
+
+/** Ekran gracza na telefonie mistrza: stan przychodzi wprost, bez sieci. */
+export function localPlayer(pid, name, onSend, controls) {
+  me = { pid, name };
+  room = { send: onSend };
+  extras = controls;
+  setInterval(tick, 150);
+  return { show: onState, reset() { view = ''; } };
+}
 
 export function startPlayer(code) {
   me = store('husk-me-' + code);
@@ -45,6 +55,10 @@ const send = () => room?.send({ pid: me.pid, name: me.name, a: answer });
 function onState(s) {
   if (typeof s?.seq !== 'number' || (state && s.seq <= state.seq)) return; // duplikat z innego brokera
   const isNew = !state || state.gid !== s.gid || state.qi !== s.qi || state.phase !== s.phase;
+  if (Number.isFinite(s.next)) {
+    const at = Date.now() + s.next;
+    if (isNew || s.paused !== state.paused || Math.abs(at - nextAt) > 1500) nextAt = at;
+  }
   if (isNew && s.phase === 'question') {
     deadline = Date.now() + s.left;
     const row = s.players.find((p) => p[0] === me.pid);
@@ -64,6 +78,10 @@ function choose(c) {
 }
 
 function tick() {
+  if (state?.phase === 'reveal') {
+    const el = $('#left');
+    if (el) el.textContent = `${state.qi + 1 < state.qn ? 'Następne pytanie' : 'Wyniki'} za ${Math.max(0, Math.ceil((nextAt - Date.now()) / 1000))} s`;
+  }
   if (state?.phase !== 'question') return;
   setLights(Math.max(0, deadline - Date.now()) / state.total);
   if (Date.now() >= deadline) draw();
@@ -83,11 +101,12 @@ function body() {
   const row = mine();
   if (!row) return message('🔔', 'Dołączamy Cię do gry…');
   const [, name, score, delta, chosen] = row;
-  const rows = rank(state.players.map((p) => ({ pid: p[0], name: p[1], score: p[2] })));
+  const all = state.players.map((p) => ({ pid: p[0], name: p[1], score: p[2], right: p[5], wins: p[6] || 0, total: p[7] || 0 }));
+  const rows = rank(all);
   const place = rows.find((p) => p.pid === me.pid).place;
   const top = `<header class="me"><b>${esc(name)}</b><span>${state.phase === 'lobby' ? '' : `${score} pkt · ${place}. miejsce`}</span></header>`;
   switch (state.phase) {
-    case 'lobby': return top + message('🎄', 'Jesteś w grze!', 'Czekamy, aż mistrz gry kliknie Start.') + credit;
+    case 'lobby': return top + message('🎄', 'Jesteś w grze!', 'Czekamy, aż mistrz gry kliknie Start.');
     case 'read': return top + `<main class="wait">${counter()}<h1 class="q">${esc(question())}</h1><p>Zaraz pojawią się odpowiedzi…</p></main>`;
     case 'question': {
       const late = Date.now() >= deadline;
@@ -102,20 +121,24 @@ function body() {
         <h2><span aria-hidden="true">${good ? '🎁' : none ? '⏳' : '🧦'}</span> ${good ? `Dobrze! +${delta} pkt` : none ? 'Bez odpowiedzi' : 'Tym razem nie'}</h2>
         <p class="right"><small>Poprawna odpowiedź</small>${esc(state.options[state.correct])}</p>
         ${good || none ? '' : `<p class="yours">Twoja odpowiedź: ${esc(state.options[chosen])}</p>`}
-        ${state.note ? `<p class="fact"><small>Ciekawostka</small>${esc(state.note)}</p>` : ''}</main>`;
+        ${state.note ? `<p class="fact"><small>Ciekawostka</small>${esc(state.note)}</p>` : ''}</main>
+        ${state.paused ? '<p class="status">⏸️ Pauza</p>' : Number.isFinite(state.next) ? '<p class="status" id="left"></p>' : ''}`;
     }
-    case 'end': return `${top}<main class="card end"><h1>${place === 1 ? '🏆 Wygrana!' : `${place}. miejsce`}</h1><ol class="final">${rows.map((p) => `<li class="${p.pid === me.pid ? 'self' : ''}"><b>${p.place}.</b><span>${esc(p.name)}</span><strong>${p.score} pkt</strong></li>`).join('')}</ol></main>${credit}`;
+    case 'end': return `${top}<main class="card end"><h1>${place === 1 ? '🏆 Wygrana!' : `${place}. miejsce`}</h1>${finalTable(rows, state.qn, me.pid)}
+      ${state.games > 1 ? `<h2>Klasyfikacja wieczoru</h2><p class="hint">Po ${state.games} grach: najpierw wygrane, potem suma punktów.</p>${eveningTable(rankEvening(all), me.pid)}` : ''}</main>`;
+    case 'final': return `<main class="card end"><h1>🎄 ${eveningTitle(rankEvening(all))}</h1><p class="hint">Rozegrane gry: ${state.games}. Dziękujemy za wspólną zabawę!</p>${eveningTable(rankEvening(all), me.pid)}</main>`;
     default: return message('🔔', 'Łączymy…');
   }
 }
 
 function draw() {
-  const html = body();
+  const html = body() + (extras && state ? extras.html() : '') + (['lobby', 'end', 'final'].includes(state?.phase) ? credit : '');
   if (html === view) return; // bez zbędnego przerysowania, żeby nie gubić dotknięć
   view = html;
   app.innerHTML = `${lights()}<div class="phone">${html}</div>`;
   const again = $('#rejoin');
   if (again) again.onclick = () => { store('husk-me-' + roomCode, null); location.reload(); };
   document.querySelectorAll('[data-c]').forEach((b) => { b.onclick = () => choose(+b.dataset.c); });
-  if (state?.phase === 'question') setLights(Math.max(0, deadline - Date.now()) / state.total);
+  extras?.bind();
+  tick();
 }

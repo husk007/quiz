@@ -28,3 +28,9 @@ jobs:
         env:
           LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
           FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Cała gra, w której mistrz też gra
+        if: ${{ !cancelled() }}
+        run: npm run e2e:gram
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}

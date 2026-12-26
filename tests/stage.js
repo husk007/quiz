@@ -1,0 +1,71 @@
+// Wspólna scena testów w przeglądarce: strona, broker i „telefony”.
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { createRequire } from 'node:module';
+import { serve } from './server.js';
+import { QUESTIONS } from '../js/questions.js';
+
+const require = createRequire(import.meta.url);
+const { chromium } = require('playwright');
+export const LIVE = !!process.env.LIVE;
+const PORT = +process.env.PORT || 8090;
+export const BY_TEXT = new Map(QUESTIONS.map((q) => [q.q, q]));
+
+const cleanup = [];
+export let base = process.env.BASE_URL;
+if (!base) { cleanup.push(await serve(PORT)); base = `http://localhost:${PORT}/`; }
+export let extra = '';
+if (!LIVE) {
+  const aedes = await require('aedes').Aedes.createBroker();
+  const { WebSocketServer, createWebSocketStream } = require('ws');
+  const http = createServer().listen(PORT + 1, '127.0.0.1');
+  new WebSocketServer({ server: http }).on('connection', (ws) => aedes.handle(createWebSocketStream(ws)));
+  extra = `&broker=ws://localhost:${PORT + 1}`;
+  if (process.env.FLAKY) {
+    const subs = {};
+    // co druga subskrypcja danego kanału przepada bez śladu, a co piąta wiadomość ginie
+    aedes.authorizeSubscribe = (_c, sub, cb) => {
+      const kind = sub.topic.split('/')[3];
+      subs[kind] = (subs[kind] || 0) + 1;
+      if ('hp'.includes(kind) && subs[kind] % 2) return; // brak odpowiedzi
+      cb(null, sub);
+    };
+    aedes.authorizePublish = (_c, packet, cb) => { if (Math.random() < 0.2) packet.topic = 'zgubione'; cb(null); };
+  }
+}
+
+export const pages = {};
+const browser = await chromium.launch();
+export const errors = [];
+export async function device(name, viewport, mobile = true) {
+  const ctx = await browser.newContext({ viewport, hasTouch: mobile, isMobile: mobile, locale: 'pl-PL' });
+  const page = pages[name] = await ctx.newPage();
+  page.on('pageerror', (e) => errors.push(`${name}: ${e.message}`));
+  page.on('dialog', (d) => d.accept());
+  page.setDefaultTimeout(LIVE || process.env.FLAKY ? 45000 : 15000);
+  return page;
+}
+export const shot = (page, name) => process.env.SHOTS && page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });
+export const noOverflow = async (page, name) => {
+  const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+  assert.ok(over <= 1, `${name}: strona szersza od ekranu o ${over}px`);
+};
+export const board = (host) => host.$$eval('#players li', (l) => Object.fromEntries(l.map((x) => [x.querySelector('span').textContent, +x.querySelector('strong').textContent])));
+
+
+/** Uruchamia scenariusz, a przy błędzie wypisuje, co widać na ekranach. */
+export async function play(scenario) {
+  try {
+    await scenario();
+    assert.deepEqual(errors, []);
+    console.log('✓ bez błędów JavaScript');
+  } catch (e) {
+    // co widać na ekranach w chwili błędu
+    for (const [name, p] of Object.entries(pages)) console.log(`--- ${name}:`, (await p.locator('#app').innerText().catch(() => '?')).replace(/\n+/g, ' | '));
+    throw e;
+  } finally {
+    await browser.close();
+    cleanup.forEach((s) => s.close());
+  }
+  process.exit(0);
+}

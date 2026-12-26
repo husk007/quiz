@@ -116,8 +116,9 @@ function nextQuestion() {
 
 function finishGame() {
   S.answers = {};
-  S.games = (S.games || 0) + 1;
-  for (const r of ranking()) {
+  const together = ranking().length > 1; // samotna gra nie liczy się do klasyfikacji wieczoru
+  if (together) S.games = (S.games || 0) + 1;
+  if (together) for (const r of ranking()) {
     const p = S.players[r.pid];
     p.total = (p.total || 0) + p.score;
     p.wins = (p.wins || 0) + (r.place === 1 && p.score > 0 ? 1 : 0);
@@ -332,6 +333,7 @@ function end() {
 }
 
 function final() {
+  if (!S.games) return `${lights()}<main class="card end"><h1>🎄 Dziękujemy za grę!</h1><p>Wesołych Świąt!</p>${finalButtons()}${credit}</main>`;
   return `${lights()}<main class="card end"><h1>🎄 ${eveningTitle(evening())}</h1><p class="hint">Rozegrane gry: ${S.games}. Dziękujemy za wspólną zabawę!</p>
     ${eveningTable(evening())}${finalButtons()}${credit}</main>`;
 }

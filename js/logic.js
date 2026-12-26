@@ -52,6 +52,19 @@ export function rank(players) {
   });
 }
 
+const GRADES = [[1, '👑', 'Mistrz świąt'], [0.8, '🌟', 'Świąteczny ekspert'], [0.6, '🎅', 'Prawa ręka Mikołaja'], [0.4, '🦌', 'Renifer na rozgrzewce'], [0, '🧝', 'Początkujący elf']];
+/** Ocena samotnej gry według odsetka dobrych odpowiedzi. */
+export function grade(right, count) {
+  const [, icon, title] = GRADES.find(([min]) => right / count >= min) || GRADES.at(-1);
+  return { icon, title };
+}
+
+/** Rekord samotnej gry. Ta sama gra (gid) nie poprawia rekordu dwa razy, np. po odświeżeniu strony. */
+export function newRecord(old, { gid, score, right }) {
+  if (old?.gid === gid || score <= (old?.score || 0)) return old || null;
+  return { gid, score, right, before: old?.score || 0 };
+}
+
 /** Klasyfikacja wieczoru: najpierw liczba wygranych gier, potem suma punktów. Pełny remis = to samo miejsce. */
 export function rankEvening(players) {
   const sorted = [...players].sort((a, b) => b.wins - a.wins || b.total - a.total || a.name.localeCompare(b.name, 'pl'));

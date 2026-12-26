@@ -17,6 +17,10 @@ Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub 
 
 Można też zagrać samemu: **Gram z wami** i od razu **Start!**. Na koniec jest ocena i rekord do pobicia, osobny dla każdej liczby pytań i zapisany na telefonie. Samotne gry nie liczą się do klasyfikacji wieczoru.
 
+### Ekran na telewizorze
+
+Pytania i wyniki może pokazywać telewizor, a gra dalej działa na telefonie, na którym ją założono. W przeglądarce telewizora (albo komputera podłączonego do telewizora) otwórz stronę, wpisz kod gry i wybierz **Ekran na TV**. Pokazuje kod QR, pytania, odliczanie, wyniki i klasyfikację wieczoru. Odpowiedzi graczy nie zdradza przed czasem.
+
 Od drugiej wspólnej gry widać też klasyfikację wieczoru: najpierw liczy się liczba wygranych gier, potem suma punktów. **Zakończ wieczór** pokazuje wszystkim zwycięzcę.
 
 Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.

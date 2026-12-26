@@ -6,6 +6,13 @@ import { BY_TEXT, base, device, extra, noOverflow, play, shot } from './stage.js
 const text = (page, sel) => page.locator(sel).first().textContent();
 const table = (page, sel) => page.$$eval(`${sel} li`, (l) => l.map((x) => [x.querySelector('span').firstChild.textContent, parseInt(x.querySelector('strong').textContent)]));
 
+/** Na telewizorze nikt nie przewija: wszystko musi się zmieścić. */
+const noFold = async (page, name) => {
+  await noOverflow(page, name);
+  const over = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
+  assert.ok(over <= 1, `${name}: ekran wyższy o ${over}px`);
+};
+
 await play(async () => {
   const mama = await device('Mama', { width: 390, height: 844 });
   await mama.goto(`${base}?host=1${extra}`);
@@ -33,6 +40,17 @@ await play(async () => {
   assert.equal(await mama.locator('[data-kick]').count(), 2, 'mistrz nie może wyrzucić sam siebie');
   await shot(mama, 'gram-lobby');
   console.log('✓ mistrz jest na liście graczy');
+
+  // Telewizor dołącza kodem wpisanym na stronie głównej i nie jest graczem
+  const tv = await device('TV', { width: 1280, height: 720 }, false);
+  await tv.goto(base + extra.replace('&', '?'));
+  await tv.fill('#code', code);
+  await tv.click('button[name=tv]');
+  await tv.locator('.chips li', { hasText: 'Kuba' }).waitFor();
+  assert.equal(await tv.locator('.chips li').count(), 3);
+  assert.equal(await tv.locator('#qr svg').count(), 1);
+  await noFold(tv, 'TV: zaproszenie');
+  await shot(tv, 'tv-lobby');
 
   // Mama zawsze dobrze, Ola zawsze źle, reszta na zmianę
   const plan = { Mama: () => true, Ola: () => false, Kuba: (i) => i % 2 === 0, Tata: (i) => i % 2 === 1 };
@@ -62,6 +80,14 @@ await play(async () => {
       console.log('✓ odświeżenie strony nie gubi odpowiedzi mistrza');
     }
     if (i === 0) await shot(mama, 'gram-pytanie');
+    // telewizor: to samo pytanie, kto już odpowiedział, ale nie co i czy dobrze
+    await tv.locator('.game.question .board i').first().waitFor();
+    assert.equal(await text(tv, '.ask h1'), q.q);
+    assert.deepEqual(await tv.locator('.opts span').allTextContents(), await mama.locator('.pick span').allTextContents());
+    assert.equal(await tv.locator('.opts .ok, .opts .no, .opts em, .note').count(), 0, 'TV zdradza odpowiedź');
+    assert.ok(+(await text(tv, '#clock')) > 0);
+    await noFold(tv, 'TV: pytanie');
+    if (i === 0) await shot(tv, 'tv-pytanie');
     await Promise.all(names.slice(1).map(answer));
     await Promise.all(names.map(async (n) => {
       await all[n].locator('.result').waitFor();
@@ -70,6 +96,14 @@ await play(async () => {
       assert.ok((await text(all[n], '.result h2')).includes(plan[n](i) ? 'Dobrze!' : 'Tym razem nie'), n);
       await noOverflow(all[n], n);
     }));
+    await tv.locator('.game.reveal').waitFor();
+    assert.equal(await text(tv, '.opts .ok span'), right);
+    assert.equal(await text(tv, '.note'), q.note);
+    const tally = (await tv.locator('.opts em').allTextContents()).map(Number);
+    assert.equal(tally.reduce((a, b) => a + b), names.length);
+    assert.equal(+(await text(tv, '.opts .ok em')), names.filter((n) => plan[n](i)).length);
+    await noFold(tv, 'TV: wynik');
+    if (i === 0) await shot(tv, 'tv-wynik');
   };
 
   await mama.click('#start');
@@ -77,7 +111,7 @@ await play(async () => {
   await all.Ola.getByText(/Następne pytanie za \d+ s/).waitFor();
   await shot(mama, 'gram-wynik'); await shot(all.Kuba, 'gram-wynik-maly');
   await mama.click('#pause');
-  await Promise.all(Object.values(all).map((p) => p.getByText('⏸️ Pauza').waitFor()));
+  await Promise.all([...Object.values(all), tv].map((p) => p.getByText('⏸️ Pauza').waitFor()));
   await mama.waitForTimeout(11000); // dłużej niż całe odliczanie
   assert.ok(await mama.locator('.result').isVisible(), 'pauza nie zatrzymała gry');
   await mama.click('#pause');
@@ -93,7 +127,12 @@ await play(async () => {
   assert.deepEqual(first.map((r) => r[0]), ['Mama', 'Kuba', 'Ola']);
   assert.equal(first[2][1], 0);
   for (const p of Object.values(all)) assert.deepEqual(await table(p, '.final'), first, 'inna tabela');
+  await tv.locator('.end').waitFor();
+  assert.deepEqual(await table(tv, '.final'), first, 'inna tabela na TV');
   assert.equal(await mama.locator('.evening').count(), 0);
+  await tv.reload(); // odświeżony telewizor sam wraca do gry
+  await tv.getByText('Wygrywa Mama!').waitFor();
+  console.log('✓ ekran na TV zgodny z telefonami');
 
   // spóźnialski dołącza kodem QR na ekranie wyników
   await mama.click('#showQr');
@@ -113,10 +152,21 @@ await play(async () => {
   assert.equal(evening[0][0], 'Mama');
   assert.match(await text(mama, '.evening small'), /^2 wygrane$/);
   for (const p of everyone) { assert.deepEqual(await table(p, '.evening'), evening); await noOverflow(p, 'koniec'); }
+  await tv.locator('.evening').waitFor();
+  assert.deepEqual(await table(tv, '.evening'), evening);
+  await noFold(tv, 'TV: koniec');
+  await shot(tv, 'tv-koniec');
   await mama.screenshot({ path: process.env.SHOTS ? `${process.env.SHOTS}/gram-koniec.png` : undefined, fullPage: true });
   await mama.click('#finish');
-  await Promise.all(everyone.map((p) => p.getByText('Wieczór wygrywa Mama!').waitFor()));
+  await Promise.all([...everyone, tv].map((p) => p.getByText('Wieczór wygrywa Mama!').waitFor()));
   await shot(mama, 'gram-wieczor'); await shot(all.Ola, 'gram-wieczor-gracz');
+  await noFold(tv, 'TV: wieczór');
+  await shot(tv, 'tv-wieczor');
+  // telefon z grą zniknął: telewizor czeka, a po powrocie gra dalej
+  await mama.goto('about:blank');
+  await tv.getByText('Czekamy na telefon').waitFor();
+  await mama.goto(`${base}?host=1${extra}`);
+  await tv.locator('.lost').waitFor({ state: 'detached' });
   console.log('✓ druga gra, spóźniony gracz i klasyfikacja wieczoru', JSON.stringify(evening));
 
   // Samotna gra: ocena, rekord i brak wpływu na klasyfikację wieczoru

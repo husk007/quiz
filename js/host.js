@@ -1,8 +1,8 @@
 import { QUESTIONS } from './questions.js';
-import { LETTERS, makeCode, pickQuestions, points, prepare, rank, rankEvening, uniqueName } from './logic.js';
+import { makeCode, pickQuestions, points, prepare, rank, rankEvening, uniqueName } from './logic.js';
 import { openRoom } from './net.js';
 import { localPlayer } from './player.js';
-import { $, app, credit, esc, eveningTable, eveningTitle, finalTable, keepAwake, lights, plural, setLights, store } from './ui.js';
+import { $, app, credit, esc, eveningTable, eveningTitle, finalTable, joinUrl, keepAwake, lights, optionList, plural, qrSvg, setLights, store, toggleFull } from './ui.js';
 
 const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
 const READ_MS = 4000;      // sam tekst pytania, zanim odsłonią się odpowiedzi
@@ -58,6 +58,7 @@ function payload() {
     seq: S.seq, gid: S.gid, phase: S.screen === 'setup' ? 'lobby' : S.screen, kicked: S.kicked,
     qi: S.qi, qn: S.order.length, total: totalMs(),
     left: S.screen === 'question' ? Math.max(0, S.deadline - Date.now()) : 0,
+    cat: playing ? BY_ID.get(q.id).cat : null,
     question: playing ? BY_ID.get(q.id).q : null,
     // treść odpowiedzi dopiero w fazie pytania, a poprawna – dopiero po jej zakończeniu
     options: playing && S.screen !== 'read' ? q.options : null,
@@ -193,20 +194,6 @@ function render() {
 
 const netWarning = `<p id="net" class="warn" role="alert">Brak połączenia z siecią gry. Sprawdź internet – jeśli Wi-Fi blokuje połączenie, przełącz się na dane komórkowe.</p>`;
 
-function joinUrl() {
-  const u = new URL(location.href);
-  u.hash = '';
-  u.searchParams.delete('host');
-  u.searchParams.set('g', S.code);
-  return u.href;
-}
-function qrSvg() {
-  const qr = window.qrcode(0, 'M');
-  qr.addData(joinUrl());
-  qr.make();
-  return qr.createSvgTag({ cellSize: 8, margin: 24, scalable: true });
-}
-
 const nextLabel = (n) => `Dalej: zaproś graczy (${n} ${plural(n, 'pytanie', 'pytania', 'pytań')})`;
 
 function poolHint() {
@@ -227,7 +214,7 @@ function setup() {
     </div></fieldset>
     ${c.play ? `<label class="field">Twoje imię <input id="hostName" class="wide" maxlength="16" autocomplete="off" value="${esc(c.hostName)}"></label>
     <p class="hint" id="nameErr" role="alert"></p>
-    <p class="hint">Pytania są losowane i przełączają się same. Nie udostępniaj swojego ekranu na telewizorze, bo wszyscy zobaczą Twoje odpowiedzi.</p>`
+    <p class="hint">Pytania są losowane i przełączają się same. Nie udostępniaj na telewizorze ekranu telefonu, bo wszyscy zobaczą Twoje odpowiedzi. Telewizor podłączysz w następnym kroku.</p>`
     : `<fieldset><legend>Skąd wziąć pytania?</legend><div class="seg">
       ${radio('mode', 'random', 'Losowo', random)}${radio('mode', 'manual', 'Wybieram sam(a)', !random)}
     </div></fieldset>`}
@@ -275,23 +262,23 @@ function pickerList() {
 function lobby() {
   return `${lights()}<main class="lobby">
     <section class="invite"><h1>Dołącz do gry!</h1>
-      <div class="qr" id="qr">${qrSvg()}</div>
+      <div class="qr" id="qr">${qrSvg(joinUrl(S.code))}</div>
       <p>Zeskanuj aparatem telefonu.<br>Kod gry: <b class="code">${S.code}</b></p></section>
     <section class="crowd">${netWarning}<h2>Gracze: <span id="num">0</span></h2><ul id="players" class="chips"></ul>
       <div class="actions"><button class="btn gold big" id="start">Start!</button>
-      <button class="btn ghost" id="back">Ustawienia</button><button class="btn ghost" id="full">Pełny ekran</button></div>${credit}</section></main>`;
+      <button class="btn ghost" id="back">Ustawienia</button><button class="btn ghost" id="full">Pełny ekran</button></div>
+      <p class="hint tvhint">📺 Pytania i wyniki na telewizorze: otwórz tam <b>${esc(location.host + location.pathname.replace(/\/$/, ''))}</b>, wpisz kod gry i wybierz „Ekran na TV”.</p>${credit}</section></main>`;
 }
 
 function game() {
   const g = current(), q = BY_ID.get(g.id), shown = S.screen === 'reveal';
-  const tally = g.options.map((_, i) => Object.values(S.answers).filter((a) => a.c === i).length);
   const last = S.qi + 1 === S.order.length;
   return `${lights()}<main class="game ${S.screen}">
     <header><span>Pytanie ${S.qi + 1} z ${S.order.length}</span><span class="cat">${esc(q.cat)}</span>
       <span class="tools"><button class="link" id="showQr">Kod ${S.code}</button><button class="link" id="full">Pełny ekran</button></span></header>
     <section class="stage">
       <div class="ask"><h1 class="${q.q.length > 85 ? 'long' : ''}">${esc(q.q)}</h1>${S.screen === 'question' ? `<div class="clock" id="clock" role="timer">${S.cfg.time}</div>` : ''}</div>
-      ${S.screen === 'read' ? '<p class="soon">Przygotujcie telefony…</p>' : `<ol class="opts ${q.type}">${g.options.map((o, i) => `<li class="o${i} ${shown ? (i === g.correct ? 'ok' : 'no') : ''}"><b>${q.type === 'tf' ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span>${shown ? `<em>${tally[i]}</em>` : ''}</li>`).join('')}</ol>`}
+      ${S.screen === 'read' ? '<p class="soon">Przygotujcie telefony…</p>' : optionList(g.options, shown ? g.correct : null, Object.values(S.answers).map((a) => a.c))}
       ${shown ? `<p class="note">${esc(q.note)}</p>` : ''}
       <div class="actions">${netWarning}${shown ? `<button class="btn gold big" id="next">${last ? 'Pokaż wyniki' : 'Następne pytanie'}</button>${S.cfg.auto ? pauseControls() : ''}` : S.screen === 'question' ? '<span class="hint" id="count"></span><button class="btn ghost" id="stop">Zakończ czas</button>' : ''}</div>
     </section>
@@ -317,7 +304,7 @@ function hostBar() {
 function openQr() {
   const d = document.createElement('dialog');
   d.id = 'dlg';
-  d.innerHTML = `<div class="qr">${qrSvg()}</div><p>Kod gry: <b class="code">${S.code}</b></p><button class="btn">Zamknij</button>`;
+  d.innerHTML = `<div class="qr">${qrSvg(joinUrl(S.code))}</div><p>Kod gry: <b class="code">${S.code}</b></p><button class="btn">Zamknij</button>`;
   d.onclose = () => d.remove();
   $('button', d).onclick = () => d.close();
   document.body.append(d);
@@ -393,7 +380,7 @@ function bind() {
   on('#resume', 'onclick', () => setScreen('end'));
   on('#settings', 'onclick', () => { S.order = []; S.qi = -1; for (const p of Object.values(S.players)) Object.assign(p, { score: 0, delta: 0, right: 0 }); setScreen('setup'); });
   on('#quit', 'onclick', () => { localStorage.removeItem('husk-game'); const u = new URL(location.href); u.searchParams.delete('host'); location.href = u.href; });
-  on('#full', 'onclick', () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.()));
+  on('#full', 'onclick', toggleFull);
   if (S.screen === 'lobby') on('#players', 'onclick', (e) => {
     const pid = e.target.dataset.kick;
     if (!pid) return;

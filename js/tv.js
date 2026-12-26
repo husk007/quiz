@@ -1,0 +1,107 @@
+// Ekran na telewizor: tylko pokazuje grę, niczego nie wysyła i nie zdradza odpowiedzi przed czasem.
+import { rank, rankEvening } from './logic.js';
+import { openRoom } from './net.js';
+import { $, app, credit, esc, eveningTable, eveningTitle, finalTable, joinUrl, keepAwake, lights, optionList, qrSvg, setLights, toggleFull } from './ui.js';
+
+const ROWS = 12; // tyle wierszy widać na telewizorze bez przewijania
+let code, state = null, net = 0, view = '';
+let deadline = 0, nextAt = 0, heardAt = 0, opened = 0;
+
+export async function startTv(c) {
+  code = c;
+  opened = Date.now();
+  document.body.classList.add('tv');
+  keepAwake();
+  draw();
+  setInterval(tick, 200);
+  await openRoom(code, 'player', onState, (n) => { net = n; draw(); });
+}
+
+function onState(s) {
+  if (typeof s?.seq !== 'number' || (state && s.seq <= state.seq)) return; // duplikat z innego brokera
+  const isNew = !state || state.gid !== s.gid || state.qi !== s.qi || state.phase !== s.phase;
+  if (s.phase === 'question' && (isNew || Math.abs(Date.now() + s.left - deadline) > 1500)) deadline = Date.now() + s.left;
+  if (Number.isFinite(s.next) && (isNew || s.paused !== state.paused || Math.abs(Date.now() + s.next - nextAt) > 1500)) nextAt = Date.now() + s.next;
+  heardAt = Date.now();
+  state = s;
+  draw();
+}
+
+const seconds = (until) => Math.max(0, Math.ceil((until - Date.now()) / 1000));
+const players = () => state.players.map(([pid, name, score, delta, choice, right, wins, total]) => ({ pid, name, score, delta, choice, right, wins: wins || 0, total: total || 0 }));
+const more = (rows) => (rows.length > ROWS ? `<p class="hint">…i jeszcze ${rows.length - ROWS}</p>` : '');
+const codeLine = () => `Kod gry: <b class="code">${code}</b>`;
+
+function message() {
+  const waiting = Date.now() - opened > 12000;
+  return `<main class="wait"><div class="icon" aria-hidden="true">${waiting ? '📡' : '🔔'}</div><h1>${!waiting ? 'Łączymy…' : net ? 'Nie słychać gry' : 'Brak połączenia'}</h1>
+    <p>${codeLine()}</p><p>${!waiting ? 'To potrwa chwilkę.' : net ? 'Sprawdź kod i czy gra jest otwarta na telefonie, na którym ją założono.' : 'Sprawdź internet w telewizorze.'}</p>
+    ${waiting ? '<button class="btn gold big" id="other">Wpisz inny kod</button>' : ''}</main>`;
+}
+
+function lobby() {
+  const all = players();
+  return `<main class="lobby"><section class="invite"><h1>Dołącz do gry!</h1><div class="qr" id="qr">${qrSvg(joinUrl(code))}</div>
+      <p>Zeskanuj aparatem telefonu.<br>${codeLine()}</p></section>
+    <section class="crowd"><h2>Gracze: ${all.length}</h2><ul class="chips ${all.length > 8 ? 'many' : ''}">${all.slice(0, 24).map((p) => `<li>${esc(p.name)}</li>`).join('') || '<li class="empty">Czekamy na pierwszego gracza…</li>'}${all.length > 24 ? `<li class="empty">…i jeszcze ${all.length - 24}</li>` : ''}</ul>
+      <button class="btn ghost" id="full">Pełny ekran</button>${credit}</section></main>`;
+}
+
+function game() {
+  const s = state, all = players(), rows = rank(all), shown = s.phase === 'reveal';
+  const answered = all.filter((p) => p.choice !== null).length;
+  const status = s.phase === 'question' ? `Odpowiedzi: ${answered} z ${all.length}` : !shown ? '' : s.paused ? '⏸️ Pauza' : '<span id="left"></span>';
+  return `<main class="game ${s.phase}">
+    <header><span class="nr">Pytanie ${s.qi + 1} z ${s.qn}</span><span class="cat">${esc(s.cat || '')}</span><span class="tools">${codeLine()}</span></header>
+    <section class="stage">
+      <div class="ask"><h1 class="${s.question.length > 85 ? 'long' : ''}">${esc(s.question)}</h1>${s.phase === 'question' ? '<div class="clock" id="clock" role="timer"></div>' : ''}</div>
+      ${s.phase === 'read' ? '<p class="soon">Przygotujcie telefony…</p>' : optionList(s.options, shown ? s.correct : null, all.map((p) => p.choice))}
+      ${shown ? `<p class="note">${esc(s.note)}</p>` : ''}
+      <p class="hint" role="status">${status}</p>
+    </section>
+    <aside><h2>Wyniki</h2><ol class="board">${rows.slice(0, ROWS).map((p) => `<li><b>${p.place}.</b><span>${esc(p.name)}</span>${shown ? `<i>${p.delta ? '+' + p.delta : '–'}</i>` : p.choice !== null ? '<i title="Odpowiedź oddana">✓</i>' : ''}<strong>${p.score}</strong></li>`).join('')}</ol>${more(rows)}</aside></main>`;
+}
+
+const column = (title, table, rows) => `<section style="--n:${Math.max(5, Math.min(ROWS, rows.length))}">${title ? `<h2>${title}</h2>` : ''}${table}${more(rows)}</section>`;
+
+function end() {
+  const rows = rank(players()), evening = rankEvening(players());
+  const title = rows.length < 2 ? 'Koniec gry' : rows.filter((p) => p.place === 1).length > 1 ? 'Mamy remis!' : `Wygrywa ${esc(rows[0].name)}!`;
+  const both = state.games > 1;
+  return `<main class="card end"><h1>${title}</h1><div class="cols">
+    ${column(both ? 'Ta gra' : '', finalTable(rows.slice(0, ROWS), state.qn), rows)}
+    ${both ? column(`Klasyfikacja wieczoru (gry: ${state.games})`, eveningTable(evening.slice(0, ROWS)), evening) : ''}</div>
+    <p class="hint">Chcesz dołączyć do następnej gry? ${codeLine()}</p></main>`;
+}
+
+function final() {
+  const rows = rankEvening(players());
+  if (!state.games) return `<main class="wait"><div class="icon" aria-hidden="true">🎄</div><h1>Dziękujemy za grę!</h1><p>Wesołych Świąt!</p>${credit}</main>`;
+  return `<main class="card end evening-end"><h1>🎄 ${eveningTitle(rows)}</h1><p class="hint">Rozegrane gry: ${state.games}. Dziękujemy za wspólną zabawę!</p>
+    <div class="cols">${column('', eveningTable(rows.slice(0, ROWS)), rows)}</div>${credit}</main>`;
+}
+
+function body() {
+  if (!state) return message();
+  const screen = { lobby, read: game, question: game, reveal: game, end, final }[state.phase];
+  const lost = Date.now() - heardAt > 8000
+    ? '<p class="lost" role="alert">Czekamy na telefon, na którym założono grę… <button class="link" id="other">Wpisz inny kod</button></p>' : '';
+  return (screen ? screen() : message()) + lost;
+}
+
+function draw() {
+  const html = body();
+  if (html !== view) {
+    view = html;
+    document.body.dataset.screen = state?.phase || 'tv';
+    app.innerHTML = lights() + html;
+    const full = $('#full'), other = $('#other');
+    if (full) { full.hidden = !document.documentElement.requestFullscreen; full.onclick = toggleFull; }
+    if (other) other.onclick = () => { const u = new URL(location.href); u.searchParams.delete('tv'); location.href = u.href; };
+  }
+  const clock = $('#clock'), left = $('#left');
+  if (clock) clock.textContent = seconds(deadline);
+  if (left) left.textContent = Number.isFinite(state.next) ? `${state.qi + 1 < state.qn ? 'Następne pytanie' : 'Wyniki'} za ${seconds(nextAt)} s` : '';
+  if (state?.phase === 'question') setLights(Math.max(0, deadline - Date.now()) / state.total);
+}
+const tick = draw;

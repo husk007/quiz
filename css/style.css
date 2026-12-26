@@ -169,3 +169,13 @@ dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--
 @media (max-height:500px){.phone .nr{font-size:.85rem;line-height:1.2}.result{gap:.45rem}.result h2{font-size:1.5rem}.right{font-size:1.1rem;padding:.5rem 1rem}.fact{font-size:1rem;padding:.5rem 1rem}}
 
 .link{background:none;border:0;padding:.4rem 0;font:inherit;font-weight:800;color:inherit;text-decoration:underline;cursor:pointer}
+
+/* Mistrz, który też gra */
+.card .field input.wide{width:min(60%,14rem)}
+#nameErr:empty{display:none}#nameErr{color:var(--red);font-weight:800;opacity:1}
+.you{font-style:normal;font-weight:600;padding:.2rem .7rem .2rem .4rem;color:#4d6259}
+.bar{position:sticky;bottom:0;margin:0 -.8rem;padding:.5rem .8rem .3rem}.bar:has(.actions){background:var(--night)}.bar .actions{justify-content:center;gap:.6rem}
+.bar .btn{padding:.6em 1em}
+.end h2{color:var(--fir);font-size:1.6rem;margin-top:1.4rem}.end .evening{margin-top:.5rem}
+@media (max-width:360px){.bar .btn{font-size:.95rem;padding:.55em .8em}}
+@media (max-height:500px){.bar{padding:.25rem .8rem}.bar .btn{padding:.4em .9em}}

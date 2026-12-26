@@ -30,7 +30,7 @@ else {
   const running = store('husk-game');
   app.innerHTML = `${lights()}<main class="card home">
     <h1>Świąteczny quiz</h1>
-    <p>Jeden ekran z pytaniami, a każdy odpowiada na swoim telefonie.</p>
+    <p>Załóż grę, a reszta dołączy kodem QR. Każdy odpowiada na swoim telefonie.</p>
     <form id="join">
       <label for="code">Kod gry</label>
       <div class="row"><input id="code" name="code" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="np. K7XM2P" required>
@@ -38,7 +38,7 @@ else {
       <p class="hint" id="err" role="alert"></p>
     </form>
     <hr>
-    <button class="btn gold big" id="host">${running ? 'Wróć do prowadzenia gry' : 'Prowadzę grę'}</button>
+    <button class="btn gold big" id="host">${running ? 'Wróć do swojej gry' : 'Załóż grę'}</button>
     ${credit}</main>`;
   $('#host').onclick = () => go({ host: 1 });
   $('#join').onsubmit = (e) => {

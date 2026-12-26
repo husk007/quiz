@@ -12,6 +12,16 @@ export function store(key, value) {
 
 export const credit = '<footer class="credit">Wykonanie: <img class="on-light" src="img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="img/husk-lockup-light.svg" alt="huSk"></footer>';
 
+const MEDALS = ['🥇', '🥈', '🥉'];
+const medal = (place) => MEDALS[place - 1] || place + '.';
+export const plural = (n, one, few, many) =>
+  n === 1 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many;
+/** Tabela końcowa jednej gry – ta sama u mistrza i u graczy. */
+export const finalTable = (rows, qn, self) => `<ol class="final">${rows.map((p) => `<li class="p${p.place} ${p.pid === self ? 'self' : ''}"><b>${medal(p.place)}</b><span>${esc(p.name)}<small>${p.right ?? 0} z ${qn} dobrych odpowiedzi</small></span><strong>${p.score} pkt</strong></li>`).join('')}</ol>`;
+/** Klasyfikacja wieczoru: wygrane gry i suma punktów. */
+export const eveningTable = (rows, self) => `<ol class="final evening">${rows.map((p) => `<li class="p${p.place} ${p.pid === self ? 'self' : ''}"><b>${medal(p.place)}</b><span>${esc(p.name)}<small>${p.wins} ${plural(p.wins, 'wygrana', 'wygrane', 'wygranych')}</small></span><strong>${p.total} pkt</strong></li>`).join('')}</ol>`;
+export const eveningTitle = (rows) => (rows.filter((p) => p.place === 1).length > 1 ? 'Wieczór kończy się remisem!' : rows[0] ? `Wieczór wygrywa ${esc(rows[0].name)}!` : 'Koniec wieczoru');
+
 const BULBS = 24;
 export const lights = () => `<div class="lights" aria-hidden="true">${'<i></i>'.repeat(BULBS)}</div>`;
 /** Girlanda jest zegarem: żaróweczki gasną wraz z upływem czasu (fraction 1 → 0). */

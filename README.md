@@ -6,11 +6,16 @@ Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub 
 
 ## Jak grać
 
-1. Mistrz gry otwiera stronę i wybiera **Prowadzę grę**.
-2. Ustawia liczbę pytań i czas. Pytania mogą być losowe albo zaznaczone z listy.
-3. Udostępnia ekran telefonu na telewizor (najlepiej poziomo).
-4. Gracze skanują kod QR i wpisują imię.
-5. Mistrz klika **Start!**. Gdy wszyscy odpowiedzą albo minie czas, pojawia się wynik. Gracze widzą wtedy u siebie poprawną odpowiedź i ciekawostkę.
+1. Jedna osoba otwiera stronę, wybiera **Załóż grę** i decyduje:
+   - **Gram z wami**: wpisuje imię i odpowiada razem z innymi na swoim telefonie. Pytania są losowane i przełączają się same.
+   - **Tylko prowadzę**: jej ekran pokazuje pytania i wyniki, najlepiej na telewizorze. Pytania mogą być losowe albo zaznaczone z listy.
+2. Ustawia liczbę pytań i czas.
+3. Pozostali skanują kod QR i wpisują imię.
+4. Po kliknięciu **Start!** wszyscy odpowiadają u siebie. Gdy odpowiedzą albo minie czas, widzą poprawną odpowiedź i ciekawostkę.
+5. Przy automatycznym przełączaniu następne pytanie pojawia się po 10 sekundach. Osoba, która założyła grę, ma przyciski **Dalej** i **Pauza**.
+6. Na koniec każdy widzi pełną tabelę. **Zagraj jeszcze raz** od razu zaczyna kolejną grę z tymi samymi osobami, a spóźnialscy mogą dołączyć tym samym kodem.
+
+Od drugiej gry widać też klasyfikację wieczoru: najpierw liczy się liczba wygranych gier, potem suma punktów. **Zakończ wieczór** pokazuje wszystkim zwycięzcę.
 
 Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.
 W jednej grze żadne pytanie się nie powtarza. W kolejnych grach losowane są najpierw pytania, których jeszcze nie było, także po zamknięciu pokoju. Pula odnawia się po 12 godzinach przerwy albo przyciskiem „Przywróć całą pulę” w ustawieniach.
@@ -23,7 +28,7 @@ Lista 800 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Tr
 
 ## Dobrze wiedzieć
 
-- Mistrz gry musi mieć stronę otwartą na wierzchu. Odświeżenie strony nie przerywa gry.
+- Telefon, na którym założono grę, musi mieć stronę otwartą na wierzchu, także gdy jego właściciel gra. Odświeżenie strony nie przerywa gry.
 - Każdy telefon potrzebuje internetu. Jeśli Wi-Fi blokuje połączenie, pomagają dane komórkowe.
 - Telefony porozumiewają się przez darmowe publiczne brokery MQTT, przez kilka naraz na wypadek awarii jednego. Wiadomości są szyfrowane kluczem z kodu gry. Kto zna kod, może dołączyć.
 
@@ -34,6 +39,7 @@ npm install
 npm start      # http://localhost:8080
 npm test       # baza pytań i logika
 npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
+npm run e2e:gram  # cała gra, w której mistrz też odpowiada
 ```
 
 `LIVE=1 npm run e2e` gra przez prawdziwe publiczne brokery. Wykorzystane biblioteki: [MQTT.js](https://github.com/mqttjs/MQTT.js) (MIT), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT); kroje Nunito i Berkshire Swash (OFL).

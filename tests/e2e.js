@@ -5,61 +5,15 @@
 //   LIVE=1 BASE_URL=https://… node …  – opublikowana strona
 //   SHOTS=katalog                     – zapis zrzutów ekranu
 import assert from 'node:assert/strict';
-import { createServer } from 'node:http';
 import { createRequire } from 'node:module';
-import { serve } from './server.js';
 import { QUESTIONS } from '../js/questions.js';
+import { BY_TEXT, base, board, device, extra, noOverflow, play, shot } from './stage.js';
 
 const require = createRequire(import.meta.url);
-const { chromium } = require('playwright');
 const jsQR = require('jsqr');
 const { PNG } = require('pngjs');
-const LIVE = !!process.env.LIVE;
-const PORT = +process.env.PORT || 8090;
-const BY_TEXT = new Map(QUESTIONS.map((q) => [q.q, q]));
 
-const cleanup = [];
-let base = process.env.BASE_URL;
-if (!base) { cleanup.push(await serve(PORT)); base = `http://localhost:${PORT}/`; }
-let extra = '';
-if (!LIVE) {
-  const aedes = await require('aedes').Aedes.createBroker();
-  const { WebSocketServer, createWebSocketStream } = require('ws');
-  const http = createServer().listen(PORT + 1, '127.0.0.1');
-  new WebSocketServer({ server: http }).on('connection', (ws) => aedes.handle(createWebSocketStream(ws)));
-  extra = `&broker=ws://localhost:${PORT + 1}`;
-  if (process.env.FLAKY) {
-    const subs = {};
-    // co druga subskrypcja danego kanału przepada bez śladu, a co piąta wiadomość ginie
-    aedes.authorizeSubscribe = (_c, sub, cb) => {
-      const kind = sub.topic.split('/')[3];
-      subs[kind] = (subs[kind] || 0) + 1;
-      if ('hp'.includes(kind) && subs[kind] % 2) return; // brak odpowiedzi
-      cb(null, sub);
-    };
-    aedes.authorizePublish = (_c, packet, cb) => { if (Math.random() < 0.2) packet.topic = 'zgubione'; cb(null); };
-  }
-}
-
-const pages = {};
-const browser = await chromium.launch();
-const errors = [];
-async function device(name, viewport, mobile = true) {
-  const ctx = await browser.newContext({ viewport, hasTouch: mobile, isMobile: mobile, locale: 'pl-PL' });
-  const page = pages[name] = await ctx.newPage();
-  page.on('pageerror', (e) => errors.push(`${name}: ${e.message}`));
-  page.on('dialog', (d) => d.accept());
-  page.setDefaultTimeout(LIVE || process.env.FLAKY ? 45000 : 15000);
-  return page;
-}
-const shot = (page, name) => process.env.SHOTS && page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });
-const noOverflow = async (page, name) => {
-  const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
-  assert.ok(over <= 1, `${name}: strona szersza od ekranu o ${over}px`);
-};
-const board = (host) => host.$$eval('#players li', (l) => Object.fromEntries(l.map((x) => [x.querySelector('span').textContent, +x.querySelector('strong').textContent])));
-
-try {
+await play(async () => {
   const host = await device('mistrz', { width: 844, height: 390 });
   await host.goto(`${base}?host=1${extra}`);
   const COUNT = 4;
@@ -156,7 +110,7 @@ try {
       await host.click('#next');
     }
     await host.locator('.end').waitFor();
-    const final = await host.$$eval('.final li', (l) => l.map((x) => [x.querySelector('span').firstChild.textContent, parseInt(x.querySelector('strong').textContent)]));
+    const final = await host.$$eval('.final:not(.evening) li', (l) => l.map((x) => [x.querySelector('span').firstChild.textContent, parseInt(x.querySelector('strong').textContent)]));
     assert.deepEqual(final, Object.entries(total).sort((a, b) => b[1] - a[1]), 'tabela końcowa');
     assert.equal(final[0][0], 'Ala'); assert.equal(final[2][1], 0);
     await players.Ala.getByText('🏆 Wygrana!').waitFor();
@@ -168,7 +122,7 @@ try {
   await shot(host, 'koniec'); await shot(players.Celina, 'gracz-koniec');
 
   // Druga gra: pytania wybrane ręcznie; lista zawsze pokazuje całą pulę
-  await host.click('#again');
+  await host.click('#settings');
   await host.getByText(`Zostało ${QUESTIONS.length - COUNT} z ${QUESTIONS.length} pytań`).waitFor();
   await host.locator('.seg span', { hasText: 'Wybieram' }).click();
   assert.equal(await host.locator('#list input:not(:disabled)').count(), QUESTIONS.length);
@@ -180,7 +134,7 @@ try {
   await playGame(2, 2);
 
   // Trzecia gra: brak odpowiedzi – czas musi się sam skończyć
-  await host.click('#again');
+  await host.click('#settings');
   await host.locator('.seg span', { hasText: 'Losowo' }).click();
   // zostało tylko jedno niezagrane pytanie – losowanie musi trafić właśnie w nie
   const only = QUESTIONS[Math.floor(Math.random() * QUESTIONS.length)];
@@ -198,6 +152,9 @@ try {
 
   // pamięć pytań przetrwa zamknięcie pokoju, a przycisk ją czyści
   await host.click('#next');
+  await host.click('#finish');
+  await host.getByText('Wieczór wygrywa Ala!').waitFor();
+  await players.Bartek.getByText('Wieczór wygrywa Ala!').waitFor();
   await host.click('#quit');
   await host.waitForURL((u) => !u.searchParams.has('host'));
   await host.goto(`${base}?host=1${extra}`);
@@ -207,14 +164,4 @@ try {
   await host.getByText(`W puli jest ${QUESTIONS.length} pytań`).waitFor();
   console.log('✓ kolejne gry i nowy pokój bez powtórek');
 
-  assert.deepEqual(errors, []);
-  console.log('✓ bez błędów JavaScript');
-} catch (e) {
-  // co widać na ekranach w chwili błędu
-  for (const [name, p] of Object.entries(pages)) console.log(`--- ${name}:`, (await p.locator('#app').innerText().catch(() => '?')).replace(/\n+/g, ' | '));
-  throw e;
-} finally {
-  await browser.close();
-  cleanup.forEach((s) => s.close());
-}
-process.exit(0);
+});

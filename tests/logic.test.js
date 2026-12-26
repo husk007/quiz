@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { QUESTIONS } from '../js/questions.js';
-import { cleanCode, makeCode, pickQuestions, points, prepare, rank, uniqueName } from '../js/logic.js';
+import { cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, uniqueName } from '../js/logic.js';
 
 const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
@@ -82,6 +82,14 @@ test('punkty zależą od szybkości', () => {
 test('ranking z remisem', () => {
   const r = rank([{ name: 'A', score: 5 }, { name: 'B', score: 9 }, { name: 'C', score: 9 }]);
   assert.deepEqual(r.map((p) => [p.name, p.place]), [['B', 1], ['C', 1], ['A', 3]]);
+});
+
+test('klasyfikacja wieczoru: wygrane przed punktami, pełny remis = to samo miejsce', () => {
+  const r = rankEvening([
+    { name: 'Ala', wins: 1, total: 900 }, { name: 'Ola', wins: 2, total: 100 },
+    { name: 'Jan', wins: 1, total: 900 }, { name: 'Ewa', wins: 0, total: 5000 },
+  ]);
+  assert.deepEqual(r.map((p) => [p.name, p.place]), [['Ola', 1], ['Ala', 2], ['Jan', 2], ['Ewa', 4]]);
 });
 
 test('imiona i kody', () => {

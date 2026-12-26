@@ -118,4 +118,39 @@ await play(async () => {
   await Promise.all(everyone.map((p) => p.getByText('Wieczór wygrywa Mama!').waitFor()));
   await shot(mama, 'gram-wieczor'); await shot(all.Ola, 'gram-wieczor-gracz');
   console.log('✓ druga gra, spóźniony gracz i klasyfikacja wieczoru', JSON.stringify(evening));
+
+  // Samotna gra: ocena, rekord i brak wpływu na klasyfikację wieczoru
+  const solo = await device('Solo', { width: 320, height: 568 });
+  await solo.goto(`${base}?host=1${extra}`);
+  await solo.locator('.seg span', { hasText: 'Gram z wami' }).click();
+  await solo.fill('#hostName', 'Solo');
+  await solo.fill('#count', '2');
+  await solo.click('#toLobby');
+  const alone = async (button, good) => {
+    await solo.click(button);
+    for (let i = 0; i < 2; i++) {
+      await solo.locator('.pick').waitFor();
+      const q = BY_TEXT.get(await text(solo, 'h1.q'));
+      const labels = await solo.locator('.pick span').allTextContents(), right = labels.indexOf(q.options[q.correct]);
+      await solo.locator('.pick button').nth(i < good ? right : (right + 1) % labels.length).click();
+      await solo.locator('.result').waitFor();
+      await solo.click('#next');
+    }
+    await solo.locator('.solo').waitFor();
+    assert.equal(await text(solo, '.solo .big'), `${good} z 2`);
+    await noOverflow(solo, 'samotna gra');
+    return text(solo, '.record');
+  };
+  assert.match(await alone('#start', 0), /wciąż czeka/);
+  assert.match(await alone('#again', 1), /pierwszy rekord/);
+  assert.match(await alone('#again', 2), /Nowy rekord! Poprzedni: \d+ pkt/);
+  await shot(solo, 'solo-rekord');
+  await solo.reload();
+  await solo.getByText('Nowy rekord!').waitFor(); // odświeżenie nie zmienia wyniku
+  assert.match(await alone('#again', 1), /Zabrakło \d+ pkt/);
+  await shot(solo, 'solo-bez-rekordu');
+  assert.equal(await solo.locator('.evening').count(), 0);
+  await solo.click('#finish');
+  await solo.getByText('Dziękujemy za grę!').waitFor();
+  console.log('✓ samotna gra: ocena i rekord');
 });

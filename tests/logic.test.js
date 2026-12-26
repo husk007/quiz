@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { QUESTIONS } from '../js/questions.js';
-import { cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, uniqueName } from '../js/logic.js';
+import { grade, newRecord, cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, uniqueName } from '../js/logic.js';
 
 const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
@@ -104,4 +104,15 @@ test('wszystkie pliki js i css mają w index.html ten sam numer wersji', () => {
   const html = readFileSync(new URL('index.html', root), 'utf8');
   for (const f of readdirSync(new URL('js/', root))) assert.match(html, new RegExp(`js/${f.replace('.', '\\.')}\\?v=\\d+`), f);
   assert.equal(new Set(html.match(/\?v=\d+/g)).size, 1);
+});
+
+test('samotna gra: ocena i rekord', () => {
+  assert.deepEqual([5, 4, 3, 2, 1, 0].map((r) => grade(r, 5).title),
+    ['Mistrz świąt', 'Świąteczny ekspert', 'Prawa ręka Mikołaja', 'Renifer na rozgrzewce', 'Początkujący elf', 'Początkujący elf']);
+  assert.equal(newRecord(undefined, { gid: 'a', score: 0, right: 0 }), null);
+  const a = newRecord(undefined, { gid: 'a', score: 900, right: 1 });
+  assert.equal(a.before, 0);
+  assert.equal(newRecord(a, { gid: 'a', score: 900, right: 1 }), a); // odświeżenie strony
+  assert.equal(newRecord(a, { gid: 'b', score: 900, right: 1 }), a); // wyrównanie to nie nowy rekord
+  assert.equal(newRecord(a, { gid: 'c', score: 1000, right: 1 }).before, 900);
 });

@@ -1,3 +1,5 @@
+import { LETTERS } from './logic.js';
+
 export const app = document.getElementById('app');
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -11,6 +13,28 @@ export function store(key, value) {
 }
 
 export const credit = '<footer class="credit">Wykonanie: <img class="on-light" src="img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="img/husk-lockup-light.svg" alt="huSk"></footer>';
+
+/** Adres dla graczy, ten sam w kodzie QR na telefonie i na telewizorze. */
+export function joinUrl(code) {
+  const u = new URL(location.href);
+  u.hash = '';
+  u.searchParams.delete('host');
+  u.searchParams.delete('tv');
+  u.searchParams.set('g', code);
+  return u.href;
+}
+export function qrSvg(text) {
+  const qr = window.qrcode(0, 'M');
+  qr.addData(text);
+  qr.make();
+  return qr.createSvgTag({ cellSize: 8, margin: 24, scalable: true });
+}
+/** Odpowiedzi na dużym ekranie; correct = null, dopóki trwa pytanie. choices = wybory graczy. */
+export function optionList(options, correct, choices) {
+  const tf = options.length === 2, shown = correct !== null;
+  return `<ol class="opts ${tf ? 'tf' : 'abcd'}">${options.map((o, i) => `<li class="o${i} ${shown ? (i === correct ? 'ok' : 'no') : ''}"><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span>${shown ? `<em>${choices.filter((c) => c === i).length}</em>` : ''}</li>`).join('')}</ol>`;
+}
+export const toggleFull = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.());
 
 const MEDALS = ['🥇', '🥈', '🥉'];
 const medal = (place) => MEDALS[place - 1] || place + '.';

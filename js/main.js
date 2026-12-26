@@ -24,8 +24,11 @@ const go = (changes) => {
   location.search = p;
 };
 
-if (params.has('host')) (await import('./host.js')).startHost();
-else if (cleanCode(params.get('g')).length === 6) (await import('./player.js')).startPlayer(cleanCode(params.get('g')));
+// bez „await” na najwyższym poziomie, bo starsze telewizory go nie znają
+const code = (key) => { const c = cleanCode(params.get(key)); return c.length === 6 && c; };
+if (params.has('host')) import('./host.js').then((m) => m.startHost());
+else if (code('tv')) import('./tv.js').then((m) => m.startTv(code('tv')));
+else if (code('g')) import('./player.js').then((m) => m.startPlayer(code('g')));
 else {
   const running = store('husk-game');
   app.innerHTML = `${lights()}<main class="card home">
@@ -36,6 +39,7 @@ else {
       <div class="row"><input id="code" name="code" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="np. K7XM2P" required>
       <button class="btn">Dołącz</button></div>
       <p class="hint" id="err" role="alert"></p>
+      <button class="link" name="tv" value="1">📺 Ekran na TV</button>
     </form>
     <hr>
     <button class="btn gold big" id="host">${running ? 'Wróć do swojej gry' : 'Załóż grę'}</button>
@@ -44,7 +48,7 @@ else {
   $('#join').onsubmit = (e) => {
     e.preventDefault();
     const code = cleanCode($('#code').value);
-    if (code.length === 6) go({ g: code });
+    if (code.length === 6) go({ [e.submitter?.name === 'tv' ? 'tv' : 'g']: code });
     else $('#err').textContent = 'Kod ma 6 znaków. Przepisz go z ekranu mistrza gry.';
   };
 }

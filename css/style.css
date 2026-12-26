@@ -11,7 +11,7 @@ h1,h2{font-family:Swash,Georgia,serif;font-weight:400;line-height:1.15;margin:0;
 button,input,select{font:inherit}
 button{cursor:pointer;touch-action:manipulation}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-#app{min-height:100dvh;display:flex;flex-direction:column;position:relative;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#app{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;position:relative;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 
 .snow{position:fixed;inset:0;overflow:hidden;pointer-events:none}
 .snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:.35;animation:fall linear infinite}
@@ -73,7 +73,7 @@ input[type=checkbox]{width:1.35rem;height:1.35rem;accent-color:var(--red);flex:n
 
 /* Ekran pytania – telefon, telefon poziomo i telewizor */
 .game{flex:1;min-height:0;display:grid;grid-template:auto minmax(0,auto) minmax(0,1fr)/1fr;gap:.7rem;padding:.4rem clamp(.8rem,2vw,2.5rem) .8rem}
-body:is([data-screen=read],[data-screen=question],[data-screen=reveal]) #app{height:100dvh}
+body:is([data-screen=read],[data-screen=question],[data-screen=reveal]) #app{height:100vh;height:100dvh}
 .game header{display:flex;gap:.3rem 1rem;align-items:center;flex-wrap:wrap;font-weight:800;color:var(--mist);font-size:.95rem}
 .game .cat{color:var(--gold)}.game .tools{margin-left:auto}
 .stage{display:flex;flex-direction:column;gap:.8rem;min-height:0}
@@ -184,3 +184,24 @@ dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--
 .solo{text-align:center}.solo p{margin:0}.solo .icon{font-size:4rem;line-height:1.2}
 .solo .big{font-size:3rem;font-weight:900;color:var(--fir);line-height:1.1;margin-top:.8rem}.solo .pts{font-size:1.4rem;font-weight:900;margin-top:.4rem}
 .solo .record{background:#fbe2a6;border-radius:14px;padding:.7rem 1rem;margin:1rem 0 .4rem;font-weight:800}
+
+/* Ekran na telewizor; rozmiary w vh/vw, bo starsze telewizory nie znają dvh */
+.tvhint{max-width:30rem;margin:.8rem auto 0}
+.tv #app{padding:1.5vh 1.5vw}
+.tv .tools{color:var(--snow)}.tv .nr{font-size:inherit;padding:0}.tv .hint{margin:0;font-size:clamp(1rem,2.8vh,2rem)}
+.tv .wait h1{font-size:clamp(2rem,8vh,6rem)}.tv .wait p{font-size:clamp(1.1rem,3.4vh,2.4rem);max-width:50rem}.tv .wait .icon{font-size:clamp(3rem,14vh,10rem)}
+.tv .chips li{padding:.35rem 1.1rem}
+.tv .lost{position:fixed;left:50%;bottom:2vh;transform:translateX(-50%);width:max-content;max-width:94vw;margin:0;background:#ffe3a6;color:#3d2600;border-radius:14px;padding:.6rem 1.2rem;font-weight:800;font-size:clamp(1rem,2.8vh,2rem);z-index:2}
+.tv .end{width:min(94vw,110rem);margin-block:auto;padding:2.5vh 2.5vw;text-align:center}.tv .end h1{font-size:clamp(1.8rem,7vh,5rem)}
+@media (orientation:landscape){
+  .tv .lobby .qr{width:min(42vw,58vh);margin:1.5vh auto}.tv .lobby h1{font-size:clamp(1.7rem,7vh,5rem)}.tv .lobby .invite p{font-size:clamp(1rem,3vh,2.2rem)}
+  .tv .lobby .code{font-size:1.5em}.tv .lobby h2{font-size:clamp(1.5rem,5.5vh,4rem)}.tv .chips li{font-size:clamp(1rem,3.4vh,2.4rem)}
+  .tv .chips.many{gap:.8vh .6vw;margin:1vh 0 2vh}.tv .chips.many li{font-size:min(2.6vh,1.7vw);padding:.2em .8em}
+  .tv .credit{margin-top:1vh}.tv .credit img{height:9vh}.tv .btn{font-size:clamp(.9rem,2.6vh,1.6rem)}
+  .tv .evening-end{padding-block:1.5vh}.tv .evening-end .final li,.tv .evening-end .final li.p1{height:calc(50vh / var(--n));font-size:min(3.4vh,calc(50vh / var(--n) * .42))}
+  .tv .cols{display:flex;gap:3vw;justify-content:center}.tv .cols section{flex:1 1 0;min-width:0;max-width:60vw}
+  .tv .end h2{font-size:clamp(1.1rem,3.6vh,2.6rem);margin:1vh 0}
+  .tv .final{margin:1vh 0;text-align:left}
+  .tv .final li,.tv .final li.p1{height:calc(58vh / var(--n));padding:0 .7em;font-size:min(3.4vh,calc(58vh / var(--n) * .42));line-height:1.15}
+  .tv .final b{width:2em}.tv .final span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tv .final small{font-size:.68em}
+}

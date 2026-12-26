@@ -1,4 +1,4 @@
-import { LETTERS, rank, rankEvening } from './logic.js';
+import { grade, LETTERS, newRecord, rank, rankEvening } from './logic.js';
 import { openRoom } from './net.js';
 import { $, app, credit, esc, eveningTable, eveningTitle, finalTable, keepAwake, lights, setLights, store } from './ui.js';
 
@@ -93,6 +93,21 @@ const message = (icon, title, text = '') => `<main class="wait"><div class="icon
 const question = () => state.question || 'Pytanie jest na dużym ekranie. (Mistrz gry: odśwież stronę u siebie)';
 const counter = () => `<p class="nr">Pytanie ${state.qi + 1} z ${state.qn}</p>`;
 
+/** Zakończenie samotnej gry: ocena i rekord zapisany na tym telefonie, osobny dla każdej liczby pytań. */
+function soloEnd(score, right) {
+  const all = store('husk-record') || {}, old = all[state.qn];
+  const rec = newRecord(old, { gid: state.gid, score, right });
+  if (rec && rec !== old) store('husk-record', { ...all, [state.qn]: rec });
+  const { icon, title } = grade(right, state.qn);
+  const isNew = rec?.gid === state.gid;
+  const record = !rec ? 'Pierwszy rekord wciąż czeka na zdobycie.'
+    : !isNew ? `Twój rekord: <b>${rec.score} pkt</b>${rec.score > score ? `. Zabrakło ${rec.score - score} pkt.` : '. Wyrównany!'}`
+      : rec.before ? `🎉 Nowy rekord! Poprzedni: ${rec.before} pkt` : '🎉 To Twój pierwszy rekord!';
+  return `<main class="card end solo"><div class="icon" aria-hidden="true">${icon}</div><h1>${title}</h1>
+    <p class="big">${right} z ${state.qn}</p><p>dobrych odpowiedzi</p><p class="pts">${score} pkt</p>
+    <p class="record">${record}</p><p class="hint">Rekord dla gry o tej samej liczbie pytań (${state.qn}), zapisany na tym telefonie.</p></main>`;
+}
+
 function body() {
   if (!state) return Date.now() - opened > 12000
     ? message('📡', net ? 'Nie słychać mistrza gry' : 'Brak połączenia', net ? 'Sprawdź, czy kod jest dobry i czy ekran z pytaniami jest włączony.' : 'Sprawdź internet. Jeśli Wi-Fi blokuje połączenie, przełącz się na dane komórkowe.')
@@ -104,7 +119,7 @@ function body() {
   const all = state.players.map((p) => ({ pid: p[0], name: p[1], score: p[2], right: p[5], wins: p[6] || 0, total: p[7] || 0 }));
   const rows = rank(all);
   const place = rows.find((p) => p.pid === me.pid).place;
-  const top = `<header class="me"><b>${esc(name)}</b><span>${state.phase === 'lobby' ? '' : `${score} pkt · ${place}. miejsce`}</span></header>`;
+  const top = `<header class="me"><b>${esc(name)}</b><span>${state.phase === 'lobby' ? '' : `${score} pkt${rows.length > 1 ? ` · ${place}. miejsce` : ''}`}</span></header>`;
   switch (state.phase) {
     case 'lobby': return top + message('🎄', 'Jesteś w grze!', 'Czekamy, aż mistrz gry kliknie Start.');
     case 'read': return top + `<main class="wait">${counter()}<h1 class="q">${esc(question())}</h1><p>Zaraz pojawią się odpowiedzi…</p></main>`;
@@ -124,9 +139,11 @@ function body() {
         ${state.note ? `<p class="fact"><small>Ciekawostka</small>${esc(state.note)}</p>` : ''}</main>
         ${state.paused ? '<p class="status">⏸️ Pauza</p>' : Number.isFinite(state.next) ? '<p class="status" id="left"></p>' : ''}`;
     }
-    case 'end': return `${top}<main class="card end"><h1>${place === 1 ? '🏆 Wygrana!' : `${place}. miejsce`}</h1>${finalTable(rows, state.qn, me.pid)}
+    case 'end': if (rows.length === 1) return top + soloEnd(score, row[5] ?? 0);
+      return `${top}<main class="card end"><h1>${place === 1 ? '🏆 Wygrana!' : `${place}. miejsce`}</h1>${finalTable(rows, state.qn, me.pid)}
       ${state.games > 1 ? `<h2>Klasyfikacja wieczoru</h2><p class="hint">Po ${state.games} grach: najpierw wygrane, potem suma punktów.</p>${eveningTable(rankEvening(all), me.pid)}` : ''}</main>`;
-    case 'final': return `<main class="card end"><h1>🎄 ${eveningTitle(rankEvening(all))}</h1><p class="hint">Rozegrane gry: ${state.games}. Dziękujemy za wspólną zabawę!</p>${eveningTable(rankEvening(all), me.pid)}</main>`;
+    case 'final': if (!state.games) return `<main class="card end solo"><div class="icon" aria-hidden="true">🎄</div><h1>Dziękujemy za grę!</h1><p>Wesołych Świąt!</p></main>`;
+      return `<main class="card end"><h1>🎄 ${eveningTitle(rankEvening(all))}</h1><p class="hint">Rozegrane gry: ${state.games}. Dziękujemy za wspólną zabawę!</p>${eveningTable(rankEvening(all), me.pid)}</main>`;
     default: return message('🔔', 'Łączymy…');
   }
 }

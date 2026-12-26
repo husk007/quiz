@@ -15,7 +15,9 @@ Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub 
 5. Przy automatycznym przełączaniu następne pytanie pojawia się po 10 sekundach. Osoba, która założyła grę, ma przyciski **Dalej** i **Pauza**.
 6. Na koniec każdy widzi pełną tabelę. **Zagraj jeszcze raz** od razu zaczyna kolejną grę z tymi samymi osobami, a spóźnialscy mogą dołączyć tym samym kodem.
 
-Od drugiej gry widać też klasyfikację wieczoru: najpierw liczy się liczba wygranych gier, potem suma punktów. **Zakończ wieczór** pokazuje wszystkim zwycięzcę.
+Można też zagrać samemu: **Gram z wami** i od razu **Start!**. Na koniec jest ocena i rekord do pobicia, osobny dla każdej liczby pytań i zapisany na telefonie. Samotne gry nie liczą się do klasyfikacji wieczoru.
+
+Od drugiej wspólnej gry widać też klasyfikację wieczoru: najpierw liczy się liczba wygranych gier, potem suma punktów. **Zakończ wieczór** pokazuje wszystkim zwycięzcę.
 
 Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.
 W jednej grze żadne pytanie się nie powtarza. W kolejnych grach losowane są najpierw pytania, których jeszcze nie było, także po zamknięciu pokoju. Pula odnawia się po 12 godzinach przerwy albo przyciskiem „Przywróć całą pulę” w ustawieniach.

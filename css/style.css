@@ -210,3 +210,9 @@ dialog{border:0;border-radius:24px;padding:1.2rem;text-align:center;color:var(--
 .kill{font-weight:700;opacity:.8}.killrow{margin:.2rem 0 0;text-align:center}.killrow .kill{padding:.3rem .6rem;font-size:.95rem}
 .lobby>.crowd>.kill{display:block;margin:.6rem auto 0}
 .phone .lost{background:#ffe3a6;color:#3d2600;border-radius:12px;padding:.5rem .9rem;margin:.5rem 0 0;text-align:center;font-weight:800}
+
+/* Powrót do gry */
+html,body{overscroll-behavior-y:none}
+.gone{margin:0 0 .4rem;text-align:center;font-weight:800;color:var(--gold);font-size:.95rem}
+#dlg{max-width:min(92vw,30rem)}#dlg .who{font-weight:800;font-size:1.15rem;margin:.4rem 0}#dlg .qr{width:min(70vw,48vh);margin:.4rem auto}
+.tv .back{font-size:clamp(1.2rem,4vh,3rem);margin:1.5vh 0}

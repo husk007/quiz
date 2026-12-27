@@ -2,7 +2,7 @@ import { QUESTIONS } from './questions.js';
 import { makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName } from './logic.js';
 import { openRoom } from './net.js';
 import { localPlayer } from './player.js';
-import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, joinUrl, keepAwake, lights, optionList, plural, qrSvg, setLights, store, toggleFull } from './ui.js';
+import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, joinUrl, keepAwake, lights, optionList, plural, qrSvg, setLights, store, toggleFull } from './ui.js';
 
 const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
 const READ_MS = 4000;      // sam tekst pytania, zanim odsłonią się odpowiedzi
@@ -14,7 +14,7 @@ const MAX_PLAYERS = 60;
 const fresh = () => ({
   createdAt: Date.now(), code: makeCode(), hostPid: '', games: 0, screen: 'setup', players: {}, kicked: [], seq: 0,
   cfg: { play: false, hostName: '', count: 15, time: 20, mode: 'random', picked: [], auto: false },
-  order: [], qi: -1, answers: {}, readUntil: 0, deadline: 0, nextAt: 0, pausedLeft: null, gid: '',
+  order: [], qi: -1, answers: {}, readUntil: 0, deadline: 0, nextAt: 0, pausedAt: null, pausedByQr: false, gid: '',
 });
 
 let S, room, net = 0, startedAt, lastTick = 0;
@@ -31,6 +31,8 @@ function used() {
   return u && Date.now() - u.at < USED_MS ? u.ids : [];
 }
 const markUsed = (id) => store('husk-used', { at: Date.now(), ids: [...used().filter((x) => x !== id), id] });
+const clock = () => S.pausedAt ?? Date.now(); // w czasie pauzy zegar gry stoi
+const AWAY_MS = 10000; // tyle ciszy, zanim pokażemy, że ktoś wyszedł
 const current = () => S.order[S.qi];
 const totalMs = () => S.cfg.time * 1000;
 const online = (pid) => (S.cfg.play && pid === S.hostPid) || Date.now() - (seen[pid] || 0) < OFFLINE_MS;
@@ -59,18 +61,37 @@ function payload() {
   return {
     seq: S.seq, gid: S.gid, phase: S.screen === 'setup' ? 'lobby' : S.screen, kicked: S.kicked,
     qi: S.qi, qn: S.order.length, total: totalMs(),
-    left: S.screen === 'question' ? Math.max(0, S.deadline - Date.now()) : 0,
+    left: S.screen === 'question' ? Math.max(0, S.deadline - clock()) : 0,
     cat: playing ? BY_ID.get(q.id).cat : null,
     question: playing ? BY_ID.get(q.id).q : null,
     // treść odpowiedzi dopiero w fazie pytania, a poprawna – dopiero po jej zakończeniu
     options: playing && S.screen !== 'read' ? q.options : null,
     correct: S.screen === 'reveal' ? q.correct : null,
     note: S.screen === 'reveal' ? BY_ID.get(q.id).note : null,
-    next: S.screen === 'reveal' && isAuto() ? S.pausedLeft ?? Math.max(0, S.nextAt - Date.now()) : null,
-    paused: S.screen === 'reveal' && S.pausedLeft !== null,
+    next: S.screen === 'reveal' && isAuto() ? Math.max(0, S.nextAt - clock()) : null,
+    paused: inGame() && S.pausedAt !== null, qr: S.pausedByQr,
     games: S.games || 0, ttl: timeLeft(S),
     players: Object.entries(S.players).map(([pid, p]) => [pid, p.name, p.score, p.delta, S.answers[pid] ? S.answers[pid].c : null, p.right, p.wins || 0, p.total || 0]),
   };
+}
+
+/**
+ * Gracz wrócił z innej przeglądarki (np. otwartej przez aparat) i podał to samo imię: oddajemy mu jego punkty.
+ * Najpierw chwilę słuchamy, czy poprzedni telefon na pewno zamilkł, bo to może być druga osoba o tym imieniu.
+ */
+const asking = {}; // pid -> od kiedy prosi o dołączenie
+function findTwin(m) {
+  const name = uniqueName(m.name, []).toLowerCase();
+  const twin = Object.keys(S.players).find((pid) => S.players[pid].name.toLowerCase() === name);
+  if (!twin || twin === S.hostPid) return null;
+  const since = asking[m.pid] ??= Date.now();
+  if ((seen[twin] || 0) > since) return null;
+  return Date.now() - since < 7000 ? 'wait' : twin;
+}
+function takeOver(from, to) {
+  S.players[to] = S.players[from];
+  delete S.players[from];
+  if (S.answers[from]) { S.answers[to] = S.answers[from]; delete S.answers[from]; }
 }
 
 /** Zamyka grę wszystkim i zapomina ją na tym telefonie. */
@@ -99,8 +120,11 @@ function onMessage(m) {
   const wasOnline = online(m.pid);
   let changed = false;
   if (!Object.hasOwn(S.players, m.pid)) {
-    if (Object.keys(S.players).length >= MAX_PLAYERS) return;
-    S.players[m.pid] = { name: uniqueName(m.name, Object.values(S.players).map((p) => p.name)), score: 0, delta: 0, right: 0 };
+    const twin = findTwin(m);
+    if (twin === 'wait') return;
+    if (twin) takeOver(twin, m.pid);
+    else if (Object.keys(S.players).length >= MAX_PLAYERS) return;
+    else S.players[m.pid] = { name: uniqueName(m.name, Object.values(S.players).map((p) => p.name)), score: 0, delta: 0, right: 0 };
     changed = true;
   }
   seen[m.pid] = Date.now();
@@ -135,6 +159,7 @@ function nextQuestion() {
   S.answers = {};
   for (const p of Object.values(S.players)) p.delta = 0;
   S.readUntil = Date.now() + READ_MS;
+  S.pausedAt = null;
   setScreen('read');
 }
 
@@ -151,10 +176,25 @@ function finishGame() {
 }
 
 function togglePause() {
-  if (S.screen !== 'reveal') return;
-  if (S.pausedLeft === null) S.pausedLeft = Math.max(1000, S.nextAt - Date.now());
-  else { S.nextAt = Date.now() + S.pausedLeft; S.pausedLeft = null; }
-  setScreen('reveal');
+  if (S.pausedAt === null) pause(); else resume();
+}
+/** Zatrzymuje grę na dowolnym etapie; byQr = na czas pokazywania kodu, żeby ktoś mógł wrócić. */
+function pause(byQr = false) {
+  if (!inGame() || S.pausedAt !== null) return;
+  S.pausedAt = Date.now();
+  S.pausedByQr = byQr;
+  setScreen(S.screen);
+}
+function resume() {
+  if (!inGame() || S.pausedAt === null) return;
+  const now = Date.now(), stood = now - S.pausedAt;
+  S.readUntil += stood;
+  // kto wrócił w trakcie pytania, dostaje czas, żeby je przeczytać
+  S.deadline = Math.max(S.deadline + stood, S.pausedByQr ? now + Math.min(10000, totalMs()) : 0);
+  S.nextAt = Math.max(S.nextAt + stood, now + 1000);
+  S.pausedAt = null;
+  S.pausedByQr = false;
+  setScreen(S.screen);
 }
 
 function reveal() {
@@ -167,11 +207,12 @@ function reveal() {
     p.right++;
   }
   S.nextAt = Date.now() + AUTO_MS;
-  S.pausedLeft = null;
+  S.pausedAt = null;
   setScreen('reveal');
 }
 
 function wakeUp() {
+  if (S.pausedAt !== null) return;
   if (S.screen === 'question') S.deadline = Math.max(S.deadline, Date.now() + 5000);
   if (S.screen === 'reveal') S.nextAt = Math.max(S.nextAt || 0, Date.now() + 5000);
 }
@@ -183,7 +224,9 @@ function tick() {
   // telefon mistrza był uśpiony: dajemy chwilę na odebranie odpowiedzi, które w tym czasie czekały
   if (lastTick && now - lastTick > 3000) wakeUp();
   lastTick = now;
-  if (S.screen === 'read' && now >= S.readUntil) {
+  if (inGame() && S.pausedAt !== null) {
+    // stoimy; czekamy na wznowienie
+  } else if (S.screen === 'read' && now >= S.readUntil) {
     S.deadline = now + totalMs();
     setScreen('question');
   } else if (S.screen === 'question') {
@@ -194,7 +237,7 @@ function tick() {
     const active = Object.keys(S.players).filter(online);
     const everyone = active.length > 0 && active.every((pid) => S.answers[pid]);
     if (everyone || now > S.deadline + GRACE_MS) reveal();
-  } else if (S.screen === 'reveal' && isAuto() && S.pausedLeft === null) {
+  } else if (S.screen === 'reveal' && isAuto()) {
     const el = $('#autoLeft');
     if (el) el.textContent = `Dalej za ${Math.max(0, Math.ceil((S.nextAt - now) / 1000))} s`;
     if (now > S.nextAt) nextQuestion();
@@ -214,7 +257,7 @@ function render() {
   app.innerHTML = { setup, lobby, read: game, question: game, reveal: game, end, final }[S.screen]();
   bind();
   updatePlayers();
-  setLights(S.screen === 'question' ? Math.max(0, S.deadline - Date.now()) / totalMs() : 1);
+  setLights(S.screen === 'question' ? Math.max(0, S.deadline - clock()) / totalMs() : 1);
 }
 
 const netWarning = `<p id="net" class="warn" role="alert">Brak połączenia z siecią gry. Sprawdź internet – jeśli Wi-Fi blokuje połączenie, przełącz się na dane komórkowe.</p>`;
@@ -303,7 +346,7 @@ function game() {
   const last = S.qi + 1 === S.order.length;
   return `${lights()}<main class="game ${S.screen}">
     <header><span>Pytanie ${S.qi + 1} z ${S.order.length}</span><span class="cat">${esc(q.cat)}</span>
-      <span class="tools"><button class="link" id="showQr">Kod ${S.code}</button><button class="link" id="full">Pełny ekran</button>${killLink}</span></header>
+      <span class="tools"><button class="link" id="showQr">⏸️ Kod QR</button><button class="link" id="full">Pełny ekran</button>${killLink}</span></header>
     <section class="stage">
       <div class="ask"><h1 class="${q.q.length > 85 ? 'long' : ''}">${esc(q.q)}</h1>${S.screen === 'question' ? `<div class="clock" id="clock" role="timer">${S.cfg.time}</div>` : ''}</div>
       ${S.screen === 'read' ? '<p class="soon">Przygotujcie telefony…</p>' : optionList(g.options, shown ? g.correct : null, Object.values(S.answers).map((a) => a.c))}
@@ -314,7 +357,7 @@ function game() {
   </main>`;
 }
 
-const pauseControls = () => `<button class="btn ghost" id="pause">${S.pausedLeft === null ? 'Pauza' : 'Wznów'}</button>${S.pausedLeft === null ? '<span class="hint" id="autoLeft"></span>' : '<span class="hint">⏸️ Pauza</span>'}`;
+const pauseControls = () => `<button class="btn ghost" id="pause">${S.pausedAt === null ? 'Pauza' : 'Wznów'}</button>${S.pausedAt === null ? '<span class="hint" id="autoLeft"></span>' : '<span class="hint">⏸️ Pauza</span>'}`;
 
 const endButtons = () => `<div class="actions"><button class="btn gold big" id="again">Zagraj jeszcze raz</button><button class="btn ghost" id="settings">Ustawienia</button><button class="btn ghost" id="showQr">Kod QR</button><button class="btn ghost" id="finish">Zakończ wieczór</button>${killLink}</div>`;
 const finalButtons = () => `<div class="actions"><button class="btn gold big" id="resume">Jednak gramy dalej</button><button class="btn ghost" id="quit">Zamknij pokój</button></div>`;
@@ -322,18 +365,29 @@ const finalButtons = () => `<div class="actions"><button class="btn gold big" id
 /** Pasek sterowania pod ekranem gracza, gdy mistrz też gra. */
 function hostBar() {
   const last = S.qi + 1 === S.order.length;
+  const away = awayNames();
   const buttons = {
-    reveal: () => `<div class="actions"><button class="btn gold" id="next">${last ? 'Pokaż wyniki' : 'Dalej'}</button><button class="btn ghost" id="pause">${S.pausedLeft === null ? 'Pauza' : 'Wznów'}</button><button class="btn ghost" id="showQr">Kod QR</button>${killLink}</div>`,
+    reveal: () => `<div class="actions"><button class="btn gold" id="next">${last ? 'Pokaż wyniki' : 'Dalej'}</button><button class="btn ghost" id="pause">${S.pausedAt === null ? 'Pauza' : 'Wznów'}</button><button class="btn ghost" id="showQr">Kod QR</button>${killLink}</div>`,
     end: endButtons, final: finalButtons,
   }[S.screen];
-  return `<div class="bar">${netWarning}${buttons ? buttons() : ''}${inGame() && !buttons ? `<p class="killrow">${killLink}</p>` : ''}</div>`;
+  return `<div class="bar">${netWarning}${inGame() && away.length ? `<p class="gone">📵 Nie ma: ${away.map(esc).join(', ')}. Kliknij „Kod QR”, żeby poczekać.</p>` : ''}${buttons ? buttons() : ''}${inGame() && !buttons ? `<div class="actions"><button class="btn ghost" id="showQr">Kod QR</button>${killLink}</div>` : ''}</div>`;
 }
 
+const awayNames = () => Object.entries(S.players).filter(([pid]) => pid !== S.hostPid && Date.now() - (seen[pid] || 0) > AWAY_MS).map(([, p]) => p.name);
+const whoIsHere = () => {
+  const away = awayNames();
+  return away.length ? `Jeszcze nie ma: ${away.join(', ')}` : 'Wszyscy są w grze';
+};
+
+/** Kod QR dostępny zawsze. W trakcie gry zatrzymuje ją, dopóki okno jest otwarte. */
 function openQr() {
+  if ($('#dlg')) return;
+  pause(true);
   const d = document.createElement('dialog');
   d.id = 'dlg';
-  d.innerHTML = `<div class="qr">${qrSvg(joinUrl(S.code))}</div><p>Kod gry: <b class="code">${S.code}</b></p><button class="btn">Zamknij</button>`;
-  d.onclose = () => d.remove();
+  d.innerHTML = `<div class="qr">${qrSvg(joinUrl(S.code))}</div><p>Kod gry: <b class="code">${S.code}</b></p>${inGame() ? `<p class="who" id="who">${esc(whoIsHere())}</p><p class="hint">Gra stoi. Po powrocie trzeba wpisać to samo imię.</p>` : ''}
+    <button class="btn">${inGame() && S.pausedByQr ? 'Gramy dalej' : 'Zamknij'}</button>`;
+  d.onclose = () => { d.remove(); if (S.pausedByQr) resume(); };
   $('button', d).onclick = () => d.close();
   document.body.append(d);
   d.showModal();
@@ -355,6 +409,8 @@ function final() {
 
 function updatePlayers() {
   if (closed) return;
+  const who = $('#who');
+  if (who) who.textContent = whoIsHere();
   const el = $('#players'), r = ranking();
   if (S.screen === 'lobby') {
     $('#num').textContent = r.length;
@@ -430,12 +486,14 @@ export async function startHost() {
   if (!S || !timeLeft(S)) S = fresh();
   S.createdAt ||= Date.now(); // gra zapisana przez starszą wersję
   for (const pid of Object.keys(S.players)) seen[pid] = Date.now();
-  S.pausedLeft ??= null; // gra zapisana przez starszą wersję
+  S.pausedAt ??= null; // gra zapisana przez starszą wersję
   S.hostPid ||= Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('');
   wakeUp();
   view = localPlayer(S.hostPid, S.cfg.hostName, onMessage, { html: hostBar, bind });
   render();
+  if (inGame() && S.pausedByQr) openQr(); // strona odświeżona przy otwartym kodzie
   keepAwake();
+  guardExit(() => !closed && S.screen !== 'setup');
   room = await openRoom(S.code, 'host', onMessage, (n) => { net = n; if (n) broadcast(); });
   setInterval(tick, 150);
   setInterval(() => { sendState(); updatePlayers(); }, 2000);

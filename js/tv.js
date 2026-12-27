@@ -56,7 +56,12 @@ function lobby() {
       <button class="btn ghost" id="full">Pełny ekran</button>${credit}</section></main>`;
 }
 
+/** Gra stoi, bo ktoś wraca: na telewizorze jest wtedy duży kod do zeskanowania. */
+const paused = () => `<main class="lobby"><section class="invite"><h1>⏸️ Pauza</h1><div class="qr">${qrSvg(joinUrl(code))}</div></section>
+  <section class="crowd"><h2>Ktoś wypadł z gry?</h2><p class="back">Zeskanuj kod i wpisz to samo imię. Punkty zostają.</p><p class="back">${codeLine()}</p></section></main>`;
+
 function game() {
+  if (state.paused && (state.qr || state.phase !== 'reveal')) return paused();
   const s = state, all = players(), rows = rank(all), shown = s.phase === 'reveal';
   const answered = all.filter((p) => p.choice !== null).length;
   const status = s.phase === 'question' ? `Odpowiedzi: ${answered} z ${all.length}` : !shown ? '' : s.paused ? '⏸️ Pauza' : '<span id="left"></span>';
@@ -113,6 +118,6 @@ function draw() {
   const clock = $('#clock'), left = $('#left');
   if (clock) clock.textContent = seconds(deadline);
   if (left) left.textContent = Number.isFinite(state.next) ? `${state.qi + 1 < state.qn ? 'Następne pytanie' : 'Wyniki'} za ${seconds(nextAt)} s` : '';
-  if (state?.phase === 'question') setLights(Math.max(0, deadline - Date.now()) / state.total);
+  if (state?.phase === 'question' && !state.paused) setLights(Math.max(0, deadline - Date.now()) / state.total);
 }
 const tick = draw;

@@ -1,6 +1,6 @@
 import { grade, LETTERS, newRecord, rank, rankEvening } from './logic.js';
 import { openRoom } from './net.js';
-import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, keepAwake, lights, setLights, store } from './ui.js';
+import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, keepAwake, lights, setLights, store } from './ui.js';
 
 let me, room, roomCode, state = null, net = 0, view = '';
 let deadline = 0, answer = null, opened = 0, nextAt = 0, heardAt = 0, endsAt = Infinity;
@@ -39,6 +39,8 @@ async function enter(code) {
   if (me.closed) state = { phase: 'closed', why: me.closed, seq: Infinity, kicked: [], players: [] };
   draw();
   if (me.closed) return;
+  store('husk-last', { code, at: Date.now() }); // strona główna pokaże „Wróć do gry”
+  guardExit(() => !isClosed());
   room = await openRoom(code, 'player', onState, (n) => { net = n; if (n) send(); draw(); });
   let beat = 0;
   setInterval(() => {
@@ -66,8 +68,8 @@ function onState(s) {
     const at = Date.now() + s.next;
     if (isNew || s.paused !== state.paused || Math.abs(at - nextAt) > 1500) nextAt = at;
   }
+  if (s.phase === 'question' && (isNew || s.paused !== state.paused)) deadline = Date.now() + s.left;
   if (isNew && s.phase === 'question') {
-    deadline = Date.now() + s.left;
     const row = s.players.find((p) => p[0] === me.pid);
     if (!answer || answer.gid !== s.gid || answer.qi !== s.qi) answer = row && row[4] !== null ? { gid: s.gid, qi: s.qi, c: row[4], ms: 0 } : null;
   }
@@ -80,12 +82,13 @@ function close(why, s = state) {
   state = { ...s, phase: 'closed', why };
   me.closed = why; // po odświeżeniu strony nie pytamy o imię do gry, której już nie ma
   store('husk-me-' + roomCode, me);
+  store('husk-last', null);
   room?.close();
   draw();
 }
 
 function choose(c) {
-  if (answer || state.phase !== 'question' || Date.now() >= deadline) return;
+  if (answer || state.phase !== 'question' || state.paused || Date.now() >= deadline) return;
   answer = { gid: state.gid, qi: state.qi, c, ms: Math.round(state.total - (deadline - Date.now())) };
   navigator.vibrate?.(30);
   send();
@@ -97,7 +100,7 @@ function tick() {
     const el = $('#left');
     if (el) el.textContent = `${state.qi + 1 < state.qn ? 'Następne pytanie' : 'Wyniki'} za ${Math.max(0, Math.ceil((nextAt - Date.now()) / 1000))} s`;
   }
-  if (state?.phase !== 'question') return;
+  if (state?.phase !== 'question' || state.paused) return;
   setLights(Math.max(0, deadline - Date.now()) / state.total);
   if (Date.now() >= deadline) draw();
 }
@@ -136,6 +139,7 @@ function body() {
   const rows = rank(all);
   const place = rows.find((p) => p.pid === me.pid).place;
   const top = `<header class="me"><b>${esc(name)}</b><span>${state.phase === 'lobby' ? '' : `${score} pkt${rows.length > 1 ? ` · ${place}. miejsce` : ''}`}</span></header>`;
+  if (state.paused && state.phase !== 'reveal') return top + message('⏸️', 'Pauza', 'Czekamy, aż ktoś wróci do gry. Pytanie nie przepadnie.');
   switch (state.phase) {
     case 'lobby': return top + message('🎄', 'Jesteś w grze!', 'Czekamy, aż mistrz gry kliknie Start.');
     case 'read': return top + `<main class="wait">${counter()}<h1 class="q">${esc(question())}</h1><p>Zaraz pojawią się odpowiedzi…</p></main>`;
@@ -174,7 +178,7 @@ function draw() {
   const home = $('#home');
   if (home) home.onclick = goHome;
   const again = $('#rejoin');
-  if (again) again.onclick = () => { store('husk-me-' + roomCode, null); location.reload(); };
+  if (again) again.onclick = () => { store('husk-me-' + roomCode, null); store('husk-last', null); location.reload(); };
   document.querySelectorAll('[data-c]').forEach((b) => { b.onclick = () => choose(+b.dataset.c); });
   extras?.bind();
   tick();

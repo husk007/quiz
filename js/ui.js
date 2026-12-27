@@ -41,6 +41,16 @@ export function goHome() {
   for (const key of ['host', 'g', 'tv']) u.searchParams.delete(key);
   location.href = u.href;
 }
+/** Przypadkowy gest „wstecz” najpierw pyta, zamiast od razu wyrzucać z gry. */
+export function guardExit(stillOn) {
+  const push = () => history.pushState({ depth: (history.state?.depth || 0) + 1 }, '');
+  // przeglądarka uznaje tylko wpisy dodane po dotknięciu strony
+  document.addEventListener('click', () => { if (stillOn() && !history.state?.depth) push(); });
+  addEventListener('popstate', () => {
+    if (!stillOn() || history.state?.depth) return;
+    if (confirm('Wyjść z gry?')) history.back(); else push();
+  });
+}
 export const toggleFull = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.());
 
 const MEDALS = ['🥇', '🥈', '🥉'];

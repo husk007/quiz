@@ -19,6 +19,10 @@ Można też zagrać samemu: **Gram z wami** i od razu **Start!**. Na koniec jest
 
 Grę można zamknąć w każdej chwili linkiem **Zamknij grę**: gracze i telewizor zobaczą tę informację u siebie. Gry zamykają się też same po 24 godzinach od założenia.
 
+### Gdy ktoś przypadkiem wyjdzie z gry
+
+Osoba, która założyła grę, w każdej chwili może kliknąć **Kod QR**. Gra się wtedy zatrzymuje, a kod widać też na telewizorze. Kto wypadł, skanuje kod i wpisuje to samo imię: jego punkty wracają, także w innej przeglądarce. Można też otworzyć stronę główną i kliknąć **Wróć do gry**. Po kliknięciu **Gramy dalej** na trwające pytanie zostaje co najmniej 10 sekund (albo cały czas na odpowiedź, jeśli jest krótszy).
+
 ### Ekran na telewizorze
 
 Pytania i wyniki może pokazywać telewizor, a gra dalej działa na telefonie, na którym ją założono. W przeglądarce telewizora (albo komputera podłączonego do telewizora) otwórz stronę, wpisz kod gry i wybierz **Ekran na TV**. Pokazuje kod QR, pytania, odliczanie, wyniki i klasyfikację wieczoru. Odpowiedzi graczy nie zdradza przed czasem.
@@ -48,6 +52,7 @@ npm start      # http://localhost:8080
 npm test       # baza pytań i logika
 npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
 npm run e2e:gram  # cała gra, w której mistrz też odpowiada
+npm run e2e:powrot  # pauza z kodem QR i powrót gracza
 npm run e2e:koniec  # zamykanie gry, ręczne i po 24 godzinach
 ```
 

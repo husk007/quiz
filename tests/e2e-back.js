@@ -65,18 +65,16 @@ await play(async () => {
   await join(back, 'ala');
   assert.equal(parseInt(await text(back, '.me span')), points, 'punkty przepadły');
   await mama.getByText('Wszyscy są w grze').waitFor();
-  await mama.waitForTimeout(20000 - 6000); // pauza dłuższa niż cały czas na odpowiedź
-  await mama.locator('#dlg button').click();
-  await Promise.all([mama, ola, back].map((p) => p.locator('.pick').waitFor()));
-  assert.equal(await text(back, 'h1.q'), asked);
-  assert.equal(await back.locator('.pick button:enabled').count(), await back.locator('.pick button').count());
-  await answer(back, true);
-  await back.locator('.pick .mine').waitFor();
-  // druga Ala, gdy pierwsza jest w grze, to inna osoba
+  // jeszcze w czasie pauzy, żeby wolne łącze nie zjadło czasu na odpowiedź: druga Ala, gdy pierwsza jest w grze, to inna osoba
   const other = await device('Ala-inna', phone);
   await join(other, 'Ala');
   assert.equal(await text(other, '.me b'), 'Ala 2');
-  await Promise.all([answer(mama, false), answer(ola, false), answer(other, false)]);
+  await mama.waitForTimeout(20000 - 6000); // pauza dłuższa niż cały czas na odpowiedź
+  await mama.locator('#dlg button').click();
+  await Promise.all([mama, ola, back, other].map((p) => p.locator('.pick').waitFor()));
+  assert.equal(await text(back, 'h1.q'), asked);
+  assert.equal(await back.locator('.pick button:enabled').count(), await back.locator('.pick button').count());
+  await Promise.all([answer(back, true), answer(mama, false), answer(ola, false), answer(other, false)]);
   await back.getByText('Dobrze!').waitFor();
   await mama.click('#next');
   await back.getByText('Wygrana!').waitFor();

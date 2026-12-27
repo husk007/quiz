@@ -7,6 +7,8 @@
     "test": "node --test tests/logic.test.js",
     "e2e": "node tests/e2e.js",
     "e2e:gram": "node tests/e2e-play.js",
+    "e2e:powrot": "node tests/e2e-back.js",
+    "e2e:koniec": "node tests/e2e-close.js",
     "lista": "node tests/make-list.js"
   },
   "devDependencies": {

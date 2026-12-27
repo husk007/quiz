@@ -1,11 +1,11 @@
 // Ekran na telewizor: tylko pokazuje grę, niczego nie wysyła i nie zdradza odpowiedzi przed czasem.
 import { rank, rankEvening } from './logic.js';
 import { openRoom } from './net.js';
-import { $, app, credit, esc, eveningTable, eveningTitle, finalTable, joinUrl, keepAwake, lights, optionList, qrSvg, setLights, toggleFull } from './ui.js';
+import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, joinUrl, keepAwake, lights, optionList, qrSvg, setLights, toggleFull } from './ui.js';
 
 const ROWS = 12; // tyle wierszy widać na telewizorze bez przewijania
 let code, state = null, net = 0, view = '';
-let deadline = 0, nextAt = 0, heardAt = 0, opened = 0;
+let deadline = 0, nextAt = 0, heardAt = 0, opened = 0, endsAt = Infinity, room;
 
 export async function startTv(c) {
   code = c;
@@ -14,16 +14,25 @@ export async function startTv(c) {
   keepAwake();
   draw();
   setInterval(tick, 200);
-  await openRoom(code, 'player', onState, (n) => { net = n; draw(); });
+  room = await openRoom(code, 'player', onState, (n) => { net = n; draw(); });
 }
 
 function onState(s) {
   if (typeof s?.seq !== 'number' || (state && s.seq <= state.seq)) return; // duplikat z innego brokera
+  if (state?.phase === 'closed') return;
+  if (s.phase === 'closed') { close(s.why); return; }
+  if (Number.isFinite(s.ttl)) endsAt = Date.now() + s.ttl;
   const isNew = !state || state.gid !== s.gid || state.qi !== s.qi || state.phase !== s.phase;
   if (s.phase === 'question' && (isNew || Math.abs(Date.now() + s.left - deadline) > 1500)) deadline = Date.now() + s.left;
   if (Number.isFinite(s.next) && (isNew || s.paused !== state.paused || Math.abs(Date.now() + s.next - nextAt) > 1500)) nextAt = Date.now() + s.next;
   heardAt = Date.now();
   state = s;
+  draw();
+}
+
+function close(why) {
+  state = { seq: Infinity, phase: 'closed', why };
+  room?.close();
   draw();
 }
 
@@ -47,7 +56,12 @@ function lobby() {
       <button class="btn ghost" id="full">Pełny ekran</button>${credit}</section></main>`;
 }
 
+/** Gra stoi, bo ktoś wraca: na telewizorze jest wtedy duży kod do zeskanowania. */
+const paused = () => `<main class="lobby"><section class="invite"><h1>⏸️ Pauza</h1><div class="qr">${qrSvg(joinUrl(code))}</div></section>
+  <section class="crowd"><h2>Ktoś wypadł z gry?</h2><p class="back">Zeskanuj kod i wpisz to samo imię. Punkty zostają.</p><p class="back">${codeLine()}</p></section></main>`;
+
 function game() {
+  if (state.paused && (state.qr || state.phase !== 'reveal')) return paused();
   const s = state, all = players(), rows = rank(all), shown = s.phase === 'reveal';
   const answered = all.filter((p) => p.choice !== null).length;
   const status = s.phase === 'question' ? `Odpowiedzi: ${answered} z ${all.length}` : !shown ? '' : s.paused ? '⏸️ Pauza' : '<span id="left"></span>';
@@ -83,6 +97,7 @@ function final() {
 
 function body() {
   if (!state) return message();
+  if (state.phase === 'closed') return `<main class="wait"><div class="icon" aria-hidden="true">👋</div><h1>Gra zamknięta</h1><p>${closedText(state.why)}</p><button class="btn gold big" id="other">Wpisz inny kod</button></main>`;
   const screen = { lobby, read: game, question: game, reveal: game, end, final }[state.phase];
   const lost = Date.now() - heardAt > 8000
     ? '<p class="lost" role="alert">Czekamy na telefon, na którym założono grę… <button class="link" id="other">Wpisz inny kod</button></p>' : '';
@@ -90,6 +105,7 @@ function body() {
 }
 
 function draw() {
+  if (state && state.phase !== 'closed' && Date.now() >= endsAt) { close('24h'); return; }
   const html = body();
   if (html !== view) {
     view = html;
@@ -97,11 +113,11 @@ function draw() {
     app.innerHTML = lights() + html;
     const full = $('#full'), other = $('#other');
     if (full) { full.hidden = !document.documentElement.requestFullscreen; full.onclick = toggleFull; }
-    if (other) other.onclick = () => { const u = new URL(location.href); u.searchParams.delete('tv'); location.href = u.href; };
+    if (other) other.onclick = goHome;
   }
   const clock = $('#clock'), left = $('#left');
   if (clock) clock.textContent = seconds(deadline);
   if (left) left.textContent = Number.isFinite(state.next) ? `${state.qi + 1 < state.qn ? 'Następne pytanie' : 'Wyniki'} za ${seconds(nextAt)} s` : '';
-  if (state?.phase === 'question') setLights(Math.max(0, deadline - Date.now()) / state.total);
+  if (state?.phase === 'question' && !state.paused) setLights(Math.max(0, deadline - Date.now()) / state.total);
 }
 const tick = draw;

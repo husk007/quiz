@@ -75,6 +75,9 @@ export function rankEvening(players) {
   });
 }
 
+export const ROOM_MS = 24 * 3600 * 1000; // po tym czasie od założenia gra sama się zamyka
+export const timeLeft = (game, now = Date.now()) => Math.max(0, (game.createdAt || now) + ROOM_MS - now);
+
 export function uniqueName(name, taken) {
   const base = String(name || '').replace(/\s+/g, ' ').trim().slice(0, 16) || 'Gracz';
   const low = new Set(taken.map((t) => t.toLowerCase()));

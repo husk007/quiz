@@ -34,6 +34,23 @@ export function optionList(options, correct, choices) {
   const tf = options.length === 2, shown = correct !== null;
   return `<ol class="opts ${tf ? 'tf' : 'abcd'}">${options.map((o, i) => `<li class="o${i} ${shown ? (i === correct ? 'ok' : 'no') : ''}"><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span>${shown ? `<em>${choices.filter((c) => c === i).length}</em>` : ''}</li>`).join('')}</ol>`;
 }
+/** Koniec gry dla wszystkich: zamknął ją mistrz albo minęła doba. */
+export const closedText = (why) => (why === '24h' ? 'Gry zamykają się same po 24 godzinach.' : 'Zamknęła ją osoba, która ją założyła.');
+export function goHome() {
+  const u = new URL(location.href);
+  for (const key of ['host', 'g', 'tv']) u.searchParams.delete(key);
+  location.href = u.href;
+}
+/** Przypadkowy gest „wstecz” najpierw pyta, zamiast od razu wyrzucać z gry. */
+export function guardExit(stillOn) {
+  const push = () => history.pushState({ depth: (history.state?.depth || 0) + 1 }, '');
+  // przeglądarka uznaje tylko wpisy dodane po dotknięciu strony
+  document.addEventListener('click', () => { if (stillOn() && !history.state?.depth) push(); });
+  addEventListener('popstate', () => {
+    if (!stillOn() || history.state?.depth) return;
+    if (confirm('Wyjść z gry?')) history.back(); else push();
+  });
+}
 export const toggleFull = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.());
 
 const MEDALS = ['🥇', '🥈', '🥉'];

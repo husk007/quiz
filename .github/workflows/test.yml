@@ -34,3 +34,15 @@ jobs:
         env:
           LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
           FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Zamykanie gry
+        if: ${{ !cancelled() }}
+        run: npm run e2e:koniec
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Pauza i powrót do gry
+        if: ${{ !cancelled() }}
+        run: npm run e2e:powrot
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}

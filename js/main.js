@@ -1,5 +1,5 @@
 import { app, credit, lights, snow, store, $ } from './ui.js';
-import { cleanCode } from './logic.js';
+import { cleanCode, timeLeft } from './logic.js';
 
 snow();
 // Po aktualizacji gry telefon sam przechodzi na nową wersję (stan gry jest zapisany, więc nic nie ginie).
@@ -30,10 +30,12 @@ if (params.has('host')) import('./host.js').then((m) => m.startHost());
 else if (code('tv')) import('./tv.js').then((m) => m.startTv(code('tv')));
 else if (code('g')) import('./player.js').then((m) => m.startPlayer(code('g')));
 else {
-  const running = store('husk-game');
+  const saved = store('husk-game'), running = saved && timeLeft(saved);
+  const last = store('husk-last'), back = last && Date.now() - last.at < 24 * 3600e3 ? cleanCode(last.code) : '';
   app.innerHTML = `${lights()}<main class="card home">
     <h1>Świąteczny quiz</h1>
     <p>Załóż grę, a reszta dołączy kodem QR. Każdy odpowiada na swoim telefonie.</p>
+    ${back ? `<button class="btn gold big" id="comeback">Wróć do gry ${back}</button>` : ''}
     <form id="join">
       <label for="code">Kod gry</label>
       <div class="row"><input id="code" name="code" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="np. K7XM2P" required>
@@ -44,6 +46,7 @@ else {
     <hr>
     <button class="btn gold big" id="host">${running ? 'Wróć do swojej gry' : 'Załóż grę'}</button>
     ${credit}</main>`;
+  if (back) $('#comeback').onclick = () => go({ g: back });
   $('#host').onclick = () => go({ host: 1 });
   $('#join').onsubmit = (e) => {
     e.preventDefault();

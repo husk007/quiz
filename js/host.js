@@ -1,8 +1,8 @@
 import { QUESTIONS } from './questions.js';
-import { makeCode, pickQuestions, points, prepare, rank, rankEvening, uniqueName } from './logic.js';
+import { makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName } from './logic.js';
 import { openRoom } from './net.js';
 import { localPlayer } from './player.js';
-import { $, app, credit, esc, eveningTable, eveningTitle, finalTable, joinUrl, keepAwake, lights, optionList, plural, qrSvg, setLights, store, toggleFull } from './ui.js';
+import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, joinUrl, keepAwake, lights, optionList, plural, qrSvg, setLights, store, toggleFull } from './ui.js';
 
 const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
 const READ_MS = 4000;      // sam tekst pytania, zanim odsłonią się odpowiedzi
@@ -12,7 +12,7 @@ const OFFLINE_MS = 20000; // tyle ciszy, zanim przestaniemy czekać na odpowied�
 const MAX_PLAYERS = 60;
 
 const fresh = () => ({
-  code: makeCode(), hostPid: '', games: 0, screen: 'setup', players: {}, kicked: [], seq: 0,
+  createdAt: Date.now(), code: makeCode(), hostPid: '', games: 0, screen: 'setup', players: {}, kicked: [], seq: 0,
   cfg: { play: false, hostName: '', count: 15, time: 20, mode: 'random', picked: [], auto: false },
   order: [], qi: -1, answers: {}, readUntil: 0, deadline: 0, nextAt: 0, pausedLeft: null, gid: '',
 });
@@ -22,7 +22,8 @@ let view = null; // ekran gracza, gdy mistrz też gra
 const seen = {}; // pid -> czas ostatniego sygnału
 const filter = { text: '', cat: '', answers: false };
 
-const save = () => store('husk-game', S);
+let closed = false;
+const save = () => closed || store('husk-game', S);
 // Pytania zagrane na tym telefonie. Pamiętane także po zamknięciu pokoju, zapominane po 12 godzinach przerwy.
 const USED_MS = 12 * 3600 * 1000;
 function used() {
@@ -46,6 +47,7 @@ function broadcast() {
   sendTimer = setTimeout(sendState, 60);
 }
 function sendState() {
+  if (closed) return;
   const state = payload();
   if (asPlayer()) view?.show(state);
   room?.send(state);
@@ -66,12 +68,33 @@ function payload() {
     note: S.screen === 'reveal' ? BY_ID.get(q.id).note : null,
     next: S.screen === 'reveal' && isAuto() ? S.pausedLeft ?? Math.max(0, S.nextAt - Date.now()) : null,
     paused: S.screen === 'reveal' && S.pausedLeft !== null,
-    games: S.games || 0,
+    games: S.games || 0, ttl: timeLeft(S),
     players: Object.entries(S.players).map(([pid, p]) => [pid, p.name, p.score, p.delta, S.answers[pid] ? S.answers[pid].c : null, p.right, p.wins || 0, p.total || 0]),
   };
 }
 
+/** Zamyka grę wszystkim i zapomina ją na tym telefonie. */
+function closeGame(why = 'host') {
+  if (closed) return;
+  const bye = { ...payload(), phase: 'closed', why };
+  closed = true;
+  localStorage.removeItem('husk-game');
+  $('#dlg')?.close();
+  let left = 8; // kilka razy, bo pojedyncza wiadomość może zginąć
+  const say = () => {
+    if (net) { room.send({ ...bye, seq: Math.max(Date.now(), bye.seq + 9 - left) }); left--; }
+    if (left) setTimeout(say, 400); else room.close();
+  };
+  if (room) say();
+  document.body.dataset.screen = 'closed';
+  app.innerHTML = `${lights()}<main class="card home"><h1>Gra zamknięta</h1><p>${why === '24h' ? closedText(why) : 'Gracze i telewizor zobaczą tę informację u siebie.'}</p>
+    <button class="btn gold big" id="new">Załóż nową grę</button><button class="btn ghost big" id="home">Strona główna</button>${credit}</main>`;
+  $('#new').onclick = () => location.reload();
+  $('#home').onclick = goHome;
+}
+
 function onMessage(m) {
+  if (closed) return;
   if (!/^[0-9a-f]{24}$/.test(m?.pid) || S.kicked.includes(m.pid)) return;
   const wasOnline = online(m.pid);
   let changed = false;
@@ -154,7 +177,9 @@ function wakeUp() {
 }
 
 function tick() {
+  if (closed) return;
   const now = Date.now();
+  if (!timeLeft(S, now)) { closeGame('24h'); return; }
   // telefon mistrza był uśpiony: dajemy chwilę na odebranie odpowiedzi, które w tym czasie czekały
   if (lastTick && now - lastTick > 3000) wakeUp();
   lastTick = now;
@@ -205,6 +230,8 @@ function poolHint() {
 const radio = (name, value, label, on) => `<label><input type="radio" name="${name}" value="${value}" ${on ? 'checked' : ''}><span>${label}</span></label>`;
 const planned = () => (S.cfg.play || S.cfg.mode === 'random' ? S.cfg.count : S.cfg.picked.length);
 
+const killLink = '<button class="link kill" data-kill>Zamknij grę</button>';
+
 function setup() {
   const c = S.cfg, n = planned(), random = c.play || c.mode === 'random';
   return `${lights()}<main class="card setup">
@@ -224,6 +251,7 @@ function setup() {
     ${poolHint()}
     ${random ? '' : picker()}
     <div class="sticky"><button class="btn gold big" id="toLobby" ${n ? '' : 'disabled'}>${n ? nextLabel(n) : 'Zaznacz co najmniej jedno pytanie'}</button></div>
+    ${S.gid || Object.keys(S.players).length ? `<p class="killrow">${killLink}</p>` : ''}
     ${credit}</main>`;
 }
 
@@ -266,7 +294,7 @@ function lobby() {
       <p>Zeskanuj aparatem telefonu.<br>Kod gry: <b class="code">${S.code}</b></p></section>
     <section class="crowd">${netWarning}<h2>Gracze: <span id="num">0</span></h2><ul id="players" class="chips"></ul>
       <div class="actions"><button class="btn gold big" id="start">Start!</button>
-      <button class="btn ghost" id="back">Ustawienia</button><button class="btn ghost" id="full">Pełny ekran</button></div>
+      <button class="btn ghost" id="back">Ustawienia</button><button class="btn ghost" id="full">Pełny ekran</button></div>${killLink}
       <p class="hint tvhint">📺 Pytania i wyniki na telewizorze: otwórz tam <b>${esc(location.host + location.pathname.replace(/\/$/, ''))}</b>, wpisz kod gry i wybierz „Ekran na TV”.</p>${credit}</section></main>`;
 }
 
@@ -275,7 +303,7 @@ function game() {
   const last = S.qi + 1 === S.order.length;
   return `${lights()}<main class="game ${S.screen}">
     <header><span>Pytanie ${S.qi + 1} z ${S.order.length}</span><span class="cat">${esc(q.cat)}</span>
-      <span class="tools"><button class="link" id="showQr">Kod ${S.code}</button><button class="link" id="full">Pełny ekran</button></span></header>
+      <span class="tools"><button class="link" id="showQr">Kod ${S.code}</button><button class="link" id="full">Pełny ekran</button>${killLink}</span></header>
     <section class="stage">
       <div class="ask"><h1 class="${q.q.length > 85 ? 'long' : ''}">${esc(q.q)}</h1>${S.screen === 'question' ? `<div class="clock" id="clock" role="timer">${S.cfg.time}</div>` : ''}</div>
       ${S.screen === 'read' ? '<p class="soon">Przygotujcie telefony…</p>' : optionList(g.options, shown ? g.correct : null, Object.values(S.answers).map((a) => a.c))}
@@ -288,17 +316,17 @@ function game() {
 
 const pauseControls = () => `<button class="btn ghost" id="pause">${S.pausedLeft === null ? 'Pauza' : 'Wznów'}</button>${S.pausedLeft === null ? '<span class="hint" id="autoLeft"></span>' : '<span class="hint">⏸️ Pauza</span>'}`;
 
-const endButtons = () => `<div class="actions"><button class="btn gold big" id="again">Zagraj jeszcze raz</button><button class="btn ghost" id="settings">Ustawienia</button><button class="btn ghost" id="showQr">Kod QR</button><button class="btn ghost" id="finish">Zakończ wieczór</button></div>`;
+const endButtons = () => `<div class="actions"><button class="btn gold big" id="again">Zagraj jeszcze raz</button><button class="btn ghost" id="settings">Ustawienia</button><button class="btn ghost" id="showQr">Kod QR</button><button class="btn ghost" id="finish">Zakończ wieczór</button>${killLink}</div>`;
 const finalButtons = () => `<div class="actions"><button class="btn gold big" id="resume">Jednak gramy dalej</button><button class="btn ghost" id="quit">Zamknij pokój</button></div>`;
 
 /** Pasek sterowania pod ekranem gracza, gdy mistrz też gra. */
 function hostBar() {
   const last = S.qi + 1 === S.order.length;
   const buttons = {
-    reveal: () => `<div class="actions"><button class="btn gold" id="next">${last ? 'Pokaż wyniki' : 'Dalej'}</button><button class="btn ghost" id="pause">${S.pausedLeft === null ? 'Pauza' : 'Wznów'}</button><button class="btn ghost" id="showQr">Kod QR</button></div>`,
+    reveal: () => `<div class="actions"><button class="btn gold" id="next">${last ? 'Pokaż wyniki' : 'Dalej'}</button><button class="btn ghost" id="pause">${S.pausedLeft === null ? 'Pauza' : 'Wznów'}</button><button class="btn ghost" id="showQr">Kod QR</button>${killLink}</div>`,
     end: endButtons, final: finalButtons,
   }[S.screen];
-  return `<div class="bar">${netWarning}${buttons ? buttons() : ''}</div>`;
+  return `<div class="bar">${netWarning}${buttons ? buttons() : ''}${inGame() && !buttons ? `<p class="killrow">${killLink}</p>` : ''}</div>`;
 }
 
 function openQr() {
@@ -326,6 +354,7 @@ function final() {
 }
 
 function updatePlayers() {
+  if (closed) return;
   const el = $('#players'), r = ranking();
   if (S.screen === 'lobby') {
     $('#num').textContent = r.length;
@@ -379,7 +408,10 @@ function bind() {
   on('#finish', 'onclick', () => setScreen('final'));
   on('#resume', 'onclick', () => setScreen('end'));
   on('#settings', 'onclick', () => { S.order = []; S.qi = -1; for (const p of Object.values(S.players)) Object.assign(p, { score: 0, delta: 0, right: 0 }); setScreen('setup'); });
-  on('#quit', 'onclick', () => { localStorage.removeItem('husk-game'); const u = new URL(location.href); u.searchParams.delete('host'); location.href = u.href; });
+  on('#quit', 'onclick', () => closeGame());
+  on('[data-kill]', 'onclick', () => {
+    if (confirm('Zamknąć grę dla wszystkich? Nie będzie można do niej wrócić, a wyniki przepadną.')) closeGame();
+  });
   on('#full', 'onclick', toggleFull);
   if (S.screen === 'lobby') on('#players', 'onclick', (e) => {
     const pid = e.target.dataset.kick;
@@ -394,7 +426,9 @@ function bind() {
 
 export async function startHost() {
   startedAt = Date.now();
-  S = store('husk-game') || fresh(); // po odświeżeniu strony gra toczy się dalej
+  S = store('husk-game'); // po odświeżeniu strony gra toczy się dalej
+  if (!S || !timeLeft(S)) S = fresh();
+  S.createdAt ||= Date.now(); // gra zapisana przez starszą wersję
   for (const pid of Object.keys(S.players)) seen[pid] = Date.now();
   S.pausedLeft ??= null; // gra zapisana przez starszą wersję
   S.hostPid ||= Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('');

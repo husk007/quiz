@@ -17,6 +17,8 @@ Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub 
 
 Można też zagrać samemu: **Gram z wami** i od razu **Start!**. Na koniec jest ocena i rekord do pobicia, osobny dla każdej liczby pytań i zapisany na telefonie. Samotne gry nie liczą się do klasyfikacji wieczoru.
 
+Grę można zamknąć w każdej chwili linkiem **Zamknij grę**: gracze i telewizor zobaczą tę informację u siebie. Gry zamykają się też same po 24 godzinach od założenia.
+
 ### Ekran na telewizorze
 
 Pytania i wyniki może pokazywać telewizor, a gra dalej działa na telefonie, na którym ją założono. W przeglądarce telewizora (albo komputera podłączonego do telewizora) otwórz stronę, wpisz kod gry i wybierz **Ekran na TV**. Pokazuje kod QR, pytania, odliczanie, wyniki i klasyfikację wieczoru. Odpowiedzi graczy nie zdradza przed czasem.
@@ -46,6 +48,7 @@ npm start      # http://localhost:8080
 npm test       # baza pytań i logika
 npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
 npm run e2e:gram  # cała gra, w której mistrz też odpowiada
+npm run e2e:koniec  # zamykanie gry, ręczne i po 24 godzinach
 ```
 
 `LIVE=1 npm run e2e` gra przez prawdziwe publiczne brokery. Wykorzystane biblioteki: [MQTT.js](https://github.com/mqttjs/MQTT.js) (MIT), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT); kroje Nunito i Berkshire Swash (OFL).

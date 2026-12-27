@@ -34,6 +34,13 @@ export function optionList(options, correct, choices) {
   const tf = options.length === 2, shown = correct !== null;
   return `<ol class="opts ${tf ? 'tf' : 'abcd'}">${options.map((o, i) => `<li class="o${i} ${shown ? (i === correct ? 'ok' : 'no') : ''}"><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span>${shown ? `<em>${choices.filter((c) => c === i).length}</em>` : ''}</li>`).join('')}</ol>`;
 }
+/** Koniec gry dla wszystkich: zamknął ją mistrz albo minęła doba. */
+export const closedText = (why) => (why === '24h' ? 'Gry zamykają się same po 24 godzinach.' : 'Zamknęła ją osoba, która ją założyła.');
+export function goHome() {
+  const u = new URL(location.href);
+  for (const key of ['host', 'g', 'tv']) u.searchParams.delete(key);
+  location.href = u.href;
+}
 export const toggleFull = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.());
 
 const MEDALS = ['🥇', '🥈', '🥉'];

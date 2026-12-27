@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { QUESTIONS } from '../js/questions.js';
-import { grade, newRecord, cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, uniqueName } from '../js/logic.js';
+import { grade, newRecord, cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName } from '../js/logic.js';
 
 const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
@@ -115,4 +115,12 @@ test('samotna gra: ocena i rekord', () => {
   assert.equal(newRecord(a, { gid: 'a', score: 900, right: 1 }), a); // odświeżenie strony
   assert.equal(newRecord(a, { gid: 'b', score: 900, right: 1 }), a); // wyrównanie to nie nowy rekord
   assert.equal(newRecord(a, { gid: 'c', score: 1000, right: 1 }).before, 900);
+});
+
+test('gra żyje dobę od założenia', () => {
+  const day = 24 * 3600e3;
+  assert.equal(timeLeft({ createdAt: 1000 }, 1000), day);
+  assert.equal(timeLeft({ createdAt: 1000 }, 1000 + day - 1), 1);
+  assert.equal(timeLeft({ createdAt: 1000 }, 1000 + 2 * day), 0);
+  assert.equal(timeLeft({}, 5000), day); // zapis ze starszej wersji
 });

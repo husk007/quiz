@@ -1,9 +1,9 @@
 import { grade, LETTERS, newRecord, rank, rankEvening } from './logic.js';
 import { openRoom } from './net.js';
-import { $, app, credit, esc, eveningTable, eveningTitle, finalTable, keepAwake, lights, setLights, store } from './ui.js';
+import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, keepAwake, lights, setLights, store } from './ui.js';
 
 let me, room, roomCode, state = null, net = 0, view = '';
-let deadline = 0, answer = null, opened = 0, nextAt = 0;
+let deadline = 0, answer = null, opened = 0, nextAt = 0, heardAt = 0, endsAt = Infinity;
 let extras = null; // sterowanie dokładane, gdy na tym telefonie gra też mistrz
 
 /** Ekran gracza na telefonie mistrza: stan przychodzi wprost, bez sieci. */
@@ -36,7 +36,9 @@ async function enter(code) {
   roomCode = code;
   keepAwake();
   opened = Date.now();
+  if (me.closed) state = { phase: 'closed', why: me.closed, seq: Infinity, kicked: [], players: [] };
   draw();
+  if (me.closed) return;
   room = await openRoom(code, 'player', onState, (n) => { net = n; if (n) send(); draw(); });
   let beat = 0;
   setInterval(() => {
@@ -50,10 +52,15 @@ async function enter(code) {
 }
 
 const mine = () => state?.players.find((p) => p[0] === me.pid);
-const send = () => room?.send({ pid: me.pid, name: me.name, a: answer });
+const isClosed = () => state?.phase === 'closed';
+const send = () => !isClosed() && room?.send({ pid: me.pid, name: me.name, a: answer });
 
 function onState(s) {
   if (typeof s?.seq !== 'number' || (state && s.seq <= state.seq)) return; // duplikat z innego brokera
+  if (isClosed()) return;
+  if (s.phase === 'closed') { close(s.why, s); return; }
+  heardAt = Date.now();
+  if (Number.isFinite(s.ttl)) endsAt = heardAt + s.ttl;
   const isNew = !state || state.gid !== s.gid || state.qi !== s.qi || state.phase !== s.phase;
   if (Number.isFinite(s.next)) {
     const at = Date.now() + s.next;
@@ -66,6 +73,14 @@ function onState(s) {
   }
   state = s;
   if (!mine() && !s.kicked.includes(me.pid)) send();
+  draw();
+}
+
+function close(why, s = state) {
+  state = { ...s, phase: 'closed', why };
+  me.closed = why; // po odświeżeniu strony nie pytamy o imię do gry, której już nie ma
+  store('husk-me-' + roomCode, me);
+  room?.close();
   draw();
 }
 
@@ -112,6 +127,7 @@ function body() {
   if (!state) return Date.now() - opened > 12000
     ? message('📡', net ? 'Nie słychać mistrza gry' : 'Brak połączenia', net ? 'Sprawdź, czy kod jest dobry i czy ekran z pytaniami jest włączony.' : 'Sprawdź internet. Jeśli Wi-Fi blokuje połączenie, przełącz się na dane komórkowe.')
     : message('🔔', 'Łączymy…', 'To potrwa chwilkę.');
+  if (isClosed()) return message('👋', 'Gra zamknięta', `${closedText(state.why)}</p><button class="btn gold big" id="home">Strona główna</button><p>`);
   if (state.kicked.includes(me.pid)) return message('👋', 'Usunięto Cię z gry', 'Możesz dołączyć jeszcze raz, na przykład z innym imieniem.</p><button class="btn gold big" id="rejoin">Dołącz ponownie</button><p>');
   const row = mine();
   if (!row) return message('🔔', 'Dołączamy Cię do gry…');
@@ -149,10 +165,14 @@ function body() {
 }
 
 function draw() {
-  const html = body() + (extras && state ? extras.html() : '') + (['lobby', 'end', 'final'].includes(state?.phase) ? credit : '');
+  if (!extras && !isClosed() && Date.now() >= endsAt) { close('24h'); return; }
+  const lost = !extras && state && !isClosed() && Date.now() - heardAt > 10000;
+  const html = body() + (lost ? '<p class="lost" role="alert">Czekamy na telefon, na którym założono grę…</p>' : '') + (extras && state ? extras.html() : '') + (['lobby', 'end', 'final'].includes(state?.phase) ? credit : '');
   if (html === view) return; // bez zbędnego przerysowania, żeby nie gubić dotknięć
   view = html;
   app.innerHTML = `${lights()}<div class="phone">${html}</div>`;
+  const home = $('#home');
+  if (home) home.onclick = goHome;
   const again = $('#rejoin');
   if (again) again.onclick = () => { store('husk-me-' + roomCode, null); location.reload(); };
   document.querySelectorAll('[data-c]').forEach((b) => { b.onclick = () => choose(+b.dataset.c); });

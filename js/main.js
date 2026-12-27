@@ -1,5 +1,5 @@
 import { app, credit, lights, snow, store, $ } from './ui.js';
-import { cleanCode } from './logic.js';
+import { cleanCode, timeLeft } from './logic.js';
 
 snow();
 // Po aktualizacji gry telefon sam przechodzi na nową wersję (stan gry jest zapisany, więc nic nie ginie).
@@ -30,7 +30,7 @@ if (params.has('host')) import('./host.js').then((m) => m.startHost());
 else if (code('tv')) import('./tv.js').then((m) => m.startTv(code('tv')));
 else if (code('g')) import('./player.js').then((m) => m.startPlayer(code('g')));
 else {
-  const running = store('husk-game');
+  const saved = store('husk-game'), running = saved && timeLeft(saved);
   app.innerHTML = `${lights()}<main class="card home">
     <h1>Świąteczny quiz</h1>
     <p>Załóż grę, a reszta dołączy kodem QR. Każdy odpowiada na swoim telefonie.</p>

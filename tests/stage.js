@@ -53,6 +53,13 @@ export const noOverflow = async (page, name) => {
 export const board = (host) => host.$$eval('#players li', (l) => Object.fromEntries(l.map((x) => [x.querySelector('span').textContent, +x.querySelector('strong').textContent])));
 
 
+/** Na telewizorze nikt nie przewija: wszystko musi się zmieścić. */
+export const noFold = async (page, name) => {
+  await noOverflow(page, name);
+  const over = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
+  assert.ok(over <= 1, `${name}: ekran wyższy o ${over}px`);
+};
+
 /** Uruchamia scenariusz, a przy błędzie wypisuje, co widać na ekranach. */
 export async function play(scenario) {
   try {

@@ -1,17 +1,10 @@
 // Gra bez osobnego mistrza: osoba, która założyła grę, też odpowiada na pytania.
 //   npm run e2e:gram   (te same zmienne co w tests/e2e.js: LIVE, FLAKY, SHOTS, PORT)
 import assert from 'node:assert/strict';
-import { BY_TEXT, base, device, extra, noOverflow, play, shot } from './stage.js';
+import { BY_TEXT, base, device, extra, noFold, noOverflow, play, shot } from './stage.js';
 
 const text = (page, sel) => page.locator(sel).first().textContent();
 const table = (page, sel) => page.$$eval(`${sel} li`, (l) => l.map((x) => [x.querySelector('span').firstChild.textContent, parseInt(x.querySelector('strong').textContent)]));
-
-/** Na telewizorze nikt nie przewija: wszystko musi się zmieścić. */
-const noFold = async (page, name) => {
-  await noOverflow(page, name);
-  const over = await page.evaluate(() => document.documentElement.scrollHeight - innerHeight);
-  assert.ok(over <= 1, `${name}: ekran wyższy o ${over}px`);
-};
 
 await play(async () => {
   const mama = await device('Mama', { width: 390, height: 844 });
@@ -164,9 +157,9 @@ await play(async () => {
   await shot(tv, 'tv-wieczor');
   // telefon z grą zniknął: telewizor czeka, a po powrocie gra dalej
   await mama.goto('about:blank');
-  await tv.getByText('Czekamy na telefon').waitFor();
+  await Promise.all([tv, all.Ola].map((p) => p.getByText('Czekamy na telefon').waitFor()));
   await mama.goto(`${base}?host=1${extra}`);
-  await tv.locator('.lost').waitFor({ state: 'detached' });
+  await Promise.all([tv, all.Ola].map((p) => p.locator('.lost').waitFor({ state: 'detached' })));
   console.log('✓ druga gra, spóźniony gracz i klasyfikacja wieczoru', JSON.stringify(evening));
 
   // Samotna gra: ocena, rekord i brak wpływu na klasyfikację wieczoru

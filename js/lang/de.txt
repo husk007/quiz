@@ -349,3 +349,93 @@ b147|Welcher Vogel mit rotem Bauch besucht im Winter polnische Futterhäuschen?|
 b148|Aus welchem Gemüse ist traditionell die Nase eines Schneemanns?|Aus einer Möhre|Aus einer Pastinake|Aus einer Roten Bete|Aus einer Zucchini|Bis der erste hungrige Hase kommt.
 b149|Welcher Baum verliert im warmen Zimmer am schnellsten die Nadeln?|Die Rotfichte|Die Nordmanntanne|Die Kiefer|Der Plastikbaum|Es hilft ein Ständer mit Wasser und ein Platz weit weg von der Heizung.
 b150|Wofür wurde der Fotopionier Wilson Bentley berühmt?|Für Fotos von Schneeflocken|Für Fotos vom Weihnachtsmann|Für Fotos von Polarlichtern|Für Fotos von Rentieren|Er fotografierte über 5000 und fand keine zwei gleichen.
+b151|Wie heißt der Topfkaktus, der rund um die Feiertage blüht?|Weihnachtskaktus|Januarkaktus|Schneekaktus|Nikolauskaktus|In der Natur wächst er in Brasilien auf Bäumen.
+b152|Welche Pflanze nennt man „Christrose“?|Die Nieswurz|Die Tulpe|Das Veilchen|Den Lavendel|Sie blüht sogar unter dem Schnee hervor.
+b153|Welche Planeten kamen sich im Dezember 2020 am Himmel als „Stern von Bethlehem“ ganz nah?|Jupiter und Saturn|Mars und Venus|Erde und Mond|Uranus und Neptun|So dicht beieinander sah man sie seit dem Mittelalter nicht.
+b154|Welcher Erzengel verkündete Maria die Geburt Jesu?|Gabriel|Michael|Raphael|Uriel|Er ist Schutzpatron der Nachrichtentechnik und heute also auf unserer Seite.
+b155|In welcher Stadt lebte Maria zur Zeit der Verkündigung?|In Nazareth|In Bethlehem|In Jerusalem|In Jericho|Nach Bethlehem gingen Maria und Josef wegen der Volkszählung.
+b156|Welchen Beruf schreibt man dem heiligen Josef zu?|Zimmermann|Fischer|Bäcker|Zöllner|Das griechische Wort kann Handwerker oder Baumeister bedeuten.
+b157|Welcher Evangelist beschrieb die Hirten an der Krippe?|Lukas|Matthäus|Markus|Johannes|Matthäus beschrieb dafür die Weisen.
+b158|Was bedeutet der Name Emmanuel?|Gott mit uns|Friedensfürst|Erster Stern|Guter Hirte|Der Name kommt in der Prophezeiung des Jesaja vor.
+b159|Welcher Kaiser ordnete die Volkszählung an, von der die Weihnachtsgeschichte erzählt?|Augustus|Nero|Julius Cäsar|Konstantin der Große|„Es ging ein Gebot von dem Kaiser Augustus aus…“
+b160|Wer war die Mutter Johannes des Täufers und eine Verwandte Marias?|Elisabeth|Marta|Susanna|Eva|Johannes kam etwa ein halbes Jahr vor Jesus zur Welt.
+u001|An polnischen Weihnachtsbäumen hingen früher Äpfel und Nüsse.|Dazu Lebkuchen und Schmuck aus Stroh und Seidenpapier.
+u002|In der ganzen katholischen Welt teilt man an Heiligabend eine Oblate.|Das ist vor allem in Polen und einigen Nachbarländern Tradition.
+u003|Auch Litauer teilen an Heiligabend eine Oblate.|Den Brauch kennt man auch in der Slowakei.
+u004|In Polen ist der 24. Dezember der erste Weihnachtsfeiertag.|Das ist Heiligabend. Der erste Feiertag ist der 25. Dezember.
+u005|Der Advent dauert immer genau 24 Tage.|Er dauert 22 bis 28 Tage, je nachdem, auf welchen Wochentag Weihnachten fällt.
+u006|Auf dem Heiligabendtisch von Mieszko I. im Polen des 10. Jahrhunderts konnten Kartoffeln stehen.|Kartoffeln kamen erst im 16. Jahrhundert aus Amerika.
+u007|Reifender Lebkuchenteig gehörte in Polen früher manchmal zur Mitgift.|Man setzte ihn sogar schon zur Geburt einer Tochter an.
+u008|Silvester verdankt seinen Namen Sylvester Stallone.|Das Feuerwerk ist allerdings wirklich wie in „Rambo“.
+u009|Panettone ist eine italienische Käsesorte.|Es ist ein hoher Hefekuchen mit Früchten.
+u010|Im englischen „Plum Pudding“ sind normalerweise keine frischen Pflaumen.|„Plum“ sagte man früher auch zu Rosinen.
+u011|Ein echter Christmas Pudding muss am selben Tag gemacht werden, an dem man ihn isst.|Er reift meist einige Wochen, manchmal sogar ein Jahr.
+u012|Der Hering ist ein Süßwasserfisch.|Er lebt im Meer, auch in der Ostsee.
+u013|Befana ist die Frau vom Weihnachtsmann.|Sie ist eine einsame Hexe, die der Legende nach das Christkind sucht.
+u014|Dänemark gehört zu den größten Weihnachtsbaum-Exporteuren Europas.|Jedes Jahr verkauft es viele Millionen Bäume.
+u015|Grönland ist berühmt für Fichtenwälder, aus denen Europas Weihnachtsbäume kommen.|Wälder gibt es dort kaum, und die Weihnachtsbäume kommen per Schiff.
+u016|Der Baum vom Rockefeller Center wird nach den Feiertagen zu Bauholz für Häuser.|Seit 2007 geht er an die Organisation Habitat for Humanity.
+u017|In Schweden verabschiedet man den Baum offiziell erst am 13. Januar.|Am Knutstag futtern die Kinder die Süßigkeiten vom Baum und „tanzen“ ihn aus dem Haus.
+u018|In Spanien spielt man sich am 28. Dezember Streiche wie am 1. April.|Das ist der Día de los Santos Inocentes, der Tag der Unschuldigen Kinder.
+u019|Der 25. Dezember ist in allen Ländern der Welt arbeitsfrei.|In China und Japan zum Beispiel ist er ein ganz normaler Arbeitstag.
+u020|Im Dezember herrscht in Bethlehem meist vierzig Grad Hitze.|Es ist eher kühl und regnerisch, manchmal fällt sogar Schnee.
+u021|Im 17. Jahrhundert verbot das englische Parlament das Weihnachtsfest.|Den Puritanern war es zu ausschweifend. In Canterbury gab es deshalb Krawalle.
+u022|In Schottland ist der 25. Dezember erst seit 1958 frei.|Wichtiger war dort Hogmanay, also Silvester.
+u023|Auf Kuba war Weihnachten fast 30 Jahre lang kein freier Tag.|Der Feiertag kam mit dem Besuch von Johannes Paul II. 1998 zurück.
+u024|In der UdSSR waren Weihnachtsbäume immer erlaubt und gern gesehen.|Ende der 1920er galten sie als überholt; 1935 kehrten sie als Neujahrsbäume zurück.
+u025|Im Kölner Dom liegen die Reliquien, die den Heiligen Drei Königen zugeschrieben werden.|Sie kamen 1164 aus Mailand.
+u026|George Washington überquerte den Delaware in der Weihnachtsnacht.|So überraschte er 1776 die hessischen Truppen bei Trenton.
+u027|„All I Want for Christmas Is You“ war schon 1994 Nummer eins in den USA.|An die Spitze der Billboard-Charts kam es erst 2019, nach 25 Jahren!
+u028|George Michael nahm „Last Christmas“ an einem verschneiten Dezemberabend auf.|Aufgenommen wurde im August, das Studio hatte man für die Stimmung geschmückt.
+u029|Die Tarantel im Gesicht des Einbrechers in „Kevin – Allein zu Haus“ war echt.|Schauspieler Daniel Stern nahm den Schrei extra auf, um die Spinne nicht zu erschrecken.
+u030|Im ersten Grinch-Buch war der Held gar nicht grün.|Die Bilder waren schwarz, weiß und rot. Das Grün kam erst 1966 mit dem Film.
+u031|Die erste Auflage von „Eine Weihnachtsgeschichte“ war in wenigen Tagen ausverkauft.|Alle 6000 Exemplare waren bis Heiligabend 1843 weg.
+u032|Der kürzeste Tag des Jahres ist immer der 24. Dezember.|Die Wintersonnenwende ist meist am 21. oder 22. Dezember.
+u033|Bei Rentieren „klicken“ beim Gehen die Beine.|Das Geräusch machen die Sehnen; so bleibt die Herde im Schneesturm zusammen.
+u034|Wilde Rentiere leben von Natur aus in der Antarktis.|Sie leben im Norden Europas, Asiens und Amerikas.
+u035|Pinguine besuchen den Weihnachtsmann am Nordpol.|Wilde Pinguine leben fast nur auf der Südhalbkugel.
+u036|Ein einzelner Schneekristall ist durchsichtig.|Schnee wirkt weiß, weil unzählige Kristalle das Licht streuen.
+u037|Aus jungen Fichtentrieben kann man Sirup machen.|Das ist ein Hausmittel gegen Husten.
+u038|Die Weihnachtsbeleuchtung amerikanischer Städte sieht man vom Weltall aus.|Laut Satellitenmessungen leuchten viele Städte dann um 20 bis 50 % heller.
+u039|In den Evangelien steht, dass Maria auf einem Esel nach Bethlehem ritt.|Der Esel kam erst durch die spätere Tradition dazu.
+u040|Die Namen Caspar, Melchior und Balthasar stehen in der Bibel.|Sie tauchten erst einige Jahrhunderte später in der Tradition auf.
+c001|Wie heißt Kevins Familie in „Kevin – Allein zu Haus“ mit Nachnamen?|=|Die Griswolds sind die Familie aus „Schöne Bescherung“.
+c002|Wie heißt Kevins nervigster großer Bruder?|=|Seine Tarantel büxt aus dem Terrarium aus.
+c003|Wer komponierte die Musik zu „Kevin – Allein zu Haus“?|=|Derselbe Komponist schrieb die Musik zu „Star Wars“.
+c004|In der Nähe welcher Stadt wohnt Kevins Familie?|=|Das echte Haus aus dem Film steht in Winnetka.
+c005|Was bestellt Kevin nach Hause und erschreckt den Boten mit einem Filmdialog?|Pizza|Sushi|Hähnchen|Hamburger|Es war eine reine Käsepizza, nur für ihn.
+c006|Was hat der Nachbar Marley, vor dem Kevin Angst hat, immer dabei?|Eine Schneeschaufel|Eine Axt|Eine Laterne|Einen schwarzen Regenschirm|Er streut Salz auf die Gehwege und ist in Wahrheit ein sehr netter Mann.
+c007|Wie heißen die Einbrecher aus „Kevin – Allein zu Haus“?|Harry und Marv|Tom und Jerry|Bill und Ted|Bob und Frank|Gespielt wurden sie von Joe Pesci und Daniel Stern.
+c008|Was hinterlässt Einbrecher Marv in den ausgeraubten Häusern als „Markenzeichen“?|Laufendes Wasser|Einen schwarzen Handschuh|Eine Weihnachtskarte|Eine Bananenschale|Dadurch wusste die Polizei, welche Häuser sie ausgeraubt hatten.
+c009|Mit was für einer Band fährt Kevins Mutter an Weihnachten nach Hause?|Mit einer Polkaband|Mit einer Rockband|Mit einer Militärkapelle|Mit einem Gospelchor|Ihren Chef, den Polkakönig, spielte John Candy.
+c010|Warum landet Kevin im zweiten Teil in New York?|Er folgte einem Fremden mit ähnlichem Mantel|Er kaufte sich das Ticket selbst|Er schlief im Taxi ein|Er gewann eine Reise|Der Mann hatte denselben Mantel wie Kevins Vater.
+c011|Welchen Baumschmuck bekommt Kevin vom Besitzer des Spielzeugladens?|Zwei Turteltauben|Zwei Schneemänner|Zwei Rentiere|Zwei Engel|Eine davon schenkt er später der Taubenfrau.
+c012|Was tut sich Kevin auf die Wangen, bevor er das ganze Haus zusammenschreit?|Rasierwasser|Zahnpasta|Sonnencreme|Haarspray|Sein Schrei wurde zum Symbol des Films.
+c013|Wer spielte John McClane in „Stirb langsam“?|=|McClane kommt über Weihnachten zu seiner Frau.
+c014|Was trägt der Held von „Stirb langsam“ fast den ganzen Film über nicht?|Schuhe|Hosen|Eine Uhr|Einen Gürtel|Er zog sie aus, um sich nach dem Flug zu entspannen.
+c015|Welcher Schauspieler war Hans Gruber in „Stirb langsam“ und später Snape?|=|Es war seine erste große Filmrolle.
+c016|Wer hat den Grinch erfunden?|=|Das Buch „Wie der Grinch Weihnachten gestohlen hat“ erschien 1957.
+c017|Als was verkleidet der Grinch seinen Hund?|Als Rentier|Als Elf|Als Schneemann|Als Schaf|Er band ihm ein einzelnes Horn an den Kopf.
+c018|Wie heißt das Mädchen aus Whoville, das dem Grinch begegnet?|=|Im Buch ist sie gerade mal zwei Jahre alt.
+c019|Wie heißt der Engel in „Ist das Leben nicht schön?“?|=|Er hilft dem Helden, um sich seine Flügel zu verdienen.
+c020|Worauf schreibt Mark in „Tatsächlich… Liebe“ seine Liebeserklärung?|Auf Pappschilder|In den Schnee|Auf Christbaumkugeln|Auf eine Scheibe|Er zeigt sie wortlos vor Juliets Tür.
+c021|Wo beginnt und endet „Tatsächlich… Liebe“?|Am Flughafen Heathrow|Auf der London Bridge|Im Hyde Park|Im Buckingham-Palast|Einige Begrüßungen am Flughafen wurden mit echten Reisenden gedreht.
+c022|Welche Sprache lernt Jamie in „Tatsächlich… Liebe“ für seine Angebetete?|Portugiesisch|Italienisch|Polnisch|Griechisch|Aurélia lernte in derselben Zeit Englisch.
+c023|Was gießt Buddy aus „Buddy – Der Weihnachtself“ über seine Spaghetti?|Ahornsirup|Ketchup|Rote-Bete-Suppe|Minzsoße|Bonbons kommen auch noch drauf.
+c024|In welcher Stadt sucht Weihnachtself Buddy seinen Vater?|In New York|In London|In Chicago|In Paris|Der Vater arbeitet dort bei einem Verlag im Empire State Building.
+c025|Was servieren die tanzenden Kellner im „Polarexpress“?|Heiße Schokolade|Kalte Limonade|Tomatensuppe|Eis|Die Szene hat ein eigenes Lied: „Hot Chocolate“.
+c026|In welchem Land entstand der Animationsfilm „Klaus“?|In Spanien|In Norwegen|In Polen|In Kanada|Regie führte Sergio Pablos.
+c027|Wie heißt der nette Mogwai aus „Gremlins“?|=|Ein Junge bekommt ihn zu Weihnachten geschenkt.
+c028|Was ist für Gremlins tödlich?|Sonnenlicht|Knoblauch|Kaltes Wasser|Zucker|Wasser wirkt genau umgekehrt: Davon vermehren sie sich.
+c029|Wer spielt den Komponisten Miles in „Liebe braucht keine Ferien“?|=|An seiner Seite: Kate Winslet.
+c030|Mit welcher Technik entstand Tim Burtons „Nightmare Before Christmas“?|Mit Stop-Motion|Mit Zeichnungen auf Film|Mit Schattentheater|Mit Videospielgrafik|Vor jedem Bild wurden die Puppen ein winziges Stück bewegt.
+c031|Was leuchtet beim Geisterhund Zero in „Nightmare Before Christmas“?|Die Nase|Der Schwanz|Die Ohren|Das Halsband|Seine Nase ersetzt Rudolphs Licht.
+c032|Was muss man tun, um in „Santa Clause – Eine schöne Bescherung“ Weihnachtsmann zu werden?|Seinen Anzug anziehen|Ein Rentier zähmen|Einen Lebkuchen essen|Ein Schlittenrennen gewinnen|Die Hauptrolle spielte Tim Allen.
+c033|Welcher Schauspieler sucht in „Versprochen ist versprochen“ verzweifelt ein Spielzeug für den Sohn?|=|Es ging um die Figur des Superhelden Turbo Man.
+c034|Wie heißt Kristoffs Rentier in „Die Eiskönigin“?|=|Kristoff spricht oft für ihn, mit dessen „Stimme“.
+c035|Was macht Kristoff aus „Die Eiskönigin“ beruflich, bevor er Anna trifft?|Er verkauft Eisblöcke|Er baut Schlitten|Er züchtet Schafe|Er fängt Fische|Schnee mitten im Sommer ist schlecht fürs Geschäft.
+c036|Wie heißt der weihnachtliche Kurzfilm über Shrek?|Shrek – Oh du Shrekliche|Shrek unterm Baum|Der Winteroger|Shrek und der Weihnachtsmann|Shrek will seiner Familie das erste Weihnachtsfest ausrichten.
+c037|Welches Geschenk wurde in „Arthur Weihnachtsmann“ nicht geliefert?|Ein Fahrrad|Eine Puppe|Ein Zug|Ein Welpe|Arthur, der jüngere Sohn des Weihnachtsmanns, will es persönlich vorbeibringen.
+c038|Was hat der Weihnachtsmann in „Die Hüter des Lichts“ auf den Unterarmen?|Tattoos|Glöckchen|Armbänder|Lichterketten|Auf dem einen steht „nice“ (brav), auf dem anderen „naughty“ (unartig).
+c039|Welche Puppe spielt Bob Cratchit in „Die Muppets-Weihnachtsgeschichte“?|Kermit der Frosch|Fozzie-Bär|Das Tier|Der dänische Koch|Scrooge spielte Michael Caine.
+c040|Wo arbeitet Mikołaj, gespielt von Maciej Stuhr, im polnischen Film „Briefe an M.“?|Beim Radio|Im Krankenhaus|Bei der Post|In der Bank|Er moderiert eine Weihnachtssendung.

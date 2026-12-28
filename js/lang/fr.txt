@@ -349,3 +349,93 @@ b147|Quel oiseau au ventre rouge visite les mangeoires polonaises en hiver ?|Le 
 b148|Quel légume sert de nez au bonhomme de neige ?|Une carotte|Un panais|Une betterave|Une courgette|Jusqu’au passage du premier lièvre affamé.
 b149|Quel arbre perd le plus vite ses aiguilles dans une pièce chauffée ?|L’épicéa commun|Le sapin de Nordmann|Le pin|Le sapin en plastique|Un pied rempli d’eau et une place loin du radiateur, ça aide.
 b150|Pourquoi Wilson Bentley, pionnier de la photographie, est-il célèbre ?|Ses photos de flocons de neige|Ses photos du père Noël|Ses photos d’aurores boréales|Ses photos de rennes|Il en a photographié plus de 5000 sans en trouver deux identiques.
+b151|Comment s’appelle le cactus en pot qui fleurit pendant les fêtes ?|Cactus de Noël|Cactus de janvier|Cactus des neiges|Cactus de saint Nicolas|Dans la nature, il pousse sur des arbres, au Brésil.
+b152|Quelle plante appelle-t-on « rose de Noël » ?|L’hellébore|La tulipe|La violette|La lavande|Elle peut fleurir même sous la neige.
+b153|Quelles planètes se sont rapprochées dans le ciel en décembre 2020, formant une « étoile de Bethléem » ?|Jupiter et Saturne|Mars et Vénus|La Terre et la Lune|Uranus et Neptune|On ne les avait pas vues si proches depuis le Moyen Âge.
+b154|Quel archange annonça à Marie la naissance de Jésus ?|Gabriel|Michel|Raphaël|Uriel|C’est le patron des communications : aujourd’hui, il est donc avec nous.
+b155|Dans quelle ville vivait Marie au moment de l’Annonciation ?|À Nazareth|À Bethléem|À Jérusalem|À Jéricho|Marie et Joseph allèrent à Bethléem à cause du recensement.
+b156|Quel métier attribue-t-on à saint Joseph ?|Charpentier|Pêcheur|Boulanger|Percepteur|Le mot grec peut désigner un artisan ou un bâtisseur.
+b157|Quel évangéliste a décrit les bergers venus à la crèche ?|Luc|Matthieu|Marc|Jean|Matthieu, lui, a décrit les mages.
+b158|Que veut dire le nom Emmanuel ?|Dieu avec nous|Prince de la paix|Première étoile|Bon berger|Ce nom figure dans la prophétie d’Isaïe.
+b159|Quel empereur ordonna le recensement dont parle l’Évangile de la Nativité ?|Auguste|Néron|Jules César|Constantin le Grand|« En ce temps-là parut un édit de César Auguste… »
+b160|Qui était la mère de Jean-Baptiste, parente de Marie ?|Élisabeth|Marthe|Suzanne|Ève|Jean est né environ six mois avant Jésus.
+u001|On accrochait autrefois des pommes et des noix aux sapins polonais.|Ainsi que du pain d’épices et des décorations de paille et de papier de soie.
+u002|Tout le monde catholique partage une hostie le soir de Noël.|C’est surtout une tradition de Pologne et de quelques pays voisins.
+u003|Les Lituaniens partagent eux aussi une hostie le soir de Noël.|La coutume existe également en Slovaquie.
+u004|En Pologne, le 24 décembre est le « premier jour de Noël ».|C’est le réveillon. Le premier jour de Noël est le 25 décembre.
+u005|L’Avent dure toujours exactement 24 jours.|Il dure de 22 à 28 jours, selon le jour de la semaine où tombe Noël.
+u006|Il pouvait y avoir des pommes de terre sur la table de Noël de Mieszko Ier, au Xe siècle.|Elles ne sont arrivées d’Amérique qu’au XVIe siècle.
+u007|En Pologne, la pâte à pain d’épices mise à mûrir faisait parfois partie de la dot.|On la préparait même à la naissance d’une fille.
+u008|La Saint-Sylvestre doit son nom à Sylvester Stallone.|Même si les feux d’artifice font vraiment penser à « Rambo ».
+u009|Le panettone est une sorte de fromage italien.|C’est une haute brioche aux fruits secs.
+u010|Le « plum pudding » anglais ne contient en général pas de prunes fraîches.|Autrefois, « plum » désignait aussi les raisins secs.
+u011|Un vrai Christmas pudding doit être préparé le jour même où on le sert.|Il mûrit en général quelques semaines, parfois une année entière.
+u012|Le hareng est un poisson d’eau douce.|Il vit en mer, y compris dans la Baltique.
+u013|Befana est la femme du père Noël.|C’est une sorcière solitaire qui, selon la légende, cherche l’Enfant Jésus.
+u014|Le Danemark est l’un des premiers exportateurs de sapins de Noël d’Europe.|Il en vend plusieurs millions chaque année.
+u015|Le Groenland est célèbre pour ses forêts d’épicéas, d’où viennent les sapins d’Europe.|Il n’y a presque pas de forêts, et les sapins de Noël y arrivent par bateau.
+u016|Après les fêtes, le sapin du Rockefeller Center devient du bois de construction.|Depuis 2007, il est donné à l’association Habitat for Humanity.
+u017|En Suède, on ne dit officiellement adieu au sapin que le 13 janvier.|À la Saint-Knut, les enfants mangent les friandises de l’arbre et le font « sortir en dansant ».
+u018|En Espagne, le 28 décembre, on se fait des farces comme un 1er avril.|C’est le Día de los Santos Inocentes, le jour des Saints Innocents.
+u019|Le 25 décembre est férié dans tous les pays du monde.|C’est un jour de travail ordinaire en Chine et au Japon, par exemple.
+u020|En décembre, il fait en général quarante degrés à Bethléem.|Il fait frais, il pleut, et il neige même parfois.
+u021|Au XVIIe siècle, le Parlement anglais a interdit de fêter Noël.|Les puritains trouvaient la fête trop débridée. À Canterbury, il y eut des émeutes.
+u022|En Écosse, le 25 décembre n’est férié que depuis 1958.|On y tenait davantage à Hogmanay, la nuit du Nouvel An.
+u023|À Cuba, pendant près de 30 ans, Noël n’a pas été férié.|Il l’est redevenu avec la visite de Jean-Paul II en 1998.
+u024|En URSS, les sapins de Noël ont toujours été autorisés et bien vus.|À la fin des années 1920, on les jugea dépassés ; ils revinrent en 1935 comme sapins du Nouvel An.
+u025|Les reliques attribuées aux Rois mages se trouvent dans la cathédrale de Cologne.|Elles y ont été apportées de Milan en 1164.
+u026|George Washington a traversé le fleuve Delaware la nuit de Noël.|Il a ainsi surpris les troupes hessoises à Trenton, en 1776.
+u027|« All I Want for Christmas Is You » était déjà numéro un aux États-Unis en 1994.|Elle n’a atteint la tête du classement Billboard qu’en 2019, 25 ans plus tard !
+u028|George Michael a enregistré « Last Christmas » un soir de décembre enneigé.|C’était en août, et on avait décoré le studio pour l’ambiance.
+u029|La tarentule sur le visage du cambrioleur de « Maman, j’ai raté l’avion » était vraie.|L’acteur Daniel Stern a enregistré son cri à part pour ne pas effrayer l’araignée.
+u030|Dans le premier livre du Grinch, le héros n’était pas vert.|Les dessins étaient en noir, blanc et rouge. Le vert est arrivé avec le film de 1966.
+u031|Le premier tirage d’« Un chant de Noël » s’est vendu en quelques jours.|Les 6000 exemplaires avaient disparu avant le 24 décembre 1843.
+u032|Le jour le plus court de l’année est toujours le 24 décembre.|Le solstice d’hiver tombe en général le 21 ou le 22 décembre.
+u033|Les pattes des rennes font « clic » quand ils marchent.|Ce sont leurs tendons ; ce bruit aide le troupeau à rester groupé dans le blizzard.
+u034|Des rennes sauvages vivent naturellement en Antarctique.|Ils vivent dans le nord de l’Europe, de l’Asie et de l’Amérique.
+u035|Les manchots rendent visite au père Noël au pôle Nord.|Les manchots sauvages vivent presque tous dans l’hémisphère Sud.
+u036|Un cristal de neige seul est transparent.|La neige paraît blanche parce que d’innombrables cristaux dispersent la lumière.
+u037|On peut faire du sirop avec de jeunes pousses d’épicéa.|C’est un remède maison contre la toux.
+u038|On voit les illuminations de Noël des villes américaines depuis l’espace.|Selon les satellites, beaucoup de villes brillent alors de 20 à 50 % de plus.
+u039|Les Évangiles racontent que Marie alla à Bethléem à dos d’âne.|L’âne a été ajouté par la tradition.
+u040|Les noms Gaspard, Melchior et Balthazar sont écrits dans la Bible.|Ils sont apparus dans la tradition quelques siècles plus tard.
+c001|Quel est le nom de famille de Kevin dans « Maman, j’ai raté l’avion » ?|=|Les Griswold sont la famille du film « Le sapin a les boules ».
+c002|Comment s’appelle le grand frère le plus pénible de Kevin ?|=|C’est sa tarentule qui s’échappe du terrarium.
+c003|Qui a composé la musique de « Maman, j’ai raté l’avion » ?|=|Le même compositeur a écrit la musique de « Star Wars ».
+c004|Près de quelle ville habite la famille de Kevin ?|=|La vraie maison du film se trouve à Winnetka.
+c005|Que se fait livrer Kevin, en effrayant le livreur avec un dialogue de film ?|Une pizza|Des sushis|Du poulet|Des hamburgers|C’était une pizza tout fromage, rien que pour lui.
+c006|Que porte toujours Marley, le voisin dont Kevin a peur ?|Une pelle à neige|Une hache|Une lanterne|Un parapluie noir|Il sale les trottoirs et se révèle très gentil.
+c007|Comment s’appellent les cambrioleurs de « Maman, j’ai raté l’avion » ?|Harry et Marv|Tom et Jerry|Bill et Ted|Bob et Frank|Ils sont joués par Joe Pesci et Daniel Stern.
+c008|Que laisse le cambrioleur Marv dans les maisons visitées, comme « signature » ?|Un robinet ouvert|Un gant noir|Une carte de Noël|Une peau de banane|C’est ainsi que la police a su quelles maisons ils avaient volées.
+c009|Avec quel groupe la mère de Kevin voyage-t-elle pour rentrer à Noël ?|Un groupe de polka|Un groupe de rock|Une fanfare militaire|Une chorale gospel|Son chef, le roi de la polka, est joué par John Candy.
+c010|Pourquoi Kevin se retrouve-t-il à New York dans le deuxième film ?|Il a suivi un inconnu au manteau semblable|Il a acheté le billet lui-même|Il s’est endormi dans un taxi|Il a gagné un voyage|L’homme avait le même manteau que son père.
+c011|Quelles décorations de sapin le propriétaire du magasin de jouets donne-t-il à Kevin ?|Deux tourterelles|Deux bonshommes de neige|Deux rennes|Deux anges|Il en offre ensuite une à la dame aux pigeons.
+c012|Que se met Kevin sur les joues avant de hurler dans toute la maison ?|De l’après-rasage|Du dentifrice|De la crème solaire|De la laque|Son cri est devenu le symbole du film.
+c013|Qui a joué John McClane dans « Piège de cristal » ?|=|McClane vient retrouver sa femme pour Noël.
+c014|Que ne porte pas le héros de « Piège de cristal » pendant presque tout le film ?|De chaussures|De pantalon|De montre|De ceinture|Il les a enlevées pour se détendre après son vol.
+c015|Quel acteur a joué Hans Gruber dans « Piège de cristal », puis Rogue dans « Harry Potter » ?|=|C’était son premier grand rôle au cinéma.
+c016|Qui a inventé le Grinch ?|=|Le livre original est paru en 1957.
+c017|En quoi le Grinch déguise-t-il son chien ?|En renne|En lutin|En bonhomme de neige|En mouton|Il lui a attaché un seul bois sur la tête.
+c018|Comment s’appelle la petite fille de Chouville qui rencontre le Grinch ?|=|Dans le livre, elle a à peine deux ans.
+c019|Comment s’appelle l’ange de « La vie est belle » de Capra ?|=|Il aide le héros pour gagner ses ailes.
+c020|Sur quoi Mark écrit-il sa déclaration d’amour dans « Love Actually » ?|Sur des cartons|Dans la neige|Sur des boules de Noël|Sur une vitre|Il les montre sans un mot devant la porte de Juliet.
+c021|Où commence et finit « Love Actually » ?|À l’aéroport de Heathrow|Sur le London Bridge|À Hyde Park|Au palais de Buckingham|Certaines retrouvailles ont été filmées avec de vrais voyageurs.
+c022|Quelle langue Jamie apprend-il pour sa bien-aimée dans « Love Actually » ?|Le portugais|L’italien|Le polonais|Le grec|Pendant ce temps, Aurélia apprenait l’anglais.
+c023|Que verse Buddy, le héros d’« Elfe », sur ses spaghettis ?|Du sirop d’érable|Du ketchup|De la soupe de betterave|De la sauce à la menthe|Il y ajoute même des bonbons.
+c024|Dans quelle ville Buddy, le héros d’« Elfe », cherche-t-il son père ?|À New York|À Londres|À Chicago|À Paris|Son père y travaille chez un éditeur, dans l’Empire State Building.
+c025|Que servent les serveurs danseurs dans « Le Pôle express » ?|Du chocolat chaud|De la limonade fraîche|De la soupe à la tomate|De la glace|La scène a sa propre chanson, « Hot Chocolate ».
+c026|Dans quel pays le film d’animation « Klaus » a-t-il été réalisé ?|En Espagne|En Norvège|En Pologne|Au Canada|Il est signé Sergio Pablos.
+c027|Comment s’appelle le gentil mogwaï de « Gremlins » ?|=|Un garçon le reçoit en cadeau de Noël.
+c028|Qu’est-ce qui est mortel pour les gremlins ?|La lumière du soleil|L’ail|L’eau froide|Le sucre|L’eau fait l’inverse : elle les multiplie.
+c029|Qui joue le compositeur Miles dans « The Holiday » ?|=|Il donne la réplique à Kate Winslet.
+c030|Avec quelle technique a été fait « L’Étrange Noël de monsieur Jack » ?|L’animation image par image|Le dessin sur pellicule|Le théâtre d’ombres|Les images de jeu vidéo|On déplaçait un tout petit peu les marionnettes avant chaque photo.
+c031|Qu’est-ce qui brille chez Zéro, le chien fantôme de « L’Étrange Noël de monsieur Jack » ?|Son nez|Sa queue|Ses oreilles|Son collier|Son nez remplace la lumière de Rudolph.
+c032|Que faut-il faire pour devenir le père Noël dans « Super Noël » ?|Enfiler son costume|Dresser un renne|Manger un pain d’épices|Gagner une course de traîneaux|Le rôle principal est tenu par Tim Allen.
+c033|Quel acteur cherche désespérément un jouet pour son fils dans « La Course au jouet » ?|=|Il s’agissait d’une figurine du super-héros Turbo Man.
+c034|Comment s’appelle le renne de Kristoff dans « La Reine des neiges » ?|=|Kristoff parle souvent à sa place, avec sa « voix ».
+c035|Que fait Kristoff, de « La Reine des neiges », avant de rencontrer Anna ?|Il vend de la glace|Il fabrique des traîneaux|Il élève des moutons|Il pêche|La neige en plein été, ce n’est pas idéal pour ce genre de commerce.
+c036|Comment s’appelle le court-métrage de Noël sur Shrek ?|Joyeux Noël Shrek !|Shrek sous le sapin|L’Ogre de l’hiver|Shrek et le père Noël|Shrek essaie d’organiser le premier Noël de sa famille.
+c037|Quel cadeau n’a pas été livré dans « Mission : Noël » ?|Un vélo|Une poupée|Un train|Un chiot|Arthur, le fils cadet du père Noël, part le livrer lui-même.
+c038|Qu’a le père Noël sur les avant-bras dans « Les Cinq Légendes » ?|Des tatouages|Des grelots|Des bracelets|Des guirlandes|Sur l’un, on lit « nice » (sage), sur l’autre « naughty » (pas sage).
+c039|Quelle marionnette joue Bob Cratchit dans « Noël chez les Muppets » ?|Kermit la grenouille|L’ours Fozzie|Animal|Le chef suédois|Scrooge était joué par Michael Caine.
+c040|Où travaille Mikołaj, joué par Maciej Stuhr, dans le film polonais « Lettres au père Noël » ?|À la radio|À l’hôpital|À la poste|Dans une banque|Il présente une émission de Noël.

@@ -349,3 +349,93 @@ b147|Which red-breasted bird visits Polish bird feeders in winter?|The bullfinch
 b148|Which vegetable is a snowman’s traditional nose?|A carrot|A parsnip|A beetroot|A courgette|Until the first hungry hare comes by.
 b149|Which tree drops its needles fastest in a warm room?|Norway spruce|Nordmann fir|Pine|A plastic tree|A stand with water and a spot away from the radiator will help.
 b150|What was photography pioneer Wilson Bentley famous for?|Photos of snowflakes|Photos of Santa|Photos of the northern lights|Photos of reindeer|He photographed over 5,000 and never found two the same.
+b151|What is the pot cactus that blooms around the holidays called?|Christmas cactus|January cactus|Snow cactus|Santa’s cactus|In the wild it grows on trees in Brazil.
+b152|Which plant is called the “Christmas rose”?|Hellebore|Tulip|Violet|Lavender|It can bloom even from under the snow.
+b153|Which planets drew close in the sky in December 2020 to form a “Star of Bethlehem”?|Jupiter and Saturn|Mars and Venus|Earth and the Moon|Uranus and Neptune|They hadn’t been seen so close together since the Middle Ages.
+b154|Which archangel told Mary that Jesus would be born?|Gabriel|Michael|Raphael|Uriel|He’s the patron saint of communications, so today he’s on our side.
+b155|In which town did Mary live at the time of the Annunciation?|Nazareth|Bethlehem|Jerusalem|Jericho|Mary and Joseph went to Bethlehem because of the census.
+b156|What was St Joseph’s trade, by tradition?|Carpenter|Fisherman|Baker|Tax collector|The Greek word can mean a craftsman or a builder.
+b157|Which evangelist described the shepherds coming to the manger?|Luke|Matthew|Mark|John|Matthew, on the other hand, described the wise men.
+b158|What does the name Emmanuel mean?|God with us|Prince of Peace|First star|Good shepherd|The name appears in the prophecy of Isaiah.
+b159|Which emperor ordered the census mentioned in the Gospel story of Jesus’ birth?|Augustus|Nero|Julius Caesar|Constantine the Great|“There went out a decree from Caesar Augustus…”
+b160|Who was the mother of John the Baptist and a relative of Mary?|Elizabeth|Martha|Susanna|Eve|John was born about half a year before Jesus.
+u001|Apples and nuts once hung on Polish Christmas trees.|Along with gingerbread and ornaments made of straw and tissue paper.
+u002|The whole Catholic world shares a wafer on Christmas Eve.|It’s mainly a tradition of Poland and a few neighbouring countries.
+u003|Lithuanians share a wafer on Christmas Eve too.|The custom is also known in Slovakia.
+u004|In Poland, 24 December is called the first day of Christmas.|That’s Christmas Eve. The first day of Christmas is 25 December.
+u005|Advent always lasts exactly 24 days.|It lasts from 22 to 28 days, depending on the weekday Christmas falls on.
+u006|There could have been potatoes on Mieszko I’s Christmas Eve table in 10th-century Poland.|Potatoes only arrived from America in the 16th century.
+u007|In old Poland, maturing gingerbread dough was sometimes part of a bride’s dowry.|It was even prepared when a daughter was born.
+u008|“Sylwester”, the Polish name for New Year’s Eve, comes from Sylvester Stallone.|Though the fireworks really are straight out of “Rambo”.
+u009|Panettone is a kind of Italian cheese.|It’s a tall yeast cake with dried fruit.
+u010|English “plum pudding” usually has no fresh plums in it.|“Plum” was once the word for raisins.
+u011|A proper Christmas pudding has to be made on the day it’s served.|It usually matures for a few weeks, sometimes a whole year.
+u012|The herring is a freshwater fish.|It lives in the sea, including the Baltic.
+u013|Befana is Santa Claus’s wife.|She’s a lone witch who, legend says, is looking for the Christ Child.
+u014|Denmark is one of Europe’s leading exporters of Christmas trees.|It sells many millions of them every year.
+u015|Greenland is famous for its spruce forests, where Europe’s Christmas trees come from.|It has almost no forests, and its Christmas trees arrive by ship.
+u016|After Christmas, the Rockefeller Center tree becomes timber for building homes.|Since 2007 it has gone to the charity Habitat for Humanity.
+u017|Swedes don’t officially say goodbye to the tree until 13 January.|On St Knut’s Day children eat the sweets off it and “dance” it out of the house.
+u018|In Spain people play April Fool-style jokes on 28 December.|It’s Día de los Santos Inocentes, the Day of the Holy Innocents.
+u019|25 December is a public holiday in every country in the world.|It’s an ordinary working day in China and Japan, for example.
+u020|Bethlehem usually bakes in 40-degree heat in December.|It’s often cool and rainy, and sometimes it even snows.
+u021|In the 17th century the English parliament banned Christmas.|The Puritans thought it was too rowdy. Riots broke out over it in Canterbury.
+u022|In Scotland, 25 December only became a day off in 1958.|Hogmanay, New Year’s Eve, mattered more there.
+u023|For almost 30 years Christmas was not a day off in Cuba.|The holiday came back with John Paul II’s visit in 1998.
+u024|In the USSR, Christmas trees were always legal and welcome.|In the late 1920s they were declared outdated; they returned in 1935 as New Year trees.
+u025|Relics said to be those of the Three Kings are in Cologne Cathedral.|They were brought from Milan in 1164.
+u026|George Washington crossed the Delaware River on Christmas night.|That’s how he surprised the Hessian troops at Trenton in 1776.
+u027|“All I Want for Christmas Is You” was already number one in the USA in 1994.|It only topped the Billboard chart in 2019, 25 years later!
+u028|George Michael recorded “Last Christmas” on a snowy December evening.|It was recorded in August, and the studio was decorated to set the mood.
+u029|The tarantula on the burglar’s face in Home Alone was real.|Actor Daniel Stern recorded the scream separately so as not to frighten the spider.
+u030|In the first book about the Grinch, he wasn’t green at all.|The drawings were black, white and red. The green came with the 1966 film.
+u031|The first print run of “A Christmas Carol” sold out in a few days.|All 6,000 copies were gone by Christmas Eve 1843.
+u032|The shortest day of the year is always 24 December.|The winter solstice usually falls on 21 or 22 December.
+u033|Reindeer legs “click” when they walk.|The sound comes from tendons; it helps the herd stay together in a blizzard.
+u034|Wild reindeer live naturally in Antarctica.|They live in the north of Europe, Asia and America.
+u035|Penguins visit Santa at the North Pole.|Wild penguins live almost only in the southern hemisphere.
+u036|A single snow crystal is transparent.|Snow looks white because masses of crystals scatter the light.
+u037|You can make syrup from young spruce shoots.|It’s a home remedy for a cough.
+u038|You can see the Christmas lights of American cities from space.|Satellites measured many cities glowing 20–50% brighter then.
+u039|The Gospels say Mary rode to Bethlehem on a donkey.|The donkey was added by later tradition.
+u040|The names Caspar, Melchior and Balthazar are written in the Bible.|They only appeared in tradition several centuries later.
+c001|What is the surname of Kevin’s family in Home Alone?|=|The Griswolds are from “National Lampoon’s Christmas Vacation”.
+c002|What is the name of Kevin’s most annoying older brother?|=|It’s his tarantula that escapes from its tank.
+c003|Who composed the music for Home Alone?|=|The same composer wrote the music for “Star Wars”.
+c004|Near which city does Kevin’s family live?|=|The real house from the film is in Winnetka.
+c005|What does Kevin order at home, scaring the delivery man with film dialogue?|Pizza|Sushi|Chicken|Hamburgers|It was a plain cheese pizza, just for him.
+c006|What does old Marley, the neighbour Kevin is afraid of, always carry?|A snow shovel|An axe|A lantern|A black umbrella|He salts the pavements and turns out to be a very kind man.
+c007|What are the burglars in Home Alone called?|Harry and Marv|Tom and Jerry|Bill and Ted|Bob and Frank|They were played by Joe Pesci and Daniel Stern.
+c008|What does the burglar Marv leave behind in robbed houses as a “calling card”?|Running water|A black glove|A Christmas card|A banana skin|That’s how the police knew which houses they had robbed.
+c009|What kind of band does Kevin’s mum travel with to get home for Christmas?|A polka band|A rock band|A military band|A gospel choir|Its leader, the Polka King, was played by John Candy.
+c010|Why does Kevin end up in New York in the second film?|He followed a stranger in a similar coat|He bought the ticket himself|He fell asleep in a taxi|He won a trip|The man had the same coat as Kevin’s dad.
+c011|Which tree ornaments does the toy shop owner give Kevin?|Two turtle doves|Two snowmen|Two reindeer|Two angels|He later gives one of them to the pigeon lady.
+c012|After putting what on his cheeks does Kevin scream the house down?|Aftershave|Toothpaste|Sun cream|Hairspray|His scream became the symbol of the film.
+c013|Who played John McClane in “Die Hard”?|=|McClane comes to see his wife for Christmas.
+c014|What is the hero of “Die Hard” not wearing for most of the film?|Shoes|Trousers|A watch|A belt|He took them off to relax after his flight.
+c015|Which actor played Hans Gruber in “Die Hard” and later Snape?|=|It was his first big film role.
+c016|Who created the Grinch?|=|The book “How the Grinch Stole Christmas!” came out in 1957.
+c017|What does the Grinch dress his dog up as?|A reindeer|An elf|A snowman|A sheep|He tied a single antler to its head.
+c018|What is the name of the little girl from Whoville who meets the Grinch?|=|In the book she’s barely two years old.
+c019|What is the name of the angel in “It’s a Wonderful Life”?|=|He helps the hero in order to earn his wings.
+c020|What does Mark write his declaration of love on in “Love Actually”?|Big cards|Snow|Baubles|A window|He shows them without a word at Juliet’s door.
+c021|Where does “Love Actually” begin and end?|At Heathrow Airport|On London Bridge|In Hyde Park|At Buckingham Palace|Some of the airport greetings were filmed with real travellers.
+c022|Which language does Jamie learn for his beloved in “Love Actually”?|Portuguese|Italian|Polish|Greek|Meanwhile, Aurélia was learning English.
+c023|What does Buddy from “Elf” pour over spaghetti?|Maple syrup|Ketchup|Beetroot soup|Mint sauce|He throws in some sweets as well.
+c024|In which city does Buddy from “Elf” look for his father?|New York|London|Chicago|Paris|His father works there for a publisher in the Empire State Building.
+c025|What do the dancing waiters serve in “The Polar Express”?|Hot chocolate|Cold lemonade|Tomato soup|Ice cream|The scene has its own song, “Hot Chocolate”.
+c026|In which country was the animated film “Klaus” made?|Spain|Norway|Poland|Canada|It was directed by Sergio Pablos.
+c027|What is the friendly mogwai in “Gremlins” called?|=|A boy gets him as a Christmas present.
+c028|What is deadly to gremlins?|Sunlight|Garlic|Cold water|Sugar|Water does the opposite: it makes them multiply.
+c029|Who plays the composer Miles in “The Holiday”?|=|He stars alongside Kate Winslet.
+c030|Which technique was used to make Tim Burton’s “The Nightmare Before Christmas”?|Stop-motion animation|Drawing on film|Shadow theatre|Video game graphics|The puppets were moved a tiny bit before every shot.
+c031|Which part of the ghost dog Zero glows in “The Nightmare Before Christmas”?|Nose|Tail|Ears|Collar|His nose stands in for Rudolph’s light.
+c032|What do you have to do to become Santa in “The Santa Clause”?|Put on his suit|Tame a reindeer|Eat gingerbread|Win a sleigh race|Tim Allen played the lead.
+c033|Which actor desperately hunts for his son’s toy in “Jingle All the Way”?|=|It was an action figure of the superhero Turbo Man.
+c034|What is Kristoff’s reindeer called in “Frozen”?|=|Kristoff often speaks for him in his “voice”.
+c035|What does Kristoff from “Frozen” do before he meets Anna?|Sells ice|Makes sleighs|Keeps sheep|Catches fish|Snow in the middle of summer isn’t great for that business.
+c036|What is the Christmas short film about Shrek called?|Shrek the Halls|Shrek Under the Tree|The Winter Ogre|Shrek and Santa|Shrek tries to give his family their first Christmas.
+c037|Which present was not delivered in “Arthur Christmas”?|A bike|A doll|A train|A puppy|Arthur, Santa’s younger son, sets off to deliver it himself.
+c038|What does Santa have on his forearms in “Rise of the Guardians”?|Tattoos|Bells|Bracelets|Fairy lights|One says “nice”, the other “naughty”.
+c039|Which puppet plays Bob Cratchit in “The Muppet Christmas Carol”?|Kermit the Frog|Fozzie Bear|Animal|The Swedish Chef|Scrooge was played by Michael Caine.
+c040|In the Polish film “Letters to Santa”, where does Mikołaj, played by Maciej Stuhr, work?|At a radio station|In a hospital|At the post office|In a bank|He presents a Christmas show.

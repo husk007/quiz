@@ -1,0 +1,81 @@
+# id|question|answers in the order of the Polish base ("=" means the same as in Polish)|fun fact
+a001|How many dishes should there traditionally be on the Polish Christmas Eve table?|=|Twelve, like the apostles and the months of the year.
+a002|What do Poles wait for before sitting down to Christmas Eve supper?|The first star|The first snow|The ringing of the bells|A full moon|It recalls the Star of Bethlehem.
+a003|What is traditionally placed under the Christmas Eve tablecloth in Poland?|Hay|Flour|Bay leaves|The bill for the carp|The hay is a reminder of the manger where Jesus lay.
+a004|Who is the empty place at the Polish Christmas Eve table for?|An unexpected guest|The postman|A reindeer|The youngest child|In the past the place was also meant for the souls of dead ancestors.
+a005|What time does Polish midnight mass, the pasterka, traditionally start?|Midnight|6 pm|8 pm|5 am|Pasterka means “the shepherds’ mass” and recalls the shepherds keeping watch in Bethlehem.
+a006|According to Polish folklore, what can animals do on Christmas Eve night?|Speak with a human voice|Fly|See the future|Become invisible|Mind you, eavesdropping on them was said to bring bad luck!
+a007|What from the Christmas Eve table do Poles put in their wallet so money won’t run out?|A carp scale|A dumpling from the beetroot soup|A plum stone|A poppy seed|The scale looks like a coin and is meant to attract cash.
+a008|Since what year has Christmas Eve been a public holiday in Poland?|=|The law was passed at the end of 2024.
+a009|Who traditionally puts presents under the tree in Poland’s Greater Poland region?|The Star Man (Gwiazdor)|Baby Jesus|A little angel|The Christmas Potato|The Star Man used to wear a sheepskin coat and quiz children on their prayers.
+a010|Who traditionally brings Christmas Eve presents in Upper Silesia?|Baby Jesus|The Star Man|The Snow Maiden|The Treasurer, a mine spirit|Baby Jesus also brings the presents in Czechia and Slovakia.
+a011|At whose monument in Kraków’s Main Square are the competition nativity scenes shown each year?|Adam Mickiewicz, the poet|Nicolaus Copernicus|Józef Piłsudski|The Wawel Dragon|The contest has been held on the first Thursday of December since 1937.
+a012|Which church’s towers most often inspire Kraków nativity scenes?|St Mary’s Basilica|Gniezno Cathedral|Wang Church|Licheń Basilica|The first ones were made in winter by bricklayers who had no work.
+a013|In which year did Kraków’s nativity scene tradition join UNESCO’s intangible heritage list?|=|It was the first Polish entry on the list.
+a014|What was a podłaźniczka in old Poland?|A treetop hung from the ceiling|A festive mushroom soup|A boot for presents|Night-time sledging|It hung upside down and was the forerunner of the Christmas tree in southern Poland.
+a015|Who is the turoń that walks with Polish carollers?|A horned beast with a snapping jaw|A wicked king|A drunken shepherd|An angel with a trumpet|The turoń would faint and be revived, a symbol of nature coming back to life.
+a016|What did people once throw at each other in Polish churches on St Stephen’s Day, 26 December?|Oats|Snowballs|Nuts|Christmas wafers|It recalled the stoning of the saint and wished everyone a good harvest. Sometimes peas flew too!
+a017|What is C+M+B, chalked on Polish doors, commonly said to stand for?|May Christ bless this house|Carols, Mary and Bethlehem|Careful, Mikołaj’s Back|City of Many Bells|In Latin: Christus Mansionem Benedicat. Another tradition sees the names of the Three Kings.
+a018|Since what year has Epiphany been a day off in Poland again?|=|The 6 January holiday was abolished in 1960 and came back after more than 50 years.
+a019|Until what day are carols sung according to Polish tradition?|2 February|31 December|6 January|Easter|2 February is Candlemas, the Presentation of the Lord.
+a020|What are roraty in Poland?|Advent masses at dawn|Christmas dumplings|Sleigh races|Straw ornaments|The name comes from the Latin chant “Rorate caeli”.
+a021|How many candles does a traditional Advent wreath have?|=|One for each Sunday of Advent.
+a022|What is the Polish Christmas wafer made of?|Flour and water|Flour and eggs|Rice and milk|Sugar and yeast|No yeast, no salt, no sugar.
+a023|Who was the coloured Christmas wafer traditionally for?|The animals|The children|The priest|The mother-in-law|Farmers took it to their cattle and horses.
+a024|What is the Polish carollers’ play in which Death beheads a wicked king called?|Herody|Dożynki|Andrzejki|Sobótki|Besides Herod, the cast includes an Angel, a Devil and Death.
+a025|What is traditional kutia made of?|Wheat, poppy seeds and honey|Buckwheat, mushrooms and onions|Rice, herring and raisins|Cheese, vanilla and butter|A treat from the old eastern borderlands, also popular in Ukraine and Belarus.
+a026|What floats in Polish Christmas Eve beetroot soup?|Little “ears”|Little “noses”|Little “fingers”|Little “belly buttons”|The ear-shaped dumplings, uszka, are filled with mushrooms.
+a027|What is Polish kompot z suszu made from?|Dried fruit|Dried mushrooms|Hay|Fresh lemons|Dried plums, apples and pears, often with a smoky aroma.
+a028|Which fast food is a Christmas hit in Japan?|KFC fried chicken|An IKEA hot dog|Hawaiian pizza|A doner kebab|The “Kentucky for Christmas” campaign started in 1974. People order weeks ahead.
+a029|Which city does the Italian cake panettone come from?|Milan|Naples|Palermo|Venice|Verona has its own cake: the star-shaped pandoro.
+a030|Which German city is home to the most famous Christmas stollen?|Dresden|Hamburg|Cologne|Berlin|Once a year Dresden bakes a giant stollen weighing several tonnes.
+a031|What does the French Christmas cake bûche de Noël look like?|A wooden log|The Eiffel Tower|A snowman|Santa’s boot|It recalls the custom of burning a Christmas log in the fireplace.
+a032|What did the British traditionally hide in a Christmas pudding?|A silver coin|The mother-in-law’s ring|The Queen’s button|A reindeer’s tooth|Whoever found the coin would have good luck. And, hopefully, a good dentist.
+a033|What is Scandinavian lutefisk?|Dried fish soaked in lye|Herring in chocolate|Reindeer soup|Fish vodka|The result is a jelly-like fish with a rather… memorable smell.
+a034|What does the Greenlandic delicacy kiviak, several hundred small birds, ferment in?|A seal skin|A beer barrel|An igloo|A rubber boot|The sewn-up seal is covered with stones for a few months. Enjoy your meal!
+a035|How many desserts are traditionally served on Christmas Eve in Provence?|=|They stand for Jesus and the twelve apostles. You have to try them all!
+a036|What must you find in the Danish rice dessert risalamande to win a prize?|A whole almond|A gold ring|A bean|A Lego brick|Crafty Danes hide the almond in their cheek so the others keep eating.
+a037|Which Polish city is most famous for its gingerbread?|=|The best-known shape is called a Katarzynka, “little Catherine”.
+a038|What is Silesian moczka?|A gingerbread and dried fruit dessert|A wet towel for the carp|Carp-head soup with milk|Christmas tree liqueur|The gingerbread is soaked, for example in kompot or dark beer. The name means “soaked”.
+a039|What is siemieniotka, the Silesian Christmas Eve soup, made from?|Hemp seeds|Pumpkin seeds|Semolina|Pine needles|It is served with groats. Relax, it’s only the industrial kind of hemp!
+a040|Who was Pavlova, the popular Christmas dessert in Australia and New Zealand, named after?|A ballerina|A tsarina|A cosmonaut|Pavlov’s dog|Anna Pavlova danced there in the 1920s.
+a041|Which politician is linked with the post-war Polish slogan “A carp on every Christmas Eve table”?|=|Carp was cheap and easy to farm, so it quickly took over Christmas Eve after the war.
+a042|What do Czechs most often eat with their Christmas carp?|Potato salad|Dumplings with jam|Chips with ketchup|Pasta with poppy seeds|Before Christmas, carp are sold straight from tubs in the street in Czechia.
+a043|What are Lithuanian kūčiukai?|Tiny biscuits in poppy milk|Fish dumplings|Smoked cockerels|Carollers’ hats|The hard little balls are dunked in “aguonpienas”, milk made from poppy seeds.
+a044|What flavour is the classic red-and-white candy cane?|Mint|Beetroot|Banana|Cinnamon|It’s most popular in the USA, where people hang them on the tree.
+a045|What is the spicy chicken stew eaten at Christmas in Ethiopia called?|=|It’s eaten with injera, a sour flatbread, after a long fast.
+a046|Which fish rules the Christmas Eve table in Portugal?|Salt cod|Carp|Tinned tuna|Trout|They say the Portuguese have 365 recipes for bacalhau.
+a047|What exactly is cinnamon?|Tree bark|A grass root|A ground seed|A dried flower|A cinnamon stick is the rolled, dried inner bark of the cinnamon tree.
+a048|Where does piernik, the Polish word for gingerbread, come from?|“Pierny”, meaning peppery|“Pierze”, meaning feathers|“Pierwsza gwiazdka”, the first star|A baker called Piernik|In old Polish “pierny” meant hot and spicy.
+a049|How many mischievous Yule Lads visit Icelandic children?|=|They have names like Spoon Licker, Door Slammer and Sausage Swiper.
+a050|According to legend, whom does the Icelandic Yule Cat eat?|People who got no new clothes|People who didn’t eat their fish|People who sing carols out of tune|People who own a dog|That’s why, in Iceland, socks are a life-saving present.
+a051|What do Icelanders traditionally give each other on Christmas Eve and then spend the evening with?|Books|Pizza|Puppies|Volcano jigsaws|It’s called Jólabókaflóð, the “Christmas book flood”.
+a052|What does the Catalan log Caga Tió do when children hit it with sticks?|It “poops” presents|It sings carols|It turns into a Christmas tree|It runs off to the woods|First the children feed it and cover it with a blanket so it won’t get cold.
+a053|What is the caganer, a figure hidden in Catalan nativity scenes, doing?|Answering the call of nature|Stealing the gold|Sleeping under the manger|Taking photos|He’s meant to bring a good harvest. Today you can buy one with the face of a politician or footballer.
+a054|How do people in Caracas travel to early morning mass before Christmas?|On roller skates|On donkeys|On water skis|On scooters|Some streets are even closed to cars for it.
+a055|What do Welsh carollers with the Mari Lwyd carry from house to house?|A horse’s skull on a pole|A live sheep|A church bell|A giant leek|They battle in rhyme with the people inside to be let in.
+a056|Which unusual tree decoration brings good luck in Ukraine?|A spider’s web|Garlic|A horseshoe|A fork|Legend tells of a poor widow whose tree was decorated by spiders.
+a057|What is the name of St Nicholas’s horned Alpine companion who scares naughty children?|=|Krampuses run about with bells and chains on the night before 6 December.
+a058|Who brings Italian children sweets at Epiphany?|Befana the witch|Pinocchio|The She-wolf of Rome|The Pope|Befana flies on a broom and leaves coal for the naughty ones, usually made of sugar these days.
+a059|According to an old custom, what do Norwegians hide on Christmas Eve?|Brooms|Skis|Spoons|Socks|So that witches and evil spirits can’t steal them.
+a060|What has happened many times to the giant straw goat in Gävle, Sweden?|It burned down|It was eaten by moose|It floated away to Finland|It won an election|The goat has stood there since 1966 and has been set on fire dozens of times, illegally.
+a061|Whom do millions of Swedes watch on TV every Christmas Eve at 3 pm?|Donald Duck|Pippi Longstocking|Kevin from Home Alone|The King in a sauna|The tradition dates from 1960 and the whole country knows the lines by heart.
+a062|Where do Finns traditionally go on Christmas Eve to relax and cleanse themselves?|To the sauna|To the dentist|To the cinema|To a shooting range|It was believed that after the living, the spirits of the ancestors used the sauna.
+a063|In which month do Filipinos start the Christmas season?|September|November|December|July|They celebrate through all the months ending in “-ber”.
+a064|What do people act out in the Mexican Las Posadas?|Mary and Joseph looking for a room|Santa fighting Krampus|The flight of the reindeer|Fishing for carp|The processions last nine evenings, from 16 to 24 December.
+a065|Which vegetable is carved into figures in Oaxaca, Mexico, on 23 December?|Radishes|Pumpkins|Aubergines|Cauliflowers|The Night of the Radishes has been held since 1897.
+a066|What do the seven points of a traditional Mexican piñata symbolise?|The seven deadly sins|The seven wonders of the world|The seven dwarfs|The seven days of the week|Breaking the piñata means victory over sin, and the sweets are the reward.
+a067|How does Sinterklaas traditionally arrive in the Netherlands each year?|By ship from Spain|By bicycle from Belgium|By sleigh from Lapland|By balloon from France|His arrival is shown on TV.
+a068|Who is the Snow Maiden (Snegurochka) to Grandfather Frost?|His granddaughter|His wife|His mother|His boss|Together they bring presents for New Year.
+a069|Besides the tree, what is traditionally decorated with lights in Greece?|A boat|A donkey|A column|A barrel of olives|The Christmas boats honour St Nicholas, the patron saint of sailors.
+a070|What do the British find in a Christmas cracker and put on their heads?|A paper crown|A swimming cap|Reindeer antlers|A wig|There’s also a compulsory bad joke inside.
+a071|What is 26 December called in Great Britain?|=|The name most likely comes from the boxes of gifts for servants and the poor.
+a072|What season is it in Australia at Christmas?|Summer|Winter|Spring|Autumn|Many Australians celebrate with a barbecue on the beach.
+a073|Which country does Christmas Island in the Indian Ocean belong to?|Australia|Finland|Spain|Japan|It got its name because it was sighted on 25 December 1643.
+a074|What is Christmas Island famous for?|The march of millions of red crabs|Wild reindeer|A bauble factory|Eternal snow|Special bridges are even built for them over the roads.
+a075|What is Christmas Eve like for many young Japanese people?|A romantic date, like Valentine’s Day|A cleaning day|A day of the dead|A day of silence|Strawberry and whipped cream cake is popular too.
+a076|Which fruit is given on Christmas Eve in China because its name sounds like the word for “peace”?|An apple|A banana|A watermelon|A lychee|“Píngguǒ” is an apple, and Christmas Eve is “Píng’ān Yè”, the peaceful night.
+a077|When is Christmas celebrated in Ethiopia?|7 January|25 December|1 November|14 February|The feast is called Genna, and so is a hockey-like game played then.
+a078|What did unmarried Czech women throw over their shoulder on Christmas Eve to see if they would marry?|A shoe|A carp|A pot|A fiancé|If the toe pointed to the door, a wedding was near.
+a079|What is Santa Claus’s postcode in Canada?|=|Canada Post answers children in many languages.
+a080|Which tree with red blossom is New Zealand’s “Christmas tree”?|Pohutukawa|Eucalyptus|Baobab|Sequoia|It flowers right in December, in the middle of summer.

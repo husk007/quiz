@@ -1,0 +1,81 @@
+# id|pregunta|respuestas en el orden de la base polaca ("=" igual que en polaco)|curiosidad
+a001|¿Cuántos platos debe haber por tradición en la cena polaca de Nochebuena?|=|Doce, como los apóstoles y los meses del año.
+a002|¿Qué esperan los polacos antes de sentarse a cenar en Nochebuena?|La primera estrella|La primera nieve|Las campanadas|La luna llena|Recuerda a la estrella de Belén.
+a003|¿Qué se pone por tradición bajo el mantel de Nochebuena en Polonia?|Heno|Harina|Hojas de laurel|La cuenta de la carpa|El heno recuerda el pesebre donde estuvo Jesús.
+a004|¿Para quién es el sitio vacío en la mesa polaca de Nochebuena?|Para un invitado inesperado|Para el cartero|Para un reno|Para el niño más pequeño|Antes también se reservaba para las almas de los antepasados.
+a005|¿A qué hora empieza por tradición la pasterka, la misa del gallo polaca?|A medianoche|A las 18:00|A las 20:00|A las 5 de la mañana|Recuerda a los pastores que velaban en Belén.
+a006|Según la creencia polaca, ¿qué pueden hacer los animales en Nochebuena?|Hablar como las personas|Volar|Ver el futuro|Hacerse invisibles|Eso sí, ¡espiarlos traía mala suerte!
+a007|¿Qué guardan los polacos en la cartera tras la cena de Nochebuena para que no falte el dinero?|Una escama de carpa|Una pasta rellena de la sopa|Un hueso de ciruela|Una semilla de amapola|La escama parece una moneda y atrae el dinero.
+a008|¿Desde qué año es festivo el día de Nochebuena en Polonia?|=|La ley se aprobó a finales de 2024.
+a009|¿Quién deja por tradición los regalos bajo el árbol en la Gran Polonia?|El Hombre de la Estrella (Gwiazdor)|El Niño Jesús|Un angelito|La Patata Navideña|Antes iba con abrigo de piel y preguntaba las oraciones a los niños.
+a010|¿Quién trae por tradición los regalos de Nochebuena en la Alta Silesia?|El Niño Jesús|El Hombre de la Estrella|La Doncella de Nieve|El Tesorero, espíritu de la mina|El Niño Jesús también trae los regalos en Chequia y Eslovaquia.
+a011|¿Junto a qué monumento de la plaza mayor de Cracovia se muestran cada año los belenes del concurso?|El de Adam Mickiewicz, el poeta|El de Nicolás Copérnico|El de Józef Piłsudski|El del Dragón de Wawel|El concurso se celebra el primer jueves de diciembre desde 1937.
+a012|¿Las torres de qué iglesia inspiran más a menudo los belenes de Cracovia?|La basílica de Santa María|La catedral de Gniezno|La iglesia de Wang|La basílica de Licheń|Los primeros los hacían en invierno albañiles sin trabajo.
+a013|¿En qué año entraron los belenes de Cracovia en la lista del patrimonio inmaterial de la UNESCO?|=|Fue la primera tradición polaca de la lista.
+a014|¿Qué era la podłaźniczka en la antigua Polonia?|La punta de un árbol colgada del techo|Una sopa navideña de setas|Una bota para los regalos|Un paseo nocturno en trineo|Colgaba boca abajo y fue la antecesora del árbol de Navidad en el sur de Polonia.
+a015|¿Quién es el turoń que acompaña a los cantores de villancicos polacos?|Una bestia con cuernos que da dentelladas|Un rey malvado|Un pastor borracho|Un ángel con trompeta|El turoń se desmayaba y lo reanimaban, como la naturaleza que renace.
+a016|¿Qué se tiraban antes en las iglesias polacas el día de San Esteban, 26 de diciembre?|Avena|Bolas de nieve|Nueces|Obleas de Navidad|Recordaba la lapidación del santo y deseaba buena cosecha. ¡A veces también volaban guisantes!
+a017|¿Qué suele decirse que significa C+M+B, escrito con tiza en las puertas polacas?|Que Cristo bendiga esta casa|Cantos, María y Belén|Cuidado, Mikołaj Baja|Ciudad de Mil Belenes|En latín: Christus Mansionem Benedicat. Otra tradición ve los nombres de los Reyes Magos.
+a018|¿Desde qué año vuelve a ser festivo el día de Reyes en Polonia?|=|El 6 de enero dejó de ser festivo en 1960 y volvió más de 50 años después.
+a019|¿Hasta qué día se cantan villancicos según la tradición polaca?|Hasta el 2 de febrero|Hasta el 31 de diciembre|Hasta el 6 de enero|Hasta Pascua|El 2 de febrero es la Candelaria, la Presentación del Señor.
+a020|¿Qué son las roraty en Polonia?|Misas de Adviento al amanecer|Empanadillas navideñas|Carreras de trineos|Adornos de paja|El nombre viene del canto latino «Rorate caeli».
+a021|¿Cuántas velas tiene la corona de Adviento tradicional?|=|Una por cada domingo de Adviento.
+a022|¿De qué se hace la oblea polaca de Nochebuena?|De harina y agua|De harina y huevos|De arroz y leche|De azúcar y levadura|Sin levadura, sin sal y sin azúcar.
+a023|¿Para quién era por tradición la oblea de colores?|Para los animales|Para los niños|Para el cura|Para la suegra|Los campesinos se la llevaban a las vacas y los caballos.
+a024|¿Cómo se llama la función navideña polaca en la que la Muerte decapita a un rey malvado?|=|Junto a Herodes salen un Ángel, un Diablo y la Muerte.
+a025|¿Con qué se prepara la kutia tradicional?|Trigo, amapola y miel|Trigo sarraceno, setas y cebolla|Arroz, arenque y pasas|Queso, vainilla y mantequilla|Un dulce del este, también popular en Ucrania y Bielorrusia.
+a026|¿Qué flota en la sopa de remolacha polaca de Nochebuena?|«Orejitas»|«Naricitas»|«Deditos»|«Ombliguitos»|Estas pastas con forma de oreja, uszka, van rellenas de setas.
+a027|¿De qué se hace la bebida polaca kompot z suszu?|De fruta seca|De setas secas|De heno|De limones frescos|Ciruelas, manzanas y peras secas, a menudo con aroma ahumado.
+a028|¿Qué comida rápida triunfa en Navidad en Japón?|El pollo frito de KFC|El perrito caliente de IKEA|La pizza hawaiana|El kebab|La campaña «Kentucky por Navidad» arrancó en 1974. Se encarga con semanas de antelación.
+a029|¿De qué ciudad es el panettone italiano?|De Milán|De Nápoles|De Palermo|De Venecia|Verona tiene su propio bizcocho: el pandoro, con forma de estrella.
+a030|¿Qué ciudad alemana es famosa por el stollen de Navidad más conocido?|Dresde|Hamburgo|Colonia|Berlín|Una vez al año Dresde hornea un stollen gigante de varias toneladas.
+a031|¿A qué se parece el pastel navideño francés bûche de Noël?|A un tronco|A la torre Eiffel|A un muñeco de nieve|A la bota de Papá Noel|Recuerda la costumbre de quemar un tronco en la chimenea por Navidad.
+a032|¿Qué escondían por tradición los británicos en el pudin de Navidad?|Una moneda de plata|El anillo de la suegra|Un botón de la reina|Un diente de reno|Quien encontraba la moneda tendría suerte. Y ojalá un buen dentista.
+a033|¿Qué es el lutefisk escandinavo?|Pescado seco remojado en sosa|Arenque con chocolate|Sopa de reno|Vodka de pescado|El resultado es un pescado gelatinoso con un olor… inolvidable.
+a034|¿Dónde fermenta el kiviak de Groenlandia, varios cientos de pajaritos?|En una piel de foca|En un barril de cerveza|En un iglú|En una bota de goma|La foca, bien cosida, se cubre de piedras unos meses. ¡Buen provecho!
+a035|¿Cuántos postres se sirven por tradición en Nochebuena en Provenza?|=|Representan a Jesús y los doce apóstoles. ¡Hay que probarlos todos!
+a036|¿Qué hay que encontrar en el postre de arroz danés risalamande para ganar un premio?|Una almendra entera|Un anillo de oro|Una alubia|Una pieza de Lego|Los daneses más listos esconden la almendra en el carrillo para que los demás sigan comiendo.
+a037|¿Qué ciudad polaca es la más famosa por su pan de jengibre?|=|La forma más conocida se llama Katarzynka, «Catalinita».
+a038|¿Qué es la moczka de Silesia?|Un postre de pan de jengibre y frutos secos|Una toalla mojada para la carpa|Una sopa de cabezas de carpa con leche|Un licor de abeto|El pan de jengibre se remoja, por ejemplo, en compota o cerveza negra. De ahí el nombre.
+a039|¿Con qué se hace la siemieniotka, la sopa silesia de Nochebuena?|Con semillas de cáñamo|Con pipas de calabaza|Con sémola|Con agujas de pino|Se sirve con cereal cocido. Tranquilidad, ¡es cáñamo del legal!
+a040|¿De quién toma su nombre la pavlova, postre navideño de Australia y Nueva Zelanda?|De una bailarina|De una zarina|De una cosmonauta|Del perro de Pávlov|Anna Pávlova bailó allí en los años veinte.
+a041|¿Con qué político se relaciona el lema polaco de posguerra «Una carpa en cada mesa de Nochebuena»?|=|La carpa era barata y fácil de criar, así que conquistó enseguida la Nochebuena.
+a042|¿Con qué suelen comer los checos la carpa de Nochebuena?|Con ensalada de patata|Con dumplings y mermelada|Con patatas fritas y kétchup|Con pasta y amapola|Antes de Navidad, en Chequia las carpas se venden en la calle, directamente de la cuba.
+a043|¿Qué son los kūčiukai lituanos?|Galletitas en leche de amapola|Empanadillas de pescado|Gallos ahumados|Sombreros de cantores|Las bolitas duras se mojan en «aguonpienas», leche de semillas de amapola.
+a044|¿A qué sabe el clásico bastón de caramelo rojo y blanco?|A menta|A remolacha|A plátano|A canela|Donde más gusta es en EE. UU., y se cuelga del árbol.
+a045|¿Cómo se llama el guiso picante de pollo que se come en Navidad en Etiopía?|=|Se come con injera, una torta ácida, tras un largo ayuno.
+a046|¿Qué pescado reina en la mesa portuguesa de Nochebuena?|El bacalao salado|La carpa|El atún en lata|La trucha|Dicen que los portugueses tienen 365 recetas de bacalhau.
+a047|¿Qué es en realidad la canela?|La corteza de un árbol|La raíz de una hierba|Una semilla molida|Una flor seca|La rama de canela es la corteza interior del canelo, seca y enrollada.
+a048|¿De dónde viene piernik, el pan de jengibre en polaco?|De «pierny», picante como la pimienta|De «pierze», plumas|De «pierwsza gwiazdka», la primera estrella|De un panadero llamado Piernik|En polaco antiguo «pierny» quería decir picante y especiado.
+a049|¿Cuántos Yule Lads, los traviesos chicos navideños, visitan a los niños islandeses?|=|Se llaman, por ejemplo, Lamecucharas, Portazos y Robasalchichas.
+a050|Según la leyenda, ¿a quién se come el Gato de Navidad islandés?|A quien no estrena ropa|A quien no se come el pescado|A quien desafina con los villancicos|A quien tiene perro|Por eso en Islandia unos calcetines son un regalo que salva vidas.
+a051|¿Qué se regalan los islandeses en Nochebuena para pasar la velada?|Libros|Pizza|Cachorros|Puzles de volcanes|Se llama Jólabókaflóð, la «inundación navideña de libros».
+a052|¿Qué hace el Caga Tió catalán cuando los niños le dan con palos?|«Caga» regalos|Canta villancicos|Se convierte en árbol de Navidad|Se escapa al bosque|Antes los niños le dan de comer y lo tapan con una mantita para que no pase frío.
+a053|¿Qué hace el caganer, la figurita escondida en los belenes catalanes?|Sus necesidades|Robar el oro|Dormir bajo el pesebre|Hacer fotos|Trae buena cosecha. Hoy los venden con la cara de políticos y futbolistas.
+a054|¿Cómo van los caraqueños a las misas de madrugada antes de Navidad?|En patines|En burro|En esquís acuáticos|En patinete|Para eso se llegan a cerrar calles al tráfico.
+a055|¿Qué llevan de casa en casa los cantores galeses de la Mari Lwyd?|Una calavera de caballo en un palo|Una oveja viva|Una campana de iglesia|Un puerro gigante|Se baten en rimas con los dueños de la casa para que los dejen entrar.
+a056|¿Qué adorno poco común del árbol da suerte en Ucrania?|Una telaraña|Un ajo|Una herradura|Un tenedor|La leyenda habla de una viuda pobre a la que las arañas le adornaron el árbol.
+a057|¿Cómo se llama el compañero con cuernos de San Nicolás que asusta a los niños malos en los Alpes?|=|Los Krampus corren con campanas y cadenas la noche antes del 6 de diciembre.
+a058|¿Quién lleva dulces a los niños italianos el día de Reyes?|La bruja Befana|Pinocho|La loba de Roma|El papa|Befana vuela en escoba y a los traviesos les deja carbón, hoy casi siempre de azúcar.
+a059|Según una vieja costumbre, ¿qué esconden los noruegos en Nochebuena?|Las escobas|Los esquís|Las cucharas|Los calcetines|Para que no las roben las brujas y los malos espíritus.
+a060|¿Qué le ha pasado muchas veces a la cabra gigante de paja de Gävle, en Suecia?|Ha ardido|Se la han comido los alces|Se ha ido flotando a Finlandia|Ha ganado unas elecciones|Se levanta desde 1966 y la han quemado decenas de veces, ilegalmente.
+a061|¿A quién ven en la tele millones de suecos cada Nochebuena a las 15:00?|Al Pato Donald|A Pippi Calzaslargas|A Kevin de Solo en casa|Al rey en la sauna|Es tradición desde 1960 y todo el país se sabe los diálogos de memoria.
+a062|¿Adónde van por tradición los finlandeses en Nochebuena para relajarse y purificarse?|A la sauna|Al dentista|Al cine|Al campo de tiro|Se creía que, después de la gente, la sauna la usaban los espíritus de los antepasados.
+a063|¿En qué mes empieza la temporada navideña en Filipinas?|En septiembre|En noviembre|En diciembre|En julio|La celebran durante todos los meses que en inglés acaban en «-ber».
+a064|¿Qué se representa en Las Posadas mexicanas?|A María y José buscando posada|A Papá Noel contra Krampus|El vuelo de los renos|La pesca de la carpa|Las procesiones duran nueve noches, del 16 al 24 de diciembre.
+a065|¿Con qué hortaliza se tallan figuras en Oaxaca, México, el 23 de diciembre?|Con rábanos|Con calabazas|Con berenjenas|Con coliflores|La Noche de Rábanos se celebra desde 1897.
+a066|¿Qué simbolizan los siete picos de la piñata mexicana tradicional?|Los siete pecados capitales|Las siete maravillas del mundo|Los siete enanitos|Los siete días de la semana|Romper la piñata es vencer al pecado, y los dulces son el premio.
+a067|Según la tradición, ¿cómo llega cada año Sinterklaas a los Países Bajos?|En barco desde España|En bicicleta desde Bélgica|En trineo desde Laponia|En globo desde Francia|Su llegada se ve por televisión.
+a068|¿Qué es la Doncella de Nieve (Snegúrochka) del Abuelo del Frío?|Su nieta|Su esposa|Su madre|Su jefa|Juntos traen los regalos de Año Nuevo.
+a069|Además del árbol, ¿qué se adorna con luces por tradición en Grecia?|Un barco|Un burro|Una columna|Un barril de aceitunas|Los barcos navideños son un homenaje a San Nicolás, patrón de los marineros.
+a070|¿Qué encuentran los británicos en un cracker navideño y se ponen en la cabeza?|Una corona de papel|Un gorro de baño|Unos cuernos de reno|Una peluca|Dentro también hay, por obligación, un chiste malo.
+a071|¿Cómo se llama el 26 de diciembre en Gran Bretaña?|=|Lo más probable es que venga de las cajas con regalos para los criados y los pobres.
+a072|¿En qué estación están en Australia por Navidad?|En verano|En invierno|En primavera|En otoño|Muchos australianos lo celebran con una barbacoa en la playa.
+a073|¿A qué país pertenece la isla de Navidad, en el océano Índico?|A Australia|A Finlandia|A España|A Japón|Se llama así porque la avistaron el 25 de diciembre de 1643.
+a074|¿Por qué es famosa la isla de Navidad?|Por la marcha de millones de cangrejos rojos|Por sus renos salvajes|Por una fábrica de bolas de Navidad|Por sus nieves eternas|Hasta les construyen puentes especiales sobre las carreteras.
+a075|¿Cómo viven la Nochebuena muchos jóvenes japoneses?|Como una cita romántica, estilo San Valentín|Como un día de limpieza|Como un día de difuntos|Como un día de silencio|También se lleva la tarta de fresas con nata.
+a076|¿Qué fruta se regala en Nochebuena en China porque su nombre suena parecido a «paz»?|Una manzana|Un plátano|Una sandía|Un lichi|«Píngguǒ» es manzana y la Nochebuena es «Píng’ān Yè», la noche de paz.
+a077|¿Cuándo se celebra la Navidad en Etiopía?|El 7 de enero|El 25 de diciembre|El 1 de noviembre|El 14 de febrero|La fiesta se llama Genna, igual que un juego parecido al hockey.
+a078|¿Qué lanzaban por encima del hombro las solteras checas en Nochebuena para saber si se casarían?|Un zapato|Una carpa|Una olla|Un novio|Si la punta señalaba la puerta, había boda pronto.
+a079|¿Qué código postal tiene Papá Noel en Canadá?|=|El correo canadiense contesta a los niños en muchos idiomas.
+a080|¿Qué árbol de flores rojas es el «árbol de Navidad» de Nueva Zelanda?|Pohutukawa|Eucalipto|Baobab|Secuoya|Florece justo en diciembre, en pleno verano.

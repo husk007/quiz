@@ -1,0 +1,81 @@
+# id|Frage|Antworten in der Reihenfolge der polnischen Basis ("=" wie auf Polnisch)|Wusstest du?
+a001|Wie viele Gerichte gehören traditionell auf den polnischen Heiligabendtisch?|=|Zwölf, wie die Apostel und die Monate des Jahres.
+a002|Worauf wartet man in Polen, bevor man sich an Heiligabend zu Tisch setzt?|Auf den ersten Stern|Auf den ersten Schnee|Auf das Glockenläuten|Auf den Vollmond|Das erinnert an den Stern von Bethlehem.
+a003|Was legt man in Polen traditionell unter die Tischdecke an Heiligabend?|Heu|Mehl|Lorbeerblätter|Die Rechnung für den Karpfen|Das Heu erinnert an die Krippe, in der Jesus lag.
+a004|Für wen bleibt am polnischen Heiligabendtisch ein Platz frei?|Für einen unerwarteten Gast|Für den Briefträger|Für ein Rentier|Für das jüngste Kind|Früher war der Platz auch für die Seelen der verstorbenen Vorfahren gedacht.
+a005|Um wie viel Uhr beginnt traditionell die Pasterka, die polnische Christmette?|Um Mitternacht|Um 18 Uhr|Um 20 Uhr|Um 5 Uhr morgens|Sie erinnert an die Hirten, die in Bethlehem wachten.
+a006|Was können Tiere nach polnischem Volksglauben in der Heiligen Nacht?|Mit menschlicher Stimme sprechen|Fliegen|In die Zukunft sehen|Unsichtbar werden|Sie zu belauschen brachte allerdings Unglück!
+a007|Was vom Heiligabendtisch stecken Polen ins Portemonnaie, damit das Geld nicht ausgeht?|Eine Karpfenschuppe|Eine Teigtasche aus der Suppe|Einen Pflaumenkern|Ein Mohnkorn|Die Schuppe sieht aus wie eine Münze und soll Geld anlocken.
+a008|Seit welchem Jahr ist Heiligabend in Polen gesetzlicher Feiertag?|=|Das Gesetz wurde Ende 2024 beschlossen.
+a009|Wer bringt in Großpolen traditionell die Geschenke?|Der Sternmann (Gwiazdor)|Das Christkind|Ein Engelchen|Die Weihnachtskartoffel|Früher kam er im Schafspelz und fragte die Kinder nach ihren Gebeten.
+a010|Wer bringt in Oberschlesien traditionell die Geschenke an Heiligabend?|Das Christkind|Der Sternmann|Das Schneeflöckchen|Der Berggeist Skarbnik|Das Christkind bringt auch in Tschechien und der Slowakei die Geschenke.
+a011|An wessen Denkmal auf dem Krakauer Hauptmarkt werden jedes Jahr die Wettbewerbskrippen gezeigt?|Adam Mickiewicz, dem Dichter|Nikolaus Kopernikus|Józef Piłsudski|Dem Wawel-Drachen|Der Wettbewerb findet seit 1937 am ersten Donnerstag im Dezember statt.
+a012|Die Türme welcher Kirche sind am häufigsten Vorbild für Krakauer Krippen?|Der Marienkirche|Des Gnesener Doms|Der Kirche Wang|Der Basilika in Licheń|Die ersten bauten im Winter arbeitslose Maurer.
+a013|In welchem Jahr kam die Krakauer Krippenkunst auf die UNESCO-Liste des immateriellen Kulturerbes?|=|Es war der erste polnische Eintrag auf dieser Liste.
+a014|Was war im alten Polen eine podłaźniczka?|Eine an der Decke hängende Baumspitze|Eine festliche Pilzsuppe|Ein Stiefel für Geschenke|Eine nächtliche Schlittenfahrt|Sie hing kopfüber und war in Südpolen die Vorläuferin des Weihnachtsbaums.
+a015|Wer ist der Turoń, der mit den polnischen Sternsingern umherzieht?|Ein gehörntes Wesen mit klapperndem Maul|Ein böser König|Ein betrunkener Hirte|Ein Engel mit Trompete|Der Turoń fiel in Ohnmacht und wurde wiederbelebt, als Zeichen für die erwachende Natur.
+a016|Womit bewarf man sich früher in polnischen Kirchen am Stephanstag, dem 26. Dezember?|Mit Hafer|Mit Schneebällen|Mit Nüssen|Mit Oblaten|Das erinnerte an die Steinigung des Heiligen und wünschte eine gute Ernte. Manchmal flogen auch Erbsen!
+a017|Wofür steht C+M+B, mit Kreide an die Tür geschrieben, nach der bekannten Deutung?|Christus segne dieses Haus|Christbaum, Maria und Bethlehem|Caspar mag Bratwurst|Chor, Musik und Besinnung|Lateinisch: Christus Mansionem Benedicat. Andere lesen darin die Namen der Heiligen Drei Könige.
+a018|Seit welchem Jahr ist der Dreikönigstag in Polen wieder arbeitsfrei?|=|1960 wurde der freie 6. Januar abgeschafft und kam nach über 50 Jahren zurück.
+a019|Bis zu welchem Tag singt man in Polen traditionell Weihnachtslieder?|Bis zum 2. Februar|Bis zum 31. Dezember|Bis zum 6. Januar|Bis Ostern|Am 2. Februar ist Lichtmess, die Darstellung des Herrn.
+a020|Was sind in Polen die Roraty?|Adventsmessen im Morgengrauen|Weihnachtliche Teigtaschen|Schlittenrennen|Strohschmuck|Der Name stammt vom lateinischen Gesang „Rorate caeli“.
+a021|Wie viele Kerzen hat ein klassischer Adventskranz?|=|Eine für jeden Adventssonntag.
+a022|Woraus macht man die polnische Weihnachtsoblate?|Aus Mehl und Wasser|Aus Mehl und Eiern|Aus Reis und Milch|Aus Zucker und Hefe|Ohne Hefe, Salz und Zucker.
+a023|Für wen war die bunte Weihnachtsoblate traditionell gedacht?|Für die Tiere|Für die Kinder|Für den Pfarrer|Für die Schwiegermutter|Die Bauern brachten sie den Kühen und Pferden.
+a024|Wie heißt das polnische Sternsingerspiel, in dem der Tod einen bösen König köpft?|=|Neben Herodes treten unter anderem Engel, Teufel und Tod auf.
+a025|Woraus bereitet man die traditionelle Kutia zu?|Weizen, Mohn und Honig|Grütze, Pilze und Zwiebeln|Reis, Hering und Rosinen|Käse, Vanille und Butter|Eine Leckerei aus dem Osten, auch in der Ukraine und Belarus beliebt.
+a026|Was schwimmt an Heiligabend im polnischen Barszcz, der Rote-Bete-Suppe?|„Öhrchen“|„Näschen“|„Fingerchen“|„Bauchnäbelchen“|Die Teigtaschen in Ohrenform, uszka, sind mit Pilzen gefüllt.
+a027|Woraus macht man in Polen das Kompott z suszu?|Aus Trockenobst|Aus getrockneten Pilzen|Aus Heu|Aus frischen Zitronen|Getrocknete Pflaumen, Äpfel und Birnen, oft mit Raucharoma.
+a028|Welches Fast Food ist in Japan der Weihnachtshit?|Brathähnchen von KFC|Der Hotdog von IKEA|Pizza Hawaii|Döner|Die Kampagne „Kentucky zu Weihnachten“ startete 1974. Bestellt wird Wochen vorher.
+a029|Aus welcher Stadt kommt der italienische Panettone?|Aus Mailand|Aus Neapel|Aus Palermo|Aus Venedig|Verona hat seinen eigenen Kuchen: den sternförmigen Pandoro.
+a030|Welche deutsche Stadt ist für den bekanntesten Christstollen berühmt?|Dresden|Hamburg|Köln|Berlin|Einmal im Jahr backt Dresden einen Riesenstollen, der mehrere Tonnen wiegt.
+a031|Woran erinnert der französische Weihnachtskuchen Bûche de Noël?|An ein Holzscheit|An den Eiffelturm|An einen Schneemann|An den Stiefel vom Weihnachtsmann|Er spielt auf den Brauch an, zu Weihnachten ein großes Scheit im Kamin zu verbrennen.
+a032|Was versteckten die Briten traditionell im Weihnachtspudding?|Eine Silbermünze|Den Ring der Schwiegermutter|Einen Knopf der Königin|Einen Rentierzahn|Wer die Münze fand, sollte Glück haben. Und hoffentlich einen guten Zahnarzt.
+a033|Was ist der skandinavische Lutefisk?|In Lauge eingelegter Trockenfisch|Hering in Schokolade|Rentiersuppe|Fischschnaps|Heraus kommt ein gallertartiger Fisch mit… einmaligem Geruch.
+a034|Worin gärt die grönländische Spezialität Kiviak, mehrere hundert kleine Vögel?|In einer Robbenhaut|In einem Bierfass|In einem Iglu|In einem Gummistiefel|Die zugenähte Robbe liegt einige Monate unter Steinen. Guten Appetit!
+a035|Wie viele Desserts gibt es in der Provence traditionell an Heiligabend?|=|Sie stehen für Jesus und die zwölf Apostel. Man muss jedes probieren!
+a036|Was muss man im dänischen Reisdessert Risalamande finden, um etwas zu gewinnen?|Eine ganze Mandel|Einen goldenen Ring|Eine Bohne|Einen Legostein|Schlaue Dänen verstecken die Mandel in der Backe, damit die anderen weiteressen.
+a037|Welche polnische Stadt ist am bekanntesten für ihren Lebkuchen?|=|Die berühmteste Form heißt Katarzynka, „Kathrinchen“.
+a038|Was ist die schlesische Moczka?|Ein Dessert aus Lebkuchen und Trockenfrüchten|Ein nasses Handtuch für den Karpfen|Karpfenkopfsuppe mit Milch|Tannenlikör|Der Lebkuchen wird zum Beispiel in Kompott oder dunklem Bier eingeweicht, daher der Name.
+a039|Woraus kocht man die schlesische Heiligabendsuppe Siemieniotka?|Aus Hanfsamen|Aus Kürbiskernen|Aus Grieß|Aus Kiefernnadeln|Dazu gibt es Grütze. Keine Sorge, es ist Nutzhanf!
+a040|Nach wem ist Pavlova benannt, das Weihnachtsdessert in Australien und Neuseeland?|Nach einer Ballerina|Nach einer Zarin|Nach einer Kosmonautin|Nach dem Pawlowschen Hund|Anna Pawlowa tanzte dort in den 1920er-Jahren.
+a041|Mit welchem Politiker verbindet man die polnische Nachkriegsparole „Ein Karpfen auf jedem Heiligabendtisch“?|=|Karpfen war billig und leicht zu züchten, also eroberte er nach dem Krieg schnell den Heiligabend.
+a042|Womit essen die Tschechen ihren Weihnachtskarpfen am liebsten?|Mit Kartoffelsalat|Mit Knödeln und Marmelade|Mit Pommes und Ketchup|Mit Mohnnudeln|Vor Weihnachten verkauft man Karpfen in Tschechien auf der Straße direkt aus dem Bottich.
+a043|Was sind litauische Kūčiukai?|Kleine Kekse in Mohnmilch|Teigtaschen mit Fisch|Geräucherte Hähne|Hüte der Sternsinger|Die harten Kügelchen tunkt man in „aguonpienas“, Milch aus Mohn.
+a044|Wonach schmeckt die klassische rot-weiße Zuckerstange?|Nach Pfefferminz|Nach Roter Bete|Nach Banane|Nach Zimt|Am beliebtesten ist sie in den USA, wo man sie an den Baum hängt.
+a045|Wie heißt der scharfe Hühnereintopf, den man in Äthiopien zu Weihnachten isst?|=|Man isst ihn nach langem Fasten mit Injera, einem säuerlichen Fladenbrot.
+a046|Welcher Fisch regiert in Portugal den Heiligabendtisch?|Stockfisch aus Kabeljau|Karpfen|Thunfisch aus der Dose|Forelle|Es heißt, die Portugiesen hätten 365 Rezepte für Bacalhau.
+a047|Was ist Zimt eigentlich?|Baumrinde|Eine Graswurzel|Ein gemahlener Samen|Eine getrocknete Blüte|Eine Zimtstange ist die gerollte, getrocknete Innenrinde des Zimtbaums.
+a048|Woher kommt piernik, das polnische Wort für Lebkuchen?|Von „pierny“, also pfeffrig|Von „pierze“, Federn|Von „pierwsza gwiazdka“, dem ersten Stern|Von einem Bäcker namens Piernik|Im Altpolnischen hieß „pierny“ scharf und würzig.
+a049|Wie viele freche Weihnachtskerle (Yule Lads) besuchen die Kinder in Island?|=|Sie heißen zum Beispiel Löffellecker, Türzuschlager und Wurststibitzer.
+a050|Wen frisst der isländischen Sage nach die Weihnachtskatze?|Wer keine neuen Kleider bekommen hat|Wer seinen Fisch nicht gegessen hat|Wer beim Singen falsche Töne trifft|Wer einen Hund hat|Deshalb sind Socken in Island ein lebensrettendes Geschenk.
+a051|Was schenken sich Isländer an Heiligabend, um den Abend damit zu verbringen?|Bücher|Pizza|Welpen|Vulkanpuzzles|Das nennt sich Jólabókaflóð, die „Weihnachtsbücherflut“.
+a052|Was macht der katalanische Klotz Caga Tió, wenn Kinder ihn mit Stöcken schlagen?|Er „kackt“ Geschenke|Er singt Weihnachtslieder|Er wird zum Weihnachtsbaum|Er flieht in den Wald|Vorher füttern ihn die Kinder und decken ihn zu, damit er nicht friert.
+a053|Was macht der Caganer, eine versteckte Figur in katalanischen Krippen?|Er verrichtet sein Geschäft|Er klaut das Gold|Er schläft unter der Krippe|Er macht Fotos|Er soll eine gute Ernte bringen. Heute gibt es ihn mit den Gesichtern von Politikern und Fußballern.
+a054|Worauf fahren die Leute in Caracas vor Weihnachten zur Frühmesse?|Auf Rollschuhen|Auf Eseln|Auf Wasserskiern|Auf Rollern|Dafür werden manche Straßen sogar für Autos gesperrt.
+a055|Was tragen die walisischen Sänger mit der Mari Lwyd von Haus zu Haus?|Einen Pferdeschädel am Stock|Ein lebendes Schaf|Eine Kirchenglocke|Einen Riesenlauch|Sie liefern sich mit den Hausbewohnern ein Reimduell, um hineinzukommen.
+a056|Welcher ungewöhnliche Baumschmuck bringt in der Ukraine Glück?|Ein Spinnennetz|Knoblauch|Ein Hufeisen|Eine Gabel|Die Legende erzählt von einer armen Witwe, deren Baum die Spinnen schmückten.
+a057|Wie heißt der gehörnte Begleiter des Nikolaus im Alpenraum, der unartige Kinder erschreckt?|=|Krampusse laufen in der Nacht vor dem 6. Dezember mit Glocken und Ketten umher.
+a058|Wer bringt italienischen Kindern am Dreikönigstag Süßes?|Die Hexe Befana|Pinocchio|Die Wölfin von Rom|Der Papst|Befana fliegt auf dem Besen und lässt den Unartigen Kohle da, heute meist aus Zucker.
+a059|Was verstecken Norweger nach altem Brauch an Heiligabend?|Die Besen|Die Skier|Die Löffel|Die Socken|Damit Hexen und böse Geister sie nicht stehlen.
+a060|Was ist dem riesigen Strohbock im schwedischen Gävle schon oft passiert?|Er ist abgebrannt|Elche haben ihn gefressen|Er trieb nach Finnland davon|Er gewann eine Wahl|Der Bock steht dort seit 1966 und wurde dutzende Male angezündet, verbotenerweise.
+a061|Wen sehen Millionen Schweden jeden Heiligabend um 15 Uhr im Fernsehen?|Donald Duck|Pippi Langstrumpf|Kevin allein zu Haus|Den König in der Sauna|Das ist seit 1960 Tradition, und das ganze Land kann die Dialoge auswendig.
+a062|Wohin gehen Finnen traditionell an Heiligabend, um sich zu entspannen und zu reinigen?|In die Sauna|Zum Zahnarzt|Ins Kino|Auf den Schießstand|Nach den Menschen, so glaubte man, nutzten die Geister der Ahnen die Sauna.
+a063|In welchem Monat beginnt auf den Philippinen die Weihnachtszeit?|Im September|Im November|Im Dezember|Im Juli|Gefeiert wird in allen Monaten, die auf „-ber“ enden.
+a064|Was spielt man bei den mexikanischen Las Posadas nach?|Die Herbergssuche von Maria und Josef|Den Kampf vom Weihnachtsmann mit Krampus|Den Flug der Rentiere|Den Karpfenfang|Die Umzüge dauern neun Abende, vom 16. bis 24. Dezember.
+a065|Aus welchem Gemüse schnitzt man am 23. Dezember im mexikanischen Oaxaca Figuren?|Aus Rettichen|Aus Kürbissen|Aus Auberginen|Aus Blumenkohl|Die Nacht der Rettiche gibt es seit 1897.
+a066|Wofür stehen die sieben Zacken der traditionellen mexikanischen Piñata?|Für die sieben Todsünden|Für die sieben Weltwunder|Für die sieben Zwerge|Für die sieben Wochentage|Die Piñata zu zerschlagen heißt, die Sünde zu besiegen, und die Süßigkeiten sind der Lohn.
+a067|Womit kommt Sinterklaas der Tradition nach jedes Jahr in die Niederlande?|Mit dem Schiff aus Spanien|Mit dem Rad aus Belgien|Mit dem Schlitten aus Lappland|Mit dem Ballon aus Frankreich|Seine Ankunft wird im Fernsehen übertragen.
+a068|Wer ist das Schneemädchen (Snegurotschka) für Väterchen Frost?|Seine Enkelin|Seine Frau|Seine Mutter|Seine Chefin|Zusammen bringen sie die Geschenke zu Neujahr.
+a069|Was schmückt man in Griechenland außer dem Baum traditionell mit Lichtern?|Ein Boot|Einen Esel|Eine Säule|Ein Olivenfass|Die Weihnachtsboote ehren den heiligen Nikolaus, den Schutzpatron der Seeleute.
+a070|Was finden Briten im Knallbonbon und setzen es sich auf den Kopf?|Eine Papierkrone|Eine Badekappe|Ein Rentiergeweih|Eine Perücke|Drin steckt auch ein garantiert schlechter Witz.
+a071|Wie heißt der 26. Dezember in Großbritannien?|=|Der Name kommt wohl von den Schachteln mit Gaben für Dienstboten und Arme.
+a072|Welche Jahreszeit herrscht in Australien an Weihnachten?|Sommer|Winter|Frühling|Herbst|Viele Australier feiern mit einem Grillfest am Strand.
+a073|Zu welchem Staat gehört die Weihnachtsinsel im Indischen Ozean?|Zu Australien|Zu Finnland|Zu Spanien|Zu Japan|Sie heißt so, weil man sie am 25. Dezember 1643 entdeckte.
+a074|Wofür ist die Weihnachtsinsel berühmt?|Für die Wanderung von Millionen roter Krabben|Für wilde Rentiere|Für eine Christbaumkugelfabrik|Für ewigen Schnee|Man baut ihnen sogar eigene Brücken über die Straßen.
+a075|Was ist Heiligabend für viele junge Japaner?|Ein romantisches Date wie am Valentinstag|Ein Putztag|Ein Totenfest|Ein Tag des Schweigens|Beliebt ist auch Erdbeertorte mit Sahne.
+a076|Welche Frucht schenkt man in China an Heiligabend, weil ihr Name wie „Frieden“ klingt?|Einen Apfel|Eine Banane|Eine Wassermelone|Eine Litschi|„Píngguǒ“ heißt Apfel, und Heiligabend heißt „Píng’ān Yè“, friedliche Nacht.
+a077|Wann feiert man in Äthiopien Weihnachten?|Am 7. Januar|Am 25. Dezember|Am 1. November|Am 14. Februar|Das Fest heißt Genna, genau wie ein Spiel, das an Hockey erinnert.
+a078|Was warfen ledige Tschechinnen an Heiligabend über die Schulter, um zu sehen, ob sie heiraten?|Einen Schuh|Einen Karpfen|Einen Topf|Einen Verlobten|Zeigte die Spitze zur Tür, war die Hochzeit nah.
+a079|Welche Postleitzahl hat der Weihnachtsmann in Kanada?|=|Die kanadische Post antwortet Kindern in vielen Sprachen.
+a080|Welcher rot blühende Baum ist Neuseelands „Weihnachtsbaum“?|Pohutukawa|Eukalyptus|Baobab|Mammutbaum|Er blüht genau im Dezember, mitten im Sommer.

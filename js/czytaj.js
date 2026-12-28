@@ -1,25 +1,26 @@
 // Czytanie gry na głos: głosem wbudowanym w urządzenie albo, gdy jest wyłączone, przez czytnik ekranu.
+import { jezyk, JEZYKI, t } from './i18n.js';
 import { LETTERS } from './logic.js';
 import { store } from './ui.js';
 
 const mowa = window.speechSynthesis, KLUCZ = 'husk-czytaj';
 export const umie = !!(mowa && window.SpeechSynthesisUtterance);
-const BRAK = 'To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach (szukaj: „zamiana tekstu na mowę”).';
+const BRAK = t`To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach (szukaj: „zamiana tekstu na mowę”).`;
 
 let wlaczone = umie && store(KLUCZ) === true;
 let stan = null, wynik = '', ostatni = '', uwaga = '', czeka = false;
 let odrysuj = () => {}, region = null;
 let kolejka = []; // trzymamy odwołania, bo Chrome potrafi zgubić wypowiedź, której nikt nie pamięta
 
-const polski = () => {
-  const pl = mowa.getVoices().filter((g) => /^pl\b/i.test(g.lang.replace('_', '-')));
-  return pl.find((g) => g.localService) || pl[0];
+const mojGlos = () => {
+  const moje = mowa.getVoices().filter((g) => g.lang.toLowerCase().split(/[-_]/)[0] === jezyk);
+  return moje.find((g) => g.localService) || moje[0];
 };
 
-const zdanie = (t) => (/[.!?…]["”]?$/.test(t) ? t : t + '.');
-export const tekstOdpowiedzi = (o) => (o.length === 2 ? 'Prawda czy fałsz?' : o.map((t, i) => `${LETTERS[i]}: ${zdanie(t)}`).join(' '));
-export const tekstPytania = (s) => `Pytanie ${s.qi + 1} z ${s.qn}. ${zdanie(s.question || '')}`;
-export const tekstWyniku = (s) => `Poprawna odpowiedź: ${zdanie(s.options[s.correct])} ${s.note || ''}`;
+const zdanie = (x) => (/[.!?…]["”“»]?$/.test(x) ? x : x + '.');
+export const tekstOdpowiedzi = (o) => (o.length === 2 ? t`Prawda czy fałsz?` : o.map((x, i) => `${LETTERS[i]}: ${zdanie(x)}`).join(' '));
+export const tekstPytania = (s) => `${t`Pytanie ${s.qi + 1} z ${s.qn}`}. ${zdanie(s.question || '')}`;
+export const tekstWyniku = (s) => `${t`Poprawna odpowiedź`}: ${zdanie(s.options[s.correct])} ${s.note || ''}`;
 
 /** Cały tekst obecnego ekranu; dalszyCiag = pytanie już było, zostały odpowiedzi. */
 function tekst(dalszyCiag) {
@@ -39,21 +40,21 @@ function cisza() {
 }
 
 /** Mówi tekst; dopisz = po tym, co właśnie jest czytane. */
-function powiedz(t, dopisz = false) {
-  if (!wlaczone) { if (region) region.textContent = t; return; }
+function powiedz(co, dopisz = false) {
+  if (!wlaczone) { if (region) region.textContent = co; return; }
   if (!dopisz) cisza();
-  if (!t) return;
-  const glos = polski();
+  if (!co) return;
+  const glos = mojGlos();
   if (!glos && mowa.getVoices().length) { zglos(BRAK); return; }
   // po jednym zdaniu lub dwóch, bo długie teksty niektóre przeglądarki urywają w połowie
   const kawalki = [''];
-  for (const z of t.replace(/([.!?…][”"]?)\s+/g, '$1\n').split('\n')) {
+  for (const z of co.replace(/([.!?…][”"“»]?)\s+/g, '$1\n').split('\n')) {
     if (kawalki.at(-1) && kawalki.at(-1).length + z.length > 160) kawalki.push('');
     kawalki[kawalki.length - 1] += (kawalki.at(-1) ? ' ' : '') + z;
   }
   for (const k of kawalki) {
     const u = new SpeechSynthesisUtterance(k);
-    u.lang = 'pl-PL';
+    u.lang = glos?.lang.replace('_', '-') || JEZYKI[jezyk].glos;
     if (glos) u.voice = glos;
     u.onend = () => { kolejka = kolejka.filter((x) => x !== u); };
     u.onerror = (e) => {
@@ -65,7 +66,7 @@ function powiedz(t, dopisz = false) {
     mowa.speak(u);
   }
 }
-function zglos(t) { if (uwaga !== t) { uwaga = t; odrysuj(); } }
+function zglos(co) { if (uwaga !== co) { uwaga = co; odrysuj(); } }
 
 /** Wołane przy każdej zmianie stanu gry; to samo nie jest czytane dwa razy. */
 export function czytajGre(s, w = '') {
@@ -78,11 +79,11 @@ export function czytajGre(s, w = '') {
   powiedz(tekst(dalszyCiag), dalszyCiag);
 }
 /** Krótki komunikat, np. po wybraniu odpowiedzi; przerywa czytanie. */
-export const komunikat = (t) => powiedz(t);
+export const komunikat = (co) => powiedz(co);
 
 const guzik = (co, napis) => `<button type="button" class="link" id="glos-${co}" data-glos="${co}">${napis}</button>`;
 /** Przyciski czytania; tam, gdzie nie ma jeszcze czego powtarzać, tylko włącznik. */
-export const przyciski = (powtorz = true) => (!umie ? '' : `<span class="glosy">${wlaczone ? (powtorz ? guzik('powtorz', '🔁 Powtórz') : '') + guzik('wylacz', '🔇 Cisza') : guzik('wlacz', '🔊 Czytaj na głos')}</span>`);
+export const przyciski = (powtorz = true) => (!umie ? '' : `<span class="glosy">${wlaczone ? (powtorz ? guzik('powtorz', '🔁 ' + t`Powtórz`) : '') + guzik('wylacz', '🔇 ' + t`Cisza`) : guzik('wlacz', '🔊 ' + t`Czytaj na głos`)}</span>`);
 export const uwagaGlosu = () => (wlaczone && uwaga ? `<p class="hint glos-uwaga" role="alert">${uwaga}</p>` : '');
 
 /** Jedno podpięcie na stronę. czytnik = komunikaty także dla czytnika ekranu. */
@@ -108,7 +109,7 @@ export function wlaczCzytanie(naZmiane, czytnik = false) {
     }
     if (co === 'wlacz' || co === 'powtorz' || (czeka && wlaczone)) {
       czeka = false;
-      powiedz(tekst(false) || (co === 'wlacz' ? 'Czytanie na głos jest włączone.' : ''));
+      powiedz(tekst(false) || (co === 'wlacz' ? t`Czytanie na głos jest włączone.` : ''));
     }
   });
   addEventListener('pagehide', cisza);

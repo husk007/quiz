@@ -169,3 +169,93 @@ t008|Aux Pays-Bas, les cadeaux de Sinterklaas s’offrent surtout le soir du 5 d
 t009|Accrocher un cornichon en verre au sapin est une coutume connue dans presque tous les foyers allemands.|Le cornichon « allemand » est populaire aux États-Unis ; la plupart des Allemands n’en ont jamais entendu parler.
 t010|Le 25 décembre est un jour férié au Japon.|Ce jour-là, les Japonais vont travailler normalement.
 t011|En Australie, on peut voir le père Noël sur une planche de surf.|En décembre, c’est le plein été là-bas.
+t012|En Russie, on fête le Noël orthodoxe le 7 janvier.|L’Église russe suit le calendrier julien.
+t013|Selon la coutume, les Irlandais mettent une bougie à la fenêtre le soir de Noël.|C’est une invitation pour Marie et Joseph, qui cherchent un abri.
+t014|En Espagne, le 22 décembre, des enfants chantent les résultats de la célèbre loterie El Gordo.|« El Gordo » veut dire « le Gros » : c’est le nom du gros lot.
+t015|« Feliz Navidad » veut dire « Joyeux Noël » en finnois.|C’est de l’espagnol !
+t016|Les sapins de Noël sont interdits au Vatican.|Depuis 1982, un sapin se dresse place Saint-Pierre ; c’est Jean-Paul II qui a lancé la coutume.
+t017|C’est Coca-Cola qui a inventé l’habit rouge du père Noël.|Il portait déjà du rouge ; les publicités, à partir de 1931, ont seulement fixé l’image.
+t018|Avant les guirlandes électriques, on allumait de vraies bougies sur les sapins.|On gardait un seau d’eau à côté.
+t019|Guillaume le Conquérant a été couronné roi d’Angleterre le jour de Noël.|Le 25 décembre 1066, à l’abbaye de Westminster.
+t020|Les maisons polonaises avaient déjà un sapin décoré sous Mieszko Ier, premier souverain de Pologne.|La coutume est venue d’Allemagne vers 1800, quelque huit siècles plus tard.
+t021|La Bible dit que Jésus est né le 25 décembre.|Les Évangiles ne donnent pas de date de naissance.
+t022|La chanson « Let It Snow! » a été écrite en pleine canicule.|C’était à Hollywood, en juillet 1945. Les auteurs rêvaient d’un peu de fraîcheur.
+t023|Le mot « Christmas » n’apparaît pas une seule fois dans « Jingle Bells ».|C’est juste une chanson sur une folle course en traîneau.
+t024|« Douce nuit » n’a été traduit que dans trois langues.|Il en existe des versions dans environ 300 langues et dialectes.
+t025|Les paroles du chant polonais « Mizerna, cicha » (« Pauvre et silencieuse ») sont de Teofil Lenartowicz.|Le poète les a écrites au XIXe siècle.
+t026|Le vieux film de gangsters que regarde Kevin existe vraiment et dure plus de deux heures.|« Angels with Filthy Souls » a été tourné exprès pour « Maman, j’ai raté l’avion ».
+t027|« La Petite Fille aux allumettes » d’Andersen se passe la nuit de la Saint-Sylvestre.|C’est le dernier soir de l’année, et non Noël comme beaucoup le croient.
+t028|Dans « Le Pôle express », Tom Hanks n’a joué qu’un seul personnage.|Il en a joué plusieurs, dont le contrôleur et le père Noël.
+t029|Dès le début du livre, Scrooge adore Noël et distribue des cadeaux.|« Bah ! Sottises ! » Seuls les fantômes de la nuit le changeront.
+t030|Il existe en Alaska une ville appelée North Pole, c’est-à-dire pôle Nord.|Les lampadaires y ressemblent à des sucres d’orge. Le vrai pôle, lui, est encore loin.
+t031|Le vrai saint Nicolas était roi de Laponie.|Il était évêque de Myre, dans l’actuelle Turquie.
+t032|Les femelles rennes ont aussi des bois.|Et elles les portent en hiver, quand les mâles adultes ont déjà perdu les leurs. L’attelage du père Noël, ce sont donc sûrement des filles !
+t033|Les yeux des rennes changent de couleur entre l’été et l’hiver.|Le reflet du fond de l’œil est doré en été et bleu en hiver, ce qui aide à voir dans la pénombre.
+t034|Les « pétales » rouges du poinsettia sont ses fleurs.|Ce sont des feuilles colorées. Les vraies fleurs sont les petites billes jaunes au centre.
+t035|Les baies rouges du houx sont un en-cas de Noël très sain.|Elles sont toxiques pour nous, même si les oiseaux s’en régalent.
+t036|Au pôle Nord, un bonhomme de neige serait posé sur la terre ferme.|Le pôle Nord se trouve sur un océan gelé.
+t037|Le plus haut bonhomme de neige du monde était une bonne femme de plus de 37 mètres.|Olympia a été construite à Bethel, dans le Maine, en 2008 ; ses cils étaient des skis.
+t038|Tous les conifères restent verts tout l’hiver.|Le mélèze perd ses aiguilles en hiver.
+t039|L’Évangile dit que les mages venus d’Orient étaient exactement trois.|Aucun nombre n’est donné. La tradition dit trois, car il y avait trois cadeaux.
+t040|En hébreu, le nom « Bethléem » se traduit par « Maison du pain ».|En hébreu : Bet Lechem.
+t041|Le bœuf et l’âne de la crèche sont décrits dans l’Évangile de Luc.|Les Évangiles ne parlent d’aucun animal à la naissance.
+b001|Que plaçaient les Polonais dans un coin de la pièce le 24 décembre pour une bonne récolte ?|Une gerbe de céréales|Un tonneau de chou|Une faux|Un seau de neige|Dans certaines régions, on l’appelait « grand-père » ou didoukh.
+b002|Que portent au bout d’un bâton et font tourner les chanteurs de Noël polonais ?|Une étoile|Une poêle|Un sapin|Une cloche|Autrefois, une bougie brûlait dans l’étoile.
+b003|En quoi étaient faites les « araignées » polonaises suspendues au plafond ?|En paille et papier de soie|En laine et goudron|En fil de fer et verre|En pain d’épices et glaçage|Si légères qu’elles bougeaient au moindre souffle.
+b004|Qu’annonçait l’étoile de pépins dans une pomme coupée le soir de Noël ?|La santé|Une augmentation|La pluie|Une dispute avec le voisin|On coupe la pomme en travers, et le cœur dessine une étoile.
+b005|Selon un proverbe polonais, si la Sainte-Barbe est sous l’eau, que nous réserve Noël ?|de la glace|des bûches|des escaliers|un déjeuner|La Sainte-Barbe tombe le 4 décembre. En polonais, ça rime : « po wodzie » et « po lodzie ».
+b006|Selon un proverbe polonais, au Nouvel An le jour s’allonge d’un…|saut de bélier|pas de lièvre|siècle entier|flanc de carpe|Après le solstice d’hiver, les jours rallongent d’abord très lentement.
+b007|Quels travailleurs fêtent la Barbórka en Pologne le 4 décembre ?|Les mineurs|Les boulangers|Les cheminots|Les facteurs|Sainte Barbe protège ceux qui font un métier dangereux.
+b008|Les rameaux de quel arbre met-on dans l’eau le 4 décembre pour qu’ils fleurissent à Noël ?|Du cerisier|Du pin|Du chêne|Du saule|Ce sont les rameaux de la Sainte-Barbe ; fleuris, ils annonçaient un mariage.
+b009|Lors de quelle soirée polonaise de divination, juste avant l’Avent, verse-t-on de la cire ?|=|On verse la cire dans l’eau froide, par tradition à travers un trou de serrure.
+b010|Où beaucoup de familles de la Pologne communiste gardaient-elles une carpe vivante avant Noël ?|Dans la baignoire|Dans la machine à laver|Sur le balcon|Dans l’aquarium|Et pour prendre un bain, il fallait faire la queue derrière le poisson.
+b011|De quel pays venaient par bateau les fameuses oranges de Noël de la Pologne communiste ?|De Cuba|De Finlande|De Mongolie|De RDA|Même les médias annonçaient l’approche du bateau d’agrumes.
+b012|Quelle chaîne polonaise diffuse « Maman, j’ai raté l’avion » chaque Noël ?|=|Le jour où elle y a renoncé, les téléspectateurs ont protesté.
+b013|Que bénit-on dans les églises le 27 décembre, jour de la Saint-Jean ?|Du vin|Des chaussures|Du sel|Du bois|Selon la légende, saint Jean but du vin empoisonné et n’eut aucun mal.
+b014|Quel roi de Pologne a été couronné le jour de Noël 1076 ?|Boleslas le Hardi|Casimir le Grand|Ladislas Jagellon|Sigismond le Vieux|Le couronnement a eu lieu à Gniezno.
+b015|Qu’étaient les Szczodre Gody, la « fête généreuse » ?|La fête slave du solstice d’hiver|Des soldes en Galicie|Un mariage le 24 décembre|Un bal royal au Wawel|On célébrait la victoire de la lumière sur les ténèbres.
+b016|Que veut dire mot à mot « avent » ?|Venue|Jeûne|Lumière|Quatre bougies|Le mot vient du latin « adventus ».
+b017|De qui vient le nom de la Saint-Sylvestre, le 31 décembre ?|Du pape Sylvestre Ier|Du roi Sylvestre le Hardi|De Sylvestre, le chat|De l’astronome Sylvestre|Le pape Sylvestre Ier est mort le 31 décembre 335.
+b018|Quel légume fait-on fermenter pour le barszcz rouge polonais ?|La betterave|La carotte|La tomate|Le chou rouge|La betterave fermente en général quelques jours.
+b019|Sous quoi se cache le hareng dans la salade en couches de betterave et de pommes de terre ?|Sous un manteau de fourrure|Sous un bonnet|Sous une tente|Sous le sapin|En russe, « chouba » est un manteau de fourrure. Les Polonais disent aussi « hareng sous la couette ».
+b020|De quoi sont faites les makówki de Silésie ?|De pain, de lait et de pavot|De poisson et de pavot|De pommes de terre et de pavot|De chou et de pavot|On monte ce dessert en couches et on le sert froid.
+b021|Quel conte a rendu célèbres les maisons en pain d’épices ?|Hansel et Gretel|Cendrillon|Le Petit Chaperon rouge|Le Chat botté|La mode est née en Allemagne après les contes des frères Grimm.
+b022|Quelle ville allemande est célèbre pour ses pains d’épices Lebkuchen ?|Nuremberg|Bonn|Hanovre|Kiel|Le nom des pains d’épices de Nuremberg est protégé dans l’Union européenne.
+b023|Qu’est-ce qui brûle au-dessus de la marmite du Feuerzangenbowle allemand ?|Un pain de sucre imbibé de rhum|Un bâton de cannelle|Un morceau de lard|Une noix de coco|Le caramel fondu goutte dans le vin chaud.
+b024|Dans quoi cuit-on à la vapeur les tamales de Noël mexicains ?|Des feuilles de maïs|Des chaussettes|Des feuilles de chou|Du papier d’agave|Les familles se réunissent pour les emballer : c’est la tamalada.
+b025|Combien de plats de poisson compte le célèbre réveillon des Italo-Américains ?|=|C’est « Feast of the Seven Fishes », la fête des sept poissons.
+b026|Combien de grains de raisin les Espagnols mangent-ils à minuit le 31 décembre ?|=|Un à chaque coup de cloche. Plus dur qu’il n’y paraît !
+b027|Que mangent les Italiens au Nouvel An pour avoir beaucoup d’argent ?|Des lentilles|Des spaghettis à l’or|Des olives|Des pièces en chocolat|Les lentilles, toutes plates, ressemblent à de petites pièces.
+b028|Selon la tradition, que fait celui qui trouve la fève dans le gâteau des Rois espagnol ?|Il paie le gâteau|Il devient roi|Il fait la vaisselle|Il danse sur la table|C’est celui qui trouve la figurine qui reçoit la couronne.
+b029|Quelle boisson gazeuse bat Coca-Cola en Suède en décembre ?|Julmust|Tymbark|Kvas|Fanta|Cette boisson maltée et épicée a été inventée en 1910.
+b030|Quelle charcuterie est un régal de Noël en Estonie ?|Le boudin noir|Le salami|Les saucisses de Francfort|Le jambon de Parme|Le verivorst se sert avec de la choucroute et des airelles.
+b031|De quoi est fourré le bejgli, le roulé de Noël hongrois ?|De pavot ou de noix|De paprika|De goulasch|De crème aigre|On sert souvent les deux côte à côte sur la même assiette.
+b032|À quel plat polonais ressemblent les sarmale de Noël roumains ?|Aux gołąbki, des choux farcis|Aux pierogi|Au bigos|Aux galettes de pommes de terre|On les enroule dans des feuilles de chou fermenté.
+b033|Que sont les « pigs in blankets » britanniques, les cochons en couverture ?|Des saucisses enroulées de bacon|Des cochons en pâte d’amande|Des raviolis aux lardons|Des peluches pour le sapin|Beaucoup de Britanniques n’imaginent pas Noël sans eux.
+b034|Quel petit légume vert est obligatoire sur la table de Noël britannique ?|Le chou de Bruxelles|Le concombre|L’asperge|Le petit pois soufflé|On l’adore ou on le déteste : personne n’est indifférent.
+b035|De quoi arrose-t-on le Christmas pudding britannique avant de l’enflammer ?|De brandy|D’essence|D’huile d’olive|De thé|Il brûle en bleu, de préférence lumières éteintes.
+b036|Que font les Britanniques le « Stir-up Sunday », dernier dimanche avant l’Avent ?|Ils mélangent la pâte du pudding|Ils rangent le grenier|Ils choisissent le sapin|Ils se disputent d’avance|Chacun tourne la cuillère et fait un vœu.
+b037|Quels fruits de mer finissent souvent sur le barbecue de Noël australien ?|Des crevettes|Des escargots|Des méduses|Des huîtres en beignets|C’est le plein été : le four est en congé.
+b038|Que sont les clous de girofle qui parfument le pain d’épices ?|Des boutons de fleurs séchés|Des graines d’œillet|Des bouts d’écorce|Des insectes séchés|On les cueille sur l’arbre avant qu’ils s’ouvrent.
+b039|De quelle plante vient la vanille ?|D’une orchidée|D’un palmier|D’une herbe|D’un cactus|On la pollinise à la main, voilà pourquoi elle est si chère.
+b040|Avec quoi fait-on le massepain, la pâte sucrée de Lübeck ?|Des amandes|Des pistaches|Des cacahuètes|Des graines de courge|Celui de Lübeck est le plus célèbre.
+b041|Quelle est la base de l’eggnog, la boisson américaine ?|Des œufs et du lait|Du gingembre et du cola|Des canneberges et du thé|Du café et de la menthe|C’est un cousin du lait de poule, souvent avec du rhum ou du brandy.
+b042|Qu’a de particulier le laufabrauð, pain de Noël islandais ?|Il est fin et orné de motifs découpés|On le cuit dans un volcan|Il est noir et salé|Il pèse exactement 13 kilos|Décorer ce « pain-feuille » est un jeu en famille.
+b043|Quel est l’ingrédient principal du turrón de Noël espagnol ?|Les amandes|Les pommes de terre|Les châtaignes|Les dattes|C’est un nougat d’amandes, de miel et de blanc d’œuf.
+b044|Quelle ville française se dit « capitale de Noël » ?|Strasbourg|Marseille|Nice|Bordeaux|Son marché de Noël remonte à 1570.
+b045|Sur quel animal se déplace le Sinterklaas néerlandais ?|Un cheval blanc|Un élan|Un chameau|Une vache|Les enfants laissent une carotte dans leur chaussure pour le cheval.
+b046|Combien de porteurs de cadeaux différents peuvent passer chez les enfants en Slovénie ?|Trois|Aucun|Douze|Sept|Saint Nicolas, Božiček et Grand-père Gel, chacun à sa date.
+b047|Quel film de conte de fées Tchèques, Allemands et Norvégiens regardent-ils chaque Noël ?|Trois noisettes pour Cendrillon|Blanche-Neige|L’Académie de M. Kleks|La Belle et la Bête|Ce film tchécoslovaque et est-allemand date de 1973.
+b048|Que font flotter les Tchèques sur l’eau le 24 décembre pour connaître l’avenir ?|Des coquilles de noix avec des bougies|Des poissons en papier|Des rondelles de carotte|Des pièces sur des feuilles|Si ton petit bateau s’éloigne, un voyage t’attend.
+b049|Que reçoit par coutume le nisse, le lutin scandinave ?|De la bouillie au beurre|De la bière et des chips|Un hareng|Un nouveau bonnet|Sans beurre sur le dessus, le lutin vexé peut faire des bêtises.
+b050|Que font les Danois autour du sapin le 24 décembre ?|Ils dansent main dans la main|Ils font du ski|Ils allument un feu de camp|Ils dorment sous une couverture|Ils chantent en dansant, et n’ouvrent les cadeaux qu’ensuite.
+b051|Où les Finlandais vont-ils en foule allumer des bougies le 24 décembre ?|Dans les cimetières|Dans les aéroports|Dans les vestiaires des stades|Sur les toits|Des milliers de petites lumières sur la neige : quel spectacle !
+b052|Quelles deux villes se disputent le premier sapin public ?|Tallinn et Riga|Rome et Paris|Oslo et Stockholm|Cracovie et Prague|Tallinn avance l’année 1441, Riga 1510.
+b053|Qui, en Irlande, est par tradition dispensé de tâches ménagères le 6 janvier ?|Les femmes|Les pêcheurs|Les chiens de berger|Les beaux-pères|Nollaig na mBan veut dire « le Noël des femmes ».
+b054|Qui adresse chaque Noël un célèbre message aux Britanniques ?|Le roi ou la reine|Le maire de Londres|Mr. Bean|Le capitaine de l’équipe nationale|George V a lancé la coutume à la radio en 1932.
+b055|Après quelle fête américaine vient le Black Friday, début des achats de Noël ?|Thanksgiving|Halloween|La fête de l’Indépendance|Le Super Bowl|Thanksgiving tombe le quatrième jeudi de novembre.
+b056|Qu’allume-t-on en Louisiane, au bord du Mississippi, pour éclairer le chemin de Papa Noël ?|Des feux de joie|Des phares|Des torches des marais|Des néons|Les piles de bois ont souvent la forme de pyramides.
+b057|Avec quoi les habitants de Chandler, dans l’Arizona désertique, font-ils leur sapin ?|Des virevoltants|Des cactus|Des pneus|Des chapeaux de cow-boy|Ce sont les buissons qui roulent dans les westerns.
+b058|Comment le père Noël arrive-t-il par tradition sur les plages d’Hawaï ?|En pirogue|En sous-marin|En brise-glace|À dos de tortue|Il n’a pas toujours son bonnet, mais très souvent des fleurs.
+b059|Quel animal figure dans le nom espagnol de la messe de minuit, « Misa del Gallo » ?|Le coq|L’âne|Le taureau|Le chat|Selon la légende, un coq annonça le premier la naissance de Jésus.
+b060|De qui les Guatémaltèques brûlent-ils l’effigie le 7 décembre pour purifier la maison ?|Du diable|Du père Noël|De la belle-mère|Du monstre des neiges|La coutume s’appelle « La Quema del Diablo ».

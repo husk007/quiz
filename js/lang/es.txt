@@ -169,3 +169,93 @@ t008|En los Países Bajos, los regalos de Sinterklaas se dan sobre todo la noche
 t009|Colgar un pepinillo de cristal en el árbol es una costumbre conocida en casi todas las casas alemanas.|El pepinillo «alemán» es popular en EE. UU. y la mayoría de los alemanes nunca ha oído hablar de él.
 t010|El día de Navidad es festivo en Japón.|El 25 de diciembre los japoneses van a trabajar como siempre.
 t011|En Australia se puede ver a Papá Noel sobre una tabla de surf.|Allí diciembre es pleno verano.
+t012|En Rusia la Navidad ortodoxa se celebra el 7 de enero.|La Iglesia rusa usa el calendario juliano.
+t013|Según la costumbre, los irlandeses ponen una vela en la ventana en Nochebuena.|Es una invitación a María y José, que buscan refugio.
+t014|En España, el 22 de diciembre, unos niños cantan los números de El Gordo.|«El Gordo» es el nombre del primer premio.
+t015|«Hyvää joulua» significa «Feliz Navidad» en italiano.|¡Es finés! En italiano se dice «Buon Natale».
+t016|En el Vaticano está prohibido poner árboles de Navidad.|Desde 1982 hay un árbol en la plaza de San Pedro; la costumbre la inició Juan Pablo II.
+t017|El traje rojo de Papá Noel lo inventó Coca-Cola.|Ya vestía de rojo antes; los anuncios, desde 1931, solo fijaron la imagen.
+t018|Antes de las luces eléctricas, en los árboles se encendían velas de verdad.|Al lado del árbol se dejaba un cubo de agua.
+t019|Guillermo el Conquistador fue coronado rey de Inglaterra el día de Navidad.|El 25 de diciembre de 1066, en la abadía de Westminster.
+t020|En las casas polacas ya se adornaba el árbol en tiempos de Miecislao I, el primer soberano.|La costumbre llegó de Alemania hacia 1800, unos ocho siglos después.
+t021|La Biblia dice que Jesús nació el 25 de diciembre.|Los Evangelios no dan la fecha del nacimiento.
+t022|La canción «Let It Snow!» se escribió en pleno calor de verano.|Fue en Hollywood, en julio de 1945. Los autores soñaban con un poco de fresco.
+t023|En «Jingle Bells» no aparece ni una vez la palabra «Christmas».|Es solo una canción sobre un paseo loco en trineo.
+t024|«Noche de paz» solo se ha traducido a tres idiomas.|Hay versiones en unos 300 idiomas y dialectos.
+t025|La letra del villancico polaco «Mizerna, cicha» («Humilde y callada») es de Teofil Lenartowicz.|El poeta la escribió en el siglo XIX.
+t026|La vieja película de gánsteres que ve Kevin en «Solo en casa» existe y dura más de dos horas.|«Angels with Filthy Souls» se rodó expresamente para «Solo en casa».
+t027|«La pequeña cerillera», de Andersen, ocurre en Nochevieja.|Es la última noche del año, y no Nochebuena, como creen muchos.
+t028|En «Polar Express», Tom Hanks hizo un solo personaje.|Hizo varios, entre ellos el revisor y Papá Noel.
+t029|Scrooge adora la Navidad y reparte regalos desde el principio del libro.|«¡Paparruchas!» Solo lo cambian los fantasmas de la noche.
+t030|En Alaska hay una ciudad que se llama North Pole, es decir, Polo Norte.|Las farolas parecen bastones de caramelo. Eso sí, el polo de verdad queda lejos.
+t031|El auténtico San Nicolás era el rey de Laponia.|Era obispo de Mira, en la actual Turquía.
+t032|Las hembras de reno también tienen cuernos.|Y los llevan en invierno, cuando los machos adultos ya los han perdido. ¡Seguro que el equipo de Papá Noel son chicas!
+t033|Los ojos de los renos cambian de color entre el verano y el invierno.|El reflejo del fondo del ojo es dorado en verano y azul en invierno, y les ayuda a ver en la penumbra.
+t034|Los «pétalos» rojos de la flor de Pascua son sus flores.|Son hojas de color. Las flores de verdad son las bolitas amarillas del centro.
+t035|Los frutos rojos del acebo son un aperitivo navideño muy sano.|Son tóxicos para las personas, aunque a los pájaros les encantan.
+t036|Un muñeco de nieve en el Polo Norte estaría sobre tierra firme.|El Polo Norte está sobre un océano helado.
+t037|El muñeco de nieve más alto del mundo era una muñeca de más de 37 metros.|Olympia se levantó en Bethel, Maine, en 2008; tenía esquís por pestañas.
+t038|Todas las coníferas están verdes todo el invierno.|El alerce pierde las agujas en invierno.
+t039|El Evangelio dice que los magos de Oriente eran exactamente tres.|No dice cuántos eran. La tradición habla de tres porque hubo tres regalos.
+t040|El nombre hebreo de Belén se traduce como «Casa del Pan».|En hebreo: Bet Lechem.
+t041|El buey y la mula del pesebre aparecen en el Evangelio de San Lucas.|Los Evangelios no mencionan animales en el nacimiento.
+b001|¿Qué ponían los polacos en un rincón en Nochebuena para tener buena cosecha?|Una gavilla de cereal|Un barril de col|Una guadaña|Un cubo de nieve|En algunas regiones la llamaban «abuelo» o didukh.
+b002|¿Qué llevan en un palo y hacen girar los cantores de villancicos polacos?|Una estrella|Una sartén|Un árbol de Navidad|Una campana|Antes, dentro de la estrella ardía una vela.
+b003|¿De qué eran las «arañas» populares polacas que se colgaban del techo?|De paja y papel de seda|De lana y alquitrán|De alambre y cristal|De pan de jengibre y glaseado|Eran tan delicadas que se movían con el menor soplo.
+b004|¿Qué anunciaba la estrella de pepitas en una manzana cortada en Nochebuena?|Salud|Un aumento de sueldo|Lluvia|Una pelea con el vecino|Se corta a lo ancho, y entonces el corazón forma una estrella.
+b005|Según un refrán polaco, si Santa Bárbara viene con agua, ¿con qué viene la Navidad?|con hielo|con troncos|con escaleras|con comida|Santa Bárbara es el 4 de diciembre. En polaco rima: «po wodzie» y «po lodzie».
+b006|Según un refrán polaco, por Año Nuevo el día crece…|un salto de carnero|un paso de liebre|una eternidad|un lomo de carpa|Tras el solsticio de invierno, al principio los días se alargan muy despacio.
+b007|¿Qué trabajadores celebran en Polonia la Barbórka, el 4 de diciembre?|Los mineros|Los panaderos|Los ferroviarios|Los carteros|Santa Bárbara protege a quienes tienen trabajos peligrosos.
+b008|¿Ramas de qué árbol se ponen en agua el 4 de diciembre para que florezcan en Navidad?|De cerezo|De pino|De roble|De sauce|Son las ramas de Santa Bárbara; si florecían, habría boda.
+b009|¿En qué noche polaca de adivinación, justo antes del Adviento, se vierte cera?|=|La cera se echa en agua fría, por tradición a través del ojo de una llave.
+b010|¿Dónde guardaban muchas familias de la Polonia comunista la carpa viva antes de Navidad?|En la bañera|En la lavadora|En el balcón|En la pecera|Y para bañarse había que hacer cola detrás del pez.
+b011|¿De qué país llegaban en barco las famosas naranjas navideñas a la Polonia comunista?|De Cuba|De Finlandia|De Mongolia|De Alemania Oriental|Hasta las noticias avisaban de que se acercaba el barco con los cítricos.
+b012|¿Qué canal polaco emite «Solo en casa» cada Navidad?|=|Cuando una vez no la pusieron, los espectadores protestaron.
+b013|¿Qué se bendice en las iglesias el 27 de diciembre, día de San Juan?|Vino|Zapatos|Sal|Madera|Cuenta la leyenda que San Juan bebió vino envenenado y no le pasó nada.
+b014|¿Qué rey polaco fue coronado el día de Navidad de 1076?|Boleslao el Temerario|Casimiro el Grande|Vladislao Jagellón|Segismundo el Viejo|La coronación fue en Gniezno.
+b015|¿Qué eran las Szczodre Gody, la «Fiesta Generosa»?|La fiesta eslava del solsticio de invierno|Unas rebajas en Galitzia|Una boda en Nochebuena|Un baile real en el castillo de Wawel|Se celebraba la victoria de la luz sobre la oscuridad.
+b016|¿Qué significa literalmente la palabra «adviento»?|Llegada|Ayuno|Luz|Cuatro velas|Viene del latín «adventus».
+b017|En polaco la Nochevieja se llama «Sylwester». ¿Por quién?|Por el papa Silvestre I|Por el rey Silvestre el Valiente|Por el gato Silvestre|Por el astrónomo Silvestre|El papa Silvestre I murió el 31 de diciembre del año 335.
+b018|¿Qué hortaliza se fermenta para la sopa polaca barszcz roja?|La remolacha|La zanahoria|El tomate|La lombarda|La remolacha suele tardar unos días en fermentar.
+b019|¿Debajo de qué se esconde el arenque en la ensalada de capas con remolacha y patata?|De un abrigo de pieles|De un gorro|De una tienda de campaña|De un árbol de Navidad|En ruso «shuba» es abrigo de pieles. En Polonia también se dice «arenque bajo el edredón».
+b020|¿De qué se hacen las makówki de Silesia?|De pan, leche y amapola|De pescado y amapola|De patatas y amapola|De col y amapola|El postre se monta por capas y se sirve frío.
+b021|¿Qué cuento hizo famosas las casitas de pan de jengibre?|Hansel y Gretel|La Cenicienta|Caperucita Roja|El gato con botas|La moda estalló en Alemania tras los cuentos de los hermanos Grimm.
+b022|¿Qué ciudad alemana es famosa por los Lebkuchen, su pan de jengibre?|Núremberg|Bonn|Hannover|Kiel|El nombre del pan de jengibre de Núremberg está protegido en la Unión Europea.
+b023|¿Qué arde sobre la olla al preparar el Feuerzangenbowle alemán?|Un pilón de azúcar con ron|Una rama de canela|Un trozo de panceta|Un coco|El caramelo derretido gotea en el vino caliente.
+b024|¿En qué se cuecen al vapor los tamales navideños mexicanos?|En hojas de maíz|En calcetines|En hojas de col|En papel de agave|Las familias se juntan para envolverlos en una tamalada.
+b025|¿Por cuántos platos de pescado es famosa la Nochebuena italoamericana?|=|Es «Feast of the Seven Fishes», la Fiesta de los Siete Peces.
+b026|¿Cuántas uvas se comen los españoles a medianoche en Nochevieja?|=|Una por cada campanada. ¡Más difícil de lo que parece!
+b027|¿Qué comen los italianos en Año Nuevo para tener mucho dinero?|Lentejas|Espaguetis con oro|Aceitunas|Monedas de chocolate|Las lentejas, planas, parecen moneditas.
+b028|Según la tradición, ¿qué hace quien encuentra el haba en el roscón de Reyes español?|Paga el roscón|Se convierte en rey|Friega los platos|Baila sobre la mesa|Quien encuentra la figurita se queda la corona.
+b029|¿Qué refresco le gana a Coca-Cola en Suecia en diciembre?|Julmust|Tymbark|Kvas|Fanta|Esta bebida de malta y especias se inventó en 1910.
+b030|¿Qué embutido es una delicia navideña en Estonia?|La morcilla|El salami|Las salchichas de Fráncfort|El jamón de Parma|La verivorst se sirve con chucrut y arándanos rojos.
+b031|¿De qué se rellena el bejgli, el rollo navideño húngaro?|De amapola o de nueces|De pimentón|De gulash|De nata agria|Los dos suelen ir en rodajas, juntos en el mismo plato.
+b032|¿A qué plato polaco se parecen los sarmale navideños rumanos?|A los gołąbki, rollitos de col|A los pierogi|Al bigos|A las tortitas de patata|Se envuelven en hojas de col fermentada.
+b033|¿Qué son los «pigs in blankets» británicos, los «cerditos con mantita»?|Salchichitas envueltas en beicon|Cerditos de mazapán|Empanadillas con chicharrones|Peluches para el árbol|Muchos británicos no imaginan la comida de Navidad sin ellos.
+b034|¿Qué verdurita verde es obligatoria en la mesa navideña británica?|La col de Bruselas|El pepino|El espárrago|El guisante de hojaldre|Se ama o se odia: nadie se queda indiferente.
+b035|¿Con qué se riega y se prende el Christmas pudding británico?|Con brandy|Con gasolina|Con aceite de oliva|Con té|Arde con llama azul, mejor con la luz apagada.
+b036|¿Qué hacen los británicos el «Stir-up Sunday», el último domingo antes del Adviento?|Remover la masa del pudin|Ordenar el desván|Elegir el árbol|Discutir por adelantado|Cada uno remueve y pide un deseo.
+b037|¿Qué marisco acaba a menudo en la barbacoa navideña australiana?|Las gambas|Los caracoles|Las medusas|Las ostras rebozadas|Es pleno verano, así que el horno libra.
+b038|¿Qué son los clavos de olor que aromatizan el pan de jengibre?|Capullos de flor secos|Semillas de clavel|Trocitos de corteza|Insectos secos|Se recogen del árbol antes de que se abran.
+b039|¿De qué planta sale la vainilla?|De una orquídea|De una palmera|De una hierba|De un cactus|Se poliniza a mano, por eso es tan cara.
+b040|¿Con qué frutos secos o semillas se hace el mazapán?|Con almendras|Con pistachos|Con cacahuetes|Con pipas de calabaza|El más famoso de Alemania es el de Lübeck.
+b041|¿Cuál es la base del eggnog, la bebida de EE. UU.?|Huevos y leche|Jengibre y cola|Arándanos y té|Café y menta|Es primo del ponche de huevo; a menudo lleva ron o brandy.
+b042|¿Qué tiene de especial el pan navideño islandés laufabrauð?|Es fino y lleva dibujos recortados|Se hornea en un volcán|Es negro y salado|Pesa exactamente 13 kilos|Decorar el «pan de hojas» es un juego para toda la familia.
+b043|¿Cuál es el ingrediente principal del turrón navideño español?|Las almendras|Las patatas|Las castañas|Los dátiles|El turrón clásico lleva almendras, miel y clara de huevo.
+b044|¿Qué ciudad francesa se llama a sí misma «capital de la Navidad»?|Estrasburgo|Marsella|Niza|Burdeos|Su mercado navideño se remonta a 1570.
+b045|¿Sobre qué animal cabalga el Sinterklaas neerlandés?|Un caballo blanco|Un alce|Un camello|Una vaca|Los niños dejan una zanahoria en el zapato para el caballo.
+b046|¿Cuántos «papás noeles» distintos pueden traer regalos a los niños en Eslovenia?|Tres|Ninguno|Doce|Siete|San Nicolás, Božiček y el Abuelo del Frío, cada uno en su fecha.
+b047|¿Qué película de cuento ven cada Navidad checos, alemanes y noruegos?|Tres avellanas para Cenicienta|Blancanieves|La academia del señor Kleks|La Bella y la Bestia|La película checoslovaca y alemana es de 1973.
+b048|¿Qué ponen los checos a flotar en agua en Nochebuena para conocer el futuro?|Cáscaras de nuez con velitas|Pececitos de papel|Rodajas de zanahoria|Monedas sobre hojas|Si tu barquito se aleja, te espera un viaje.
+b049|¿Qué recibe de la familia, según la costumbre, el nisse, el duende escandinavo?|Gachas con mantequilla|Cerveza con patatas fritas|Un arenque|Un gorro nuevo|Sin mantequilla encima, el duende ofendido puede armar una buena.
+b050|¿Qué hacen los daneses alrededor del árbol en Nochebuena?|Bailan cogidos de la mano|Esquían|Encienden una hoguera|Duermen bajo una manta|Cantan villancicos mientras bailan, y solo después abren los regalos.
+b051|¿Dónde encienden velas multitudes de finlandeses en Nochebuena?|En los cementerios|En los aeropuertos|En los vestuarios de los estadios|En los tejados|Miles de lucecitas sobre la nieve son todo un espectáculo.
+b052|¿Qué dos ciudades discuten por el primer árbol de Navidad público?|Tallin y Riga|Roma y París|Oslo y Estocolmo|Cracovia y Praga|Tallin señala el año 1441 y Riga, el 1510.
+b053|¿Quién libra por tradición de las tareas de casa en Irlanda el 6 de enero?|Las mujeres|Los pescadores|Los perros pastores|Los suegros|Nollaig na mBan significa «la Navidad de las mujeres».
+b054|¿Quién da un famoso discurso a los británicos cada día de Navidad?|El rey o la reina|El alcalde de Londres|Mr. Bean|El capitán de la selección|La costumbre la empezó Jorge V por la radio en 1932.
+b055|¿Después de qué fiesta estadounidense llega el Black Friday, inicio de las compras navideñas?|De Acción de Gracias|De Halloween|Del Día de la Independencia|De la Super Bowl|Acción de Gracias es el cuarto jueves de noviembre.
+b056|¿Qué se enciende en Luisiana, junto al Misisipi, para iluminar el camino a Papa Noël?|Hogueras|Faros|Antorchas del pantano|Neones|Las pilas de madera suelen tener forma de pirámide.
+b057|¿Con qué construyen su árbol de Navidad los vecinos de Chandler, en la desértica Arizona?|Con plantas rodadoras|Con cactus|Con neumáticos|Con sombreros vaqueros|Son esos matojos que ruedan en las películas del Oeste.
+b058|¿En qué llega por tradición Papá Noel a las playas de Hawái?|En canoa con batanga|En submarino|En rompehielos|En tortuga|No siempre lleva gorro, pero flores, casi siempre.
+b059|¿Qué animal aparece en el nombre español de la misa de Nochebuena?|El gallo|El burro|El toro|El gato|La «misa del gallo» recuerda la leyenda: el gallo fue el primero en anunciar el nacimiento de Jesús.
+b060|¿De quién es el muñeco que queman los guatemaltecos el 7 de diciembre para limpiar la casa?|Del diablo|De Papá Noel|De la suegra|Del monstruo de nieve|La costumbre se llama «La Quema del Diablo».

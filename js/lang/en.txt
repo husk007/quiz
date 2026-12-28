@@ -529,3 +529,93 @@ c127|Which island did St Lucy, so loved in Sweden, come from?|Sicily|Iceland|Got
 c128|Who brings presents to Spanish children on 6 January?|The Three Kings|The Tooth Fairy|Grandfather Frost|The Easter Bunny|The day before, they ride through towns in a colourful parade.
 c129|What do Spanish children leave out at night for the Three Kings’ camels?|Water|Chocolate|Dumplings|Warm blankets|The Kings get something sweet or a glass of something stronger.
 c130|Who brings the presents in Czechia?|=|He’s Baby Jesus; a little bell announces his arrival.
+c131|How is the girl dressed who opens the Nuremberg market as the Christkind?|In a gold dress and a crown|In a fur coat and hat|In a green cape|As a chimney sweep|The townspeople choose her every two years.
+c132|What does the Icelandic prankster Þvörusleikir lick?|Wooden spoons|Icicles|Window panes|Cold door handles|Each of the 13 brothers has his own weakness.
+c133|How does the Icelandic prankster Hurðaskellir annoy people?|He slams doors|He hides shoes|He turns off the lights|He rings a bell at midnight|He likes doing it best when everyone’s asleep.
+c134|Who, according to a book, sits on a shelf and tells Santa how children behave?|An elf|A snowman|An angel|A teddy bear|“The Elf on the Shelf” became a craze in the USA after 2005.
+c135|Who shakes out feather beds in a fairy tale, making it snow on earth?|Mother Holle|Baba Yaga|Thumbelina|Sleeping Beauty|The tale was written down by the Brothers Grimm.
+c136|What does the Alpine witch Perchta do to lazybones on the nights after Christmas?|Stuffs their bellies with straw|Turns them into snowmen|Steals their dreams|Paints their faces|Hard workers, though, get a silver coin.
+c137|Who, by tradition, brings presents in southern Poland, for example in Kraków?|A little angel|The Star Man|Grandfather Frost|A dwarf|At least several different figures bring presents in Poland.
+c138|What does the Star Man of Greater Poland traditionally wear?|A sheepskin coat|Armour|A white apron|A miner’s uniform|He asks children for a prayer or a poem and may carry a birch rod.
+c139|What does Hoteiosho, Japan’s Christmas visitor, have on the back of his head?|Eyes|A second nose|A bell|A lantern|That’s how he sees whether children are behaving.
+c140|Which word does Kris Kringle, a name for Santa in the USA, come from?|Christkindl|Krampus|Kringel, meaning pretzel|Kristall|Christkindl is German for the Christ Child.
+c141|What does the Russian Babushka regret, according to legend?|Not going with the wise men|Losing her walking stick|Burning the gingerbread|Chasing away a reindeer|Ever since, she’s been looking for the Child and leaving presents.
+c142|Who was St Stephen, remembered on 26 December?|The first martyr|The first pope|A king of Bohemia|St Nicholas’s brother|His story is told in the Acts of the Apostles.
+c143|What do Santa’s helpers, the elves, wear on their heads?|Pointed hats|Viking helmets|Wreaths|Berets|They often have a little bell on them.
+c144|What do the reindeer names Donder and Blitzen mean?|Thunder and Lightning|Day and Night|Snow and Ice|Salt and Pepper|They come from Dutch and German.
+c145|What do the Dziady Żywieckie, masked New Year revellers in southern Poland, crack loudly?|Whips|Cannons|Bows|Slings|They come from the area around Żywiec and Milówka.
+c146|Which animal is led from house to house in Romania’s New Year Ursul parade?|A bear|A deer|A dragon|A goose|The dancers wear real bearskins.
+c147|What is the game with the masked “mummers” in Newfoundland?|The host guesses who they are|They steal the tree|They race on skis|They build an igloo|The guests even change their voices so as not to be recognised.
+c148|What does the Scandinavian tomte look like?|A little bearded man in a cap|A giant with horns|A woman in white|A talking moose|He looks after the farm and its animals.
+c149|What does the Dutch Sinterklaas wear on his head?|A bishop’s mitre|A bobble hat|A top hat|A crown of thorns|He is St Nicholas the bishop, after all.
+c150|Who is Leppalúði, husband of the Icelandic ogress Grýla?|A layabout who sits in a cave|The king of the elves|A brave fisherman|A poet|He leaves all the work to his wife.
+c151|Which skeletal figure with a scythe appears in Polish Herod plays?|Death|Winter|Marzanna|Night|It cuts off the wicked king’s head.
+c152|Who has St Nicholas as a patron, among others?|Sailors|Astronauts|Hairdressers|Programmers|He also looks after children, unmarried women and merchants.
+c153|Which illustrator fixed the look of the American Santa in the 19th century?|=|He drew him for the magazine “Harper’s Weekly”.
+c154|What runs right by Santa’s village in Rovaniemi?|The Arctic Circle|The equator|The Polish border|The Tropic of Cancer|Tourists have their picture taken on the white line.
+c155|How does Santa get into houses in American tradition?|Down the chimney|Through the cellar|Through the garage|Through the kitchen window|A famous poem about the night before Christmas said so in 1823.
+c156|What do American children hang by the fireplace for presents?|Stockings|Hats|Baskets|Shopping bags|Legend says St Nicholas dropped gold into stockings hung up to dry.
+c157|Where is the World Santa Claus Congress held every July?|Near Copenhagen|In Rome|In Zakopane|In Sydney|They meet at the Bakken amusement park.
+c158|What do French children leave under the tree or by the fireplace for Père Noël?|Shoes|Socks|Hats|Pillows|In the morning they find presents in or beside them.
+c159|What did the British once do with letters to Santa so they would reach him?|Burned them in the fireplace|Buried them in the garden|Threw them into the sea|Gave them to the postman with a goose|The message was meant to fly off with the smoke.
+c160|What did St Nicholas do at the Council of Nicaea, according to legend?|Slapped the heretic Arius|Fell asleep on the stairs|Gave everyone toys|Sang a carol|He was said to have spent a short time in prison for it.
+c161|What does St Nicholas hold in his teeth in the famous 1823 poem?|A pipe|A rose|A carrot|A whistle|The smoke circled his head like a wreath.
+c162|What is solemnly declared at noon on Christmas Eve in Turku, Finland?|Christmas peace|The lottery results|The weather|The end of winter|The tradition goes back to the Middle Ages and is shown on TV.
+c163|What does the Filipino parol lantern traditionally look like?|A star|A fish|A heart|A ship|It once lit people’s way to early morning masses.
+c164|Which paper ornaments do Danes weave for the tree?|Hearts|Clover leaves|Ships|Crowns|One of the oldest was made by Hans Christian Andersen.
+c165|Which city hosts the Striezelmarkt, one of the oldest Christmas markets?|Dresden|Vienna|Prague|Gdańsk|It was first mentioned in 1434.
+c166|What turns the wooden Christmas pyramid from the Ore Mountains?|The heat of candles|Water|A spring|Wind from the window|Warm air moves the propeller at the top.
+c167|What comes out of the mouth of the German wooden Räuchermann?|Incense smoke|Water|A carol|Sweets|A cone of incense is placed inside the figure.
+c168|What are Czech children promised if they fast until supper on Christmas Eve?|They’ll see a golden piglet|They’ll grow by morning|They’ll meet the Little Mole|They’ll get a horse|They say it’s hard to hold out until evening.
+c169|What do Hungarians hang on the tree and nibble all through Christmas?|Szaloncukor sweets|Sausages|Peppers|Dried fish|The crafty ones leave just the wrappers on the tree.
+c170|What is used to make a little cross on children’s foreheads at a Slovak Christmas Eve?|Honey|Ash|Chocolate|Ink|The honey is meant to make them good and well liked.
+c171|A branch of which tree do Serbs burn on Christmas Eve?|Oak|Pine|Willow|Palm|It’s called a badnjak, and its sparks foretell good luck.
+c172|What is hidden in česnica, the Serbian Christmas bread?|A coin|A key|A button|A ring|Whoever finds it will have a lucky year.
+c173|What should the number of dishes be at a Bulgarian Christmas Eve?|Odd|Divisible by 10|Exactly 13|The same as the number of guests|The dishes are meatless, usually 7, 9 or 11 of them.
+c174|What do the zampognari, Italian shepherds who come to town before Christmas, play?|Bagpipes|Harps|Drums|Mandolins|They play in front of nativity scenes and shrines.
+c175|What colour underwear do Italians put on for luck on New Year’s Eve?|Red|Green|Black|Blue|Ideally it should be new.
+c176|What are the santons, little figures from Provence, made of?|Clay|Chocolate|Glass|Ice|In the scenes a baker, a fisherman or a mayor stand next to the saints.
+c177|What is hidden in the galette des rois, France’s Three Kings cake?|A small figurine|A little key|Pepper|A letter from Santa|Whoever finds it puts on a paper crown.
+c178|What do the Dutch get from Sinterklaas in the shape of their first initial?|Chocolate|Soap|A candle|A key ring|Shops make sure all the letters weigh the same.
+c179|What do British children shout to the actors at Christmas pantomimes?|He’s behind you!|Sleep well!|Give us a sweet!|I’m cold!|A reply is needed too: “Oh no, he isn’t!”
+c180|What was the trade of Tom Smith, inventor of British crackers?|Confectioner|Miner|Fireman|Watchmaker|He was inspired by French sweets in wrappers.
+c181|What do the Scots call New Year’s Eve?|=|Haggis is a dish made from sheep’s offal.
+c182|Who should be first across the threshold of a Scottish home in the New Year?|A dark-haired man|A ginger cat|The youngest child|The postman|Even better if he brings a piece of coal.
+c183|Which bird is the hero of 26 December in Ireland?|The wren|The stork|The owl|The swan|Masked revellers walk around with a model of it on a stick.
+c184|Who sends Boston a big Christmas tree every year to say thank you?|Nova Scotia in Canada|The Kingdom of Norway|New York City|Finland|Boston helped Halifax after a ship exploded there in 1917.
+c185|What do Colombians light in the streets on the evening of 7 December?|Thousands of candles|Christmas trees|Old furniture|Torches on horseback|It’s Día de las Velitas, the start of the Christmas season.
+c186|What do people in part of the Peruvian Andes do on 25 December at Takanakuy?|Have fist fights to make peace|Ride llamas downhill|Stay silent all day|Build pyramids|After the fight, opponents hug and start the year with no grudges.
+c187|Where did Rio de Janeiro’s famous giant Christmas tree stand?|On the water|In a stadium|In a tunnel|On the airport roof|It floated on the Rodrigo de Freitas lagoon.
+c188|Which sport is ganna, the Ethiopian Christmas game, like?|Field hockey|Volleyball|Tennis|Boxing|Legend says shepherds played it at the news of Jesus’ birth.
+c189|Which trees are often decorated for Christmas in India?|Banana and mango trees|Birches and oaks|Baobabs|Cacti|Warmer regions simply have no conifers.
+c190|In which country are most of the world’s Christmas decorations made?|China|Finland|Italy|Mexico|The centre of production is the city of Yiwu.
+c191|Why do some Australians celebrate “Christmas in July”?|To celebrate in the cold|To avoid kangaroos|To save on presents|Because December is banned there|In the southern hemisphere July is the middle of winter.
+c192|What does the name of the Pacific atoll Kiritimati mean?|Christmas|White beach|New Year|Big fish|It’s the word “Christmas” spelt in the local language.
+c193|When does the Armenian Apostolic Church celebrate Christmas?|6 January|25 November|1 January|13 December|It combines it with Epiphany.
+c194|To which date did Ukraine move its Christmas public holiday in 2023?|25 December|7 January|6 December|19 January|For a few years before that, both days were holidays.
+c195|What do Latvians traditionally drag around the house and then burn?|A log|A sleigh with no horses|An old carpet|A straw goat|The past year’s troubles are meant to burn with it.
+c196|What do the people of Bergen in Norway build from gingerbread every year?|A whole town|A footbridge|A seaworthy Viking ship|A church tower|The houses are baked by children, schools and companies.
+c197|What do Danes celebrate on the first Friday of November, J-dag?|The launch of the Christmas beer|The first snow|Hedgehog Day|Andersen’s birthday|The beer rolls into bars at exactly 8:59 p.m.
+c198|How do Danes start the New Year?|They jump off a chair|They stay silent for an hour|They clean the windows|They bathe in beer|At midnight they literally jump into the new year.
+c199|What do many Colombians carry around the neighbourhood at midnight on New Year’s Eve?|An empty suitcase|A hen|A ladder|A television|It’s meant to bring a year full of travel.
+c200|What colour do Brazilians wear for New Year’s Eve on the beach?|White|Black|Purple|Brown|White is meant to bring peace in the new year.
+c201|How many times do the bells of Japanese temples ring at the turn of the year?|=|That’s how many human temptations there are, according to Buddhism.
+c202|What do Ecuadorians burn at midnight on New Year’s Eve?|Effigies of the old year|Wall calendars|The neighbours’ trees|Love letters|The effigies often look like politicians.
+c203|What is lowered at midnight on New Year’s Eve in Times Square?|A glowing ball|A big Christmas tree|A flag|A Santa balloon|It’s been done since 1907.
+c204|What shape of things do Filipinos surround themselves with at New Year?|Round|Triangular|Star-shaped|Long|Round fruit and polka dots look like coins.
+c205|Which language are you using if you wish someone “Frohe Weihnachten”?|German|Swedish|Hungarian|Dutch|Weihnachten literally means “holy nights”.
+c206|Where will you hear “Joyeux Noël”?|In France|In Portugal|In Greece|In Turkey|Père Noël is the French Santa Claus.
+c207|In which country do people wish each other “God Jul”?|Sweden|Spain|Ireland|Albania|Norwegians say the same, and Danes say something similar.
+c208|“Feliz Natal” is a Christmas greeting. In which language?|Portuguese|Spanish|Romanian|Catalan|The Spanish say “Feliz Navidad”.
+c209|Which nation says “Veselé Vánoce”?|The Czechs|The Lithuanians|The Germans|The Belarusians|The Slovaks say “Veselé Vianoce”.
+c210|Someone has written “Gleðileg jól” in your card. Which language is it?|Icelandic|Estonian|Welsh|Maltese|“Jól” is an old name for the winter festival.
+c211|Which nation greets Christmas with the words “Crăciun fericit”?|The Romanians|The Latvians|The Finns|The Turks|Romanian belongs to the same family as Italian and Spanish.
+c212|Who says “Linksmų Kalėdų” at Christmas?|The Lithuanians|The Latvians|The Finns|The Greeks|Kalėdos has the same origin as “kolęda”, the Polish word for a carol.
+c213|What do you have to do when you’re standing with someone under the mistletoe?|Kiss|Dance|Swap shoes|Sing the anthem|In England one berry was picked for every kiss.
+c214|What was “wassailing” in the old English custom?|Carolling with a hot drink|A sledge race|Painting eggs|Fox hunting|People also sang to apple trees so they would bear plenty of fruit.
+c215|What are uszka, little Polish Christmas Eve dumplings, traditionally filled with?|Mushrooms|Cheese|Apple|Spinach|Dried porcini are the best.
+c216|Which Polish town does the carp with an EU-protected name come from?|Zator|Sopot|Zakopane|Augustów|It’s farmed in southern Poland, in Carp Valley.
+c217|What is brzadowa, a soup of the Kashubians from northern Poland, made from?|Dried fruit|Cod|Mushrooms|Onions|“Brzad” means fruit in Kashubian.
+c218|Which country does the Polish Christmas dish “Greek-style fish” really come from?|Poland|Greece|Turkey|Cyprus|Greeks don’t really know such a dish.
+c219|Which dish of poppy seeds with noodles or a bun is eaten in Greater Poland?|=|Poppy seeds were meant to bring plenty.
+c220|How long does the dough for traditional Old Polish gingerbread mature?|A few weeks|A quarter of an hour|An hour|Three years|That’s why it’s kneaded as early as November.

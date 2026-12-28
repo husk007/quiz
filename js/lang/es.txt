@@ -529,3 +529,93 @@ c127|¿De qué isla era Santa Lucía, tan querida en Suecia?|De Sicilia|De Islan
 c128|¿Quién trae los regalos a los niños españoles el 6 de enero?|Los Reyes Magos|El Ratoncito Pérez|El Abuelo del Frío|El conejo de Pascua|La víspera recorren las ciudades en una colorida cabalgata.
 c129|¿Qué dejan los niños españoles por la noche para los camellos de los Reyes?|Agua|Chocolate|Empanadillas|Mantas calentitas|A los Reyes se les deja algo dulce o una copita.
 c130|¿Quién trae los regalos en Chequia?|=|Es el Niño Jesús; una campanilla anuncia su llegada.
+c131|¿Cómo va vestida la chica que abre el mercadillo de Núremberg como Christkind?|Con vestido dorado y corona|Con abrigo de piel y gorro|Con una capa verde|De deshollinadora|Los vecinos la eligen cada dos años.
+c132|¿Qué lame el travieso islandés Þvörusleikir?|Cucharas de madera|Carámbanos|Cristales de ventanas|Pomos fríos|Cada uno de los 13 hermanos tiene su debilidad.
+c133|¿Cómo molesta el travieso islandés Hurðaskellir?|Da portazos|Esconde zapatos|Apaga la luz|Llama al timbre a medianoche|Lo que más le gusta es hacerlo cuando todos duermen.
+c134|¿Quién, según un libro, se sienta en el estante y le cuenta a Papá Noel cómo se portan los niños?|Un elfo|Un muñeco de nieve|Un angelito|Un osito|«The Elf on the Shelf» se puso de moda en EE. UU. después de 2005.
+c135|¿Quién sacude los edredones en un cuento y hace nevar en la tierra?|La señora Holle|Baba Yagá|Pulgarcita|La Bella Durmiente|Lo recogieron los hermanos Grimm.
+c136|¿Qué les hace la bruja alpina Perchta a los vagos en las noches después de Navidad?|Les rellena la barriga de paja|Los convierte en muñecos de nieve|Les roba los sueños|Les pinta la cara|A los trabajadores, en cambio, les da una moneda de plata.
+c137|¿Quién trae los regalos, según la tradición, en el sur de Polonia, por ejemplo en Cracovia?|Un angelito|El Hombre de la Estrella|El Abuelo del Frío|Un duende|En Polonia hay al menos varios personajes que traen regalos.
+c138|¿Qué lleva puesto tradicionalmente el Hombre de la Estrella de la región polaca de Poznan?|Un abrigo de piel de oveja|Una armadura|Un delantal blanco|Un traje de minero|Pide a los niños una oración o un poema y a veces lleva una vara.
+c139|¿Qué tiene en la nuca Hoteiosho, el visitante navideño de Japón?|Ojos|Otra nariz|Una campanilla|Un farolillo|Así ve si los niños se portan bien.
+c140|¿De qué palabra viene Kris Kringle, uno de los nombres de Papá Noel en EE. UU.?|Christkindl|Krampus|Kringel, es decir, rosquilla|Kristall|Christkindl es «Niño Jesús» en alemán.
+c141|¿De qué se arrepiente la Babushka rusa, según la leyenda?|De no ir con los magos|De perder el bastón|De quemar el bizcocho|De echar a un reno|Desde entonces busca al Niño y deja regalos a los pequeños.
+c142|¿Quién fue San Esteban, recordado el 26 de diciembre?|El primer mártir|El primer papa|Un rey de Bohemia|El hermano de San Nicolás|Su historia está en los Hechos de los Apóstoles.
+c143|¿Qué llevan en la cabeza los elfos, los ayudantes de Papá Noel?|Gorros puntiagudos|Cascos vikingos|Coronas de flores|Boinas|Suelen acabar en un cascabel.
+c144|¿Qué significan los nombres de los renos Donder y Blitzen?|Trueno y Relámpago|Día y Noche|Nieve y Hielo|Sal y Pimienta|Vienen del neerlandés y del alemán.
+c145|¿Con qué hacen mucho ruido los Dziady Żywieckie, enmascarados de Año Nuevo del sur de Polonia?|Con látigos|Con cañones|Con arcos|Con hondas|Son de la zona de Żywiec y Milówka.
+c146|¿A qué animal pasean de casa en casa en el desfile rumano de Año Nuevo Ursul?|A un oso|A un ciervo|A un dragón|A un ganso|Los bailarines llevan pieles de oso de verdad.
+c147|¿En qué consiste el juego de los enmascarados «mummers» en Terranova?|El anfitrión adivina quiénes son|Roban el árbol|Hacen carreras de esquí|Construyen un iglú|Los invitados hasta cambian la voz para que no los reconozcan.
+c148|¿Cómo es el tomte escandinavo?|Un hombrecillo barbudo con gorro|Un gigante con cuernos|Una mujer de blanco|Un alce que habla|Cuida de la granja y de los animales.
+c149|¿Qué lleva en la cabeza el Sinterklaas neerlandés?|Una mitra de obispo|Un gorro con pompón|Un sombrero de copa|Una corona de espinas|Al fin y al cabo, es el obispo San Nicolás.
+c150|¿Quién es Leppalúði, el marido de la ogresa islandesa Grýla?|Un vago que vive en una cueva|El rey de los elfos|Un valiente pescador|Un poeta|Le deja todo el trabajo a su mujer.
+c151|¿Qué esqueleto con guadaña sale en el teatrillo polaco de Herodes?|La Muerte|El Invierno|Marzanna|La Noche|Le corta la cabeza al rey malvado.
+c152|¿De quiénes es patrón San Nicolás, entre otros?|De los marineros|De los astronautas|De los peluqueros|De los programadores|También protege a los niños, a las solteras y a los comerciantes.
+c153|¿Qué dibujante fijó en el siglo XIX el aspecto del Papá Noel estadounidense?|=|Lo dibujaba para la revista «Harper’s Weekly».
+c154|¿Qué pasa justo al lado del pueblo de Papá Noel en Rovaniemi?|El círculo polar|El ecuador|La frontera con Polonia|El trópico de Cáncer|Los turistas se hacen fotos en la línea blanca.
+c155|¿Por dónde entra Papá Noel en las casas, según la tradición estadounidense?|Por la chimenea|Por el sótano|Por el garaje|Por la ventana de la cocina|Lo contó en 1823 un famoso poema sobre la Nochebuena.
+c156|¿Qué cuelgan junto a la chimenea los niños estadounidenses para los regalos?|Calcetines|Gorros|Cestas|Bolsas de la compra|Cuenta la leyenda que San Nicolás echó oro en unas medias puestas a secar.
+c157|¿Dónde se celebra cada julio el congreso mundial de Papá Noeles?|Cerca de Copenhague|En Roma|En Zakopane|En Sídney|Se reúnen en el parque de atracciones Bakken.
+c158|¿Qué dejan los niños franceses bajo el árbol o junto a la chimenea para Père Noël?|Zapatos|Calcetines|Sombreros|Almohadas|Por la mañana encuentran los regalos dentro o al lado.
+c159|¿Qué hacían antes los británicos con las cartas a Papá Noel para que le llegaran?|Las quemaban en la chimenea|Las enterraban en el jardín|Las tiraban al mar|Se las daban al cartero con un ganso|El mensaje debía volar con el humo.
+c160|¿Qué hizo San Nicolás en el concilio de Nicea, según la leyenda?|Abofeteó al hereje Arrio|Se durmió en las escaleras|Repartió juguetes a todos|Cantó un villancico|Dicen que por eso pasó una temporadita en la cárcel.
+c161|¿Qué lleva San Nicolás entre los dientes en el famoso poema de 1823?|Una pipa|Una rosa|Una zanahoria|Un silbato|El humo le rodeaba la cabeza como una corona.
+c162|¿Qué se proclama solemnemente en Nochebuena al mediodía en Turku, Finlandia?|La paz navideña|Los números de la lotería|El tiempo|El fin del invierno|La tradición viene de la Edad Media y la retransmite la televisión.
+c163|¿Qué forma tiene tradicionalmente el farol filipino parol?|De estrella|De pez|De corazón|De barco|Antes alumbraba el camino a las misas del alba.
+c164|¿Qué adornos de papel trenzan los daneses para el árbol?|Corazones|Tréboles|Barcos|Coronas|Uno de los más antiguos lo hizo Hans Christian Andersen.
+c165|¿Qué ciudad organiza el Striezelmarkt, uno de los mercadillos navideños más antiguos?|Dresde|Viena|Praga|Gdansk|La primera mención es de 1434.
+c166|¿Qué hace girar la pirámide navideña de madera de los montes Metálicos?|El calor de las velas|El agua|Un muelle|El viento de la ventana|El aire caliente mueve la hélice de arriba.
+c167|¿Qué sale de la boca del Räuchermann, el muñeco alemán de madera?|Humo de incienso|Agua|Un villancico|Caramelos|Dentro de la figura se pone un conito de incienso.
+c168|¿Qué se promete a los niños checos si ayunan hasta la cena de Nochebuena?|Que verán un cerdito de oro|Que crecerán esa noche|Que conocerán al Topito|Que recibirán un caballo|Dicen que cuesta aguantar hasta la noche.
+c169|¿Qué cuelgan los húngaros en el árbol y van picando todas las fiestas?|Bombones szaloncukor|Salchichas|Pimientos|Pescado seco|Los más listos dejan en el árbol solo los envoltorios.
+c170|¿Con qué se hace una crucecita en la frente de los niños en la Nochebuena eslovaca?|Con miel|Con ceniza|Con chocolate|Con tinta|La miel es para que sean buenos y queridos.
+c171|¿De qué árbol queman una rama los serbios en Nochebuena?|De roble|De pino|De sauce|De palmera|Se llama badnjak, y sus chispas anuncian suerte.
+c172|¿Qué se esconde en la česnica, el pan navideño serbio?|Una moneda|Una llave|Un botón|Un anillo|Quien la encuentre tendrá un año de suerte.
+c173|¿Cómo debe ser el número de platos en la Nochebuena búlgara?|Impar|Divisible por 10|Exactamente 13|Igual al de invitados|Son platos sin carne, normalmente 7, 9 u 11.
+c174|¿Qué tocan los zampognari, pastores italianos que bajan a las ciudades antes de Navidad?|Gaitas|Arpas|Tambores|Mandolinas|Tocan ante los belenes y las capillitas.
+c175|¿De qué color es la ropa interior que se ponen los italianos en Nochevieja para tener suerte?|Rojo|Verde|Negro|Azul|Lo ideal es que sea nueva.
+c176|¿De qué se hacen los santons, las figuritas provenzales?|De barro|De chocolate|De cristal|De hielo|En los belenes, junto a los santos hay un panadero, un pescador o el alcalde.
+c177|¿Qué se esconde en la galette des rois, el dulce de Reyes francés?|Una figurita|Una llavecita|Pimienta|Una carta de Papá Noel|Quien la encuentra se pone una corona de papel.
+c178|¿Qué reciben los neerlandeses de Sinterklaas con la forma de su inicial?|Chocolate|Jabón|Una vela|Un llavero|Las tiendas cuidan de que todas las letras pesen lo mismo.
+c179|¿Qué gritan los niños británicos a los actores en las pantomimas navideñas?|¡Está detrás de ti!|¡Que duermas bien!|¡Dame un caramelo!|¡Tengo frío!|En inglés: «He’s behind you!».
+c180|¿Qué oficio tenía Tom Smith, inventor de los crackers británicos?|Confitero|Minero|Bombero|Relojero|Se inspiró en unos bombones franceses envueltos en papel.
+c181|¿Cómo llaman los escoceses a la Nochevieja?|=|El haggis es un plato de asadura de oveja.
+c182|¿Quién debe cruzar primero la puerta de una casa escocesa en Año Nuevo?|Un hombre moreno|Un gato pelirrojo|El niño más pequeño|El cartero|Y mejor si trae un trozo de carbón.
+c183|¿Qué pájaro es el protagonista del 26 de diciembre en Irlanda?|El chochín|La cigüeña|El búho|El cisne|Los disfrazados pasean su figura en un palo.
+c184|¿Quién envía cada año a Boston un gran árbol de Navidad en agradecimiento por su ayuda?|Nueva Escocia, en Canadá|El Reino de Noruega|La ciudad de Nueva York|Finlandia|Boston ayudó a Halifax tras la explosión de un barco en 1917.
+c185|¿Qué encienden los colombianos en las calles la noche del 7 de diciembre?|Miles de velas|Árboles de Navidad|Muebles viejos|Antorchas a caballo|Es el Día de las Velitas, el comienzo de la temporada navideña.
+c186|¿Qué hacen el 25 de diciembre en parte de los Andes peruanos durante el Takanakuy?|Pelean a puñetazos para hacer las paces|Bajan en llama|Callan todo el día|Construyen pirámides|Tras la pelea los rivales se abrazan y empiezan el año sin rencores.
+c187|¿Dónde se alzaba el famoso árbol de Navidad gigante de Río de Janeiro?|Sobre el agua|En un estadio|En un túnel|En el tejado del aeropuerto|Flotaba en la laguna Rodrigo de Freitas.
+c188|¿A qué deporte se parece la ganna, el juego navideño de los etíopes?|Al hockey sobre hierba|Al voleibol|Al tenis|Al boxeo|Dice la leyenda que lo jugaron los pastores al saber que había nacido Jesús.
+c189|¿Qué árboles se suelen adornar por Navidad en la India?|Plataneros y mangos|Abedules y robles|Baobabs|Cactus|En las regiones cálidas simplemente no hay coníferas.
+c190|¿En qué país se fabrica la mayoría de los adornos navideños del mundo?|En China|En Finlandia|En Italia|En México|El centro de la producción es la ciudad de Yiwu.
+c191|¿Por qué algunos australianos celebran «Christmas in July»?|Para celebrarla con frío|Para evitar a los canguros|Para ahorrar en regalos|Porque diciembre está prohibido|En el hemisferio sur, julio es pleno invierno.
+c192|¿Qué significa el nombre del atolón Kiritimati, en el Pacífico?|Navidad|Playa blanca|Año Nuevo|Pez grande|Es la palabra «Christmas» escrita en la lengua local.
+c193|¿Cuándo celebra la Navidad la Iglesia apostólica armenia?|El 6 de enero|El 25 de noviembre|El 1 de enero|El 13 de diciembre|La une con la Epifanía.
+c194|¿A qué día trasladó Ucrania en 2023 el festivo oficial de Navidad?|Al 25 de diciembre|Al 7 de enero|Al 6 de diciembre|Al 19 de enero|Antes, durante unos años, fueron festivos los dos días.
+c195|¿Qué arrastran los letones alrededor de la casa y luego queman?|Un tronco|Un trineo sin caballos|Una alfombra vieja|Una cabra de paja|Con él deben arder los problemas del año que se va.
+c196|¿Qué construyen cada año con pan de jengibre los vecinos de Bergen, en Noruega?|Una ciudad entera|Un puente peatonal|Un barco vikingo que navega|La torre de una iglesia|Las casitas las hornean niños, colegios y empresas.
+c197|¿Qué celebran los daneses el primer viernes de noviembre, el J-dag?|La llegada de la cerveza navideña|La primera nieve|El día del erizo|El cumpleaños de Andersen|La cerveza entra en los bares a las 20:59 en punto.
+c198|¿Cómo empiezan el Año Nuevo los daneses?|Saltan desde una silla|Callan durante una hora|Limpian las ventanas|Se bañan en cerveza|A medianoche saltan, literalmente, al año nuevo.
+c199|¿Qué pasean por el barrio muchos colombianos en Nochevieja a medianoche?|Una maleta vacía|Una gallina|Una escalera|Un televisor|Es para tener un año lleno de viajes.
+c200|¿De qué color se visten los brasileños para la Nochevieja en la playa?|De blanco|De negro|De morado|De marrón|El blanco trae paz para el nuevo año.
+c201|¿Cuántas veces suena la campana de los templos japoneses en el cambio de año?|=|Son las tentaciones humanas que hay, según el budismo.
+c202|¿Qué queman los ecuatorianos en Nochevieja a medianoche?|Muñecos del año viejo|Calendarios de pared|Los árboles de los vecinos|Cartas de amor|Muchas veces se parecen a políticos.
+c203|¿Qué baja a medianoche en Nochevieja en Times Square?|Una bola luminosa|Un gran árbol|Una bandera|Un globo de Papá Noel|Se hace desde 1907.
+c204|¿De cosas con qué forma se rodean los filipinos en Año Nuevo?|Redonda|Triangular|De estrella|Alargada|La fruta redonda y los lunares recuerdan a las monedas.
+c205|¿En qué idioma felicitas si dices «Frohe Weihnachten»?|En alemán|En sueco|En húngaro|En neerlandés|Weihnachten significa literalmente «noches santas».
+c206|¿Dónde oirás «Joyeux Noël»?|En Francia|En Portugal|En Grecia|En Turquía|Père Noël es el Papá Noel francés.
+c207|¿En qué país se desea «God Jul»?|En Suecia|En España|En Irlanda|En Albania|Los noruegos dicen lo mismo, y los daneses algo parecido.
+c208|«Feliz Natal» es una felicitación navideña. ¿En qué idioma?|En portugués|En español|En rumano|En catalán|En español decimos «Feliz Navidad».
+c209|¿Quiénes dicen «Veselé Vánoce»?|Los checos|Los lituanos|Los alemanes|Los bielorrusos|Los eslovacos dicen «Veselé Vianoce».
+c210|Alguien te ha escrito «Gleðileg jól» en una postal. ¿Qué idioma es?|Islandés|Estonio|Galés|Maltés|«Jól» es un antiguo nombre de la fiesta de invierno.
+c211|¿Qué pueblo recibe la Navidad con las palabras «Crăciun fericit»?|Los rumanos|Los letones|Los fineses|Los turcos|El rumano es de la misma familia que el italiano y el español.
+c212|¿Quién dice «Linksmų Kalėdų» en Navidad?|Los lituanos|Los letones|Los fineses|Los griegos|Kalėdos tiene el mismo origen que «kolęda», villancico en polaco.
+c213|¿Qué hay que hacer si estás con alguien bajo el muérdago?|Besarse|Bailar|Cambiarse los zapatos|Cantar el himno|En Inglaterra se arrancaba una baya por cada beso.
+c214|¿A qué se llamaba «wassailing» en la antigua costumbre inglesa?|A cantar villancicos con bebida caliente|A una carrera de trineos|A pintar huevos|A cazar zorros|También se cantaba a los manzanos para que dieran mucha fruta.
+c215|¿De qué se rellenan tradicionalmente los uszka, la pasta polaca de Nochebuena?|De setas|De queso|De manzana|De espinacas|Los mejores son los de boletus secos.
+c216|¿De qué pueblo polaco es la carpa con denominación protegida por la UE?|De Zator|De Sopot|De Zakopane|De Augustów|Se cría en el sur de Polonia, en el Valle de la Carpa.
+c217|¿De qué se hace la brzadowa, sopa de los casubios del norte de Polonia?|De fruta seca|De bacalao|De setas|De cebolla|«Brzad» significa fruta en casubio.
+c218|¿De qué país es en realidad el plato navideño polaco «pescado a la griega»?|De Polonia|De Grecia|De Turquía|De Chipre|Los griegos no suelen conocer un plato así.
+c219|¿Qué plato con semillas de amapola y fideos o bollo se come en la región de Poznan?|=|La amapola debía traer abundancia.
+c220|¿Cuánto madura la masa del tradicional pan de jengibre polaco?|Unas semanas|Un cuarto de hora|Una hora|Tres años|Por eso se amasa ya en noviembre.

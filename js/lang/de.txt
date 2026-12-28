@@ -529,3 +529,93 @@ c127|Von welcher Insel stammte die in Schweden so beliebte heilige Lucia?|Von Si
 c128|Wer bringt spanischen Kindern am 6. Januar die Geschenke?|Die Heiligen Drei Könige|Die Zahnfee|Väterchen Frost|Der Osterhase|Am Vorabend ziehen sie in einem bunten Umzug durch die Städte.
 c129|Was stellen spanische Kinder nachts für die Kamele der Könige hin?|Wasser|Schokolade|Teigtaschen|Warme Decken|Für die Könige gibt es etwas Süßes oder ein Gläschen.
 c130|Wer bringt in Tschechien die Geschenke?|=|Das ist das Christkind; ein Glöckchen kündigt es an.
+c131|Was trägt das Mädchen, das als Christkind den Nürnberger Markt eröffnet?|Goldenes Kleid und Krone|Pelz und Mütze|Einen grünen Umhang|Schornsteinfegerkluft|Die Nürnberger wählen es alle zwei Jahre.
+c132|Was leckt der isländische Schelm Þvörusleikir ab?|Holzlöffel|Eiszapfen|Fensterscheiben|Kalte Türklinken|Jeder der 13 Brüder hat seine eigene Schwäche.
+c133|Womit nervt der isländische Schelm Hurðaskellir?|Er knallt Türen zu|Er versteckt Schuhe|Er macht das Licht aus|Er klingelt um Mitternacht|Am liebsten, wenn alle schlafen.
+c134|Wer sitzt laut einem Buch auf dem Regal und petzt beim Weihnachtsmann?|Ein Elf|Ein Schneemann|Ein Engelchen|Ein Teddy|„The Elf on the Shelf“ kam in den USA nach 2005 in Mode.
+c135|Wer schüttelt im Märchen die Betten aus, damit es auf der Erde schneit?|Frau Holle|Baba Jaga|Däumelinchen|Dornröschen|Aufgeschrieben haben es die Brüder Grimm.
+c136|Was macht die Alpenhexe Perchta mit Faulpelzen in den Nächten nach Weihnachten?|Sie stopft ihnen Stroh in den Bauch|Sie verwandelt sie in Schneemänner|Sie klaut ihnen die Träume|Sie bemalt ihnen die Gesichter|Die Fleißigen belohnt sie dafür mit einer Silbermünze.
+c137|Wer bringt der Tradition nach in Südpolen, etwa in Krakau, die Geschenke?|Ein Engelchen|Der Sternmann|Väterchen Frost|Ein Zwerg|In Polen sind mindestens mehrere Gabenbringer unterwegs.
+c138|Was trägt der Sternmann aus der Gegend um Posen traditionell?|Einen Schafpelz|Eine Rüstung|Eine weiße Schürze|Eine Bergmannstracht|Er fragt Kinder nach einem Gebet oder Gedicht und hat manchmal eine Rute dabei.
+c139|Was hat Hoteiosho, Japans Weihnachtsgast, am Hinterkopf?|Augen|Eine zweite Nase|Ein Glöckchen|Einen Lampion|So sieht er, ob die Kinder brav sind.
+c140|Von welchem Wort kommt Kris Kringle, ein Name des Weihnachtsmanns in den USA?|=|Christkindl ist das Jesuskind; deutsche Auswanderer nahmen es mit über den Ozean.
+c141|Was bereut die russische Babuschka der Legende nach?|Nicht mit den Weisen gegangen zu sein|Den Stock verloren zu haben|Den Lebkuchen verbrannt zu haben|Ein Rentier verjagt zu haben|Seitdem sucht sie das Kind und lässt den Kleinen Geschenke da.
+c142|Wer war der heilige Stephanus, an den man am 26. Dezember denkt?|Der erste Märtyrer|Der erste Papst|Ein König von Böhmen|Der Bruder von Nikolaus|Seine Geschichte steht in der Apostelgeschichte.
+c143|Was tragen die Elfen, die Helfer des Weihnachtsmanns, auf dem Kopf?|Spitze Mützen|Wikingerhelme|Blumenkränze|Baskenmützen|Oft hängt ein Glöckchen dran.
+c144|Was bedeuten die Rentiernamen Donder und Blitzen?|Donner und Blitz|Tag und Nacht|Schnee und Eis|Salz und Pfeffer|Sie kommen aus dem Niederländischen und Deutschen.
+c145|Womit knallen die Dziady Żywieckie, maskierte Neujahrsnarren aus Südpolen?|Mit Peitschen|Mit Kanonen|Mit Bögen|Mit Schleudern|Sie kommen aus der Gegend um Żywiec und Milówka.
+c146|Welches Tier führt der rumänische Neujahrszug Ursul von Haus zu Haus?|Einen Bären|Einen Hirsch|Einen Drachen|Eine Gans|Die Tänzer tragen echte Bärenfelle.
+c147|Worum geht es beim Spiel der verkleideten „Mummers“ in Neufundland?|Der Gastgeber rät, wer sie sind|Sie stehlen den Baum|Sie fahren Skirennen|Sie bauen ein Iglu|Die Gäste verstellen sogar die Stimme, damit niemand sie erkennt.
+c148|Wie sieht der skandinavische Tomte aus?|Ein kleiner Bärtiger mit Mütze|Ein Riese mit Hörnern|Eine Frau in Weiß|Ein sprechender Elch|Er kümmert sich um Hof und Tiere.
+c149|Was trägt der niederländische Sinterklaas auf dem Kopf?|Eine Bischofsmitra|Eine Bommelmütze|Einen Zylinder|Eine Dornenkrone|Schließlich ist er der heilige Bischof Nikolaus.
+c150|Wer ist Leppalúði, der Mann der isländischen Trollfrau Grýla?|Ein Faulpelz in der Höhle|Der Elfenkönig|Ein tapferer Fischer|Ein Dichter|Die ganze Arbeit überlässt er seiner Frau.
+c151|Welche Gestalt mit Sense und Knochen tritt in polnischen Herodesspielen auf?|Der Tod|Der Winter|Marzanna|Die Nacht|Er schlägt dem bösen König den Kopf ab.
+c152|Wessen Schutzpatron ist der heilige Nikolaus unter anderem?|Der Seeleute|Der Astronauten|Der Friseure|Der Programmierer|Er behütet auch Kinder, unverheiratete Frauen und Kaufleute.
+c153|Welcher Zeichner prägte im 19. Jahrhundert das Aussehen des amerikanischen Weihnachtsmanns?|=|Er zeichnete ihn für die Zeitschrift „Harper’s Weekly“. Geboren wurde er in Landau in der Pfalz.
+c154|Was verläuft direkt am Weihnachtsmanndorf in Rovaniemi?|Der Polarkreis|Der Äquator|Die Grenze zu Polen|Der Wendekreis des Krebses|Touristen lassen sich auf der weißen Linie fotografieren.
+c155|Wie kommt der Weihnachtsmann nach amerikanischer Tradition ins Haus?|Durch den Schornstein|Durch den Keller|Durch die Garage|Durchs Küchenfenster|So steht es 1823 in einem berühmten Gedicht über die Nacht vor Weihnachten.
+c156|Was hängen amerikanische Kinder für die Geschenke an den Kamin?|Strümpfe|Mützen|Körbchen|Einkaufstaschen|Der Legende nach warf Nikolaus Gold in Strümpfe, die zum Trocknen hingen.
+c157|Wo treffen sich jedes Jahr im Juli Weihnachtsmänner aus aller Welt?|Bei Kopenhagen|In Rom|In Zakopane|In Sydney|Sie kommen im Vergnügungspark Bakken zusammen.
+c158|Was stellen französische Kinder für Père Noël unter den Baum oder an den Kamin?|Schuhe|Socken|Hüte|Kissen|Morgens liegen die Geschenke darin oder daneben.
+c159|Was machten die Briten früher mit Briefen an den Weihnachtsmann, damit sie ankamen?|Im Kamin verbrennen|Im Garten vergraben|Ins Meer werfen|Dem Postboten mit einer Gans geben|Die Nachricht sollte mit dem Rauch davonfliegen.
+c160|Was tat Nikolaus der Legende nach beim Konzil von Nicäa?|Er ohrfeigte den Ketzer Arius|Er schlief auf der Treppe ein|Er verteilte Spielzeug an alle|Er sang ein Weihnachtslied|Dafür soll er kurz im Gefängnis gesessen haben.
+c161|Was hat der Nikolaus im berühmten Gedicht von 1823 zwischen den Zähnen?|Eine Pfeife|Eine Rose|Eine Möhre|Eine Trillerpfeife|Der Rauch lag wie ein Kranz um seinen Kopf.
+c162|Was wird an Heiligabend um zwölf Uhr im finnischen Turku feierlich verkündet?|Der Weihnachtsfrieden|Die Lottozahlen|Das Wetter|Das Ende des Winters|Die Tradition reicht ins Mittelalter zurück und wird im Fernsehen übertragen.
+c163|Welche Form hat die philippinische Laterne Parol traditionell?|Stern|Fisch|Herz|Schiff|Früher leuchtete sie den Weg zu den Frühmessen.
+c164|Welchen Papierschmuck flechten die Dänen für den Baum?|Herzen|Kleeblätter|Schiffe|Kronen|Eines der ältesten machte Hans Christian Andersen.
+c165|Welche Stadt veranstaltet den Striezelmarkt, einen der ältesten Weihnachtsmärkte?|Dresden|Wien|Prag|Danzig|Zum ersten Mal erwähnt wurde er 1434.
+c166|Was dreht die hölzerne Weihnachtspyramide aus dem Erzgebirge?|Die Wärme der Kerzen|Wasser|Eine Feder|Wind vom Fenster|Warme Luft bewegt das Flügelrad an der Spitze.
+c167|Was kommt aus dem Mund des hölzernen Räuchermännchens?|Rauch vom Räucherkerzchen|Wasser|Ein Weihnachtslied|Bonbons|Das Räucherkerzchen steht im Bauch der Figur.
+c168|Was verspricht man tschechischen Kindern, wenn sie an Heiligabend bis zum Abendessen fasten?|Sie sehen ein goldenes Ferkel|Sie wachsen über Nacht|Sie treffen den kleinen Maulwurf|Sie bekommen ein Pferd|Bis zum Abend durchzuhalten soll schwer sein.
+c169|Was hängen die Ungarn an den Baum und naschen es die ganzen Feiertage?|Szaloncukor-Konfekt|Würstchen|Paprikas|Trockenfisch|Schlaumeier lassen nur die Papierchen hängen.
+c170|Womit macht man slowakischen Kindern an Heiligabend ein Kreuzchen auf die Stirn?|Mit Honig|Mit Asche|Mit Schokolade|Mit Tinte|Der Honig soll sie gut und beliebt machen.
+c171|Den Ast welches Baumes verbrennen die Serben an Heiligabend?|Eiche|Kiefer|Weide|Palme|Er heißt Badnjak, und die Funken verheißen Glück.
+c172|Was versteckt man in Česnica, dem serbischen Weihnachtsbrot?|Eine Münze|Einen Schlüssel|Einen Knopf|Einen Ring|Wer sie findet, hat ein glückliches Jahr.
+c173|Wie muss die Zahl der Gerichte an einem bulgarischen Heiligabend sein?|Ungerade|Durch 10 teilbar|Genau 13|So groß wie die Zahl der Gäste|Die Gerichte sind fleischlos, meist sind es 7, 9 oder 11.
+c174|Was spielen die Zampognari, italienische Hirten, die vor Weihnachten in die Städte kommen?|Dudelsack|Harfe|Trommel|Mandoline|Sie spielen vor Krippen und Bildstöcken.
+c175|Welche Farbe hat die Unterwäsche, die Italiener an Silvester als Glücksbringer tragen?|Rot|Grün|Schwarz|Blau|Am besten sollte sie neu sein.
+c176|Woraus macht man die provenzalischen Santons-Figuren?|Aus Ton|Aus Schokolade|Aus Glas|Aus Eis|In der Krippe stehen neben den Heiligen auch Bäcker, Fischer oder Bürgermeister.
+c177|Was versteckt man in der Galette des Rois, dem französischen Dreikönigskuchen?|Eine kleine Figur|Ein Schlüsselchen|Pfeffer|Einen Brief vom Weihnachtsmann|Wer sie findet, setzt eine Papierkrone auf.
+c178|Was bekommen Niederländer von Sinterklaas in Form ihres Anfangsbuchstabens?|Schokolade|Seife|Eine Kerze|Einen Schlüsselanhänger|Die Läden achten darauf, dass alle Buchstaben gleich viel wiegen.
+c179|Was rufen britische Kinder den Schauspielern bei der Weihnachtspantomime zu?|Er steht hinter dir!|Schlaf gut!|Gib mir ein Bonbon!|Mir ist kalt!|Auf Englisch: „He’s behind you!“
+c180|Was war Tom Smith, der Erfinder der britischen Knallbonbons, von Beruf?|Zuckerbäcker|Bergmann|Feuerwehrmann|Uhrmacher|Französische Bonbons in Papier brachten ihn auf die Idee.
+c181|Wie nennen die Schotten Silvester?|=|Haggis ist ein Gericht aus Schafsinnereien.
+c182|Wer sollte im neuen Jahr als Erster über die Schwelle eines schottischen Hauses treten?|Ein dunkelhaariger Mann|Ein roter Kater|Das jüngste Kind|Der Briefträger|Am besten bringt er ein Stück Kohle mit.
+c183|Welcher Vogel ist in Irland der Held des 26. Dezember?|Der Zaunkönig|Der Storch|Die Eule|Der Schwan|Verkleidete ziehen mit seiner Figur am Stock umher.
+c184|Wer schickt Boston jedes Jahr einen großen Weihnachtsbaum als Dank für Hilfe?|Nova Scotia in Kanada|Das Königreich Norwegen|Die Stadt New York|Finnland|Boston half Halifax 1917 nach der Explosion eines Schiffes.
+c185|Was zünden Kolumbianer am Abend des 7. Dezember auf den Straßen an?|Tausende Kerzen|Weihnachtsbäume|Alte Möbel|Fackeln zu Pferd|Das ist der Día de las Velitas, der Auftakt der Weihnachtszeit.
+c186|Was tun Menschen in Teilen der peruanischen Anden am 25. Dezember bei Takanakuy?|Sie prügeln sich zur Versöhnung|Sie reiten auf Lamas bergab|Sie schweigen den ganzen Tag|Sie bauen Pyramiden|Nach dem Kampf umarmt man sich und startet ohne Groll ins Jahr.
+c187|Wo stand der berühmte Riesenbaum von Rio de Janeiro?|Auf dem Wasser|Im Stadion|In einem Tunnel|Auf dem Flughafendach|Er schwamm auf der Lagune Rodrigo de Freitas.
+c188|An welchen Sport erinnert Ganna, das Weihnachtsspiel der Äthiopier?|Feldhockey|Volleyball|Tennis|Boxen|Der Legende nach spielten es die Hirten bei der Nachricht von Jesu Geburt.
+c189|Welche Bäume schmückt man in Indien oft zu Weihnachten?|Bananen- und Mangobäume|Birken und Eichen|Affenbrotbäume|Kakteen|In den warmen Regionen gibt es schlicht keine Nadelbäume.
+c190|In welchem Land entsteht der meiste Weihnachtsschmuck der Welt?|In China|In Finnland|In Italien|In Mexiko|Das Zentrum der Produktion ist die Stadt Yiwu.
+c191|Warum feiern manche Australier „Christmas in July“?|Um im Kühlen zu feiern|Um Kängurus auszuweichen|Um an Geschenken zu sparen|Weil der Dezember dort verboten ist|Auf der Südhalbkugel ist im Juli tiefster Winter.
+c192|Was bedeutet der Name des Pazifikatolls Kiritimati?|Weihnachten|Weißer Strand|Neujahr|Großer Fisch|Es ist das Wort „Christmas“ in der Schreibweise der Einheimischen.
+c193|Wann feiert die Armenische Apostolische Kirche Weihnachten?|Am 6. Januar|Am 25. November|Am 1. Januar|Am 13. Dezember|Sie verbindet es mit dem Fest der Erscheinung des Herrn.
+c194|Auf welchen Tag verlegte die Ukraine 2023 den staatlichen Weihnachtsfeiertag?|Auf den 25. Dezember|Auf den 7. Januar|Auf den 6. Dezember|Auf den 19. Januar|Einige Jahre davor waren beide Tage frei.
+c195|Was ziehen die Letten traditionell ums Haus und verbrennen es dann?|Einen Holzklotz|Einen Schlitten ohne Pferde|Einen alten Teppich|Einen Strohbock|Mit ihm sollen die Sorgen des alten Jahres verbrennen.
+c196|Was bauen die Menschen im norwegischen Bergen jedes Jahr aus Lebkuchen?|Eine ganze Stadt|Eine Fußgängerbrücke|Ein schwimmfähiges Wikingerschiff|Einen Kirchturm|Die Häuschen backen Kinder, Schulen und Firmen.
+c197|Was feiern die Dänen am ersten Freitag im November, dem J-Dag?|Den Start des Weihnachtsbiers|Den ersten Schnee|Den Tag des Igels|Andersens Geburtstag|Das Bier rollt pünktlich um 20:59 Uhr in die Kneipen.
+c198|Wie beginnen die Dänen das neue Jahr?|Sie springen vom Stuhl|Sie schweigen eine Stunde|Sie putzen Fenster|Sie baden in Bier|Um Mitternacht springen sie wortwörtlich ins neue Jahr.
+c199|Was tragen viele Kolumbianer an Silvester um Mitternacht durchs Viertel?|Einen leeren Koffer|Ein Huhn|Eine Leiter|Einen Fernseher|Das soll ein Jahr voller Reisen bringen.
+c200|Welche Farbe tragen Brasilianer an Silvester am Strand?|Weiß|Schwarz|Lila|Braun|Weiß soll Frieden im neuen Jahr bringen.
+c201|Wie oft schlägt die Glocke japanischer Tempel zum Jahreswechsel?|=|So viele menschliche Versuchungen gibt es laut Buddhismus.
+c202|Was verbrennen Ecuadorianer an Silvester um Mitternacht?|Puppen des alten Jahres|Wandkalender|Die Bäume der Nachbarn|Liebesbriefe|Die Puppen sehen oft aus wie Politiker.
+c203|Was senkt sich an Silvester um Mitternacht auf dem Times Square?|Eine leuchtende Kugel|Ein großer Baum|Eine Flagge|Ein Weihnachtsmannballon|Den Brauch gibt es seit 1907.
+c204|Mit Dingen welcher Form umgeben sich Filipinos an Neujahr?|Runden|Dreieckigen|Sternförmigen|Länglichen|Rundes Obst und Punkte erinnern an Münzen.
+c205|Was heißt „Weihnachten“ eigentlich ganz wörtlich?|Heilige Nächte|Weiße Nächte|Weite Nächte|Weise Nächte|Im Wort steckt das alte „wîh“, also heilig.
+c206|Wo hört man „Joyeux Noël“?|In Frankreich|In Portugal|In Griechenland|In der Türkei|Père Noël ist der französische Weihnachtsmann.
+c207|In welchem Land wünscht man „God Jul“?|In Schweden|In Spanien|In Irland|In Albanien|Die Norweger sagen es genauso, die Dänen ganz ähnlich.
+c208|„Feliz Natal“ ist ein Weihnachtsgruß. In welcher Sprache?|Portugiesisch|Spanisch|Rumänisch|Katalanisch|Die Spanier sagen „Feliz Navidad“.
+c209|Wer sagt „Veselé Vánoce“?|Die Tschechen|Die Litauer|Die Schweden|Die Belarussen|Die Slowaken sagen „Veselé Vianoce“.
+c210|Jemand hat dir „Gleðileg jól“ auf die Karte geschrieben. Welche Sprache ist das?|Isländisch|Estnisch|Walisisch|Maltesisch|„Jól“ ist ein alter Name für das Winterfest.
+c211|Welches Volk begrüßt Weihnachten mit „Crăciun fericit“?|Die Rumänen|Die Letten|Die Finnen|Die Türken|Rumänisch gehört zur selben Familie wie Italienisch und Spanisch.
+c212|Wer sagt zu Weihnachten „Linksmų Kalėdų“?|Die Litauer|Die Letten|Die Finnen|Die Griechen|Kalėdos hat denselben Ursprung wie „kolęda“, das polnische Wort für Weihnachtslied.
+c213|Was muss man tun, wenn man mit jemandem unter dem Mistelzweig steht?|Sich küssen|Tanzen|Die Schuhe tauschen|Die Hymne singen|In England pflückte man für jeden Kuss eine Beere.
+c214|Was nannte man im alten England „Wassailing“?|Umhersingen mit heißem Getränk|Schlittenfahren|Eierbemalen|Die Fuchsjagd|Man sang auch den Apfelbäumen vor, damit sie gut trugen.
+c215|Womit füllt man traditionell Uszka, die kleinen polnischen Teigtaschen zu Heiligabend?|Mit Pilzen|Mit Käse|Mit Apfel|Mit Spinat|Am besten sind getrocknete Steinpilze.
+c216|Aus welchem polnischen Ort kommt der Karpfen mit EU-geschütztem Namen?|Aus Zator|Aus Sopot|Aus Zakopane|Aus Augustów|Man züchtet ihn in Südpolen, im Karpfental.
+c217|Woraus kocht man Brzadowa, eine Suppe der Kaschuben in Nordpolen?|Aus Dörrobst|Aus Dorsch|Aus Pilzen|Aus Zwiebeln|„Brzad“ heißt auf Kaschubisch Obst.
+c218|Aus welchem Land kommt das polnische Weihnachtsgericht „Fisch auf griechische Art“ wirklich?|Aus Polen|Aus Griechenland|Aus der Türkei|Aus Zypern|Die Griechen kennen so ein Gericht eher nicht.
+c219|Welches Gericht mit Mohn und Nudeln oder Brötchen isst man in der Gegend um Posen?|=|Der Mohn sollte Wohlstand bringen.
+c220|Wie lange reift der Teig für traditionellen altpolnischen Lebkuchen?|Einige Wochen|Eine Viertelstunde|Eine Stunde|Drei Jahre|Deshalb knetet man ihn schon im November.

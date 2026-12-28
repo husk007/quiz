@@ -529,3 +529,93 @@ c127|De quelle île venait sainte Lucie, si aimée en Suède ?|De Sicile|D’Isl
 c128|Qui apporte les cadeaux aux petits Espagnols le 6 janvier ?|Les Rois mages|La petite souris|Grand-père Gel|Le lapin de Pâques|La veille, ils traversent les villes dans un défilé haut en couleur.
 c129|Que laissent les petits Espagnols la nuit pour les chameaux des Rois mages ?|De l’eau|Du chocolat|Des raviolis|Des couvertures chaudes|Aux Rois, on laisse une douceur ou un petit verre.
 c130|Qui apporte les cadeaux en Tchéquie ?|=|C’est l’Enfant Jésus ; une clochette annonce sa venue.
+c131|Que porte la jeune fille qui ouvre le marché de Nuremberg en Christkind ?|Une robe dorée et une couronne|Une fourrure et un bonnet|Une cape verte|Une tenue de ramoneur|Les habitants l’élisent tous les deux ans.
+c132|Que lèche le farceur islandais Þvörusleikir ?|Les cuillères en bois|Les stalactites de glace|Les vitres|Les poignées froides|Chacun des 13 frères a son péché mignon.
+c133|Comment le farceur islandais Hurðaskellir embête-t-il les gens ?|Il claque les portes|Il cache les chaussures|Il éteint la lumière|Il sonne à minuit|Il préfère le faire quand tout le monde dort.
+c134|Qui, d’après un livre, reste assis sur l’étagère et rapporte tout au père Noël ?|Un lutin|Un bonhomme de neige|Un angelot|Un ourson|« The Elf on the Shelf » est devenu à la mode aux États-Unis après 2005.
+c135|Qui secoue les édredons dans un conte, ce qui fait neiger sur la terre ?|Dame Holle|Baba Yaga|La Petite Poucette|La Belle au bois dormant|Le conte a été recueilli par les frères Grimm.
+c136|Que fait la sorcière alpine Perchta aux paresseux, les nuits après Noël ?|Elle leur bourre le ventre de paille|Elle les change en bonshommes de neige|Elle leur vole leurs rêves|Elle leur peint le visage|Les travailleurs, eux, reçoivent une pièce d’argent.
+c137|Qui, selon la tradition, apporte les cadeaux dans le sud de la Pologne, à Cracovie par exemple ?|Un petit ange|L’Homme à l’étoile|Grand-père Gel|Un nain|En Pologne, au moins plusieurs personnages apportent les cadeaux.
+c138|Que porte traditionnellement l’Homme à l’étoile de la région polonaise de Poznań ?|Une peau de mouton|Une armure|Un tablier blanc|Une tenue de mineur|Il demande aux enfants une prière ou un poème et a parfois une verge.
+c139|Qu’a derrière la tête Hoteiosho, le visiteur de Noël japonais ?|Des yeux|Un deuxième nez|Une clochette|Un lampion|Il voit ainsi si les enfants sont sages.
+c140|De quel mot vient Kris Kringle, un nom du père Noël aux États-Unis ?|Christkindl|Krampus|Kringel, c’est-à-dire bretzel|Kristall|Christkindl veut dire « Enfant Jésus » en allemand.
+c141|Que regrette la Babouchka russe, selon la légende ?|De ne pas avoir suivi les mages|D’avoir perdu sa canne|D’avoir brûlé un gâteau|D’avoir chassé un renne|Depuis, elle cherche l’Enfant et laisse des cadeaux aux petits.
+c142|Qui était saint Étienne, fêté le 26 décembre ?|Le premier martyr|Le premier pape|Un roi de Bohême|Le frère de saint Nicolas|Son histoire est racontée dans les Actes des Apôtres.
+c143|Que portent sur la tête les lutins, assistants du père Noël ?|Des bonnets pointus|Des casques de Vikings|Des couronnes de fleurs|Des bérets|Souvent avec un grelot au bout.
+c144|Que veulent dire les noms des rennes Donder et Blitzen ?|Tonnerre et Éclair|Jour et Nuit|Neige et Glace|Sel et Poivre|Ils viennent du néerlandais et de l’allemand.
+c145|Que font claquer les Dziady Żywieckie, joyeux masqués du Nouvel An dans le sud de la Pologne ?|Des fouets|Des canons|Des arcs|Des frondes|Ils viennent des environs de Żywiec et de Milówka.
+c146|Quel animal mène-t-on de maison en maison dans le cortège roumain Ursul ?|Un ours|Un cerf|Un dragon|Une oie|Les danseurs portent de vraies peaux d’ours.
+c147|En quoi consiste le jeu des « mummers » masqués à Terre-Neuve ?|L’hôte devine qui ils sont|Ils volent le sapin|Ils font la course à ski|Ils bâtissent un igloo|Les invités changent même de voix pour ne pas être reconnus.
+c148|À quoi ressemble le tomte scandinave ?|Un petit barbu en bonnet|Un géant à cornes|Une femme en blanc|Un élan qui parle|Il veille sur la ferme et les animaux.
+c149|Que porte sur la tête le Sinterklaas néerlandais ?|Une mitre d’évêque|Un bonnet à pompon|Un haut-de-forme|Une couronne d’épines|Après tout, c’est l’évêque saint Nicolas.
+c150|Qui est Leppalúði, le mari de l’ogresse islandaise Grýla ?|Un paresseux au fond d’une grotte|Le roi des elfes|Un vaillant pêcheur|Un poète|Il laisse tout le travail à sa femme.
+c151|Quel squelette avec une faux joue dans les spectacles polonais d’Hérode ?|La Mort|L’Hiver|Marzanna|La Nuit|Elle coupe la tête du méchant roi.
+c152|De qui saint Nicolas est-il le patron, entre autres ?|Des marins|Des astronautes|Des coiffeurs|Des programmeurs|Il protège aussi les enfants, les filles à marier et les marchands.
+c153|Quel dessinateur a fixé au XIXe siècle l’allure du père Noël américain ?|=|Il le dessinait pour l’hebdomadaire « Harper’s Weekly ».
+c154|Qu’est-ce qui passe juste à côté du village du père Noël à Rovaniemi ?|Le cercle polaire|L’équateur|La frontière polonaise|Le tropique du Cancer|Les touristes se font photographier sur la ligne blanche.
+c155|Par où le père Noël entre-t-il dans les maisons, dans la tradition américaine ?|Par la cheminée|Par la cave|Par le garage|Par la fenêtre de la cuisine|C’est ce que dit un célèbre poème de 1823 sur la nuit de Noël.
+c156|Que suspendent les petits Américains à la cheminée pour les cadeaux ?|Des chaussettes|Des bonnets|Des paniers|Des sacs de courses|Selon la légende, saint Nicolas jeta de l’or dans des bas qui séchaient.
+c157|Où a lieu chaque année en juillet le congrès mondial des pères Noël ?|Près de Copenhague|À Rome|À Zakopane|À Sydney|Ils se retrouvent au parc d’attractions Bakken.
+c158|Que laissent les petits Français sous le sapin ou près de la cheminée pour le père Noël ?|Leurs chaussures|Leurs chaussettes|Leurs chapeaux|Leurs oreillers|Le matin, les cadeaux sont dedans ou à côté.
+c159|Que faisaient autrefois les Britanniques des lettres au père Noël pour qu’elles arrivent ?|Ils les brûlaient dans la cheminée|Ils les enterraient au jardin|Ils les jetaient à la mer|Ils les donnaient au facteur avec une oie|Le message devait s’envoler avec la fumée.
+c160|Qu’aurait fait saint Nicolas au concile de Nicée, selon la légende ?|Giflé l’hérétique Arius|Dormi dans l’escalier|Distribué des jouets à tous|Chanté un cantique|Cela lui aurait valu un court séjour en prison.
+c161|Que tient saint Nicolas entre les dents dans le célèbre poème de 1823 ?|Une pipe|Une rose|Une carotte|Un sifflet|La fumée entourait sa tête comme une couronne.
+c162|Que proclame-t-on solennellement à midi le 24 décembre à Turku, en Finlande ?|La paix de Noël|Les résultats du loto|La météo|La fin de l’hiver|La tradition remonte au Moyen Âge et passe à la télévision.
+c163|Quelle forme a traditionnellement la lanterne philippine parol ?|Une étoile|Un poisson|Un cœur|Un bateau|Elle éclairait autrefois le chemin des messes de l’aube.
+c164|Quelles décorations en papier les Danois tressent-ils pour le sapin ?|Des cœurs|Des trèfles|Des bateaux|Des couronnes|L’une des plus anciennes est de Hans Christian Andersen.
+c165|Quelle ville organise le Striezelmarkt, l’un des plus vieux marchés de Noël ?|Dresde|Vienne|Prague|Gdańsk|La première mention date de 1434.
+c166|Qu’est-ce qui fait tourner la pyramide de Noël en bois des monts Métallifères ?|La chaleur des bougies|L’eau|Un ressort|Le vent de la fenêtre|L’air chaud actionne l’hélice du sommet.
+c167|Que sort-il de la bouche du Räuchermann, le petit bonhomme en bois allemand ?|De la fumée d’encens|De l’eau|Un chant de Noël|Des bonbons|On place un cône d’encens à l’intérieur.
+c168|Que promet-on aux petits Tchèques s’ils jeûnent jusqu’au dîner du 24 décembre ?|Ils verront un cochon d’or|Ils grandiront dans la nuit|Ils rencontreront la Petite Taupe|Ils recevront un cheval|Il paraît que c’est dur de tenir jusqu’au soir.
+c169|Que suspendent les Hongrois au sapin pour le grignoter pendant toutes les fêtes ?|Des bonbons szaloncukor|Des saucisses|Des piments|Du poisson séché|Les malins ne laissent sur l’arbre que les papiers.
+c170|Avec quoi trace-t-on une petite croix sur le front des enfants, au réveillon slovaque ?|Du miel|De la cendre|Du chocolat|De l’encre|Le miel doit les rendre gentils et aimés de tous.
+c171|De quel arbre les Serbes brûlent-ils une branche la veille de Noël ?|Du chêne|Du pin|Du saule|Du palmier|On l’appelle badnjak, et ses étincelles portent bonheur.
+c172|Que cache-t-on dans la česnica, le pain de Noël serbe ?|Une pièce|Une clé|Un bouton|Une bague|Qui la trouve aura une année de chance.
+c173|Quel doit être le nombre de plats au réveillon bulgare ?|Impair|Divisible par 10|13 exactement|Égal au nombre d’invités|Les plats sont sans viande : souvent 7, 9 ou 11.
+c174|De quoi jouent les zampognari, bergers italiens qui descendent en ville avant Noël ?|De la cornemuse|De la harpe|Du tambour|De la mandoline|Ils jouent devant les crèches et les petites chapelles.
+c175|De quelle couleur sont les sous-vêtements que les Italiens portent au Nouvel An pour la chance ?|Rouge|Vert|Noir|Bleu|Le mieux, c’est qu’ils soient neufs.
+c176|En quoi sont faits les santons de Provence ?|En argile|En chocolat|En verre|En glace|Dans la crèche, le boulanger, le pêcheur ou le maire côtoient les saints.
+c177|Que cache-t-on dans la galette des Rois ?|Une petite figurine|Une petite clé|Du poivre|Une lettre du père Noël|Autrefois, c’était une vraie fève ; celui qui la trouve porte la couronne.
+c178|Que reçoivent les Néerlandais de Sinterklaas, en forme de leur initiale ?|Du chocolat|Du savon|Une bougie|Un porte-clés|Les magasins veillent à ce que toutes les lettres pèsent autant.
+c179|Que crient les petits Britanniques aux acteurs des pantomimes de Noël ?|Il est derrière toi !|Dors bien !|Donne-moi un bonbon !|J’ai froid !|En anglais : « He’s behind you! ».
+c180|Quel était le métier de Tom Smith, inventeur des crackers britanniques ?|Confiseur|Mineur|Pompier|Horloger|Des bonbons français en papillote l’ont inspiré.
+c181|Comment les Écossais appellent-ils le réveillon du Nouvel An ?|=|Le haggis est un plat d’abats de mouton.
+c182|Qui devrait franchir le premier le seuil d’une maison écossaise au Nouvel An ?|Un homme brun|Un chat roux|Le plus jeune enfant|Le facteur|Encore mieux s’il apporte un morceau de charbon.
+c183|Quel oiseau est le héros du 26 décembre en Irlande ?|Le troglodyte|La cigogne|La chouette|Le cygne|Des gens déguisés promènent son effigie au bout d’un bâton.
+c184|Qui envoie chaque année un grand sapin à Boston pour la remercier de son aide ?|La Nouvelle-Écosse, au Canada|Le royaume de Norvège|La ville de New York|La Finlande|Boston a aidé Halifax après l’explosion d’un navire en 1917.
+c185|Qu’allument les Colombiens dans les rues le soir du 7 décembre ?|Des milliers de bougies|Des sapins de Noël|De vieux meubles|Des torches à cheval|C’est le Día de las Velitas, le début de la saison de Noël.
+c186|Que font les habitants d’une partie des Andes péruviennes le 25 décembre, au Takanakuy ?|Ils se battent à poings nus pour se réconcilier|Ils dévalent à dos de lama|Ils se taisent toute la journée|Ils bâtissent des pyramides|Après le combat, on s’embrasse et on commence l’année sans rancune.
+c187|Où se dressait le célèbre sapin géant de Rio de Janeiro ?|Sur l’eau|Dans un stade|Dans un tunnel|Sur le toit de l’aéroport|Il flottait sur la lagune Rodrigo de Freitas.
+c188|À quel sport ressemble la ganna, le jeu de Noël des Éthiopiens ?|Au hockey sur gazon|Au volley|Au tennis|À la boxe|Selon la légende, les bergers y jouèrent en apprenant la naissance de Jésus.
+c189|Quels arbres décore-t-on souvent pour Noël en Inde ?|Bananiers et manguiers|Bouleaux et chênes|Baobabs|Cactus|Dans les régions chaudes, il n’y a tout simplement pas de conifères.
+c190|Dans quel pays fabrique-t-on la plupart des décorations de Noël du monde ?|En Chine|En Finlande|En Italie|Au Mexique|Le centre de production est la ville de Yiwu.
+c191|Pourquoi certains Australiens fêtent-ils « Christmas in July » ?|Pour fêter Noël au frais|Pour éviter les kangourous|Pour économiser sur les cadeaux|Parce que décembre est interdit|Dans l’hémisphère Sud, juillet est en plein hiver.
+c192|Que veut dire le nom de Kiritimati, un atoll du Pacifique ?|Noël|Plage blanche|Nouvel An|Grand poisson|C’est le mot « Christmas » écrit dans la langue locale.
+c193|Quand l’Église apostolique arménienne fête-t-elle Noël ?|Le 6 janvier|Le 25 novembre|Le 1er janvier|Le 13 décembre|Elle le réunit avec l’Épiphanie.
+c194|À quelle date l’Ukraine a-t-elle déplacé le jour férié de Noël en 2023 ?|Au 25 décembre|Au 7 janvier|Au 6 décembre|Au 19 janvier|Pendant quelques années, les deux jours étaient fériés.
+c195|Que traînent les Lettons autour de la maison avant de le brûler ?|Une bûche|Un traîneau sans chevaux|Un vieux tapis|Un bouc de paille|Les soucis de l’année passée doivent brûler avec.
+c196|Que construisent en pain d’épices, chaque année, les habitants de Bergen, en Norvège ?|Une ville entière|Un pont pour piétons|Un drakkar qui flotte|Un clocher|Les maisonnettes sont faites par des enfants, des écoles et des entreprises.
+c197|Que fêtent les Danois le premier vendredi de novembre, le J-dag ?|La sortie de la bière de Noël|La première neige|La journée du hérisson|L’anniversaire d’Andersen|La bière arrive dans les bars à 20 h 59 précises.
+c198|Comment les Danois commencent-ils la nouvelle année ?|Ils sautent d’une chaise|Ils se taisent une heure|Ils lavent les vitres|Ils se baignent dans la bière|À minuit, ils sautent littéralement dans la nouvelle année.
+c199|Que promènent dans le quartier beaucoup de Colombiens au Nouvel An à minuit ?|Une valise vide|Une poule|Une échelle|Un téléviseur|Cela doit garantir une année pleine de voyages.
+c200|De quelle couleur s’habillent les Brésiliens pour le réveillon sur la plage ?|En blanc|En noir|En violet|En marron|Le blanc doit apporter la paix pour la nouvelle année.
+c201|Combien de coups sonne la cloche des temples japonais au passage à la nouvelle année ?|=|C’est, selon le bouddhisme, le nombre des tentations humaines.
+c202|Que brûlent les Équatoriens au Nouvel An à minuit ?|Des mannequins de l’année passée|Des calendriers muraux|Les sapins des voisins|Des lettres d’amour|Ils ressemblent souvent à des politiciens.
+c203|Que fait-on descendre à minuit au Nouvel An à Times Square ?|Une boule lumineuse|Un grand sapin|Un drapeau|Un ballon père Noël|La tradition dure depuis 1907.
+c204|De choses de quelle forme les Philippins s’entourent-ils au Nouvel An ?|Rondes|Triangulaires|En étoile|Allongées|Les fruits ronds et les pois rappellent des pièces de monnaie.
+c205|En quelle langue souhaites-tu Noël en disant « Frohe Weihnachten » ?|En allemand|En suédois|En hongrois|En néerlandais|Weihnachten signifie littéralement « nuits saintes ».
+c206|Que veut dire au départ le mot « Noël » ?|Naissance|Neige|Nouveau|Nuit|Il vient du latin « natalis », relatif à la naissance.
+c207|Dans quel pays souhaite-t-on « God Jul » ?|En Suède|En Espagne|En Irlande|En Albanie|Les Norvégiens disent pareil, et les Danois presque.
+c208|« Feliz Natal » est un vœu de Noël. En quelle langue ?|En portugais|En espagnol|En roumain|En catalan|Les Espagnols disent « Feliz Navidad ».
+c209|Qui dit « Veselé Vánoce » ?|Les Tchèques|Les Lituaniens|Les Allemands|Les Biélorusses|Les Slovaques disent « Veselé Vianoce ».
+c210|Quelqu’un t’a écrit « Gleðileg jól » sur une carte. Quelle langue est-ce ?|L’islandais|L’estonien|Le gallois|Le maltais|« Jól » est un ancien nom de la fête de l’hiver.
+c211|Quel peuple accueille Noël par les mots « Crăciun fericit » ?|Les Roumains|Les Lettons|Les Finlandais|Les Turcs|Le roumain est de la même famille que l’italien et l’espagnol.
+c212|Qui dit « Linksmų Kalėdų » à Noël ?|Les Lituaniens|Les Lettons|Les Finlandais|Les Grecs|Kalėdos a la même origine que « kolęda », le chant de Noël en polonais.
+c213|Que faut-il faire quand on se tient avec quelqu’un sous le gui ?|S’embrasser|Danser|Échanger ses chaussures|Chanter l’hymne|En Angleterre, on cueillait une baie à chaque baiser.
+c214|Qu’appelait-on « wassailing » dans l’ancienne Angleterre ?|Chanter avec une boisson chaude|Faire de la luge|Peindre des œufs|Chasser le renard|On chantait aussi pour les pommiers, afin qu’ils donnent bien.
+c215|De quoi farcit-on traditionnellement les uszka, petits raviolis polonais de Noël ?|De champignons|De fromage|De pomme|D’épinards|Les meilleurs sont aux cèpes séchés.
+c216|De quelle ville polonaise vient la carpe au nom protégé par l’UE ?|De Zator|De Sopot|De Zakopane|D’Augustów|On l’élève dans le sud de la Pologne, dans la vallée de la Carpe.
+c217|Avec quoi fait-on la brzadowa, soupe des Kachoubes du nord de la Pologne ?|Des fruits secs|Du cabillaud|Des champignons|Des oignons|« Brzad » veut dire fruits en kachoube.
+c218|De quel pays vient vraiment le plat de Noël polonais « poisson à la grecque » ?|De Pologne|De Grèce|De Turquie|De Chypre|Les Grecs ne connaissent guère ce plat.
+c219|Quel plat au pavot, avec des pâtes ou du pain, mange-t-on dans la région de Poznań ?|=|Le pavot devait apporter l’abondance.
+c220|Combien de temps mûrit la pâte du pain d’épices polonais à l’ancienne ?|Quelques semaines|Un quart d’heure|Une heure|Trois ans|C’est pourquoi on la pétrit dès novembre.

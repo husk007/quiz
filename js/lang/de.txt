@@ -464,7 +464,7 @@ c062|Worüber stolpert der Butler im Silvestersketch „Dinner for One“ ständ
 c063|Welche Stange ersetzt bei Festivus in „Seinfeld“ den Weihnachtsbaum?|Eine aus Aluminium|Eine aus Holz|Eine aus Eis|Eine aus Marmor|Festivus ist am 23. Dezember, und manche feiern es aus Spaß wirklich.
 c064|Was war Joseph Mohr, der Textdichter von „Stille Nacht“, von Beruf?|Priester|Bäcker|Arzt|Soldat|Die Melodie schuf der Lehrer und Organist Franz Xaver Gruber.
 c065|Welchen Tanzrhythmus hat das polnische Weihnachtslied „Bóg się rodzi“ („Gott wird geboren“)?|Polonaise|Walzer|Tango|Oberek|Darum klingt es so würdevoll.
-c066|In welcher polnischen Stadt erklang „Bóg się rodzi“ zum ersten Mal?|=|Das war 1792 in der alten Pfarrkirche.
+c066|In welcher polnischen Stadt erklang „Bóg się rodzi“ zum ersten Mal?|Białystok|Kraków|Gdańsk|Poznań|Das war 1792 in der alten Pfarrkirche.
 c067|Das polnische Wiegenlied „Lulajże, Jezuniu“ beginnt: „Schlaf, kleines Jesulein, mein…“|Perlchen|Krümelchen|Kindlein|Trost|Weiter heißt es: „schlaf, mein liebstes Schätzchen“.
 c068|Was hören die Hirten im Lied, das die polnische Christmette eröffnet: „Gott … euch“?|wird geboren|lacht|verneigt sich vor|träumt von|So beginnt „Wśród nocnej ciszy“ („In der Stille der Nacht“).
 c069|Wie wacht die Mutter Gottes in der polnischen „Stillen Nacht“ an der Krippe?|lächelnd|nachdenklich|singend|lauschend|Das steht in der ersten Strophe.
@@ -528,7 +528,7 @@ c126|Welche Schutzpatronin des Augenlichts ehrt man am 13. Dezember?|Die heilige
 c127|Von welcher Insel stammte die in Schweden so beliebte heilige Lucia?|Von Sizilien|Von Island|Von Gotland|Von Kreta|Sie lebte in Syrakus.
 c128|Wer bringt spanischen Kindern am 6. Januar die Geschenke?|Die Heiligen Drei Könige|Die Zahnfee|Väterchen Frost|Der Osterhase|Am Vorabend ziehen sie in einem bunten Umzug durch die Städte.
 c129|Was stellen spanische Kinder nachts für die Kamele der Könige hin?|Wasser|Schokolade|Teigtaschen|Warme Decken|Für die Könige gibt es etwas Süßes oder ein Gläschen.
-c130|Wer bringt in Tschechien die Geschenke?|=|Das ist das Christkind; ein Glöckchen kündigt es an.
+c130|Wer bringt in Tschechien die Geschenke?|Ježíšek|Krtek|Rumcajs|Švejk|Das ist das Christkind; ein Glöckchen kündigt es an.
 c131|Was trägt das Mädchen, das als Christkind den Nürnberger Markt eröffnet?|Goldenes Kleid und Krone|Pelz und Mütze|Einen grünen Umhang|Schornsteinfegerkluft|Die Nürnberger wählen es alle zwei Jahre.
 c132|Was leckt der isländische Schelm Þvörusleikir ab?|Holzlöffel|Eiszapfen|Fensterscheiben|Kalte Türklinken|Jeder der 13 Brüder hat seine eigene Schwäche.
 c133|Womit nervt der isländische Schelm Hurðaskellir?|Er knallt Türen zu|Er versteckt Schuhe|Er macht das Licht aus|Er klingelt um Mitternacht|Am liebsten, wenn alle schlafen.
@@ -538,7 +538,7 @@ c136|Was macht die Alpenhexe Perchta mit Faulpelzen in den Nächten nach Weihnac
 c137|Wer bringt der Tradition nach in Südpolen, etwa in Krakau, die Geschenke?|Ein Engelchen|Der Sternmann|Väterchen Frost|Ein Zwerg|In Polen sind mindestens mehrere Gabenbringer unterwegs.
 c138|Was trägt der Sternmann aus der Gegend um Posen traditionell?|Einen Schafpelz|Eine Rüstung|Eine weiße Schürze|Eine Bergmannstracht|Er fragt Kinder nach einem Gebet oder Gedicht und hat manchmal eine Rute dabei.
 c139|Was hat Hoteiosho, Japans Weihnachtsgast, am Hinterkopf?|Augen|Eine zweite Nase|Ein Glöckchen|Einen Lampion|So sieht er, ob die Kinder brav sind.
-c140|Von welchem Wort kommt Kris Kringle, ein Name des Weihnachtsmanns in den USA?|=|Christkindl ist das Jesuskind; deutsche Auswanderer nahmen es mit über den Ozean.
+c140|Von welchem Wort kommt Kris Kringle, ein Name des Weihnachtsmanns in den USA?|Christkindl|Krampus|Kringel|Kristall|Christkindl ist das Jesuskind; deutsche Auswanderer nahmen es mit über den Ozean.
 c141|Was bereut die russische Babuschka der Legende nach?|Nicht mit den Weisen gegangen zu sein|Den Stock verloren zu haben|Den Lebkuchen verbrannt zu haben|Ein Rentier verjagt zu haben|Seitdem sucht sie das Kind und lässt den Kleinen Geschenke da.
 c142|Wer war der heilige Stephanus, an den man am 26. Dezember denkt?|Der erste Märtyrer|Der erste Papst|Ein König von Böhmen|Der Bruder von Nikolaus|Seine Geschichte steht in der Apostelgeschichte.
 c143|Was tragen die Elfen, die Helfer des Weihnachtsmanns, auf dem Kopf?|Spitze Mützen|Wikingerhelme|Blumenkränze|Baskenmützen|Oft hängt ein Glöckchen dran.
@@ -619,3 +619,93 @@ c217|Woraus kocht man Brzadowa, eine Suppe der Kaschuben in Nordpolen?|Aus Dörr
 c218|Aus welchem Land kommt das polnische Weihnachtsgericht „Fisch auf griechische Art“ wirklich?|Aus Polen|Aus Griechenland|Aus der Türkei|Aus Zypern|Die Griechen kennen so ein Gericht eher nicht.
 c219|Welches Gericht mit Mohn und Nudeln oder Brötchen isst man in der Gegend um Posen?|=|Der Mohn sollte Wohlstand bringen.
 c220|Wie lange reift der Teig für traditionellen altpolnischen Lebkuchen?|Einige Wochen|Eine Viertelstunde|Eine Stunde|Drei Jahre|Deshalb knetet man ihn schon im November.
+c221|Welches Gewürz färbt die schwedischen Lucia-Brötchen gelb?|Safran|Zimt|Paprika|Vanille|Lussekatter sind zu einem S gerollt.
+c222|Aus welcher Pflanze gewinnt man Safran?|Aus Krokus|Aus Rosen|Aus Mohn|Aus Tulpen|Für ein Kilo braucht man über 100.000 Blüten.
+c223|Woraus besteht „Janssons Versuchung“, ein schwedischer Auflauf, vor allem?|Kartoffeln und Sprotten|Reis und Hähnchen|Nudeln und Käse|Kohl und Pilze|Auf dem schwedischen Weihnachtstisch darf er nicht fehlen.
+c224|Welche Form hat das finnische Weihnachtsgebäck Joulutorttu?|Windrädchen|Herz|Glocke|Rentier|In der Mitte ist Pflaumenmus.
+c225|Was stinkt am 23. Dezember fürchterlich in isländischen Häusern?|Fermentierter Rochen|Gekochter Rosenkohl|Ziegenkäse|Verbrannte Federn|Das Gericht heißt Skata, und der Geruch hängt noch lange in den Kleidern.
+c226|Woraus besteht die grönländische Delikatesse Mattak?|Aus Walhaut|Aus Moos|Aus Robbeneiern|Aus Birkenrinde|Serviert wird sie mit einer dünnen Speckschicht. Und nein, Robben legen keine Eier.
+c227|Was steckt in den venezolanischen Weihnachts-Hallacas?|Fleischfüllung in Maisteig|Zartbitterschokolade mit Nüssen|Reis mit Obst und Honig|Vanilleeis in der Waffel|Sie werden in Bananenblätter gewickelt.
+c228|Was gießt man beim argentinischen Vitel Toné über das Kalbfleisch?|Thunfischsoße|Schokolade|Mangosoße|Karamell|Das Gericht kam mit italienischen Einwanderern.
+c229|Welche Farbe hat die philippinische Weihnachtsleckerei Puto Bumbong aus Reis?|Lila|Schwarz|Grün|Blau|Man verkauft sie morgens vor den Kirchen.
+c230|Welchen Kuchen kaufen Japaner zu Weihnachten?|Biskuit mit Erdbeeren|Mohnkuchen|Kalten Käsekuchen|Apfelkuchen|Weiße Sahne und rote Früchte: die Farben der japanischen Flagge.
+c231|Was isst man am 26. Dezember in Katalonien?|Cannelloni|Teigtaschen|Pfannkuchen|Sushi|Die Füllung macht man aus dem Fleisch, das von Weihnachten übrig ist.
+c232|Was versteckt sich in der Vasilopita, dem griechischen Neujahrskuchen?|Eine Münze|Eine Olive|Ein Kern|Ein Glöckchen|Die ersten Stücke schneidet man für Jesus und für das Haus.
+c233|Was gehört in Kapustnica, die slowakische Weihnachtssuppe?|Sauerkraut|Schokolade|Erdbeeren|Tintenfisch|Oft kommen Pilze und Wurst dazu.
+c234|Woraus macht man Glühwein, den Hit der Weihnachtsmärkte?|Aus Wein und Gewürzen|Aus Bier und Milch|Aus Rote-Bete-Saft|Aus Kaffee und Zitrone|Kochen darf er nicht, sonst verdunstet der Alkohol.
+c235|Womit klebt und verziert man Lebkuchenhäuser meistens?|Mit Zuckerguss aus Eiweiß|Mit Holzleim|Mit Marmelade|Mit Mayonnaise|Puderzucker mit Eiweiß wird hart wie Stein.
+c236|Welches Gewürz hat die Form eines achtzackigen Sterns?|Sternanis|Kardamom|Ingwer|Muskatnuss|Es ist die Frucht eines Baumes aus Asien.
+c237|Was lässt Honiglebkuchen im Ofen aufgehen?|Natron|Salz|Kartoffelstärke|Essig|Das Natron reagiert mit dem sauren Honig, und es entstehen Bläschen.
+c238|Welcher Vogel landet bei Amerikanern und Briten meist auf dem Weihnachtstisch?|Truthahn|Fasan|Strauß|Wachtel|Früher aß man in England häufiger Gans.
+c239|Welches gedämpfte Fleisch regiert an Heiligabend in Westnorwegen?|Lammrippchen|Hähnchen|Leber|Kaninchen|Pinnekjøtt gart auf Birkenstäbchen.
+c240|Was ist außer dem Teig die Hauptzutat von Makowiec, einer polnischen Weihnachtsrolle?|Mohn|Kakao|Kokos|Kürbis|Vor dem Mahlen muss man den Mohn überbrühen.
+c241|Was ist das portugiesische Bolo Rei?|Ein kronenförmiger Kuchen|Eine Fischsuppe|Ein Schafskäse|Heißer Wein|Der Name heißt „Königskuchen“.
+c242|Was ist das mexikanische Rompope?|Eine Art Eierlikör|Eine scharfe Salsa|Eine Fischtasche|Ein Lutscher|Das Rezept wird Nonnen aus Puebla zugeschrieben.
+c243|Wie heißt der sternförmige italienische Weihnachtskuchen aus Verona?|=|Der Name bedeutet „goldenes Brot“.
+c244|Welcher Teil der Pflanze ist Ingwer, der in Lebkuchen kommt?|Der Wurzelstock|Das Blatt|Die Frucht|Die Blüte|Er wächst unter der Erde und sieht aus wie eine verbogene Wurzel.
+c245|Woher kommt „Wigilia“, der polnische Name für Heiligabend?|Von lateinisch „Wache“|Vom Wort für Weide|Vom altpolnischen „Abendmahl“|Vom Namen Vergil|Vigilia hieß auch die Nachtwache.
+c246|Von welchem Gegenstand haben Jasełka, die polnischen Krippenspiele, ihren Namen?|Von der Futterkrippe|Vom Stern|Vom Glöckchen|Von der Wiege|„Jasło“ ist ein altes Wort für den Futtertrog.
+c247|Was waren die „Welten“, die früher zu Weihnachten in polnischen Häusern hingen?|Kugeln aus bunten Oblaten|Himmelskarten|Glasspiegel|Wachskerzen|Die Scheibchen klebte man mit Spucke zusammen, denn Kleber galt als unwürdig.
+c248|Wer brachte den Weihnachtsbaum nach Polen?|Deutsche Protestanten|Französische Soldaten|Schwedische Fischer|Italienische Köche|Zuerst stand er um 1800 in den Städten.
+c249|Was warfen polnische Bauern früher mit dem Löffel an die Decke, um die Ernte vorherzusagen?|Kutia, eine Weizenspeise|Rote-Bete-Suppe|Hering|Kompott|Je mehr Körner kleben blieben, desto besser die Ernte.
+c250|Womit umwickelte man früher in Polen an Heiligabend die Obstbäume?|Mit Strohseilen|Mit roter Wolle|Mit Ketten|Mit Verbandsmull|So sollten sie besser tragen.
+c251|Welche Personenzahl am polnischen Heiligabendtisch galt als Unglück?|Eine ungerade|Eine gerade|Weniger als fünf|Mehr als zehn|Man glaubte, jemand könnte den nächsten Heiligabend nicht erleben.
+c252|Was lasen polnische Mädchen an Heiligabend aus Hundegebell?|Woher der Ehemann kommt|Wie das Wetter wird|Wie viele Geschenke es gibt|Wann der Winter endet|Vorher gingen sie mit den Resten vom Abendessen vors Haus.
+c253|Was segnet der Priester in Polen am 6. Januar außer Weihrauch?|Kreide|Schuhe|Eier|Schlüssel|Mit der Kreide zeichnet man danach die Haustüren.
+c254|Was bekommt man bei den polnischen Dreikönigsumzügen für den Kopf?|Papierkronen|Helme|Mistelkränze|Zwergenmützen|Der erste Straßenumzug zog 2009 durch Warschau.
+c255|Wie heißt in Polen der Hausbesuch des Priesters im Januar?|Kolęda|Roraty|Odpust|Jasełka|Dasselbe Wort bedeutet also Weihnachtslied und Besuch.
+c256|Welches Fest am 2. Februar beendet in Polen die Zeit der Weihnachtslieder?|Mariä Lichtmess|Mariä Himmelfahrt|Dreikönigstag|Aschermittwoch|Dann werden Kerzen geweiht.
+c257|In welcher Stadt in Südostpolen gibt es ein Christbaumkugel-Museum?|Nowa Dęba|Sanok|Łańcut|Dukla|Die Kugeln werden dort von Hand bemalt.
+c258|Was teilen die Polen vor dem Heiligabendessen, wenn sie sich alles Gute wünschen?|Eine Oblate|Ein Ei|Schmalzbrot|Schokolade|Ein Ei teilt man dort an Ostern.
+c259|Welche Farbe hat das Priestergewand im Advent meistens?|Violett|Grün|Rot|Gold|Am dritten Advent darf es rosa sein.
+c260|Wie heißt die Extrakerze bei den Roraty, den polnischen Adventsmessen im Morgengrauen?|Roratka|Gromnica|Paschał|Znicz|Sie steht für Maria und trägt ein weißes oder blaues Band.
+c261|Welches Tier begleitet polnische Sternsinger als Zeichen für Fruchtbarkeit und gute Ernte?|Eine Ziege|Ein Fuchs|Ein Igel|Ein Wolf|Beim Spiel fällt die Ziege um und wird dann wieder lebendig.
+c262|Wie nannte man auf polnischen Dörfern die Zeit von Weihnachten bis Dreikönig?|Heilige Abende|Trockene Tage|Grüne Feiertage|Die letzten Tage|Schwere Arbeit nach Einbruch der Dunkelheit mied man.
+c263|Was bekam man im kommunistischen Polen vor Weihnachten nur nach stundenlangem Anstehen?|Schinken|Rote Bete|Essig|Einzelne Streichhölzer|Erwachsene und Kinder lösten sich in der Schlange ab.
+c264|Wofür verkauft die polnische Caritas im Dezember Kerzen?|Für Hilfe für Kinder|Für den Straßenbau|Für Raumflüge|Für neue Weihnachtsbäume|Die Aktion heißt Heiligabendwerk der Kinderhilfe.
+c265|Wann ist das Finale des Großen Orchesters der Weihnachtshilfe in Polen?|Im Januar|An Heiligabend|Im März|Am Nikolaustag|Das erste Finale war am 3. Januar 1993.
+c266|Welche Form haben Katarzynki, Lebkuchen aus dem polnischen Toruń?|Sechs verbundene Kreise|Glocke mit Schleife|Schlafende Katze|Stiefel mit Sporn|Der Legende nach kommt der Name von einer Katharina.
+c267|Was sollen Soldaten beim Weihnachtsfrieden 1914 gespielt haben?|Fußball|Hockey|Blitzschach|Kegeln|Das Spiel im Niemandsland wurde zur Legende.
+c268|Was passierte Kolumbus’ Schiff „Santa María“ in der Weihnachtsnacht 1492?|Es lief auf Grund|Es rammte einen Eisberg|Piraten kaperten es|Es erreichte China|Der Mannschaft geschah nichts, aber das Schiff war nicht zu retten.
+c269|Welcher Politiker trat am 25. Dezember 1991 zurück?|Michail Gorbatschow|Lech Wałęsa|Margaret Thatcher|Helmut Kohl|Das war das Ende der Sowjetunion.
+c270|Woraus machte man das erste Lametta?|Aus Silber|Aus Papier|Aus Gummi|Aus Eis|Die hauchdünnen Silberstreifen liefen allerdings schnell an.
+c271|Warum heißt die Weihnachtsinsel so?|Man sichtete sie am 25. Dezember|Dort wachsen Weihnachtsbäume|Sie hat die Form eines Sterns|Dort wohnte der Weihnachtsmann|Den Namen gab ihr 1643 Kapitän William Mynors.
+c272|Welche Uniformfarbe brachte britischen Briefträgern den Vergleich mit Rotkehlchen ein?|Rot|Gelb|Grün|Blau|Darum sitzt das Rotkehlchen mit Brief im Schnabel auf Weihnachtskarten.
+c273|Welcher Schauspieler aus „Casablanca“ wurde an einem 25. Dezember geboren?|=|Er kam 1899 zur Welt.
+c274|Welche Tiere brachte man 1952 aus Schweden in die schottischen Berge?|Rentiere|Pinguine|Lamas|Wisente|Die Herde lebt bis heute in den Cairngorms.
+c275|Was war statt Schokolade hinter den Türchen der ersten gedruckten Adventskalender?|Bildchen|Rezepte|Kreuzworträtsel|Landkarten|Schokolade wurde erst nach dem Krieg beliebt.
+c276|Wie hieß das germanische Fest der Wintersonnenwende?|Jul|Beltane|Samhain|Bacchanalien|Daher haben die Skandinavier ihren Namen für Weihnachten.
+c277|In welchem Jahrhundert begann Rom, Weihnachten am 25. Dezember zu feiern?|Im 4.|Im 1.|Im 10.|Im 15.|Die älteste Erwähnung steht in einem Kalender aus dem Jahr 354.
+c278|Wie hieß das Fort, das Kolumbus’ Leute aus dem gestrandeten Schiff bauten?|=|Der Name bedeutet schlicht „Weihnachten“.
+c279|Welches Foto machten Astronauten am 24. Dezember 1968 in der Mondumlaufbahn?|Den Erdaufgang|Einen Stiefelabdruck|Eine Flagge auf dem Mond|Eine Marsfinsternis|Es ist eines der berühmtesten Fotos aller Zeiten.
+c280|Wo standen Weihnachtskrippen, bevor sie in die Häuser kamen?|In Kirchen|Auf Schiffen|In Kasernen|In Theatern|In die Wohnstuben kamen sie erst in der Neuzeit so richtig.
+c281|Wie viele Jahre wächst ein zwei Meter hoher Weihnachtsbaum ungefähr?|Etwa 8–10|1 Jahr|2–3 Jahre|Etwa 50|Viel hängt von Art und Boden ab.
+c282|Wie wachsen Tannenzapfen am Ast?|Aufrecht nach oben|Nach unten hängend|Liegend am Stamm|Tannen haben keine|Bei der Fichte hängen die Zapfen.
+c283|Woran erkennt man beim Anfassen, dass es eine Tanne ist und keine Fichte?|Weiche, flache Nadeln|Stechende, kantige Nadeln|Sie hat keine Nadeln|Klebrige Nadeln|Die Fichte sticht, die Tanne nicht.
+c284|Woraus besteht der Weihrauch, den man in der Kirche riecht?|Aus Baumharz|Aus getrockneten Pilzen|Aus Bienenwachs|Aus gemahlenem Gestein|Es stammt von Weihrauchbäumen.
+c285|Welcher Vogel mit Haube frisst sich im Winter an Mistelbeeren satt?|Der Seidenschwanz|Der Specht|Die Amsel|Der Spatz|So verbreitet er ihre Samen.
+c286|Was ist der „erste Stern“ an Heiligabend oft in Wahrheit?|Ein Planet|Ein Komet|Der Mond|Ein Meteor|Meist ist es Venus oder Jupiter.
+c287|Welcher ist der hellste Stern am Nachthimmel, im Winter gut zu sehen?|Sirius|Der Polarstern|Beteigeuze|Wega|Er steht im Sternbild Großer Hund.
+c288|Wie heißt die Angst vor Schnee?|Chionophobie|Arachnophobie|Klaustrophobie|Akrophobie|„Chion“ heißt auf Griechisch Schnee.
+c289|Warum ist es im Iglu wärmer als draußen?|Schnee isoliert gut|Eis erzeugt Wärme|Es hat einen versteckten Kamin|Es ist schwarz angemalt|Im Schnee steckt jede Menge Luft.
+c290|Wie heißt die Zeit, in der die Sonne jenseits des Polarkreises gar nicht aufgeht?|Polarnacht|Finsternis|Polartag|Polarlicht|In Rovaniemi dauert der Tag um Weihnachten etwa zwei Stunden.
+c291|Wie heißen die bunten Lichter am Winterhimmel Lapplands?|Polarlicht|Regenbogen|Halo|Fata Morgana|Auf Finnisch heißen sie „Fuchsfeuer“.
+c292|Was macht an Frosttagen „Blumen“ auf die Scheibe?|Gefrorener Wasserdampf|Kalter Staub|Streusalz|Blütenstaub|An modernen, dichten Fenstern gibt es sie kaum noch.
+c293|Was für eine Eule ist Hedwig, der Liebling der Harry-Potter-Fans?|Eine Schnee-Eule|Ein Uhu|Ein Waldkauz|Eine Schleiereule|In der Natur lebt sie im hohen Norden.
+c294|Wie helfen breit gespreizte Hufe den Rentieren im Winter?|Sie sinken nicht im Schnee ein|Sie schwimmen schneller|Sie hören Grollen|Sie machen Feuer|Im Winter werden die Hufkanten scharf und halten auf dem Eis.
+c295|Was schützt den Karpfen und kommt als Glücksbringer ins Portemonnaie?|Schuppen|Flossen|Barteln|Gräten|Der Spiegelkarpfen hat nur ein paar davon.
+c296|Was muss man in den Ständer des Weihnachtsbaums nachgießen, damit er frisch bleibt?|Wasser|Öl|Milch|Essig|Am ersten Tag kann er sogar mehrere Liter trinken.
+c297|Welche Tanne ist in Polen als Weihnachtsbaum am beliebtesten?|Nordmanntanne|Koreatanne|Balsamtanne|Spanische Tanne|Sie behält ihre Nadeln lange.
+c298|Welche Farbe haben die Beeren der gewöhnlichen Mistel?|Weiß|Rot|Blau|Schwarz|Rote hat die Stechpalme.
+c299|Warum knirscht Schnee nur bei starkem Frost unter den Schuhen?|Die Kristalle brechen|Die Schuhe schrumpfen|Die Luft gefriert|Der Schnee schmilzt|Ist es wärmer, rutschen und schmelzen die Kristalle eher.
+c300|Wohin legte Maria das neugeborene Jesuskind?|In eine Krippe|In einen Korb|Auf einen Altar|In ein Boot|In der Herberge war kein Platz für sie.
+c301|Welcher Evangelist beschreibt den Besuch der Weisen aus dem Morgenland?|Matthäus|Markus|Lukas|Johannes|Die anderen Evangelien erwähnen sie nicht.
+c302|Wessen Stadt heißt Bethlehem in der Bibel?|Davids|Moses’|Salomos|Abrahams|Von dort stammte König David.
+c303|Was sagte der Engel den Hirten zuerst?|Fürchtet euch nicht|Löscht das Feuer|Lauft weg|Singt|Dann verkündete er ihnen große Freude.
+c304|Was geschah mit Zacharias, als er dem Engel nicht glaubte?|Er wurde stumm|Er wurde blind|Er schlief ein Jahr lang|Er bekam graue Haare|Nach der Geburt seines Sohnes Johannes konnte er wieder sprechen.
+c305|Wer nahm den kleinen Jesus im Tempel von Jerusalem auf den Arm?|Simeon|Pilatus|Nikodemus|Petrus|Ihm war versprochen, dass er nicht stirbt, bevor er den Messias sieht.
+c306|Wie erfuhren die Weisen, dass sie nicht zu Herodes zurückkehren sollen?|Im Traum|Aus einem Brief|Von den Hirten|Von Josef|Nach Hause gingen sie auf einem anderen Weg.
+c307|Welche Vögel opferte man bei der Darstellung Jesu im Tempel?|Turteltauben oder Tauben|Adler oder Falken|Hennen oder Hähne|Pfauen oder Fasane|Es war das Opfer armer Leute.
+c308|Wer war König von Judäa, als Jesus geboren wurde?|Herodes der Große|Salomo|Nero|Saul|Er fürchtete die Geburt eines neuen Königs.
+c309|In welchem Dokument erkannte Kanada den Weihnachtsmann im Scherz als Bürger an?|Im Reisepass|Im Führerschein|Im Schulzeugnis|Im Fahrradpass|2013 bekam er einen elektronischen Pass.
+c310|Welcher Ruf gehört zum amerikanischen Weihnachtsmann?|Ho, ho, ho!|Hipp, hipp, hurra!|Abrakadabra!|Ahoi!|Kanada baute ihn sogar in seine Postleitzahl ein: H0H 0H0.

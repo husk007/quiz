@@ -464,7 +464,7 @@ c062|¿Con qué tropieza sin parar el mayordomo del sketch de Nochevieja «Dinne
 c063|¿Qué poste sustituye al árbol en la fiesta de Festivus de «Seinfeld»?|Uno de aluminio|Uno de madera|Uno de hielo|Uno de mármol|Festivus es el 23 de diciembre, y hay quien lo celebra de verdad por hacer la gracia.
 c064|¿A qué se dedicaba Joseph Mohr, autor de la letra de «Noche de paz»?|Era sacerdote|Era panadero|Era médico|Era soldado|La melodía es del maestro y organista Franz Xaver Gruber.
 c065|¿Qué ritmo de baile lleva el villancico polaco «Bóg się rodzi» («Dios nace»)?|De polonesa|De vals|De tango|De oberek|Por eso suena tan solemne.
-c066|¿En qué ciudad polaca sonó por primera vez el villancico «Bóg się rodzi»?|=|Fue en la antigua iglesia parroquial, en 1792.
+c066|¿En qué ciudad polaca sonó por primera vez el villancico «Bóg się rodzi»?|Białystok|Kraków|Gdańsk|Poznań|Fue en la antigua iglesia parroquial, en 1792.
 c067|La nana navideña polaca «Lulajże, Jezuniu» empieza: «Duerme, Jesusito, mi…»|perlita|miguita|niñito|alegría|Y sigue: «duerme, tesorito querido».
 c068|¿Qué oyen los pastores en el villancico que abre la misa del gallo polaca: «Dios os…»?|nace|sonríe|saluda|sueña|Es el principio de «Wśród nocnej ciszy» («En el silencio de la noche»).
 c069|En la versión polaca de «Noche de paz», ¿cómo vela la Virgen junto al pesebre?|sonriente|pensativa|cantando|escuchando|Son palabras de la primera estrofa.
@@ -528,7 +528,7 @@ c126|¿Quién es la patrona de la vista, que se celebra el 13 de diciembre?|Sant
 c127|¿De qué isla era Santa Lucía, tan querida en Suecia?|De Sicilia|De Islandia|De Gotland|De Creta|Vivió en Siracusa.
 c128|¿Quién trae los regalos a los niños españoles el 6 de enero?|Los Reyes Magos|El Ratoncito Pérez|El Abuelo del Frío|El conejo de Pascua|La víspera recorren las ciudades en una colorida cabalgata.
 c129|¿Qué dejan los niños españoles por la noche para los camellos de los Reyes?|Agua|Chocolate|Empanadillas|Mantas calentitas|A los Reyes se les deja algo dulce o una copita.
-c130|¿Quién trae los regalos en Chequia?|=|Es el Niño Jesús; una campanilla anuncia su llegada.
+c130|¿Quién trae los regalos en Chequia?|Ježíšek|Krtek|Rumcajs|Švejk|Es el Niño Jesús; una campanilla anuncia su llegada.
 c131|¿Cómo va vestida la chica que abre el mercadillo de Núremberg como Christkind?|Con vestido dorado y corona|Con abrigo de piel y gorro|Con una capa verde|De deshollinadora|Los vecinos la eligen cada dos años.
 c132|¿Qué lame el travieso islandés Þvörusleikir?|Cucharas de madera|Carámbanos|Cristales de ventanas|Pomos fríos|Cada uno de los 13 hermanos tiene su debilidad.
 c133|¿Cómo molesta el travieso islandés Hurðaskellir?|Da portazos|Esconde zapatos|Apaga la luz|Llama al timbre a medianoche|Lo que más le gusta es hacerlo cuando todos duermen.
@@ -619,3 +619,93 @@ c217|¿De qué se hace la brzadowa, sopa de los casubios del norte de Polonia?|D
 c218|¿De qué país es en realidad el plato navideño polaco «pescado a la griega»?|De Polonia|De Grecia|De Turquía|De Chipre|Los griegos no suelen conocer un plato así.
 c219|¿Qué plato con semillas de amapola y fideos o bollo se come en la región de Poznan?|=|La amapola debía traer abundancia.
 c220|¿Cuánto madura la masa del tradicional pan de jengibre polaco?|Unas semanas|Un cuarto de hora|Una hora|Tres años|Por eso se amasa ya en noviembre.
+c221|¿Qué especia tiñe de amarillo los bollos suecos de Santa Lucía?|El azafrán|La canela|El pimentón|La vainilla|Los lussekatter tienen forma de S.
+c222|¿De qué planta se saca el azafrán?|Del croco|De la rosa|De la amapola|Del tulipán|Para un kilo hacen falta más de 100 000 flores.
+c223|¿Qué lleva sobre todo la «Tentación de Jansson», un gratinado sueco?|Patatas y espadines|Arroz y pollo|Pasta y queso|Col y setas|No falta en ninguna mesa navideña sueca.
+c224|¿Qué forma tienen los pastelitos navideños finlandeses joulutorttu?|De molinillo|De corazón|De campana|De reno|Dentro llevan mermelada de ciruela.
+c225|¿Qué huele fatal en las casas islandesas el 23 de diciembre?|La raya fermentada|Las coles de Bruselas cocidas|El queso de cabra|Las plumas quemadas|El plato se llama skata, y el olor se pega a la ropa durante mucho tiempo.
+c226|¿De qué se hace el mattak, una delicia groenlandesa?|De piel de ballena|De musgo|De huevos de foca|De corteza de abedul|Se sirve con una fina capa de grasa. Y no, las focas no ponen huevos.
+c227|¿Qué llevan dentro las hallacas, el plato navideño de Venezuela?|Guiso de carne en masa de maíz|Chocolate amargo con nueces|Arroz con fruta y miel|Helado de vainilla|Se envuelven en hojas de plátano.
+c228|¿Con qué se cubre la ternera en el vitel toné argentino?|Con salsa de atún|Con chocolate|Con salsa de mango|Con caramelo|El plato llegó con los inmigrantes italianos.
+c229|¿De qué color es el puto bumbong, dulce navideño de arroz filipino?|Morado|Negro|Verde|Azul|Se vende por la mañana delante de las iglesias.
+c230|¿Qué pastel compran los japoneses en Navidad?|Bizcocho con fresas|Rollo de amapola|Tarta de queso fría|Tarta de manzana|El blanco de la nata y el rojo de la fruta son los colores de su bandera.
+c231|¿Qué se come en Cataluña el 26 de diciembre?|Canelones|Empanadillas|Tortitas|Sushi|El relleno se hace con la carne que sobró de Navidad.
+c232|¿Qué se esconde en la vasilopita, el pastel griego de Año Nuevo?|Una moneda|Una aceituna|Una pepita|Una campanilla|Los primeros trozos se cortan para Jesús y para la casa.
+c233|¿Qué lleva la kapustnica, la sopa navideña eslovaca?|Chucrut|Chocolate|Fresas|Pulpo|Muchas veces se le añaden setas y embutido.
+c234|¿De qué se hace el vino caliente, el éxito de los mercadillos navideños?|De vino y especias|De cerveza y leche|De zumo de remolacha|De café y limón|No debe hervir, o el alcohol se evapora.
+c235|¿Con qué se suelen pegar y decorar las casitas de jengibre?|Con glasa de clara de huevo|Con cola de madera|Con mermelada|Con mayonesa|El azúcar glas con clara se pone duro como una piedra.
+c236|¿Qué especia tiene forma de estrella de ocho puntas?|El anís estrellado|El cardamomo|El jengibre|La nuez moscada|Es el fruto de un árbol asiático.
+c237|¿Qué hace que las galletas de miel y especias suban en el horno?|El bicarbonato|La sal|La fécula de patata|El vinagre|El bicarbonato reacciona con la miel, que es ácida, y salen burbujas.
+c238|¿Qué ave suele acabar en la mesa navideña de estadounidenses y británicos?|El pavo|El faisán|El avestruz|La codorniz|Antes, en Inglaterra se comía más el ganso.
+c239|¿Qué carne al vapor reina en Nochebuena en el oeste de Noruega?|Costillas de cordero|Pollo|Hígado|Conejo|El pinnekjøtt se cuece sobre palitos de abedul.
+c240|¿Cuál es el ingrediente principal del makowiec, un rollo navideño polaco, aparte de la masa?|Semillas de amapola|Cacao|Coco|Calabaza|Hay que escaldarlas antes de molerlas.
+c241|¿Qué es el bolo rei portugués?|Un pastel en forma de corona|Una sopa de pescado|Un queso de oveja|Un vino caliente|El nombre significa «pastel del rey».
+c242|¿Qué es el rompope mexicano?|Un licor de huevo|Una salsa picante|Una empanada de pescado|Una piruleta|La receta se atribuye a unas monjas de Puebla.
+c243|¿Cómo se llama el bizcocho navideño de Verona en forma de estrella?|=|El nombre significa «pan de oro».
+c244|¿Qué parte de la planta es el jengibre, que se echa a las galletas?|El rizoma|La hoja|El fruto|La flor|Crece bajo tierra y parece una raíz retorcida.
+c245|¿De dónde viene «Wigilia», el nombre polaco de la Nochebuena?|Del latín «vigilia», vela|Del nombre del sauce|Del polaco antiguo «cena»|Del nombre Virgilio|Vigilia era también la guardia nocturna.
+c246|¿De qué objeto viene la palabra jasełka, el teatro navideño polaco?|Del pesebre|De la estrella|De la campanilla|De la cuna|«Jasło» es una palabra antigua para el comedero.
+c247|¿Qué eran los «mundos» que se colgaban antes en las casas polacas por Navidad?|Bolas de obleas de colores|Mapas del cielo|Espejos de cristal|Velas de cera|Los discos recortados se pegaban con saliva, porque el pegamento parecía indigno.
+c248|¿Quién llevó a Polonia la costumbre de adornar el árbol de Navidad?|Protestantes alemanes|Soldados franceses|Pescadores suecos|Cocineros italianos|Apareció primero en las ciudades, entre los siglos XVIII y XIX.
+c249|¿Qué lanzaban antes con la cuchara al techo los granjeros polacos para adivinar la cosecha?|Kutia, un dulce de trigo|Sopa de remolacha|Arenque|Compota|Cuantos más granos se pegaban, mejor sería la cosecha.
+c250|¿Con qué se ataban antes los frutales de los huertos polacos en Nochebuena?|Con cuerdas de paja|Con lana roja|Con cadenas|Con vendas|Así debían dar más fruta.
+c251|¿Qué número de personas en la mesa de Nochebuena se creía de mala suerte en Polonia?|Impar|Par|Menos de cinco|Más de diez|Se creía que alguien podría no llegar a la siguiente.
+c252|¿Qué adivinaban las chicas polacas por los ladridos de un perro en Nochebuena?|De qué lado llegaría su marido|Qué tiempo haría|Cuántos regalos habría|Cuándo acabaría el invierno|Primero salían de casa con las sobras de la cena.
+c253|¿Qué bendice el cura polaco en la iglesia el 6 de enero, además del incienso?|Tiza|Zapatos|Huevos|Llaves|Con la tiza se marcan luego las puertas de las casas.
+c254|¿Qué les dan para la cabeza a quienes van a las cabalgatas polacas de Reyes?|Coronas de papel|Cascos|Coronas de muérdago|Gorros de gnomo|La primera cabalgata callejera recorrió Varsovia en 2009.
+c255|¿Cómo llaman los polacos a la visita del cura a las casas en enero?|Kolęda|Roraty|Odpust|Jasełka|La misma palabra significa, pues, villancico y visita.
+c256|¿Qué fiesta del 2 de febrero cierra en Polonia la temporada de villancicos?|La Candelaria|La Asunción|La Epifanía|El Miércoles de Ceniza|Ese día se bendicen velas.
+c257|¿En qué ciudad del sureste de Polonia hay un museo de bolas de Navidad?|Nowa Dęba|Sanok|Łańcut|Dukla|Allí las bolas se pintan a mano.
+c258|¿Qué comparten los polacos antes de la cena de Nochebuena mientras se felicitan?|Una oblea|Un huevo|Pan con manteca|Chocolate|El huevo lo comparten en Pascua.
+c259|¿Qué color de la ropa del cura predomina en Adviento?|El morado|El verde|El rojo|El dorado|El tercer domingo de Adviento puede ser rosa.
+c260|¿Cómo se llama la vela extra que se enciende en las roraty, misas polacas de Adviento al alba?|Roratka|Gromnica|Paschał|Znicz|Simboliza a María y lleva un lazo blanco o azul.
+c261|¿Qué animal acompaña a los cantores polacos como símbolo de fertilidad y buena cosecha?|Una cabra|Un zorro|Un erizo|Un lobo|En la función la cabra cae y luego revive.
+c262|¿Cómo se llamaba antes en los pueblos polacos el tiempo entre Navidad y Reyes?|Tardes santas|Días secos|Fiestas verdes|Los últimos días|Se evitaba el trabajo duro después de anochecer.
+c263|¿Qué era difícil comprar antes de Navidad en la Polonia comunista sin horas de cola?|Jamón|Remolachas|Vinagre|Cerillas sueltas|Adultos y niños se turnaban en las colas.
+c264|¿Para qué se venden en diciembre las velas de Cáritas en Polonia?|Para ayudar a los niños|Para hacer carreteras|Para vuelos espaciales|Para árboles nuevos|La campaña se llama Obra de Nochebuena de Ayuda a los Niños.
+c265|¿Cuándo es la final de la Gran Orquesta de Ayuda Navideña de Polonia?|En enero|En Nochebuena|En marzo|En San Nicolás|La primera fue el 3 de enero de 1993.
+c266|¿Qué forma tienen las katarzynki, galletas de jengibre de la ciudad polaca de Toruń?|Seis círculos unidos|Una campana con lazo|Un gato dormido|Una bota con espuela|Según la leyenda, se llaman así por una tal Katarzyna.
+c267|¿A qué dicen que jugaron los soldados en la tregua de Navidad de 1914?|Al fútbol|Al hockey|Al ajedrez rápido|A los bolos|El partido en tierra de nadie se hizo leyenda.
+c268|¿Qué le pasó al barco «Santa María» de Colón la noche de Navidad de 1492?|Encalló|Chocó con un iceberg|Lo asaltaron piratas|Llegó a China|A la tripulación no le pasó nada, pero el barco no se pudo salvar.
+c269|¿Qué político dimitió el 25 de diciembre de 1991?|Mijaíl Gorbachov|Lech Wałęsa|Margaret Thatcher|Helmut Kohl|Fue el fin de la Unión Soviética.
+c270|¿De qué era el primer espumillón del árbol de Navidad?|De plata|De papel|De goma|De hielo|Pero aquellas tiritas finísimas de plata se oscurecían enseguida.
+c271|¿Por qué se llama así la Isla de Navidad?|La avistaron un 25 de diciembre|Crecen árboles de Navidad|Tiene forma de estrella|Vivía allí Papá Noel|Le puso el nombre el capitán William Mynors en 1643.
+c272|¿Qué color de uniforme hizo que compararan a los carteros británicos con petirrojos?|El rojo|El amarillo|El verde|El azul|Por eso el petirrojo sale en las postales navideñas con una carta en el pico.
+c273|¿Qué actor de «Casablanca» nació un 25 de diciembre?|=|Vino al mundo en 1899.
+c274|¿Qué animales llevaron en 1952 de Suecia a las montañas escocesas?|Renos|Pingüinos|Llamas|Bisontes|El rebaño vive todavía en los montes Cairngorm.
+c275|¿Qué había tras las puertecitas de los primeros calendarios de Adviento, en vez de chocolatinas?|Dibujos|Recetas|Crucigramas|Mapas|Las chocolatinas no se hicieron populares hasta después de la guerra.
+c276|¿Cómo se llamaba la fiesta germánica del solsticio de invierno?|Yule|Beltane|Samhain|Bacanales|De ahí viene el nombre escandinavo de la Navidad: Jul.
+c277|¿En qué siglo empezó Roma a celebrar la Navidad el 25 de diciembre?|En el IV|En el I|En el X|En el XV|La mención más antigua es de un calendario del año 354.
+c278|¿Cómo se llamaba el fuerte que hicieron los hombres de Colón con el barco naufragado en Navidad?|=|Más navideño, imposible.
+c279|¿Qué foto hicieron los astronautas en la órbita de la Luna el 24 de diciembre de 1968?|La salida de la Tierra|La huella de una bota|Una bandera en la Luna|Un eclipse de Marte|Es una de las fotografías más famosas de la historia.
+c280|¿Dónde se ponían los belenes antes de llegar a las casas?|En las iglesias|En los barcos|En los cuarteles|En los teatros|A las casas no llegaron del todo hasta la Edad Moderna.
+c281|¿Cuántos años tarda más o menos un árbol de Navidad en medir dos metros?|Unos 8–10|1 año|2–3 años|Unos 50|Depende mucho de la especie y del suelo.
+c282|¿Cómo crecen las piñas del abeto (Abies) en la rama?|De pie, hacia arriba|Colgando hacia abajo|Tumbadas en el tronco|No tiene piñas|Las de la pícea sí que cuelgan.
+c283|¿Cómo distingues al tacto un abeto de una pícea?|Tiene agujas blandas y planas|Tiene agujas que pinchan|No tiene agujas|Sus agujas son pegajosas|La pícea pincha en los dedos.
+c284|¿De qué se hace el incienso que se huele en la iglesia?|De resina de árboles|De setas secas|De cera de abejas|De roca molida|Viene de los árboles del incienso.
+c285|¿Qué pájaro con copete se atiborra en invierno de bayas de muérdago?|El ampelis|El pájaro carpintero|El mirlo|El gorrión|Así esparce sus semillas.
+c286|¿Qué suele ser en realidad la «primera estrella» de Nochebuena?|Un planeta|Un cometa|La Luna|Un meteoro|Casi siempre son Venus o Júpiter.
+c287|¿Cuál es la estrella más brillante del cielo nocturno, bien visible en invierno?|Sirio|La Estrella Polar|Betelgeuse|Vega|Está en la constelación del Can Mayor.
+c288|¿Cómo se llama el miedo a la nieve?|Quionofobia|Aracnofobia|Claustrofobia|Acrofobia|«Chion» es nieve en griego.
+c289|¿Por qué en un iglú hace más calor que fuera?|La nieve aísla bien|El hielo produce calor|Tiene una chimenea oculta|Está pintado de negro|La nieve tiene muchísimo aire atrapado.
+c290|¿Cómo se llama la época en que el Sol no sale nunca más allá del círculo polar?|Noche polar|Eclipse|Día polar|Aurora|En Rovaniemi, por Navidad, el día dura unas dos horas.
+c291|¿Cómo se llaman las luces de colores del cielo invernal de Laponia?|Aurora boreal|Arcoíris|Halo|Espejismo|En finés son «fuegos del zorro».
+c292|¿Qué forma las «flores» en los cristales los días de helada?|Vapor de agua congelado|Polvo frío|Sal de la carretera|Polen|En las ventanas modernas y herméticas casi no aparecen.
+c293|¿Qué especie de búho es Hedwig, la favorita de los fans de Harry Potter?|Búho nival|Búho real|Cárabo|Lechuza común|En la naturaleza vive en el lejano norte.
+c294|¿Para qué les sirven a los renos en invierno sus pezuñas anchas?|No se hunden en la nieve|Nadan más rápido|Oyen los temblores|Encienden fuego|En invierno los bordes se afilan y agarran en el hielo.
+c295|¿Qué protege a la carpa y en Polonia se guarda en la cartera para tener suerte?|Las escamas|Las aletas|Los bigotes|Las espinas|La carpa espejo tiene solo unas pocas.
+c296|¿Qué hay que echar en el soporte del árbol cortado para que dure fresco?|Agua|Aceite|Leche|Vinagre|El primer día puede beberse hasta unos cuantos litros.
+c297|¿Qué abeto es el más popular como árbol de Navidad en Polonia?|El del Cáucaso|El de Corea|El balsámico|El pinsapo español|Conserva las agujas mucho tiempo.
+c298|¿De qué color son las bayas del muérdago común?|Blancas|Rojas|Azules|Negras|Las rojas son las del acebo.
+c299|¿Por qué la nieve solo cruje bajo los zapatos cuando hace mucho frío?|Los cristales se rompen|Los zapatos encogen|El aire se congela|La nieve se derrite|Con menos frío, los cristales más bien resbalan y se derriten.
+c300|¿Dónde puso María a Jesús recién nacido?|En un pesebre|En una cesta|En un altar|En una barca|No había sitio para ellos en la posada.
+c301|¿Qué evangelista cuenta la visita de los magos de Oriente?|Mateo|Marcos|Lucas|Juan|Los demás Evangelios no los mencionan.
+c302|¿De quién llama la Biblia «ciudad» a Belén?|De David|De Moisés|De Salomón|De Abraham|De allí era el rey David.
+c303|¿Qué les dijo primero el ángel a los pastores?|No temáis|Apagad el fuego|Huid|Cantad|Después les anunció una gran alegría.
+c304|¿Qué le pasó a Zacarías por no creer al ángel?|Se quedó sin habla|Se quedó ciego|Durmió un año|Se le puso el pelo blanco|La recuperó cuando nació su hijo Juan.
+c305|¿Quién tomó en brazos al Niño Jesús en el templo de Jerusalén?|Simeón|Pilato|Nicodemo|Pedro|Le habían prometido que no moriría sin ver al Mesías.
+c306|¿Cómo supieron los magos que no debían volver a ver a Herodes?|En sueños|Por una carta|Por los pastores|Por José|Volvieron a casa por otro camino.
+c307|¿Qué aves se ofrecieron en la presentación de Jesús en el templo?|Tórtolas o pichones|Águilas o halcones|Gallinas o gallos|Pavos reales o faisanes|Era la ofrenda de los pobres.
+c308|¿Quién era rey de Judea cuando nació Jesús?|Herodes el Grande|Salomón|Nerón|Saúl|Temía el nacimiento de un nuevo rey.
+c309|¿En qué documento reconoció Canadá, en broma, a Papá Noel como ciudadano?|En un pasaporte|En un carné de conducir|En un boletín escolar|En un carné de ciclista|En 2013 le dieron un pasaporte electrónico.
+c310|¿Qué exclamación se asocia al Papá Noel estadounidense?|¡Jo, jo, jo!|¡Hip, hip, hurra!|¡Abracadabra!|¡Al abordaje!|Canadá la usó hasta en su código postal: H0H 0H0.

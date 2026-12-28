@@ -464,7 +464,7 @@ c062|What does the butler keep tripping over in the New Year sketch “Dinner fo
 c063|What kind of pole replaces the Christmas tree at Festivus in “Seinfeld”?|Aluminium|Wooden|Ice|Marble|Festivus is on 23 December, and some people really celebrate it for fun.
 c064|What was the job of Joseph Mohr, who wrote the words of “Silent Night”?|Priest|Baker|Doctor|Soldier|The tune was by a teacher and organist, Franz Xaver Gruber.
 c065|Which dance rhythm does the Polish carol “Bóg się rodzi” (“God Is Born”) follow?|A polonaise|A waltz|A tango|An oberek|That’s why it sounds so stately.
-c066|In which Polish city was the carol “Bóg się rodzi” first heard?|=|It was in the old parish church, in 1792.
+c066|In which Polish city was the carol “Bóg się rodzi” first heard?|Białystok|Kraków|Gdańsk|Poznań|It was in the old parish church, in 1792.
 c067|The Polish lullaby carol “Lulajże, Jezuniu” begins: “Hush, little Jesus, my…”|little pearl|little crumb|little child|little joy|It goes on: “hush, my beloved little darling”.
 c068|What do the shepherds hear in the carol from the start of Polish midnight mass: “God is … for you”?|being born|laughing|bowing|dreaming|It’s the start of “Wśród nocnej ciszy” (“In the Silence of the Night”).
 c069|In the Polish “Silent Night”, how does the Holy Mother keep watch by the manger?|smiling|lost in thought|singing|listening|The words come from the first verse.
@@ -528,7 +528,7 @@ c126|Who is the patron saint of eyesight, remembered on 13 December?|St Lucy|St 
 c127|Which island did St Lucy, so loved in Sweden, come from?|Sicily|Iceland|Gotland|Crete|She lived in Syracuse.
 c128|Who brings presents to Spanish children on 6 January?|The Three Kings|The Tooth Fairy|Grandfather Frost|The Easter Bunny|The day before, they ride through towns in a colourful parade.
 c129|What do Spanish children leave out at night for the Three Kings’ camels?|Water|Chocolate|Dumplings|Warm blankets|The Kings get something sweet or a glass of something stronger.
-c130|Who brings the presents in Czechia?|=|He’s Baby Jesus; a little bell announces his arrival.
+c130|Who brings the presents in Czechia?|Ježíšek|Krtek|Rumcajs|Švejk|He’s Baby Jesus; a little bell announces his arrival.
 c131|How is the girl dressed who opens the Nuremberg market as the Christkind?|In a gold dress and a crown|In a fur coat and hat|In a green cape|As a chimney sweep|The townspeople choose her every two years.
 c132|What does the Icelandic prankster Þvörusleikir lick?|Wooden spoons|Icicles|Window panes|Cold door handles|Each of the 13 brothers has his own weakness.
 c133|How does the Icelandic prankster Hurðaskellir annoy people?|He slams doors|He hides shoes|He turns off the lights|He rings a bell at midnight|He likes doing it best when everyone’s asleep.
@@ -619,3 +619,93 @@ c217|What is brzadowa, a soup of the Kashubians from northern Poland, made from?
 c218|Which country does the Polish Christmas dish “Greek-style fish” really come from?|Poland|Greece|Turkey|Cyprus|Greeks don’t really know such a dish.
 c219|Which dish of poppy seeds with noodles or a bun is eaten in Greater Poland?|=|Poppy seeds were meant to bring plenty.
 c220|How long does the dough for traditional Old Polish gingerbread mature?|A few weeks|A quarter of an hour|An hour|Three years|That’s why it’s kneaded as early as November.
+c221|Which spice makes Swedish St Lucy’s buns yellow?|Saffron|Cinnamon|Paprika|Vanilla|Lussekatter buns are twisted into the letter S.
+c222|Which plant does saffron come from?|The crocus|The rose|The poppy|The tulip|It takes over 100,000 flowers to get one kilogram.
+c223|What are the main ingredients of Jansson’s Temptation, a Swedish bake?|Potatoes and sprats|Rice and chicken|Pasta and cheese|Cabbage and mushrooms|It’s a fixture on the Swedish Christmas table.
+c224|What shape are Finland’s joulutorttu Christmas pastries?|A pinwheel|A heart|A bell|A reindeer|They have plum jam in the middle.
+c225|What makes a terrible stink in Icelandic homes on 23 December?|Fermented skate|Boiled Brussels sprouts|Goat’s cheese|Burnt feathers|The dish is called skata, and the smell clings to clothes for ages.
+c226|What is mattak, a Greenlandic delicacy, made from?|Whale skin|Moss|Seal eggs|Birch bark|It’s served with a thin layer of blubber. And no, seals don’t lay eggs.
+c227|What is inside hallacas, Venezuela’s Christmas dish?|Meat filling in corn dough|Dark chocolate with nuts|Rice with fruit and honey|Vanilla ice cream in a cone|They’re wrapped in banana leaves.
+c228|What is poured over the veal in Argentina’s vitel toné?|Tuna sauce|Chocolate|Mango sauce|Caramel|The dish arrived with Italian immigrants.
+c229|What colour is puto bumbong, a Filipino Christmas rice treat?|Purple|Black|Green|Blue|It’s sold in the mornings outside churches.
+c230|Which cake do the Japanese buy for Christmas?|Sponge cake with strawberries|Poppy seed cake|No-bake cheesecake|Apple pie|White cream and red fruit are the colours of the Japanese flag.
+c231|What do people eat in Catalonia on 26 December?|Cannelloni|Dumplings|Pancakes|Sushi|The filling is made from meat left over from Christmas.
+c232|What is hidden in vasilopita, the Greek New Year’s cake?|A coin|An olive|A pip|A little bell|The first slices are cut for Jesus and for the house.
+c233|What goes into kapustnica, the Slovak Christmas soup?|Sauerkraut|Chocolate|Strawberries|Octopus|Mushrooms and sausage are often added.
+c234|What is mulled wine, the hit of Christmas markets, made from?|Wine and spices|Beer and milk|Beetroot juice|Coffee and lemon|It mustn’t boil or the alcohol evaporates.
+c235|What usually sticks gingerbread houses together and decorates them?|Egg-white icing|Wood glue|Jam|Mayonnaise|Icing sugar with egg white sets as hard as rock.
+c236|Which spice is shaped like an eight-pointed star?|Star anise|Cardamom|Ginger|Nutmeg|It’s the fruit of an Asian evergreen tree.
+c237|What makes honey gingerbread rise in the oven?|Baking soda|Salt|Potato starch|Vinegar|The soda reacts with the acidic honey and makes bubbles.
+c238|Which bird usually ends up on Christmas tables in the USA and Britain?|Turkey|Pheasant|Ostrich|Quail|In the past the English ate goose more often.
+c239|Which steamed meat rules Christmas Eve in western Norway?|Lamb ribs|Chicken|Liver|Rabbit|Pinnekjøtt is cooked on birch sticks.
+c240|What is the main ingredient of makowiec, a Polish Christmas roll, apart from the dough?|Poppy seeds|Cocoa|Coconut|Pumpkin|The seeds must be scalded before grinding.
+c241|What is Portugal’s bolo rei?|A crown-shaped cake|A fish soup|A sheep’s cheese|Hot wine|The name means “king cake”.
+c242|What is Mexico’s rompope?|A kind of eggnog|A spicy salsa|A fish dumpling|A lollipop|The recipe is credited to nuns from Puebla.
+c243|What is the star-shaped Italian Christmas cake from Verona called?|=|The name means “golden bread”.
+c244|Which part of the plant is ginger, used in gingerbread?|The rhizome|The leaf|The fruit|The flower|It grows underground and looks like a twisted root.
+c245|Where does “Wigilia”, the Polish name for Christmas Eve, come from?|Latin for “keeping watch”|The name of the willow|Old Polish for “supper”|The name Virgil|Vigilia also meant the night watch.
+c246|Which object gave its name to jasełka, Polish nativity plays?|A manger|A star|A bell|A cradle|“Jasło” is an old word for a feeding trough.
+c247|What were the “worlds” that once hung in Polish homes at Christmas?|Balls of coloured wafers|Maps of the sky|Glass mirrors|Wax candles|The cut-out discs were stuck together with spit, as glue was thought unworthy.
+c248|Who brought the custom of decorating a Christmas tree to Poland?|German Protestants|French soldiers|Swedish fishermen|Italian cooks|It appeared first in towns, around the turn of the 19th century.
+c249|What did Polish farmers once flick at the ceiling with a spoon to foretell the harvest?|Kutia, a wheat pudding|Beetroot soup|Herring|Fruit compote|The more grains stuck, the better the crop.
+c250|What were fruit trees in Polish orchards once wrapped with on Christmas Eve?|Straw ropes|Red wool|A chain|A bandage|It was meant to make them bear more fruit.
+c251|What number of people at the Polish Christmas Eve table was thought unlucky?|An odd number|An even number|Fewer than five|More than ten|People feared someone might not live to see the next one.
+c252|What did Polish girls foretell from a dog’s bark on Christmas Eve?|Where their husband would come from|What the weather would be|How many presents they’d get|When winter would end|First they went outside with leftovers from supper.
+c253|What does a Polish priest bless in church on 6 January besides incense?|Chalk|Shoes|Eggs|Keys|The chalk is then used to mark the doors of homes.
+c254|What do people get to wear on their heads at Poland’s Three Kings parades?|Paper crowns|Helmets|Mistletoe wreaths|Gnome hats|The first street parade went through Warsaw in 2009.
+c255|What do Poles call the priest’s January visit to parishioners’ homes?|Kolęda|Roraty|Odpust|Jasełka|So the same word means both a carol and a visit.
+c256|Which feast on 2 February ends the carol season in Poland?|Candlemas|The Assumption|Epiphany|Ash Wednesday|Candles called “gromnice”, thunder candles, are blessed then.
+c257|In which town in south-eastern Poland can you visit a bauble museum?|Nowa Dęba|Sanok|Łańcut|Dukla|The baubles there are painted by hand.
+c258|What do Poles share before the Christmas Eve supper as they exchange wishes?|A wafer|An egg|Bread with lard|Chocolate|Eggs are shared at Easter.
+c259|Which colour of priest’s robes dominates in Advent?|Purple|Green|Red|Gold|Pink may be worn on the third Sunday of Advent.
+c260|What is the extra candle lit at roraty, Poland’s dawn Advent masses, called?|Roratka|Gromnica|Paschał|Znicz|It stands for Mary and is decorated with a white or blue ribbon.
+c261|Which animal goes with Polish carollers as a symbol of fertility and good harvests?|A goat|A fox|A hedgehog|A wolf|During the show the goat falls down and then comes back to life.
+c262|What did Polish villagers call the time from Christmas to Epiphany?|Holy evenings|Dry days|Green holidays|The last days|People avoided hard work after dark then.
+c263|What was hard to buy before Christmas in communist Poland without queuing for hours?|Ham|Beetroot|Vinegar|Single matches|Adults and children took turns in the queue.
+c264|What do the candles of the Polish charity Caritas, sold in December, raise money for?|Helping children|Building roads|Space flights|New Christmas trees|The campaign is called the Christmas Eve Aid for Children.
+c265|When is the finale of Poland’s Great Orchestra of Christmas Charity?|In January|On Christmas Eve|In March|On St Nicholas’ Day|The first one was held on 3 January 1993.
+c266|What shape are katarzynki, gingerbreads from Toruń in Poland?|Six joined circles|A bell with a bow|A sleeping cat|A boot with a spur|Legend says they’re named after a girl called Katarzyna.
+c267|What did soldiers reportedly play during the Christmas truce of 1914?|Football|Hockey|Speed chess|Skittles|The match in no man’s land became a legend.
+c268|What happened to Columbus’s ship “Santa María” on Christmas night in 1492?|It ran aground|It hit an iceberg|Pirates seized it|It reached China|The crew were safe, but the ship couldn’t be saved.
+c269|Which politician resigned on 25 December 1991?|Mikhail Gorbachev|Lech Wałęsa|Margaret Thatcher|Helmut Kohl|It meant the end of the Soviet Union.
+c270|What was the first Christmas tree tinsel made of?|Silver|Paper|Rubber|Ice|The wafer-thin silver strips soon tarnished, though.
+c271|Why is Christmas Island called that?|It was sighted on 25 December|Christmas trees grow there|It’s shaped like a star|Santa lived there|Captain William Mynors named it in 1643.
+c272|Which colour of their uniforms got British postmen compared to robins?|Red|Yellow|Green|Blue|That’s why robins ended up on Christmas cards with a letter in their beak.
+c273|Which actor known from “Casablanca” was born on 25 December?|=|He came into the world in 1899.
+c274|Which animals were brought from Sweden to the Scottish mountains in 1952?|Reindeer|Penguins|Llamas|Bison|The herd still lives in the Cairngorms.
+c275|What was printed behind the doors of the first Advent calendars instead of chocolates?|Pictures|Recipes|Crosswords|Maps|Chocolates only became popular after the war.
+c276|What was the Germanic winter solstice festival called?|Yule|Beltane|Samhain|Bacchanalia|It gave Scandinavians their name for Christmas, too: Jul.
+c277|In which century did Rome begin to celebrate Christmas on 25 December?|The 4th|The 1st|The 10th|The 15th|The oldest mention is in a calendar from the year 354.
+c278|What was the fort Columbus’s men built from the ship wrecked at Christmas called?|=|The name simply means “Christmas”.
+c279|Which photo did astronauts take in lunar orbit on 24 December 1968?|Earthrise|A bootprint|A flag on the Moon|An eclipse of Mars|It’s one of the most famous photographs ever.
+c280|Where were nativity scenes first set up, before they reached homes?|In churches|On ships|In barracks|In theatres|They only really reached homes in modern times.
+c281|Roughly how many years does it take a Christmas tree to grow to two metres?|About 8–10|1 year|2–3 years|About 50|A lot depends on the species and the soil.
+c282|How do fir cones grow on the branch?|They stand upright|They hang down|They lie on the trunk|Firs have no cones|On a spruce, the cones hang down.
+c283|How can you tell by touch that it’s a fir and not a spruce?|It has soft, flat needles|It has sharp, angular needles|It has no needles|Its needles are sticky|A spruce pricks your fingers.
+c284|What is incense, whose smoke you smell in church, made from?|Tree resin|Dried mushrooms|Beeswax|Ground rock|It comes from frankincense trees.
+c285|Which crested bird gorges on mistletoe berries in winter?|The waxwing|The woodpecker|The blackbird|The sparrow|That’s how it spreads the seeds.
+c286|What does the “first star” on Christmas Eve often turn out to be?|A planet|A comet|The Moon|A meteor|Usually it’s Venus or Jupiter.
+c287|What is the brightest star of the night sky, easy to see in winter?|Sirius|The North Star|Betelgeuse|Vega|It’s in the constellation Canis Major, the Great Dog.
+c288|What is the fear of snow called?|Chionophobia|Arachnophobia|Claustrophobia|Acrophobia|“Chion” is Greek for snow.
+c289|Why is it warmer in an igloo than outside?|Snow insulates well|Ice makes heat|It has a hidden chimney|It’s painted black|There’s lots of air trapped in snow.
+c290|What is the time called when the Sun doesn’t rise at all beyond the Arctic Circle?|Polar night|An eclipse|Polar day|Aurora|In Rovaniemi, a day around Christmas lasts about two hours.
+c291|What are the colourful lights in Lapland’s winter sky called?|The northern lights|A rainbow|A halo|A mirage|In Finnish they’re “fox fires”.
+c292|What makes the “flowers” on window panes on frosty days?|Frozen water vapour|Cold dust|Road salt|Pollen|They hardly ever appear on modern, airtight windows.
+c293|What species of owl is Hedwig, the darling of Harry Potter fans?|Snowy owl|Eagle owl|Tawny owl|Barn owl|In the wild it lives in the far north.
+c294|How do wide-spread hooves help reindeer in winter?|They don’t sink into the snow|They swim faster|They hear rumbling|They light fires|In winter the hoof edges grow sharp and grip the ice.
+c295|What protects a carp and, in Poland, goes into wallets for luck?|Scales|Fins|Whiskers|Bones|A mirror carp has just a few of them.
+c296|What should you top up in the stand of a cut Christmas tree to keep it fresh?|Water|Oil|Milk|Vinegar|On the first day it can drink as much as a few litres.
+c297|Which fir is the most popular Christmas fir in Poland?|Nordmann fir|Korean fir|Balsam fir|Spanish fir|It holds its needles for a long time.
+c298|What colour are the berries of common mistletoe?|White|Red|Blue|Black|Holly is the one with red berries.
+c299|Why does snow only squeak underfoot when it’s really cold?|The crystals snap|Shoes shrink|The air freezes|The snow melts|When it’s warmer, the crystals tend to slide and melt.
+c300|Where did Mary lay the newborn Jesus?|In a manger|In a basket|On an altar|In a boat|There was no room for them at the inn.
+c301|Which evangelist describes the visit of the wise men from the East?|Matthew|Mark|Luke|John|The other Gospels don’t mention them.
+c302|Whose city is Bethlehem called in the Bible?|David’s|Moses’|Solomon’s|Abraham’s|King David came from there.
+c303|What did the angel say first to the shepherds?|Do not be afraid|Put out the fire|Run away|Start singing|Then he told them news of great joy.
+c304|What happened to Zechariah when he didn’t believe the angel?|He lost his speech|He went blind|He slept for a year|His hair turned grey|He got it back after his son John was born.
+c305|Who took the baby Jesus in his arms at the temple in Jerusalem?|Simeon|Pilate|Nicodemus|Peter|He had been promised he wouldn’t die before seeing the Messiah.
+c306|How did the wise men learn that they shouldn’t go back to Herod?|In a dream|From a letter|From the shepherds|From Joseph|They went home by another road.
+c307|Which birds were offered when Jesus was presented at the temple?|Turtle doves or pigeons|Eagles or falcons|Hens or roosters|Peacocks or pheasants|It was the offering of poor people.
+c308|Who was king of Judea when Jesus was born?|Herod the Great|Solomon|Nero|Saul|He was afraid of the birth of a new king.
+c309|In which document did Canada jokingly recognise Santa as its citizen?|A passport|A driving licence|A school report|A cycling licence|In 2013 he was issued an electronic passport.
+c310|Which exclamation goes with the American Santa?|Ho, ho, ho!|Hip, hip, hooray!|Abracadabra!|Ahoy!|Canada even used it in Santa’s postcode: H0H 0H0.

@@ -79,3 +79,93 @@ a077|When is Christmas celebrated in Ethiopia?|7 January|25 December|1 November|
 a078|What did unmarried Czech women throw over their shoulder on Christmas Eve to see if they would marry?|A shoe|A carp|A pot|A fiancé|If the toe pointed to the door, a wedding was near.
 a079|What is Santa Claus’s postcode in Canada?|=|Canada Post answers children in many languages.
 a080|Which tree with red blossom is New Zealand’s “Christmas tree”?|Pohutukawa|Eucalyptus|Baobab|Sequoia|It flowers right in December, in the middle of summer.
+a081|In which language does “Hyvää joulua” mean “Merry Christmas”?|Finnish|Hungarian|Turkish|Hawaiian|“Joulu” shares its roots with the Scandinavian “jul”.
+a082|Where would you hear the Christmas greeting “Mele Kalikimaka”?|In Hawaii|In Greece|In Kenya|In Finland|It’s “Merry Christmas” adapted to Hawaiian sounds.
+a083|Who carries the Peace Light of Bethlehem around Poland each year?|Scouts|Firefighters|Chimney sweeps|Postmen|The flame from the Grotto of the Nativity travels via Vienna to scouts in many countries.
+a084|What does the girl playing St Lucy wear on her head in Sweden on 13 December?|A wreath with candles|A Viking helmet|A basket of herring|Moose antlers|People eat saffron buns called lussekatter on the day.
+a085|Which country gives London the Trafalgar Square Christmas tree every year?|Norway|Canada|Poland|Switzerland|It’s been a thank-you for help in World War II since 1947.
+a086|Who, according to tradition, set up the first living nativity scene in Greccio in 1223?|St Francis of Assisi|Leonardo da Vinci|St Nicholas|Columbus|It had a real ox and a real donkey.
+a087|During which war did enemy soldiers spontaneously celebrate together and sing carols?|World War I|The Trojan War|The Napoleonic Wars|The American Civil War|The Christmas truce of 1914; in places they even kicked a ball about.
+a088|What did the Apollo 8 astronauts read aloud in lunar orbit on Christmas Eve 1968?|The Book of Genesis|A Christmas Carol|The lander manual|A letter to Santa|Hundreds of millions of people followed the broadcast.
+a089|Which tune did the Gemini 6 astronauts play in space in December 1965?|Jingle Bells|Silent Night|Last Christmas|The Funeral March|They had smuggled in a harmonica and little bells. First they reported an “object flying from the pole”.
+a090|Who banned Christmas celebrations in 17th-century Boston?|The Puritans|Pirates|Native Americans|The King of France|From 1659 to 1681 there was a fine of 5 shillings.
+a091|What did the first ever SMS, sent on 3 December 1992, say?|Merry Christmas|Hello World|Where are you?|Buy the carp|Engineer Neil Papworth sent it from a computer.
+a092|In which country was the first commercial Christmas card published in 1843?|Great Britain|The USA|Russia|China|Henry Cole ordered it because he couldn’t keep up with answering his letters.
+a093|Who was crowned emperor in Rome on 25 December 800?|Charlemagne|Julius Caesar|Napoleon|Mieszko I of Poland|He was crowned by Pope Leo III.
+a094|Whose associate was the first to decorate a Christmas tree with electric lights in 1882?|Thomas Edison’s|Albert Einstein’s|Henry Ford’s|Steve Jobs’s|Edward Johnson put up 80 red, white and blue bulbs.
+a095|Which country do glass Christmas baubles come from?|Germany|Japan|Mexico|Egypt|They were first blown in the 19th century in the little town of Lauscha in Thuringia.
+a096|Why did children start calling US air defence about Santa in 1955?|A wrong phone number in an advert|His sleigh was shot down|A prank by the President|Santa was a pilot|Today NORAD “tracks” Santa’s sleigh on radar every year.
+a097|What was the ancient Roman December festival in which masters served their slaves?|Saturnalia|The Olympics|Bacchanalia|Colosseum|Romans also gave each other small gifts then.
+a098|Which great scientist was born on 25 December 1642 in the Julian calendar?|Isaac Newton|Nicolaus Copernicus|Charles Darwin|Galileo|In today’s calendar it was already 4 January 1643.
+a099|Why was Rudolph the reindeer invented in 1939?|For a booklet given away by a department store|For a pet food advert|For a war film|For a matchbox|Robert L. May wrote it for the Montgomery Ward chain.
+a100|With whom did Poland’s communist authorities try to replace St Nicholas?|Grandfather Frost|Hałabała the gnome|Bolek and Lolek|General Snow|Grandfather Frost turned up at workplace Christmas parties.
+a101|Which country does the Advent calendar come from?|Germany|Spain|Canada|Italy|Before that, families drew chalk lines on doors or lit candles.
+a102|In which country was “Silent Night” first heard?|Austria|Germany|Poland|France|It was on Christmas Eve 1818 in Oberndorf near Salzburg.
+a103|Which instrument accompanied the first performance of “Silent Night”?|A guitar|An organ|A violin|Bagpipes|The priest Joseph Mohr wrote the words and Franz Xaver Gruber the tune.
+a104|Who wrote the words of the Polish carol “Bóg się rodzi” (“God Is Born”)?|=|The carol dates from 1792.
+a105|The Polish carol “Bóg się rodzi” begins: “God is born, power…” What does power do?|trembles|rages|melts|laughs|In Polish it’s “truchleje”: it goes numb with fear.
+a106|Which carol did Chopin quote in his Scherzo in B minor?|Lulajże, Jezuniu (Hush, Little Jesus)|Dzisiaj w Betlejem (Today in Bethlehem)|Przybieżeli do Betlejem (They Came Running to Bethlehem)|Jingle Bells|The calm quotation contrasts with the stormy rest of the piece.
+a107|How many horses pull the sleigh in “Jingle Bells”?|One|Two|Four|Eight reindeer|“In a one-horse open sleigh”.
+a108|Who sings the best-selling version of “White Christmas”?|=|It’s one of the best-selling singles in history.
+a109|Which band recorded “Last Christmas”?|=|The singer is George Michael, who wrote and produced the song himself.
+a110|In “Last Christmas”, when did the loved one give the heart away?|The very next day|After a week|On New Year’s Eve|After fourteen days, with the receipt|“But the very next day, you gave it away”.
+a111|Who sings “All I Want for Christmas Is You”?|=|The 1994 song returns to the charts every December.
+a112|In the Polish carol “Przybieżeli do Betlejem”, who came running to Bethlehem?|shepherds|knights|cyclists|cooks|And then they played lively tunes for the Child on a lyre.
+a113|A Polish carol begins “In the silence of the night, a … goes forth”. What is it?|voice|smell|sheet of ice|bridal couple|“Get up, shepherds, God is being born for you!”
+a114|The Polish carol “Dzisiaj w Betlejem” (“Today in Bethlehem”) sings of joyful what?|news|family|girl|hour|The news that “a pure Virgin has given birth to a Son”.
+a115|In a Polish carol, when Christ is born the dark night does what in radiant brightness?|wades|walks|sweetens|stinks|Meanwhile the angels rejoice and sing up to the heavens.
+a116|The Polish carol “W żłobie leży” is said to come from a polonaise for which king’s coronation?|Władysław IV|Mieszko II|Casimir the Great|Bolesław the Brave|The words are attributed to the preacher Piotr Skarga.
+a117|In a Polish highlander carol, baby Jesus is “tiny, tiny, tiny, like a little…” what?|mitten|sausage|star|mouse|Pope John Paul II loved to sing this one.
+a118|In a Polish carol tiny Jesus cries from the cold because his mother gave him no… what?|little dress|little quilt|toy|song|In the next lines his Mother covers him with the edge of her headscarf.
+a119|Which country does the tune of “Carol of the Bells” come from?|Ukraine|Scotland|The USA|Sweden|It’s “Shchedryk” by Mykola Leontovych.
+a120|Which bird does the original Ukrainian “Shchedryk” sing about?|A swallow|An owl|A stork|A turkey|The swallow promises the farmer plenty. There are no bells in the original!
+a121|What is the gift on the first day in “The Twelve Days of Christmas”?|A partridge in a pear tree|Five gold rings|Two doves|A pair of socks|By the end it gets really crowded: 12 drummers!
+a122|Who recorded the hit “Feliz Navidad”?|=|The 1970 song has only a few different lines of lyrics.
+a123|For famine victims in which country was “Do They Know It’s Christmas?” recorded in 1984?|Ethiopia|India|Brazil|Mongolia|The supergroup Band Aid included Bono, Sting and George Michael.
+a124|Which Polish band is famous for “Jest taki dzień” (“There Is Such a Day”)?|=|The music was written by Seweryn Krajewski.
+a125|Which drink’s Polish advert made the line “Christmas is getting closer” famous?|Coca-Cola|Dried fruit kompot|Orangeade|Tea|For years the song has come with glowing lorries.
+a126|Who sings “Driving Home for Christmas”?|=|The idea came to him while stuck in traffic on the way home.
+a127|Which word does “kolęda”, Polish for carol, come from?|Latin “calendae”|English “cold”|German “Kohl”|Greek “kolos”|For the Romans, “calendae” was the first day of the month.
+a128|Where did the family fly, forgetting Kevin, in the first Home Alone?|To Paris|To London|To Florida|To Rome|His mum realises on the plane: “KEVIN!”
+a129|In Home Alone 2, who shows Kevin the way in the Plaza Hotel?|=|Trump owned the hotel at the time.
+a130|In which building is Die Hard set?|Nakatomi Plaza|Empire State Building|Big Ben|Warsaw’s Palace of Culture|People have argued for years about whether it’s a Christmas film.
+a131|Who stole Christmas from the people of Whoville?|The Grinch|Gargamel|Shrek|Krampus|Dr. Seuss invented him in 1957.
+a132|In “It’s a Wonderful Life”, what happens every time a bell rings?|An angel gets its wings|Someone is lying|It starts to snow|Santa sets off|The 1946 film wasn’t a box office hit at first.
+a133|In which city is the first part of the Polish film “Letters to Santa” (Listy do M.) set?|Warsaw|Kraków|Gdańsk|Pcim|It premiered in 2011.
+a134|Who plays the dancing Prime Minister in “Love Actually”?|=|Apparently the actor hated filming that dance.
+a135|What is Scrooge’s first name in “A Christmas Carol”?|=|Jacob was the first name of his late partner, Marley.
+a136|Who wrote “A Christmas Carol”?|Charles Dickens|Hans Christian Andersen|J.K. Rowling|William Shakespeare|He wrote it in about six weeks in 1843.
+a137|Who composed the ballet “The Nutcracker”?|Pyotr Tchaikovsky|Wolfgang Amadeus Mozart|Ludwig van Beethoven|Stanisław Moniuszko|The 1892 premiere in St Petersburg did not impress the critics.
+a138|Whom does the Nutcracker fight?|The Mouse King|The Big Bad Wolf|The Squirrel|The Nut|A slipper thrown by Clara helps in the fight.
+a139|What is the job of Jesper, the hero of the animation “Klaus”?|Postman|Chimney sweep|Teacher|Carpenter|He has to start a craze for letters in the most quarrelsome town in the world.
+a140|What must you not do after midnight in “Gremlins”?|Feed the mogwai|Sing carols|Open presents|Switch on the tree lights|You mustn’t get him wet or expose him to bright light either.
+a141|What did the White Witch’s spell do to Narnia?|Always winter, never Christmas|Christmas Eve every day|Christmas in midsummer|All the snowmen vanished|When the spell weakens, Father Christmas appears with gifts for the children.
+a142|Which magical present did Harry Potter get for his first Christmas at Hogwarts?|The Invisibility Cloak|A broomstick|An owl|Dobby’s sock|It had belonged to his father. He also got a jumper from Mrs Weasley.
+a143|What do the heroines of “The Holiday” swap?|Homes|Husbands|Bodies|Presents|They’re played by Cameron Diaz and Kate Winslet.
+a144|In which present-day country was Myra, where St Nicholas was bishop?|Turkey|Finland|Italy|Egypt|Today it’s the town of Demre, close to the beaches of the Turkish Riviera.
+a145|In which Italian city are the relics of St Nicholas kept?|Bari|Milan|Pisa|Turin|Sailors brought them there from Myra in 1087.
+a146|Which Finnish city is considered Santa Claus’s official home?|=|Santa Claus Village lies right on the Arctic Circle.
+a147|How many reindeer pulled Santa’s sleigh before Rudolph joined?|=|That’s how many appear in the 1823 poem “A Visit from St. Nicholas”.
+a148|Which reindeer is NOT in Santa’s original team?|=|The original eight: Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner and Blitzen.
+a149|What does Joulupukki, the Finnish name for Santa, literally mean?|Christmas goat|Red beard|Ice grandpa|King of the reindeer|In the past a man in a goat mask went from house to house.
+a150|What do American children leave for Santa on Christmas Eve?|Cookies and milk|Beetroot soup with dumplings|Beer and crisps|Sushi|And carrots for the reindeer.
+a151|On which day does St Nicholas’ Day fall in Poland?|6 December|1 December|13 December|24 December|It commemorates St Nicholas, who died on 6 December.
+a152|How many arms does a typical snowflake have?|=|It comes from the way water molecules are arranged in an ice crystal.
+a153|How does mistletoe, which we kiss under, live?|It’s partly a parasite on trees|It grows on lake beds|It eats insects|It only sprouts in snow|It steals water and minerals from the tree but makes its own food from light.
+a154|What is myrrh, one of the gifts of the wise men?|A fragrant resin|A silver mirror|A kind of cloth|A type of date|It was used in incense, perfume and embalming.
+a155|Which country does the poinsettia, or Christmas star, come from?|Mexico|Israel|The Netherlands|China|The Aztecs called it cuetlaxochitl and made dye from it.
+a156|Which painter showed the Star of Bethlehem as a comet, probably after seeing Halley’s Comet?|=|A probe that studied Halley’s Comet in 1986 was named after him.
+a157|What are the Christmas tree worms that live on reefs?|Worms with colourful plumes|Corals that glow in the dark|Seaweed with cones|Sunken spruces|When startled, they duck into their tube in a split second.
+a158|Which gifts did the wise men from the East bring Jesus?|Gold, frankincense and myrrh|Silver, honey and bread|Salt, wine and silk|Socks, perfume and a mug|The Gospel of Matthew describes it.
+a159|Where did the Holy Family flee from Herod?|To Egypt|To Rome|To Greece|To Babylon|An angel warned Joseph in a dream.
+t001|Poles used to believe “as Christmas Eve goes, so goes the whole year”.|That’s why you weren’t allowed to argue or cry on Christmas Eve.
+t002|In Poland, the length of a straw pulled from under the Christmas Eve tablecloth foretold how long you’d live.|A green straw also promised a quick wedding.
+t003|The Catholic Church in Poland still strictly orders people not to eat meat on Christmas Eve.|It’s now only a recommended custom, though most people keep it.
+t004|In old Poland people avoided sewing and spinning on Christmas Eve.|They feared the needle might prick the ghosts wandering around the house.
+t005|A carp has no stomach.|Food goes straight from the gullet to the intestine. The opposite of an uncle at Christmas.
+t006|English mince pies once really did contain meat.|Today the filling is mostly dried fruit and spices.
+t007|The turkey comes from India.|It comes from North America. Its Polish name, “indyk”, is a souvenir of Columbus’s mistake.
+t008|In the Netherlands, presents from Sinterklaas are mainly given on the evening of 5 December.|It’s pakjesavond, “parcel evening”.
+t009|Hanging a glass pickle on the tree is a custom known in almost every German home.|The “German” pickle is popular in the USA, and most Germans have never heard of it.
+t010|Christmas Day is a public holiday in Japan.|On 25 December the Japanese go to work as usual.
+t011|In Australia you can see Santa on a surfboard.|December is the middle of summer there.

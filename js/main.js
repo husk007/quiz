@@ -1,4 +1,5 @@
 import { app, credit, lights, snow, store, $ } from './ui.js';
+import { ILE, ileArtykulow } from './czytelnia.js';
 import { cleanCode, timeLeft } from './logic.js';
 
 snow();
@@ -45,6 +46,7 @@ else {
     </form>
     <hr>
     <button class="btn gold big" id="host">${running ? 'Wróć do swojej gry' : 'Załóż grę'}</button>
+    ${ILE ? `<a class="shelf" href="czytelnia/"><b>📖 Świąteczna Czytelnia</b><small>Poczytaj o tradycjach z całego świata · ${ileArtykulow}</small></a>` : ''}
     ${credit}</main>`;
   if (back) $('#comeback').onclick = () => go({ g: back });
   $('#host').onclick = () => go({ host: 1 });

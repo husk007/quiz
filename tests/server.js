@@ -7,10 +7,13 @@ import { fileURLToPath } from 'node:url';
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' };
 
-export const serve = (port) => new Promise((ok) => {
+/** prefix '/quiz/' udaje GitHub Pages, gdzie strona nie leży w katalogu głównym. */
+export const serve = (port, prefix = '/') => new Promise((ok) => {
   const s = createServer(async (req, res) => {
     try {
-      const path = normalize(decodeURIComponent(new URL(req.url, 'http://x').pathname)).replace(/\/$/, '/index.html');
+      const full = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+      if (!full.startsWith(prefix)) throw new Error('poza stroną');
+      const path = normalize(full.slice(prefix.length - 1)).replace(/\/$/, '/index.html');
       const data = await readFile(join(ROOT, path));
       res.writeHead(200, { 'content-type': TYPES[extname(path)] || 'application/octet-stream' }).end(data);
     } catch { res.writeHead(404).end(); }

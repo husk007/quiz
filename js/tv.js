@@ -1,5 +1,6 @@
 // Ekran na telewizor: tylko pokazuje grę, niczego nie wysyła i nie zdradza odpowiedzi przed czasem.
 import { rank, rankEvening } from './logic.js';
+import { ILE } from './czytelnia.js';
 import { openRoom } from './net.js';
 import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, joinUrl, keepAwake, lights, optionList, qrSvg, setLights, toggleFull } from './ui.js';
 
@@ -85,7 +86,7 @@ function end() {
   return `<main class="card end"><h1>${title}</h1><div class="cols">
     ${column(both ? 'Ta gra' : '', finalTable(rows.slice(0, ROWS), state.qn), rows)}
     ${both ? column(`Klasyfikacja wieczoru (gry: ${state.games})`, eveningTable(evening.slice(0, ROWS)), evening) : ''}</div>
-    <p class="hint">Chcesz dołączyć do następnej gry? ${codeLine()}</p></main>`;
+    <p class="hint">Chcesz dołączyć do następnej gry? ${codeLine()}</p>${ILE ? '<p class="hint">📖 Więcej o dzisiejszych pytaniach: Świąteczna Czytelnia na stronie quizu.</p>' : ''}</main>`;
 }
 
 function final() {

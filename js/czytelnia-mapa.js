@@ -20,5 +20,12 @@ export const MAPA = [
   ["pacyfik","Święta w klapkach","1n8l3nh 3i7myj 1srky13 yx5mq0 1fgoy10 glqz3h 8v7uvl nos97h 1if7j5p 437foj 18rx5bl 167rcj0 i9twuj"],
   ["sylwester","Sylwester: skok z krzesła i pusta walizka","q8jt4l 1oh58o7 er9jk7 1aazbzi 1bz9bzy hedd38 tzki9w 4hab9q pfney9 1jgst95 1fy22ce 12ge4bz 16y8wnd 1uk5bwe 1m768qs zace0b 18q8szd 7r6wvq 1pi6nmo sucn3b jhmuta"],
   ["zyczenia","Jak powiedzieć „Wesołych Świąt” i się nie zbłaźnić","1b1u4t4 1o0daj6 owiucf 1fdi97i grp9ui kssofc 170f77k 1bi9x0i 1hml81j 16re8a2 7v189q yev3v5 72c8y4 5iqnx1"],
+  ["straszydla","Krampus i reszta działu windykacji","1jd46w4 1xbmwhj 34jd2c 10wv2d9 1jb2w49 1meq3dd hyabzy 7tgnmx 18ou5ch 1tpjgth 2lxyuu 1l271fq szcslc tztiia udpome p7no67"],
+  ["kto-przynosi","Wielka mapa dostawców prezentów","qruir2 1ahu8t4 ouycn3 2w5a2f qmtfy4 kstebi 14f9jgv 18z3yo7 1ab6iej zqqs9d 1z141ni jk0az2 ke9shn 1h765nb 1d71hlw"],
+  ["biskup","Biskup, który przyłożył heretykowi","8mgesl mj02lv 1z0fc0g il6d40 d0ata5 6f1jp3 1sr7pqb tbaa5c 198c6z2 127a0ij 1ag2i37 foxmg bc1h5 ph17qv fsa125"],
+  ["logistyka","Mikołaj sp. z o.o.: adres, flota, kadry","tpsz09 1e2edc 1hfgbfr 9ejei 1fuuz1v 1ww5zug 1533lai yqb3gn 16ys4pj 1hrq20f jlw7fz 1yle1ow pj75g4 emtnfp u71r3h mkm4y 13yi095 9qpzwf 1acvpxc 1qt23o7 3rpvu8 1v4p240 ieob8o l5stmz 1ma0xoa 1rbr8sw"],
+  ["choinka","Choinka: od jabłka do szczotki klozetowej","1uhshut 1i796hu 5ax1qc 1g3vjqr 191826d 1umfrxp 1bpgbbt dwvy9r 1hyf671 w2mtd5 1go1wsy j2wh59 1j9ya1j 191koei rwxjdd 1tgq2ln nunkzl fkouip 1tazp99 10ktxv6 um6pmk 1dzv77s"],
+  ["historia","25 grudnia, dzień wielkich rzeczy i dziwnych decyzji","1nnkt6u 1rfewxg 1jiv6me ehc0hd 12ubxkl 16s6hsl 3ni9n4 x1w1dj 1xldj8d 1emthhk 1jq7hu5 17d6tmx 1me4pju 3ih3df wwxtat 1ifai18 151zmkm 1timaxv 1088j24 audgwa d14pnw 1lhi56v 1wd7raj 1dbvot1 alhb9n 1nemzh0 3og6ax 18fatr5"],
+  ["betlejem","Czego w Biblii nie ma, choć wszyscy pamiętają","5k6x9 1ciz73b 1wxs5fp 1tvn0ld 51664m 16ncocg 1ym9gsh 174hoew 1mmzjgz lut18e 33mkft gn7p89 tjnahy 1t9j3mw 10wu84e 9huq20 1j21h27 bi2myl 93nghq 1l8cb4r 1d84le q0mvfe 195fpql 1hdks6 31805i 18rayuz 1r8rnej"],
   ["snieg","Bałwan pod lupą","12agj5k luy2t8 9sfr2n 106thlr 6j0x8z 12up6p3 1w7tbiv tart8t 1g8uikb 1kggo7k 4em0gh stxs9d"],
 ];

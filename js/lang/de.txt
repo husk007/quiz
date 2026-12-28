@@ -259,3 +259,93 @@ b057|Woraus bauen die Leute in Chandler in der Wüste Arizonas ihren Weihnachtsb
 b058|Womit kommt der Weihnachtsmann traditionell an Hawaiis Strände?|Mit dem Auslegerkanu|Mit dem U-Boot|Mit dem Eisbrecher|Auf einer Schildkröte|Eine Mütze trägt er nicht immer, Blumen aber sehr oft.
 b059|Welches Tier steckt im spanischen Namen der Christmette, „Misa del Gallo“?|Der Hahn|Der Esel|Der Stier|Die Katze|Der Legende nach verkündete ein Hahn als Erster die Geburt Jesu.
 b060|Wessen Puppe verbrennen Guatemalteken am 7. Dezember, um das Haus vor Weihnachten zu reinigen?|Die des Teufels|Die des Weihnachtsmanns|Die der Schwiegermutter|Die des Schneemonsters|Der Brauch heißt „La Quema del Diablo“.
+b061|Was machen die Leute bei einer puerto-ricanischen Parranda?|Mitten in der Nacht Nachbarn mit Musik wecken|Eselrennen|Den ganzen Tag schweigen|Häuser rot streichen|Der geweckte Nachbar schließt sich an, und gemeinsam geht es zum nächsten.
+b062|Was säen Libanesen vor Weihnachten auf Watte, um die Krippe zu schmücken?|Weizen und Linsen|Tulpen|Kresse und Pfeffer|Baumwolle|Die grünen Keime stehen für neues Leben.
+b063|Welches Instrument „spielt“ der Weihnachtsmann in China auf Dekorationen oft?|Saxofon|Dudelsack|Harfe|Schlagzeug|Warum, weiß keiner so genau!
+b064|Was finden unartige Kinder in Island im Schuh?|Eine faule Kartoffel|Lava|Einen Heringskopf|Einen Strafzettel|Brave Kinder finden in den 13 Nächten vor Weihnachten kleine Geschenke.
+b065|Wer ist die isländische Grýla?|Eine Riesin, Mutter der Weihnachtskerle|Die Elfenkönigin|Die Frau vom Weihnachtsmann|Eine Milchkuh|Angeblich kocht sie Gulasch aus unartigen Kindern.
+b066|Was stellen deutsche Kinder am Abend des 5. Dezember vor die Tür?|Geputzte Schuhe|Einen Teller Suppe|Die jüngeren Geschwister|Den Schlitten|Nachts füllt der Nikolaus sie mit Süßigkeiten.
+b067|Wofür ist die Straße San Gregorio Armeno in Neapel berühmt?|Für ihre Krippenwerkstätten|Für die größte Pizza|Für eine Eisbahn|Für ein Rentierdenkmal|Neben Heiligen gibt es dort auch Figuren von Fußballern und Promis.
+b068|Wo „steht“ der riesige Weihnachtsbaum der italienischen Stadt Gubbio?|An einem Berghang|Auf dem Grund eines Sees|Auf dem Domdach|Auf der Autobahn|Er besteht aus Hunderten Lichtern und ist über 700 Meter hoch.
+b069|Womit kämpfen Verkleidete am 28. Dezember im spanischen Ibi?|Mit Mehl und Eiern|Mit Tomaten|Mit Kissen|Mit Schneebällen|Das Fest heißt Els Enfarinats, „die Bemehlten“.
+b070|Welches Instrument spielen griechische Kinder zu den weihnachtlichen Kalanda?|Triangel|Flöte|Orgel|Kontrabass|Fürs Singen gibt es Süßes oder Kleingeld.
+b071|Welche Frucht schmettern Griechen an Neujahr als Glücksbringer auf die Schwelle?|Einen Granatapfel|Eine Wassermelone|Eine Honigmelone|Eine Kokosnuss|Je mehr Kerne herausspringen, desto besser wird das Jahr.
+b072|Woraus besteht das georgische Weihnachtsbäumchen Tschitschilaki?|Aus Holzspänen|Aus Schafwolle|Aus Trauben|Aus Salz|Man schnitzt es aus Zweigen, bis es aussieht wie der weiße Bart des heiligen Basilius.
+b073|Wohin klopfen bulgarische Kinder Erwachsenen an Neujahr mit einem geschmückten Zweig?|Auf den Rücken|Auf die Nase|Aufs Portemonnaie|Auf die Füße|So wünschen sie Gesundheit und bekommen dafür Kleinigkeiten.
+b074|Welche Tiere ersetzen im australischen Lied „Six White Boomers“ die Rentiere?|Kängurus|Koalas|Emus|Haie|Ein „Boomer“ ist ein ausgewachsenes Kängurumännchen.
+b075|Was veranstaltet man an Weihnachten auf der Station am Südpol?|Einen Lauf „um die Welt“|Ein Pinguinrennen|Karpfenangeln|Einen Bräunungswettbewerb|Einmal um den Pol gelaufen, und man hat alle Meridiane überquert.
+b076|Wie viele Zacken hat der Silberstern in der Geburtsgrotte in Bethlehem?|=|Er zeigt die Stelle, an der Jesus der Überlieferung nach geboren wurde.
+b077|Was muss man tun, um durch den Haupteingang der Geburtskirche in Bethlehem zu kommen?|Sich tief bücken|An einem Seil klettern|Die Uhr ablegen|Ein Passwort nennen|Die Tür der Demut ist nur gut einen Meter hoch.
+b078|Wie heißt das Städtchen in Indiana, das mit Kinderbriefen überschüttet wird?|=|Freiwillige beantworten dort Tausende Briefe.
+b079|In welcher Sprache heißt „Boldog karácsonyt“ „Frohe Weihnachten“?|Auf Ungarisch|Auf Türkisch|Auf Finnisch|Auf Tschechisch|Viel Glück bei der Aussprache!
+b080|In welchem Land hört man „Buon Natale“?|In Italien|In Portugal|In Schweden|In den Niederlanden|Und der Weihnachtsmann heißt dort Babbo Natale.
+b081|Woher kommt das „X“ in der englischen Abkürzung „Xmas“?|Vom griechischen Buchstaben Chi|Vom Abstreichen der Tage|Vom Kreuz auf der Karte|Von der römischen Zehn|Mit „Chi“ beginnt das griechische Wort Christos.
+b082|Wer sind die griechischen Kallikantzaroi?|Boshafte Weihnachtskobolde|Honigkekse|Weihnachtssänger|Hirten aus der Krippe|An den 12 Weihnachtstagen treiben sie auf der Erde Unfug, sonst sägen sie am Weltenbaum.
+b083|Wessen Mann, Prinz Albert, machte den Weihnachtsbaum in Großbritannien beliebt?|Der von Königin Victoria|Der von Elisabeth II.|Der von Marie Antoinette|Der von Katharina der Großen|Ein Bild der Königsfamilie am Baum löste 1848 die Mode aus.
+b084|Woraus bestanden die ersten künstlichen Weihnachtsbäume in Deutschland?|Aus gefärbten Gänsefedern|Aus grünem Gummi|Aus Seegras|Aus Klopapier|Sie sollten die Wälder vor zu viel Abholzung schützen.
+b085|Was stellte die Firma Addis her, bevor sie mit denselben Maschinen Weihnachtsbäume machte?|Klobürsten|Regenschirme|Panzer|Perücken|Stimmt, die Ähnlichkeit ist verblüffend…
+b086|Welches Weltraumteleskop startete am 25. Dezember 2021?|James-Webb-Teleskop|Hubble-Teleskop|Kopernikus-Teleskop|Rudolph-Teleskop|Es arbeitet rund 1,5 Millionen Kilometer von der Erde entfernt.
+b087|Um wie viele Tage „hinkt“ der julianische Kalender unserem heute hinterher?|Um 13|Um 3|Um 7|Um 30|Darum ist der julianische 25. Dezember bei uns der 7. Januar.
+b088|Was lag in Polen zur Warnung für unartige Kinder bei den Geschenken?|Eine Rute|Eine leere Schüssel|Eine schwarze Katze|Das Schulzeugnis|Manchmal war sie sogar vergoldet, damit es elegant aussah.
+b089|Wie heißt das älteste bekannte polnische Weihnachtslied, aufgeschrieben 1424?|Zdrów bądź, Królu Anielski (Sei gegrüßt, König der Engel)|Bóg się rodzi (Gott wird geboren)|Cicha noc (Stille Nacht)|Lulajże, Jezuniu (Schlaf, kleines Jesulein)|Vorbild war ein lateinisches, vielleicht auch ein tschechisches Lied.
+b090|Ein polnisches Lied lädt ein: „Lasst uns alle in den Stall gehen, zu Jesus und…“|der Jungfrau|den Josefinchen|den Rehen|den Liedern|„Begrüßen wir den Kleinen und Maria, seine Mutter“.
+b091|Ein polnisches Lied ruft: „Zum Stall, ihr Hirten, denn dort ist…“|ein Wunder|Honig|Eis|Arbeit|„Gottes Sohn liegt in der Krippe, um die Menschen zu retten“.
+b092|Wo lodert in einem flotten polnischen Lied der Stern Jesu?|in einer Wolke|in einem Bach|im Eifer des Gefechts|mitten im Hopser|„Josef und die Jungfrau stehen ihm zur Seite“.
+b093|In einem polnischen Lied kam gestern Abend die frohe Botschaft vom himmlischen…|Hof|See|Kloster|Sack|„Uns kam die Kunde: Die Jungfrau gebiert einen Sohn“.
+b094|Was fragt ein polnisches Lied die Weisen und Könige der Welt?|Wohin eilt ihr so?|Wohin tanzt ihr so?|Wohin schwimmt ihr so?|Wovon träumt ihr so?|„Sagt uns, ihr drei Könige, wollt ihr das Kind sehen?“
+b095|Ein polnisches Lied ruft: „Brüder, seht nur, wie der Himmel…“|glüht|lacht|verrücktspielt|finster wird|„In Bethlehem muss etwas Wunderbares geschehen“.
+b096|Wem bringt die Heilige Nacht in der polnischen „Stillen Nacht“ Frieden?|allen Menschen|den Schläfern|den Bläsern|den Bäckern|Auf Polnisch: „pokój niesie ludziom wszem“. „Wszem“ ist ein altes Wort für „allen“.
+b097|In einem polnischen Lied ist der Anblick in der armen Krippe kostbarer als alles, was… hat|der Himmel|das Silber|der Baum|die Stadt|„In solch einer kleinen Person“.
+b098|In einem polnischen Lied verkündet der Engel, Christus sei in Bethlehem geboren, einer recht armen…|Stadt|Schwiegermutter|Geste|Zelle|Im Original steht „podły“: Heute heißt das „gemein“, früher bedeutete es einfach „ärmlich“.
+b099|Was klingelt in der polnischen Fassung von „Jingle Bells“: „Schnee fällt, Schnee fällt…“?|Schlittenglöckchen|Telefone|die Nachbarn|die Zähne vor Kälte|Auf Polnisch: „Pada śnieg, pada śnieg, dzwonią dzwonki sań“.
+b100|Wer schrieb den Text des „Warschauer Weihnachtslieds 1939“?|=|Es beginnt mit: „O Mutter, verschiebe den Tag der Geburt“.
+b101|Was erweckte den Schneemann Frosty im amerikanischen Lied zum Leben?|Ein Zauberhut|Heiße Schokolade|Ein Kuss|Ein Blitzschlag|Der Schneemann tanzte, bis die Sonne zu warm wurde.
+b102|Wie alt war Brenda Lee, als sie „Rockin’ Around the Christmas Tree“ aufnahm?|=|An die Spitze der US-Charts kam das Lied erst nach 65 Jahren.
+b103|Welche Band nahm mit Kirsty MacColl „Fairytale of New York“ auf?|=|Ein Weihnachtslied über ein streitendes Liebespaar.
+b104|Welcher Ex-Beatle nahm „Wonderful Christmastime“ auf?|=|Alle Instrumente spielte er selbst.
+b105|Wer nahm mit Yoko Ono „Happy Xmas (War Is Over)“ auf?|=|Das Lied war ein Protest gegen den Vietnamkrieg.
+b106|Was schenkt der kleine Held aus „The Little Drummer Boy“ dem Jesuskind?|Er spielt auf seiner Trommel|Er gibt seine Schuhe her|Er backt Brot|Er zeichnet ein Porträt|Der Junge ist arm und hat kein anderes Geschenk.
+b107|Wen küsste Mama in dem bekannten Lied unter dem Mistelzweig?|Den Weihnachtsmann|Den Briefträger|Ein Rentier|Einen Schneemann|„I Saw Mommy Kissing Santa Claus“. Hoffentlich war es der verkleidete Papa.
+b108|Mit wem verbindet man das Lied „Blue Christmas“ am ehesten?|Mit Elvis Presley|Mit Elton John|Mit den Schlümpfen|Mit Rod Stewart|Ein trauriges Lied über Weihnachten ohne die Liebste.
+b109|Welche Discoband machte „Mary’s Boy Child“ bekannt?|=|1978 war es der Weihnachts-Nummer-eins-Hit in Großbritannien.
+b110|Was röstet in den ersten Worten von „The Christmas Song“ am offenen Feuer?|Kastanien|Würstchen|Äpfel|Marshmallows|„Chestnuts roasting on an open fire“, am berühmtesten von Nat King Cole gesungen.
+b111|Wer komponierte das berühmte „Halleluja“ aus dem Oratorium „Messias“?|Georg Friedrich Händel|Leonard Cohen|Antonio Vivaldi|Frédéric Chopin|Beim „Halleluja“ steht das Publikum traditionell auf.
+b112|Von wem stammt das barocke „Weihnachtsoratorium“?|Johann Sebastian Bach|Johann Strauss|Richard Wagner|Claude Debussy|Es besteht aus sechs Kantaten für die einzelnen Festtage.
+b113|Worum geht es beim Spiel „Whamageddon“?|„Last Christmas“ bis Heiligabend nicht zu hören|Piroggen um die Wette zu essen|Schneebälle zu werfen|Ohne Pause zu singen|Wer das Original von Wham! hört, ist raus und kommt nach „Whamhalla“.
+b114|Was heißt „Gloria in excelsis Deo“?|Ehre sei Gott in der Höhe|Gloria ist die Beste|Stille und heilige Nacht|Friede diesem Haus|In vielen Weihnachtsliedern ist es der Refrain der Engel.
+b115|Wie nannten sich die Einbrecher im ersten „Kevin – Allein zu Haus“?|Die feuchten Banditen|Die Schnellen und Furiosen|Die schwarzen Weihnachtsmänner|Die Langfinger|Nach jedem Einbruch ließen sie das Wasser laufen. In Teil zwei sind sie die klebrigen Banditen.
+b116|Wie alt ist Kevin in „Kevin – Allein zu Haus“?|=|Und er kauft besser ein als mancher Erwachsene.
+b117|Welcher Schauspieler spielte Kevin, der allein zu Haus war?|=|Für den zweiten Teil bekam er schon mehrere Millionen Dollar.
+b118|Was macht die Frau im Central Park, mit der Kevin sich anfreundet?|Sie füttert Tauben|Sie verkauft Hotdogs|Sie schnitzt Eis|Sie führt Hunde aus|Am Ende schenkt Kevin ihr eine Turteltaubenfigur.
+b119|Wie heißt der Hund des Grinch?|Max|Rex|Bello|Rudolph|Der Grinch band ihm ein Geweih an und ließ ihn den Schlitten ziehen.
+b120|Welcher Schauspieler spielte den Grinch im Film von 2000?|=|Die Maske dauerte jeden Tag mehrere Stunden.
+b121|Was stimmte mit dem Herzen des Grinch nicht?|Es war zwei Nummern zu klein|Es war aus Stein|Es saß rechts|Es schlug nur im Dezember|Am Ende der Geschichte wuchs es um drei Nummern.
+b122|Wer spielte Buddy im Film „Buddy – Der Weihnachtself“?|=|Buddy ist ein Mensch, den Elfen am Nordpol großgezogen haben.
+b123|Was wünscht sich der Junge im „Polarexpress“ als erstes Weihnachtsgeschenk?|Ein Glöckchen vom Schlitten|Eine Spielzeugeisenbahn|Ein Fahrrad|Eine Lokführermütze|Sein Klang ist nur für die zu hören, die wirklich glauben.
+b124|Was verpackt Rowan Atkinson in „Tatsächlich… Liebe“ endlos lange?|Eine Halskette|Ein Fahrrad|Einen Schal|Einen Hummer|Sogar Zimt und getrocknete Blüten kommen dazu.
+b125|Wer spielt den Pechvogel Clark Griswold in „Schöne Bescherung“?|=|Sein Haus erstrahlt mit 25.000 Glühbirnen.
+b126|Wie heißt der Kürbiskönig aus „Nightmare Before Christmas“, der Weihnachten an sich reißt?|Jack Skellington|Edward mit den Scherenhänden|Freddy Krueger|Beetlejuice|Er will den Weihnachtsmann vertreten, mit kläglichem Ergebnis.
+b127|Woher kommt der Schnee in „Edward mit den Scherenhänden“?|Von Edwards Eisskulpturen|Aus der Schneekanone|Aus einem zerrissenen Kissen|Vom Zauber des Weihnachtsmanns|Tim Burtons Märchen spielt um die Weihnachtszeit.
+b128|Wovon träumt der Schneemann Olaf aus „Die Eiskönigin“?|Vom Sommer|Von einer neuen Nase|Vom Fliegen|Davon, König zu sein|Niemand bringt es übers Herz, es ihm zu sagen…
+b129|Was geriet Kay in „Die Schneekönigin“ ins Auge und ins Herz?|Ein Spiegelsplitter|Ein Sandkorn|Eine Tannennadel|Ein Rosenblatt|Der Teufelsspiegel zeigte alles verzerrt.
+b130|Was machen die Mumins normalerweise im Winter?|Sie schlafen|Sie fahren Ski|Sie segeln nach Süden|Sie bauen Trolle|Vor dem Einschlafen futtern sie sich mit Tannennadeln satt.
+b131|Wer ist der kleine Tim aus „Eine Weihnachtsgeschichte“?|Der Sohn von Scrooges Angestelltem|Ein Weihnachtsgeist|Scrooges Hund|Marleys Partner|Sein Vater ist Bob Cratchit.
+b132|Welche Disney-Figur verdankt ihren Originalnamen Ebenezer Scrooge?|Dagobert Duck|Goofy|Micky Maus|Pluto|Auf Englisch heißt Dagobert Scrooge McDuck.
+b133|Welcher Fantasyautor schrieb seinen Kindern „Briefe vom Weihnachtsmann“?|=|Über 20 Jahre lang schrieb und illustrierte er sie.
+b134|Welcher Detektiv löst in einem Roman von Agatha Christie einen Weihnachtsfall?|Hercule Poirot|Sherlock Holmes|Kommissar Maigret|Pater Brown|Das Buch heißt „Hercule Poirots Weihnachten“ und ist von 1938.
+b135|Was verkauft die Heldin in O. Henrys „Das Geschenk der Weisen“, um ihrem Mann etwas zu kaufen?|Ihre Haare|Ihren Ring|Die Katze|Das Klavier|Sie kaufte eine Kette für seine Uhr, und er verkaufte die Uhr, um ihr Kämme zu schenken.
+b136|Was hat Mr. Bean in der Weihnachtsfolge plötzlich auf dem Kopf?|Einen rohen Truthahn|Eine Christbaumkugel|Einen Schlitten|Einen Topf Pudding|Er suchte darin seine verlorene Uhr.
+b137|Was muss in „Das Wunder von Manhattan“ vor Gericht bewiesen werden?|Dass Kris der echte Weihnachtsmann ist|Dass der Baum gestohlen war|Dass die Elfen volljährig sind|Dass Rentiere nicht fliegen können|Dabei helfen säckeweise Briefe, die die Post bringt.
+b138|Wer spielte den Weihnachtsmann im Netflix-Film „The Christmas Chronicles“?|=|Seine Frau spielt Goldie Hawn, auch im echten Leben seine Partnerin.
+b139|Was ließ der heilige Nikolaus der Legende nach drei armen Schwestern zukommen?|Gold für die Mitgift|Drei Puppen|Einen Sack Mehl|Schuhe|Das Gold soll in Strümpfe gefallen sein, die zum Trocknen hingen. Daher die Weihnachtssocken.
+b140|Womit wird der wackelnde Bauch des Weihnachtsmanns im Gedicht von 1823 verglichen?|Mit einer Schüssel Götterspeise|Mit einem Kartoffelsack|Mit einem Ballon|Mit einem Heringsfass|„Like a bowl full of jelly“.
+b141|Welcher Heilige bringt griechischen Kindern an Neujahr Geschenke?|Der heilige Basilius|Der heilige Valentin|Der heilige Florian|Der heilige Christophorus|Auf Griechisch heißt er Agios Vasilis.
+b142|Wer hilft dem Weihnachtsmann beim Spielzeugbauen?|Elfen|Hobbits|Minions|Schlümpfe|Die Elfengewerkschaft äußert sich nicht zu Überstunden.
+b143|Von welcher europäischen Stadt ist der heilige Nikolaus Schutzpatron?|Amsterdam|Madrid|Wien|Stockholm|Er beschützt Seeleute und Kaufleute, ideal für eine Hafenstadt.
+b144|Was scharren Rentiere im Winter unter dem Schnee hervor?|Flechten|Möhren|Palmenwurzeln|Fische|Rentierflechte riechen sie sogar unter dickem Schnee.
+b145|Wie heißt das Rentier in Nordamerika?|Karibu|Bison|Wapiti|Mustang|Es ist dieselbe Art.
+b146|Welcher Vogel ist der Star auf britischen Weihnachtskarten?|Das Rotkehlchen|Der Pfau|Die Möwe|Der Kuckuck|Viktorianische Briefträger trugen rote Jacken und hießen „robins“, Rotkehlchen.
+b147|Welcher Vogel mit rotem Bauch besucht im Winter polnische Futterhäuschen?|Der Gimpel|Der Star|Der Spatz|Die Amsel|Rot sind nur die Männchen, die Weibchen sind graubraun.
+b148|Aus welchem Gemüse ist traditionell die Nase eines Schneemanns?|Aus einer Möhre|Aus einer Pastinake|Aus einer Roten Bete|Aus einer Zucchini|Bis der erste hungrige Hase kommt.
+b149|Welcher Baum verliert im warmen Zimmer am schnellsten die Nadeln?|Die Rotfichte|Die Nordmanntanne|Die Kiefer|Der Plastikbaum|Es hilft ein Ständer mit Wasser und ein Platz weit weg von der Heizung.
+b150|Wofür wurde der Fotopionier Wilson Bentley berühmt?|Für Fotos von Schneeflocken|Für Fotos vom Weihnachtsmann|Für Fotos von Polarlichtern|Für Fotos von Rentieren|Er fotografierte über 5000 und fand keine zwei gleichen.

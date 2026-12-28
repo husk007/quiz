@@ -259,3 +259,93 @@ b057|¿Con qué construyen su árbol de Navidad los vecinos de Chandler, en la d
 b058|¿En qué llega por tradición Papá Noel a las playas de Hawái?|En canoa con batanga|En submarino|En rompehielos|En tortuga|No siempre lleva gorro, pero flores, casi siempre.
 b059|¿Qué animal aparece en el nombre español de la misa de Nochebuena?|El gallo|El burro|El toro|El gato|La «misa del gallo» recuerda la leyenda: el gallo fue el primero en anunciar el nacimiento de Jesús.
 b060|¿De quién es el muñeco que queman los guatemaltecos el 7 de diciembre para limpiar la casa?|Del diablo|De Papá Noel|De la suegra|Del monstruo de nieve|La costumbre se llama «La Quema del Diablo».
+b061|¿Qué hacen los participantes de una parranda puertorriqueña?|Despiertan a los vecinos con música en plena noche|Hacen carreras de burros|Callan todo el día|Pintan las casas de rojo|El vecino despertado se une y todos van juntos a despertar al siguiente.
+b062|¿Qué siembran los libaneses en algodón antes de Navidad para adornar el belén?|Trigo y lentejas|Tulipanes|Berros y pimienta|Algodón|Los brotes verdes simbolizan la vida nueva.
+b063|¿Qué instrumento «toca» a menudo Papá Noel en los adornos navideños de China?|El saxofón|La gaita|El arpa|La batería|¡Nadie sabe muy bien por qué!
+b064|¿Qué encuentran en el zapato los niños traviesos de Islandia?|Una patata podrida|Lava|Una cabeza de arenque|Una multa|Los buenos encuentran regalitos durante las 13 noches antes de Navidad.
+b065|¿Quién es la Grýla islandesa?|Una ogresa, madre de los Yule Lads|La reina de los elfos|La mujer de Papá Noel|Una vaca lechera|Dicen que hace guiso con los niños traviesos.
+b066|¿Qué dejan los niños alemanes en la puerta la noche del 5 de diciembre?|Zapatos bien limpios|Un plato de sopa|A sus hermanos pequeños|Un trineo|Por la noche, Nikolaus los llena de dulces.
+b067|¿Por qué es famosa la calle San Gregorio Armeno, en Nápoles?|Por sus talleres de belenes|Por la pizza más grande|Por una pista de hielo|Por un monumento a un reno|Junto a los santos venden figuritas de futbolistas y famosos.
+b068|¿Dónde «pone» la ciudad italiana de Gubbio su árbol gigante?|En la ladera de un monte|En el fondo de un lago|En el tejado de la catedral|En la autopista|Lo forman cientos de luces y mide más de 700 metros.
+b069|¿Con qué se pelean los disfrazados de Ibi, en España, el 28 de diciembre?|Con harina y huevos|Con tomates|Con almohadas|Con bolas de nieve|Es la fiesta de Els Enfarinats, «los enharinados».
+b070|¿Qué instrumento tocan los niños griegos al cantar las kalanda navideñas?|El triángulo|La flauta|El órgano|El contrabajo|Por cantar les dan dulces o unas monedas.
+b071|¿Qué fruta rompen los griegos en el umbral para tener suerte en Año Nuevo?|Una granada|Una sandía|Un melón|Un coco|Cuantos más granos se esparcen, mejor será el año.
+b072|¿De qué está hecho el chichilaki, el arbolito navideño georgiano?|De virutas de madera|De lana de oveja|De uvas|De sal|Se talla en una rama y parece la barba blanca de San Basilio.
+b073|¿Dónde dan golpecitos los niños búlgaros a los mayores con una ramita adornada en Año Nuevo?|En la espalda|En la nariz|En la cartera|En los pies|Así les desean salud, y a cambio reciben detallitos.
+b074|¿Qué animales sustituyen a los renos en la canción australiana «Six White Boomers»?|Canguros|Koalas|Emúes|Tiburones|Un «boomer» es un canguro macho adulto.
+b075|¿Qué organizan en Navidad en la base del Polo Sur?|Una carrera «alrededor del mundo»|Una carrera de pingüinos|Pesca de carpas|Un concurso de bronceado|Basta con dar la vuelta al polo para cruzar todos los meridianos.
+b076|¿Cuántas puntas tiene la estrella de plata de la Gruta de la Natividad, en Belén?|=|Señala el lugar donde, según la tradición, nació Jesús.
+b077|¿Qué hay que hacer para pasar por la entrada principal de la basílica de la Natividad, en Belén?|Agacharse mucho|Trepar por una cuerda|Quitarse el reloj|Decir una contraseña|La Puerta de la Humildad mide poco más de un metro.
+b078|¿Cómo se llama el pueblo de Indiana al que llegan montones de cartas de niños?|=|Allí unos voluntarios contestan miles de cartas.
+b079|¿En qué idioma «Boldog karácsonyt» significa «Feliz Navidad»?|En húngaro|En turco|En finés|En checo|¡Suerte con la pronunciación!
+b080|¿En qué país oirás «Buon Natale»?|En Italia|En Portugal|En Suecia|En los Países Bajos|Y Papá Noel se llama allí Babbo Natale.
+b081|¿De dónde viene la «X» de la abreviatura inglesa «Xmas»?|De la letra griega ji|De tachar los días|De la cruz de un mapa|Del diez romano|Por «ji» empieza la palabra griega Christos.
+b082|¿Qué son los kallikantzaroi griegos?|Duendes navideños muy traviesos|Galletas de miel|Cantores de villancicos|Pastores del belén|Los 12 días de Navidad hacen trastadas en la tierra; el resto del año sierran el árbol del mundo.
+b083|¿El marido de quién, el príncipe Alberto, popularizó el árbol de Navidad en Gran Bretaña?|De la reina Victoria|De la reina Isabel II|De María Antonieta|De Catalina la Grande|Un grabado de 1848 de la familia real junto al árbol desató la moda.
+b084|¿De qué eran los primeros árboles artificiales de Navidad, en Alemania?|De plumas de ganso teñidas|De goma verde|De hierba marina|De papel higiénico|Eran para proteger los bosques de tanta tala.
+b085|¿Qué fabricaba la empresa Addis antes de hacer árboles de Navidad con las mismas máquinas?|Escobillas de váter|Paraguas|Tanques|Pelucas|La verdad, el parecido es asombroso…
+b086|¿Qué telescopio espacial despegó el 25 de diciembre de 2021?|Telescopio James Webb|Telescopio Hubble|Telescopio Copérnico|Telescopio Rudolph|Trabaja a un millón y medio de kilómetros de la Tierra.
+b087|¿Cuántos días va hoy «con retraso» el calendario juliano respecto al nuestro?|13 días|3 días|7 días|30 días|Por eso el 25 de diciembre juliano es nuestro 7 de enero.
+b088|¿Qué se añadía a los regalos en Polonia para asustar a los niños traviesos?|Una vara|Un cuenco vacío|Un gato negro|El boletín de notas|A veces hasta era dorada, para que quedara elegante.
+b089|¿Cómo se titula el villancico polaco más antiguo que se conoce, escrito en 1424?|Zdrów bądź, Królu Anielski (Salve, Rey de los ángeles)|Bóg się rodzi (Dios nace)|Cicha noc (Noche de paz)|Lulajże, Jezuniu (Duerme, Jesusito)|Se hizo a imagen de un canto latino, o quizá checo.
+b090|Un villancico polaco invita: «Vayamos todos al establo, a ver a Jesús y a…»|la Virgen|las Pepitas|las corzas|las canciones|«Saludemos al Pequeñín y a María, su Madre».
+b091|Un villancico polaco llama: «Al portal, pastores, que allí hay…»|un milagro|miel|hielo|trabajo|«El Hijo de Dios está en el pesebre para salvar a la humanidad».
+b092|En un alegre villancico polaco, ¿dónde arde la estrella de Jesús?|en una nube|en un arroyo|en un arrebato|en un saltito|«José y la Virgen están a su lado».
+b093|En un villancico polaco, anoche llegó la noticia desde… ¿dónde?|la corte celestial|el lago celestial|el convento celestial|el saco celestial|«Nos llegó la nueva: la Virgen da a luz un Hijo».
+b094|¿Qué pregunta un villancico polaco a los sabios y monarcas del mundo?|¿Adónde vais tan deprisa?|¿Adónde vais bailando?|¿Adónde vais nadando?|¿Con qué soñáis?|«Decidnos, Reyes Magos, ¿queréis ver al Niño?»
+b095|Un villancico polaco exclama: «Hermanos, mirad cómo el cielo…»|arde|se ríe|enloquece|se oscurece|«Algo extraordinario pasa en Belén».
+b096|En la versión polaca de «Noche de paz», ¿a quién lleva paz la noche santa?|a todos|con el sueño|con el aliento|con pan|En polaco: «pokój niesie ludziom wszem». «Wszem» es una palabra antigua que significa «a todos».
+b097|En un villancico polaco, lo que se ve en el pobre pesebre es más valioso que lo que tiene…|el cielo|la plata|el árbol|la ciudad|«En una personita tan pequeña».
+b098|En un villancico polaco, el ángel dice que Cristo nació en Belén, humilde…|ciudad|suegra|gesto|calabozo|La palabra polaca es «podły»: hoy significa «ruin», pero antes solo quería decir «pobre».
+b099|¿Qué suena en la versión polaca de «Jingle Bells»: «Cae la nieve, cae la nieve…»?|los cascabeles del trineo|los teléfonos|los vecinos|los dientes de frío|En polaco: «Pada śnieg, pada śnieg, dzwonią dzwonki sań».
+b100|¿Quién escribió la letra del «Villancico de Varsovia de 1939»?|=|Empieza así: «Oh, Madre, aplaza el día del Nacimiento».
+b101|¿Qué dio vida al muñeco de nieve Frosty en la canción estadounidense?|Un sombrero mágico|Un chocolate caliente|Un beso|Un rayo|El muñeco bailó hasta que el sol empezó a calentar.
+b102|¿Cuántos años tenía Brenda Lee cuando grabó «Rockin’ Around the Christmas Tree»?|=|La canción tardó 65 años en ser número uno en EE. UU.
+b103|¿Qué grupo grabó «Fairytale of New York» con Kirsty MacColl?|=|Es una canción navideña sobre una pelea de enamorados.
+b104|¿Qué ex-Beatle grabó «Wonderful Christmastime»?|=|Tocó él solo todos los instrumentos.
+b105|¿Quién grabó con Yoko Ono «Happy Xmas (War Is Over)»?|=|La canción era una protesta contra la guerra de Vietnam.
+b106|¿Qué le regala a Jesús el pequeño protagonista de «El tamborilero»?|Toca su tambor|Le da sus zapatos|Le hace pan|Le dibuja un retrato|El niño es pobre y no tiene otro regalo.
+b107|En una popular canción, ¿a quién besaba mamá bajo el muérdago?|A Papá Noel|Al cartero|A un reno|A un muñeco de nieve|«I Saw Mommy Kissing Santa Claus». Esperemos que fuera papá disfrazado.
+b108|¿Con quién se relaciona más la canción «Blue Christmas»?|Con Elvis Presley|Con Elton John|Con los Pitufos|Con Rod Stewart|Es una canción triste sobre una Navidad sin la persona amada.
+b109|¿Qué grupo de música disco popularizó «Mary’s Boy Child»?|=|En 1978 fue el número uno navideño en Gran Bretaña.
+b110|¿Qué se asa al fuego en las primeras palabras de «The Christmas Song»?|Castañas|Salchichas|Manzanas|Nubes de azúcar|«Chestnuts roasting on an open fire»: la versión más famosa es la de Nat King Cole.
+b111|¿Quién compuso el famoso «Aleluya» del oratorio «El Mesías»?|Georg Friedrich Händel|Leonard Cohen|Antonio Vivaldi|Frédéric Chopin|Por tradición, el público se pone de pie.
+b112|¿Quién es el autor del barroco «Oratorio de Navidad»?|Johann Sebastian Bach|Johann Strauss|Richard Wagner|Claude Debussy|Son seis cantatas para los distintos días de fiesta.
+b113|¿En qué consiste el juego «Whamageddon»?|En no oír «Last Christmas» hasta Nochebuena|En comer pierogi contrarreloj|En tirar bolas de nieve|En cantar sin parar|Quien oye el original de Wham! queda eliminado y va a «Whamhalla».
+b114|¿Qué significa «Gloria in excelsis Deo»?|Gloria a Dios en las alturas|Gloria es la mejor|Noche santa y de paz|Paz a esta casa|En muchos villancicos es el estribillo que cantan los ángeles.
+b115|¿Cómo se llamaban a sí mismos los ladrones de la primera «Solo en casa»?|Los Bandidos Mojados|Rápidos y Furiosos|Los Papás Noeles Negros|Los Dedos Largos|Dejaban los grifos abiertos después de cada robo. En la segunda ya son los Bandidos Pegajosos.
+b116|¿Cuántos años tiene Kevin en la primera «Solo en casa»?|=|Y hace la compra mejor que muchos adultos.
+b117|¿Qué actor hizo de Kevin en «Solo en casa»?|=|Por la segunda parte ya cobró varios millones de dólares.
+b118|¿Qué hace en Central Park la mujer de la que Kevin se hace amigo?|Da de comer a las palomas|Vende perritos calientes|Esculpe en hielo|Pasea perros|Al final Kevin le regala una figurita de tórtola.
+b119|¿Cómo se llama el perro del Grinch?|Max|Rex|Toby|Rudolph|El Grinch le ató un cuerno y lo puso a tirar del trineo.
+b120|¿Qué actor hizo del Grinch en la película de 2000?|=|El maquillaje le llevaba varias horas al día.
+b121|¿Qué le pasaba al corazón del Grinch?|Era dos tallas más pequeño|Era de piedra|Estaba en el lado derecho|Solo latía en diciembre|Al final de la historia creció tres tallas.
+b122|¿Quién hizo de Buddy en la película «Elf»?|=|Buddy es un humano criado por elfos en el Polo Norte.
+b123|¿Qué elige el niño como primer regalo de Navidad en «Polar Express»?|Un cascabel del trineo|Un tren de juguete|Una bicicleta|Una gorra de maquinista|Solo lo oyen quienes creen de verdad.
+b124|¿Qué envuelve Rowan Atkinson sin acabar nunca en «Love Actually»?|Un collar|Una bicicleta|Una bufanda|Una langosta|Hasta le pone canela y pétalos secos.
+b125|¿Quién es el desastroso Clark Griswold en «¡Socorro! Ya es Navidad»?|=|Su casa la iluminan 25 000 bombillas.
+b126|¿Cómo se llama el Rey Calabaza de «Pesadilla antes de Navidad»?|Jack Skellington|Eduardo Manostijeras|Freddy Krueger|Bitelchús|Intenta sustituir a Papá Noel, con resultados lamentables.
+b127|¿De dónde sale la nieve en «Eduardo Manostijeras»?|De las esculturas de hielo de Eduardo|De un cañón de nieve|De una almohada rota|De la magia de Papá Noel|El cuento de Tim Burton ocurre cerca de Navidad.
+b128|¿Con qué sueña Olaf, el muñeco de nieve de «Frozen»?|Con el verano|Con una nariz nueva|Con volar|Con ser rey|Nadie se atreve a decírselo…
+b129|¿Qué se le metió a Kay en el ojo y en el corazón en «La Reina de las Nieves»?|Un trocito de espejo|Un grano de arena|Una aguja de abeto|Un pétalo de rosa|El espejo del diablo lo mostraba todo deformado.
+b130|¿Qué hacen normalmente los Mumins en invierno?|Dormir|Esquiar|Navegar al sur|Modelar trolls|Antes de dormir se hartan de agujas de abeto.
+b131|¿Quién es el pequeño Tim de «Cuento de Navidad»?|El hijo del empleado de Scrooge|Un fantasma de la Navidad|El perro de Scrooge|El socio de Marley|Su padre es Bob Cratchit.
+b132|¿Qué personaje de Disney debe su nombre original a Ebenezer Scrooge?|El tío Gilito|Goofy|Mickey Mouse|Pluto|En inglés se llama Scrooge McDuck.
+b133|¿Qué autor de fantasía escribió a sus hijos «Las cartas de Papá Noel»?|=|Las escribió e ilustró durante más de 20 años.
+b134|¿Qué detective resuelve un misterio navideño en una novela de Agatha Christie?|Hércules Poirot|Sherlock Holmes|El comisario Maigret|El padre Brown|El libro es «Navidades trágicas», de 1938.
+b135|¿Qué vende la protagonista de «El regalo de los Reyes Magos», de O. Henry, para su marido?|Su pelo|Un anillo|El gato|El piano|Compró una cadena para su reloj, y él vendió el reloj para comprarle unas peinetas.
+b136|¿Qué acaba llevando Mr. Bean en la cabeza en el episodio navideño?|Un pavo crudo|Una bola de Navidad|Un trineo|Una olla de pudin|Buscaba dentro su reloj perdido.
+b137|¿Qué hay que demostrar ante el juez en «De ilusión también se vive»?|Que Kris es el auténtico Papá Noel|Que el árbol era robado|Que los elfos son mayores de edad|Que el reno no sabe volar|Ayudan los sacos de cartas que trae el servicio de correos.
+b138|¿Quién hizo de Papá Noel en la película de Netflix «Crónicas de Navidad»?|=|La señora Noel es Goldie Hawn, su pareja en la vida real.
+b139|Según la leyenda, ¿qué dejó en secreto San Nicolás a tres hermanas pobres?|Oro para la dote|Tres muñecas|Un saco de harina|Zapatos|Dicen que el oro cayó en unas medias puestas a secar. De ahí los calcetines navideños.
+b140|¿A qué se compara la barriga temblorosa de Papá Noel en el poema de 1823?|A un cuenco de gelatina|A un saco de patatas|A un globo|A un barril de arenques|«Like a bowl full of jelly».
+b141|¿Qué santo trae los regalos a los niños griegos en Año Nuevo?|San Basilio|San Valentín|San Florián|San Cristóbal|En griego es Agios Vasilis.
+b142|¿Quién ayuda a Papá Noel a hacer los juguetes?|Los elfos|Los hobbits|Los minions|Los pitufos|El sindicato de elfos no hace declaraciones sobre las horas extra.
+b143|¿De qué ciudad europea es patrón San Nicolás?|De Ámsterdam|De Madrid|De Viena|De Estocolmo|Es patrón de marineros y comerciantes, perfecto para un puerto.
+b144|¿Qué sacan los renos de debajo de la nieve en invierno?|Líquenes|Zanahorias|Raíces de palmera|Peces|Los huelen incluso bajo una gruesa capa de nieve.
+b145|¿Cómo se llama el reno en Norteamérica?|Caribú|Bisonte|Uapití|Mustang|Es la misma especie.
+b146|¿Qué pájaro reina en las postales navideñas británicas?|El petirrojo|El pavo real|La gaviota|El cuco|Los carteros victorianos llevaban chaqueta roja y los llamaban «robins», petirrojos.
+b147|¿Qué pájaro de pecho rojo visita los comederos polacos en invierno?|El camachuelo|El estornino|El gorrión|El mirlo|Solo son rojos los machos; las hembras son pardas.
+b148|¿Qué hortaliza hace de nariz del muñeco de nieve?|Una zanahoria|Una chirivía|Una remolacha|Un calabacín|Hasta que pase la primera liebre con hambre.
+b149|¿Qué árbol pierde antes las agujas en una habitación cálida?|La pícea común|El abeto del Cáucaso|El pino|El de plástico|Ayudan un soporte con agua y un sitio lejos del radiador.
+b150|¿Por qué se hizo famoso Wilson Bentley, pionero de la fotografía?|Por sus fotos de copos de nieve|Por sus fotos de Papá Noel|Por sus fotos de auroras|Por sus fotos de renos|Fotografió más de 5000 y no encontró dos iguales.

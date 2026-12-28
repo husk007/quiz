@@ -259,3 +259,93 @@ b057|Avec quoi les habitants de Chandler, dans l’Arizona désertique, font-ils
 b058|Comment le père Noël arrive-t-il par tradition sur les plages d’Hawaï ?|En pirogue|En sous-marin|En brise-glace|À dos de tortue|Il n’a pas toujours son bonnet, mais très souvent des fleurs.
 b059|Quel animal figure dans le nom espagnol de la messe de minuit, « Misa del Gallo » ?|Le coq|L’âne|Le taureau|Le chat|Selon la légende, un coq annonça le premier la naissance de Jésus.
 b060|De qui les Guatémaltèques brûlent-ils l’effigie le 7 décembre pour purifier la maison ?|Du diable|Du père Noël|De la belle-mère|Du monstre des neiges|La coutume s’appelle « La Quema del Diablo ».
+b061|Que font les participants d’une parranda portoricaine ?|Ils réveillent les voisins en musique en pleine nuit|Ils font la course à dos d’âne|Ils se taisent toute la journée|Ils peignent les maisons en rouge|Le voisin réveillé se joint à eux, et on va réveiller le suivant.
+b062|Que sèment les Libanais sur du coton avant Noël pour décorer la crèche ?|Du blé et des lentilles|Des tulipes|Du cresson et du poivre|Du coton|Les pousses vertes symbolisent la vie nouvelle.
+b063|De quel instrument le père Noël « joue »-t-il souvent sur les décorations en Chine ?|Du saxophone|De la cornemuse|De la harpe|De la batterie|Personne ne sait vraiment pourquoi !
+b064|Que trouvent dans leur chaussure les enfants pas sages en Islande ?|Une pomme de terre pourrie|De la lave|Une tête de hareng|Une amende|Les enfants sages trouvent de petits cadeaux pendant les 13 nuits avant Noël.
+b065|Qui est l’Islandaise Grýla ?|Une ogresse, mère des Yule Lads|La reine des elfes|La femme du père Noël|Une vache laitière|On dit qu’elle fait du ragoût avec les enfants pas sages.
+b066|Que mettent les enfants allemands devant la porte le soir du 5 décembre ?|Leurs chaussures cirées|Une assiette de soupe|Leurs petits frères et sœurs|Une luge|La nuit, Nikolaus les remplit de friandises.
+b067|Pourquoi la rue San Gregorio Armeno, à Naples, est-elle célèbre ?|Pour ses ateliers de crèches|Pour la plus grande pizza|Pour une patinoire|Pour une statue de renne|À côté des saints, on y vend des figurines de footballeurs et de célébrités.
+b068|Où la ville italienne de Gubbio « installe »-t-elle son sapin géant ?|Sur le flanc d’une montagne|Au fond d’un lac|Sur le toit de la cathédrale|Sur l’autoroute|Il est fait de centaines de lumières et mesure plus de 700 mètres.
+b069|Avec quoi se battent des gens déguisés le 28 décembre à Ibi, en Espagne ?|De la farine et des œufs|Des tomates|Des oreillers|Des boules de neige|C’est la fête d’Els Enfarinats, « les Enfarinés ».
+b070|De quel instrument jouent les enfants grecs en chantant les kalanda de Noël ?|Du triangle|De la flûte|De l’orgue|De la contrebasse|En échange, ils reçoivent des bonbons ou de la monnaie.
+b071|Quel fruit les Grecs fracassent-ils sur le seuil au Nouvel An pour porter chance ?|Une grenade|Une pastèque|Un melon|Une noix de coco|Plus il y a de grains éparpillés, meilleure sera l’année.
+b072|De quoi est fait le tchitchilaki, le petit arbre de Noël géorgien ?|De copeaux de bois|De laine de mouton|De raisins|De sel|On le taille dans une branche : on dirait la barbe blanche de saint Basile.
+b073|Où les enfants bulgares tapotent-ils les adultes avec un rameau décoré au Nouvel An ?|Dans le dos|Sur le nez|Sur le portefeuille|Sur les pieds|C’est un vœu de santé, et ils reçoivent de petites choses en échange.
+b074|Quels animaux remplacent les rennes dans la chanson australienne « Six White Boomers » ?|Des kangourous|Des koalas|Des émeus|Des requins|Un « boomer » est un kangourou mâle adulte.
+b075|Qu’organise-t-on à Noël à la base du pôle Sud ?|Une course « autour du monde »|Une course de manchots|Une pêche à la carpe|Un concours de bronzage|Il suffit de faire le tour du pôle pour franchir tous les méridiens.
+b076|Combien de branches a l’étoile d’argent de la grotte de la Nativité, à Bethléem ?|=|Elle marque l’endroit où, selon la tradition, Jésus est né.
+b077|Que faut-il faire pour passer l’entrée principale de la basilique de la Nativité, à Bethléem ?|Se baisser bien bas|Grimper à une corde|Enlever sa montre|Donner un mot de passe|La porte de l’Humilité mesure à peine plus d’un mètre.
+b078|Comment s’appelle la petite ville de l’Indiana submergée de lettres d’enfants ?|=|Des bénévoles y répondent à des milliers de lettres.
+b079|Dans quelle langue « Boldog karácsonyt » veut-il dire « Joyeux Noël » ?|En hongrois|En turc|En finnois|En tchèque|Bon courage pour la prononciation !
+b080|Dans quel pays entend-on « Buon Natale » ?|En Italie|Au Portugal|En Suède|Aux Pays-Bas|Et le père Noël s’y appelle Babbo Natale.
+b081|D’où vient le « X » de l’abréviation anglaise « Xmas » ?|De la lettre grecque khi|Des jours qu’on barre|De la croix sur une carte|Du dix romain|Le mot grec Christos commence par « khi ».
+b082|Qui sont les kallikantzaroi grecs ?|Des lutins de Noël malfaisants|Des biscuits au miel|Des chanteurs de Noël|Les bergers de la crèche|Pendant les 12 jours de Noël, ils font des bêtises sur terre ; le reste de l’année, ils scient l’arbre du monde.
+b083|Le mari de quelle reine, le prince Albert, a popularisé le sapin en Grande-Bretagne ?|De Victoria|D’Élisabeth II|De Marie-Antoinette|De Catherine la Grande|En 1848, une gravure de la famille royale autour du sapin a lancé la mode.
+b084|De quoi étaient faits les premiers sapins artificiels en Allemagne ?|De plumes d’oie teintes|De caoutchouc vert|D’herbe marine|De papier toilette|Ils devaient protéger les forêts d’une coupe excessive.
+b085|Que fabriquait la société Addis avant de faire des sapins avec les mêmes machines ?|Des brosses de toilettes|Des parapluies|Des chars|Des perruques|C’est vrai que la ressemblance est frappante…
+b086|Quel télescope spatial a décollé le 25 décembre 2021 ?|Télescope James Webb|Télescope Hubble|Télescope Copernic|Télescope Rudolph|Il travaille à environ 1,5 million de kilomètres de la Terre.
+b087|De combien de jours le calendrier julien « retarde »-t-il aujourd’hui sur le nôtre ?|De 13|De 3|De 7|De 30|Voilà pourquoi le 25 décembre julien est notre 7 janvier.
+b088|Qu’ajoutait-on aux cadeaux en Pologne pour effrayer les enfants pas sages ?|Une verge|Un bol vide|Un chat noir|Le bulletin scolaire|Elle était parfois même dorée, pour rester élégant.
+b089|Quel est le titre du plus ancien chant de Noël polonais connu, noté en 1424 ?|Zdrów bądź, Królu Anielski (Salut, Roi des anges)|Bóg się rodzi (Dieu naît)|Cicha noc (Douce nuit)|Lulajże, Jezuniu (Dors, petit Jésus)|Il s’inspire d’un chant latin, ou peut-être tchèque.
+b090|Un chant polonais invite : « Allons tous à l’étable, voir Jésus et… »|la Vierge|les Joséphines|les biches|les chansons|« Saluons le Tout-Petit et Marie, sa Mère ».
+b091|Un chant polonais appelle : « À la crèche, hé, bergers, car là-bas, il y a… »|un miracle|du miel|de la glace|du travail|« Le Fils de Dieu est couché dans la mangeoire pour sauver le genre humain ».
+b092|Dans un chant polonais entraînant, où flamboie l’étoile de Jésus ?|dans un nuage|dans un ruisseau|dans un accès de folie|dans un petit saut|« Joseph et la Vierge veillent à ses côtés ».
+b093|Dans un chant polonais, la nouvelle est arrivée hier soir… d’où ?|de la cour céleste|du lac céleste|du couvent céleste|du sac céleste|« La nouvelle nous est venue : la Vierge enfante un Fils ».
+b094|Que demande un chant polonais aux mages et aux monarques du monde ?|Où allez-vous si vite ?|Où allez-vous en dansant ?|Où allez-vous à la nage ?|De quoi rêvez-vous ?|« Dites-nous, Rois mages, voulez-vous voir l’Enfant ? »
+b095|Un chant polonais s’écrie : « Frères, voyez comme le ciel… »|flamboie|rit|devient fou|s’assombrit|« Il se passe sûrement quelque chose d’étonnant à Bethléem ».
+b096|Dans la version polonaise de « Douce nuit », à qui la nuit sainte apporte-t-elle la paix ?|à tous les hommes|aux dormeurs|aux chanteurs|aux boulangers|En polonais : « pokój niesie ludziom wszem ». « Wszem » est un vieux mot pour dire « à tous ».
+b097|Dans un chant polonais, ce qu’on voit dans la pauvre mangeoire est plus précieux que ce que possède…|le ciel|l’argent|l’arbre|la ville|« En une si petite personne ».
+b098|Dans un chant polonais, l’ange dit que le Christ est né à Bethléem, une assez humble…|ville|belle-mère|geste|prison|Le mot polonais est « podły » : aujourd’hui « ignoble », autrefois simplement « pauvre ».
+b099|Que fait-on tinter dans la version polonaise de « Jingle Bells » : « La neige tombe, la neige tombe… » ?|les grelots du traîneau|les téléphones|les voisins|les dents, de froid|En polonais : « Pada śnieg, pada śnieg, dzwonią dzwonki sań ».
+b100|Qui a écrit les paroles du « Noël varsovien 1939 » ?|=|Il commence ainsi : « Ô Mère, remets à plus tard le jour de la Naissance ».
+b101|Qu’est-ce qui donne vie au bonhomme de neige Frosty dans la chanson américaine ?|Un chapeau magique|Un chocolat chaud|Un baiser|La foudre|Il a dansé jusqu’à ce que le soleil se mette à taper.
+b102|Quel âge avait Brenda Lee quand elle a enregistré « Rockin’ Around the Christmas Tree » ?|=|La chanson n’a atteint la première place aux États-Unis qu’au bout de 65 ans.
+b103|Quel groupe a enregistré « Fairytale of New York » avec Kirsty MacColl ?|=|C’est une chanson de Noël sur une dispute d’amoureux.
+b104|Quel ancien Beatle a enregistré « Wonderful Christmastime » ?|=|Il a joué de tous les instruments lui-même.
+b105|Qui a enregistré « Happy Xmas (War Is Over) » avec Yoko Ono ?|=|La chanson protestait contre la guerre du Vietnam.
+b106|Quel cadeau le héros de « L’Enfant au tambour » fait-il à Jésus ?|Il joue du tambour|Il donne ses chaussures|Il cuit du pain|Il dessine un portrait|Le garçon est pauvre et n’a rien d’autre à offrir.
+b107|Dans une chanson célèbre, qui maman embrassait-elle sous le gui ?|Le père Noël|Le facteur|Un renne|Un bonhomme de neige|« I Saw Mommy Kissing Santa Claus ». Papa déguisé, espérons-le.
+b108|À qui associe-t-on surtout la chanson « Blue Christmas » ?|À Elvis Presley|À Elton John|Aux Schtroumpfs|À Rod Stewart|Une chanson triste sur un Noël sans l’être aimé.
+b109|Quel groupe disco a popularisé « Mary’s Boy Child » ?|=|En 1978, c’était le numéro un de Noël en Grande-Bretagne.
+b110|Que fait-on griller sur le feu dans les premiers mots de « The Christmas Song » ?|Des marrons|Des saucisses|Des pommes|Des guimauves|« Chestnuts roasting on an open fire » : la version la plus célèbre est celle de Nat King Cole.
+b111|Qui a composé le célèbre « Alléluia » de l’oratorio « Le Messie » ?|Georg Friedrich Haendel|Leonard Cohen|Antonio Vivaldi|Frédéric Chopin|Par tradition, le public se lève.
+b112|Qui a écrit l’« Oratorio de Noël » baroque ?|Jean-Sébastien Bach|Johann Strauss|Richard Wagner|Claude Debussy|Il se compose de six cantates pour les jours de fête.
+b113|En quoi consiste le jeu « Whamageddon » ?|Éviter « Last Christmas » jusqu’au 24 décembre|Manger des pierogi contre la montre|Lancer des boules de neige|Chanter sans s’arrêter|Si tu entends l’original de Wham!, tu es éliminé : direction le « Whamhalla ».
+b114|Que veut dire « Gloria in excelsis Deo » ?|Gloire à Dieu au plus haut des cieux|Gloria est la meilleure|Nuit douce et sainte|Paix à cette maison|C’est le refrain des anges dans bien des chants de Noël.
+b115|Comment s’appelaient les cambrioleurs du premier « Maman, j’ai raté l’avion » ?|Les Casseurs flotteurs|Les Rapides et Furieux|Les Pères Noël noirs|Les Doigts agiles|Ils laissaient couler l’eau après chaque vol. Dans le deuxième film, leurs mains deviennent collantes.
+b116|Quel âge a Kevin dans « Maman, j’ai raté l’avion » ?|=|Et il fait les courses mieux que bien des adultes.
+b117|Quel acteur a joué Kevin dans « Maman, j’ai raté l’avion » ?|=|Pour le deuxième film, il a déjà touché plusieurs millions de dollars.
+b118|Que fait à Central Park la femme avec qui Kevin se lie d’amitié ?|Elle nourrit les pigeons|Elle vend des hot-dogs|Elle sculpte la glace|Elle promène des chiens|À la fin, Kevin lui offre une figurine de tourterelle.
+b119|Comment s’appelle le chien du Grinch ?|Max|Rex|Médor|Rudolph|Le Grinch lui a attaché un bois et lui a fait tirer le traîneau.
+b120|Quel acteur a joué le Grinch dans le film de 2000 ?|=|Son maquillage prenait plusieurs heures par jour.
+b121|Qu’est-ce qui n’allait pas avec le cœur du Grinch ?|Il était deux tailles trop petit|Il était en pierre|Il était à droite|Il ne battait qu’en décembre|À la fin de l’histoire, il a grandi de trois tailles.
+b122|Qui a joué Buddy dans le film « Elfe » ?|=|Buddy est un humain élevé par des elfes au pôle Nord.
+b123|Que choisit le garçon comme premier cadeau de Noël dans « Le Pôle express » ?|Un grelot du traîneau|Un petit train|Un vélo|Une casquette de mécanicien|Seuls ceux qui y croient vraiment l’entendent.
+b124|Qu’emballe interminablement Rowan Atkinson dans « Love Actually » ?|Un collier|Un vélo|Une écharpe|Un homard|Il ajoute même de la cannelle et des pétales séchés.
+b125|Qui joue le malchanceux Clark Griswold dans « Le sapin a les boules » ?|=|Sa maison est éclairée par 25 000 ampoules.
+b126|Comment s’appelle le Roi des citrouilles de « L’Étrange Noël de monsieur Jack » ?|Jack Skellington|Edward aux mains d’argent|Freddy Krueger|Beetlejuice|Il tente de remplacer le père Noël, avec un résultat désastreux.
+b127|D’où vient la neige dans « Edward aux mains d’argent » ?|Des sculptures de glace d’Edward|D’un canon à neige|D’un oreiller déchiré|De la magie du père Noël|Le conte de Tim Burton se passe autour de Noël.
+b128|De quoi rêve Olaf, le bonhomme de neige de « La Reine des neiges » ?|De l’été|D’un nouveau nez|De voler|De devenir roi|Personne n’a le cœur de lui dire…
+b129|Qu’est-ce qui est entré dans l’œil et le cœur de Kay dans le conte « La Reine des neiges » ?|Un éclat de miroir|Un grain de sable|Une aiguille de sapin|Un pétale de rose|Le miroir du diable montrait tout de travers.
+b130|Que font en général les Moumines en hiver ?|Ils dorment|Ils skient|Ils voguent vers le sud|Ils sculptent des trolls|Avant de dormir, ils se gavent d’aiguilles de pin.
+b131|Qui est Tiny Tim dans « Un chant de Noël » ?|Le fils de l’employé de Scrooge|Un esprit de Noël|Le chien de Scrooge|L’associé de Marley|Son père est Bob Cratchit.
+b132|Quel personnage de Disney doit son nom d’origine à Ebenezer Scrooge ?|Picsou|Dingo|Mickey|Pluto|En anglais, Picsou s’appelle Scrooge McDuck.
+b133|Quel auteur de fantasy écrivait à ses enfants les « Lettres du père Noël » ?|=|Il les a écrites et illustrées pendant plus de 20 ans.
+b134|Quel détective résout une énigme de Noël dans un roman d’Agatha Christie ?|Hercule Poirot|Sherlock Holmes|Le commissaire Maigret|Le père Brown|C’est « Le Noël d’Hercule Poirot », paru en 1938.
+b135|Que vend l’héroïne du « Cadeau des Rois mages » d’O. Henry pour faire un présent à son mari ?|Ses cheveux|Sa bague|Le chat|Le piano|Elle acheta une chaîne pour sa montre, et lui vendit la montre pour lui offrir des peignes.
+b136|Que se retrouve sur la tête de Mr. Bean dans l’épisode de Noël ?|Une dinde crue|Une boule de Noël|Une luge|Une casserole de pudding|Il y cherchait sa montre perdue.
+b137|Que faut-il prouver au tribunal dans « Miracle sur la 34e rue » ?|Que Kris est le vrai père Noël|Que le sapin a été volé|Que les lutins sont majeurs|Que les rennes ne volent pas|Des sacs de lettres livrés par la poste y contribuent.
+b138|Qui a joué le père Noël dans le film Netflix « Les Chroniques de Noël » ?|=|La mère Noël, c’est Goldie Hawn, sa compagne dans la vie.
+b139|Selon la légende, qu’a donné en secret saint Nicolas à trois sœurs pauvres ?|De l’or pour leur dot|Trois poupées|Un sac de farine|Des chaussures|L’or serait tombé dans des bas qui séchaient. D’où les chaussettes de Noël.
+b140|À quoi compare-t-on le ventre tremblant du père Noël dans le poème de 1823 ?|À un bol de gelée|À un sac de patates|À un ballon|À un tonneau de harengs|« Like a bowl full of jelly ».
+b141|Quel saint apporte les cadeaux aux enfants grecs au Nouvel An ?|Saint Basile|Saint Valentin|Saint Florian|Saint Christophe|En grec, c’est Agios Vasilis.
+b142|Qui aide le père Noël à fabriquer les jouets ?|Les lutins|Les hobbits|Les minions|Les schtroumpfs|Le syndicat des lutins refuse de commenter les heures supplémentaires.
+b143|De quelle ville européenne saint Nicolas est-il le patron ?|D’Amsterdam|De Madrid|De Vienne|De Stockholm|Patron des marins et des marchands, il était tout trouvé pour un port.
+b144|Que déterrent les rennes sous la neige en hiver ?|Des lichens|Des carottes|Des racines de palmier|Des poissons|Ils les sentent même sous une épaisse couche de neige.
+b145|Comment appelle-t-on le renne en Amérique du Nord ?|Le caribou|Le bison|Le wapiti|Le mustang|C’est la même espèce.
+b146|Quel oiseau règne sur les cartes de Noël britanniques ?|Le rouge-gorge|Le paon|La mouette|Le coucou|Les facteurs victoriens portaient des vestes rouges et on les appelait « robins », rouges-gorges.
+b147|Quel oiseau au ventre rouge visite les mangeoires polonaises en hiver ?|Le bouvreuil|L’étourneau|Le moineau|Le merle|Seuls les mâles sont rouges ; les femelles sont gris-brun.
+b148|Quel légume sert de nez au bonhomme de neige ?|Une carotte|Un panais|Une betterave|Une courgette|Jusqu’au passage du premier lièvre affamé.
+b149|Quel arbre perd le plus vite ses aiguilles dans une pièce chauffée ?|L’épicéa commun|Le sapin de Nordmann|Le pin|Le sapin en plastique|Un pied rempli d’eau et une place loin du radiateur, ça aide.
+b150|Pourquoi Wilson Bentley, pionnier de la photographie, est-il célèbre ?|Ses photos de flocons de neige|Ses photos du père Noël|Ses photos d’aurores boréales|Ses photos de rennes|Il en a photographié plus de 5000 sans en trouver deux identiques.

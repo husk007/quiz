@@ -259,3 +259,93 @@ b057|What do the people of Chandler in desert Arizona build their Christmas tree
 b058|How does Santa traditionally reach the beaches of Hawaii?|By outrigger canoe|By submarine|By icebreaker|On a turtle|He doesn’t always wear his hat, but he very often wears flowers.
 b059|Which animal is in the Spanish name for midnight mass, “Misa del Gallo”?|A rooster|A donkey|A bull|A cat|Legend says a rooster was the first to announce the birth of Jesus.
 b060|Whose effigy do Guatemalans burn on 7 December to cleanse the home before Christmas?|The Devil’s|Santa’s|The mother-in-law’s|The snow monster’s|The custom is called “La Quema del Diablo”.
+b061|What do people do in a Puerto Rican parranda?|Wake neighbours with music in the middle of the night|Race donkeys|Stay silent all day|Paint houses red|The neighbour who’s been woken joins in, and off they go to wake the next one.
+b062|What do the Lebanese sow on cotton wool before Christmas to decorate the crib?|Wheat and lentils|Tulips|Cress and pepper|Cotton|The green shoots symbolise new life.
+b063|Which instrument does Santa often “play” in Christmas decorations in China?|The saxophone|The bagpipes|The harp|The drums|Nobody quite knows why!
+b064|What do naughty children in Iceland get in their shoe?|A rotten potato|Lava|A herring head|A parking ticket|Good children find small gifts on the 13 nights before Christmas.
+b065|Who is Iceland’s Grýla?|An ogress, mother of the Yule Lads|The queen of the elves|Santa’s wife|A dairy cow|They say she makes a stew out of naughty children.
+b066|What do German children put outside the door on the evening of 5 December?|Polished shoes|A bowl of soup|Their younger siblings|A sledge|At night Nikolaus fills them with sweets.
+b067|What is San Gregorio Armeno street in Naples famous for?|Nativity scene workshops|The biggest pizza|An ice rink|A monument to a reindeer|Next to the saints you can buy figures of footballers and celebrities.
+b068|Where does the Italian town of Gubbio “put up” its giant Christmas tree?|On a mountainside|On a lake bed|On the cathedral roof|On a motorway|It’s made of hundreds of lights and is over 700 metres tall.
+b069|What do people in fancy dress fight with on 28 December in Ibi, Spain?|Flour and eggs|Tomatoes|Pillows|Snowballs|It’s the festival of Els Enfarinats, “the floured ones”.
+b070|Which instrument do Greek children play while singing the Christmas kalanda?|The triangle|The flute|The organ|The double bass|They get sweets or small change for singing.
+b071|Which fruit do Greeks smash on the doorstep for luck at New Year?|A pomegranate|A watermelon|A melon|A coconut|The more seeds scatter, the better the year.
+b072|What is chichilaki, the Georgian Christmas tree, made of?|Wood shavings|Sheep’s wool|Grapes|Salt|It’s whittled from branches so that it looks like St Basil’s white beard.
+b073|Where do Bulgarian children pat adults with a decorated twig at New Year?|On the back|On the nose|On the wallet|On the feet|It’s a wish for good health, and they get little treats in return.
+b074|Which animals replace the reindeer in the Australian song “Six White Boomers”?|Kangaroos|Koalas|Emus|Sharks|A “boomer” is an adult male kangaroo.
+b075|What do people at the South Pole station organise at Christmas?|A race “around the world”|A penguin derby|Carp fishing|A sunbathing contest|Just run around the pole and you’ve crossed every meridian.
+b076|How many points does the silver star in Bethlehem’s Grotto of the Nativity have?|=|It marks the place where, by tradition, Jesus was born.
+b077|What must you do to go through the main door of the Church of the Nativity in Bethlehem?|Bend down low|Climb a rope|Take off your watch|Give a password|The Door of Humility is only a little over a metre high.
+b078|What is the town in Indiana that gets flooded with children’s letters called?|=|Volunteers there answer thousands of letters.
+b079|In which language does “Boldog karácsonyt” mean “Merry Christmas”?|Hungarian|Turkish|Finnish|Czech|Good luck with the pronunciation!
+b080|In which country would you hear “Buon Natale”?|Italy|Portugal|Sweden|The Netherlands|And Santa is called Babbo Natale there.
+b081|Where does the “X” in “Xmas” come from?|The Greek letter chi|Crossing off the days|The cross on a map|The Roman numeral ten|The Greek word Christos begins with “chi”.
+b082|Who are the Greek kallikantzaroi?|Mischievous Christmas goblins|Honey biscuits|Carol singers|Shepherds from the crib|For the 12 days of Christmas they cause trouble on earth; the rest of the year they saw at the world tree.
+b083|Whose husband, Prince Albert, made the Christmas tree popular in Britain?|Queen Victoria’s|Queen Elizabeth II’s|Marie Antoinette’s|Catherine the Great’s|An 1848 picture of the royal family by their tree started the fashion.
+b084|What were the first artificial Christmas trees in Germany made of?|Dyed goose feathers|Green rubber|Seagrass|Toilet paper|They were meant to protect forests from too much felling.
+b085|What did the Addis company make before using the same machines for Christmas trees?|Toilet brushes|Umbrellas|Tanks|Wigs|Come to think of it, the likeness is striking…
+b086|Which space telescope was launched on 25 December 2021?|James Webb Telescope|Hubble Telescope|Copernicus Telescope|Rudolph Telescope|It works about 1.5 million kilometres from Earth.
+b087|How many days is the Julian calendar “behind” ours today?|By 13|By 3|By 7|By 30|That’s why 25 December in the Julian calendar is our 7 January.
+b088|What was slipped in with the presents to scare naughty Polish children?|A birch rod|An empty bowl|A black cat|A school report|Sometimes it was even gilded, to keep things elegant.
+b089|What is the title of the oldest known Polish carol, written down in 1424?|Zdrów bądź, Królu Anielski (Hail, King of Angels)|Bóg się rodzi (God Is Born)|Cicha noc (Silent Night)|Lulajże, Jezuniu (Hush, Little Jesus)|It was modelled on a Latin song, or perhaps a Czech one.
+b090|A Polish carol invites: “Let us all go to the stable, to Jesus and the…” who?|Virgin|little Josephines|deer|songs|“Let us greet the Little One and Mary, his Mother”.
+b091|A Polish carol calls: “To the crib, hey, shepherds, for there is a…” what?|miracle|honey pot|lump of ice|chore|“The Son of God lies in a manger to save the human race”.
+b092|In a lively Polish carol, where does the star of Jesus blaze?|in a cloud|in a stream|in a frenzy|in mid-hop|“Joseph and the Virgin keep watch at his side”.
+b093|In a Polish carol, last night the good news came from the heavenly…|court|lake|monastery|sack|“News has come to us: the Virgin is bearing a Son”.
+b094|What does a Polish carol ask the wise men and monarchs of the world?|Where are you hurrying to?|Where are you dancing to?|Where are you swimming to?|What are you dreaming of?|“Tell us, Three Kings, do you wish to see the Child?”
+b095|A Polish carol calls: “Brothers, just look how the sky is…”|blazing|laughing|going mad|getting dark|“Something wondrous must be happening in Bethlehem”.
+b096|In the Polish “Silent Night”, the holy night brings peace to people. To which people?|to all|in their sleep|with breath|with bread|In Polish: “pokój niesie ludziom wszem”. “Wszem” is an old word for “all”.
+b097|In a Polish carol, the sight in the poor manger is dearer than… what has to offer?|heaven|silver|a tree|a city|“In such a tiny person”.
+b098|In a Polish carol the angel says Christ was born in Bethlehem, a rather humble…|town|mother-in-law|gesture|jail|The Polish word there is “podły”. Today it means “mean”, but once it simply meant “poor”.
+b099|What rings in the Polish version of “Jingle Bells”: “Snow is falling, snow is falling…”?|sleigh bells|telephones|the neighbours|teeth chattering|In Polish it goes “Pada śnieg, pada śnieg, dzwonią dzwonki sań”.
+b100|Who wrote the words of the “Warsaw Carol of 1939”?|=|It begins: “O Mother, put off the day of the Birth”.
+b101|What brought Frosty the Snowman to life in the American song?|A magic hat|Hot chocolate|A kiss|A lightning strike|The snowman danced until the sun got too hot.
+b102|How old was Brenda Lee when she recorded “Rockin’ Around the Christmas Tree”?|=|The song only topped the American chart after 65 years.
+b103|Which band recorded “Fairytale of New York” with Kirsty MacColl?|=|It’s a Christmas song about a lovers’ quarrel.
+b104|Which former Beatle recorded “Wonderful Christmastime”?|=|He played all the instruments himself.
+b105|Who recorded “Happy Xmas (War Is Over)” with Yoko Ono?|=|The song was a protest against the Vietnam War.
+b106|What gift does the little hero of “The Little Drummer Boy” give Jesus?|He plays his drum|He gives his shoes|He bakes bread|He draws a portrait|The boy is poor and has no other present.
+b107|In the popular song, whom was Mommy kissing under the mistletoe?|Santa Claus|The postman|A reindeer|A snowman|“I Saw Mommy Kissing Santa Claus”. Dad in disguise, let’s hope.
+b108|Who is most closely linked with the song “Blue Christmas”?|Elvis Presley|Elton John|The Smurfs|Rod Stewart|It’s a sad song about Christmas without your sweetheart.
+b109|Which disco group made “Mary’s Boy Child” popular?|=|In 1978 it was the Christmas number one in Great Britain.
+b110|What is roasting on an open fire in the opening words of “The Christmas Song”?|Chestnuts|Sausages|Apples|Marshmallows|Nat King Cole sang the most famous version.
+b111|Who composed the famous “Hallelujah” from the oratorio “Messiah”?|George Frideric Handel|Leonard Cohen|Antonio Vivaldi|Frédéric Chopin|By tradition the audience stands up for it.
+b112|Who wrote the baroque “Christmas Oratorio”?|Johann Sebastian Bach|Johann Strauss|Richard Wagner|Claude Debussy|It’s made up of six cantatas for the days of the Christmas season.
+b113|What is the game “Whamageddon” about?|Avoiding “Last Christmas” until Christmas Eve|Eating pierogi against the clock|Throwing snowballs|Singing without a break|Hear the Wham! original and you’re out, off to “Whamhalla”.
+b114|What does “Gloria in excelsis Deo” mean?|Glory to God in the highest|Gloria is the best|Silent and holy night|Peace to this house|In many carols it’s the refrain sung by the angels.
+b115|What did the burglars in the first Home Alone call themselves?|The Wet Bandits|The Fast and the Furious|The Black Santas|The Light Fingers|They left the taps running after every break-in. In part two they become the Sticky Bandits.
+b116|How old is Kevin in the first Home Alone?|=|And he’s better at shopping than plenty of adults.
+b117|Which actor played Kevin in Home Alone?|=|For the second film he was already paid several million dollars.
+b118|What does the woman Kevin befriends in Central Park do?|Feeds the pigeons|Sells hot dogs|Carves ice|Walks dogs|In the end Kevin gives her a turtle dove ornament.
+b119|What is the name of the Grinch’s dog?|Max|Rex|Buddy|Rudolph|The Grinch tied an antler to him and made him pull the sleigh.
+b120|Which actor played the Grinch in the 2000 film?|=|His make-up took several hours a day.
+b121|What was wrong with the Grinch’s heart?|It was two sizes too small|It was made of stone|It was on the right side|It only beat in December|By the end of the story it had grown three sizes.
+b122|Who played Buddy in the film “Elf”?|=|Buddy is a human raised by elves at the North Pole.
+b123|What does the boy choose as the first gift of Christmas in “The Polar Express”?|A bell from the sleigh|A toy train|A bike|A driver’s cap|Only those who truly believe can hear it ring.
+b124|What does Rowan Atkinson wrap endlessly in “Love Actually”?|A necklace|A bike|A scarf|A lobster|He even adds cinnamon and dried petals.
+b125|Who plays the hapless Clark Griswold in “National Lampoon’s Christmas Vacation”?|=|His house is lit by 25,000 bulbs.
+b126|What’s the name of the Pumpkin King who takes over Christmas in “The Nightmare Before Christmas”?|Jack Skellington|Edward Scissorhands|Freddy Krueger|Beetlejuice|He tries to stand in for Santa, with dreadful results.
+b127|Where does the snow in “Edward Scissorhands” come from?|Edward’s ice sculptures|A snow cannon|A torn pillow|Santa’s magic|Tim Burton’s fairy tale takes place around Christmas.
+b128|What does Olaf the snowman from “Frozen” dream of?|Summer|A new nose|Flying|Becoming king|Nobody has the heart to tell him…
+b129|What got into Kay’s eye and heart in “The Snow Queen”?|A splinter of mirror|A grain of sand|A tree needle|A rose petal|The devil’s mirror showed everything in a distorted light.
+b130|What do the Moomins usually do in winter?|Sleep|Go skiing|Sail south|Build trolls|Before going to sleep they fill up on pine needles.
+b131|Who is Tiny Tim in “A Christmas Carol”?|The son of Scrooge’s clerk|A Christmas ghost|Scrooge’s dog|Marley’s partner|His father is Bob Cratchit.
+b132|Which Disney character is named after Ebenezer Scrooge?|Scrooge McDuck|Goofy|Mickey Mouse|Pluto|In Polish he goes by the name Sknerus McKwacz, “Skinflint McQuack”.
+b133|Which fantasy author wrote “Letters from Father Christmas” to his children?|=|He wrote and illustrated them for over 20 years.
+b134|Which detective solves a Christmas mystery in an Agatha Christie novel?|Hercule Poirot|Sherlock Holmes|Inspector Maigret|Father Brown|The book is “Hercule Poirot’s Christmas” from 1938.
+b135|What does the heroine of O. Henry’s “The Gift of the Magi” sell to buy her husband a present?|Her hair|Her ring|The cat|The piano|She bought a chain for his watch, and he sold the watch to buy her combs.
+b136|What does Mr. Bean end up wearing on his head in the Christmas episode?|A raw turkey|A bauble|A sledge|A pot of pudding|He was looking inside for his lost watch.
+b137|What has to be proved in court in “Miracle on 34th Street”?|That Kris is the real Santa|That the tree was stolen|That elves are over 18|That reindeer can’t fly|Sacks of letters delivered by the post office help.
+b138|Who played Santa in Netflix’s “The Christmas Chronicles”?|=|Mrs Claus was played by Goldie Hawn, his partner in real life.
+b139|What did St Nicholas, according to legend, secretly give three poor sisters?|Gold for their dowries|Three dolls|A sack of flour|Shoes|The gold is said to have landed in stockings hung up to dry. Hence Christmas stockings.
+b140|What is Santa’s shaking belly compared to in the 1823 poem?|A bowl of jelly|A sack of potatoes|A balloon|A barrel of herring|“Like a bowl full of jelly”.
+b141|Which saint brings presents to Greek children at New Year?|St Basil|St Valentine|St Florian|St Christopher|In Greek he’s Agios Vasilis.
+b142|Who helps Santa make the toys?|Elves|Hobbits|Minions|Smurfs|The elves’ trade union has no comment on overtime.
+b143|Which European city has St Nicholas as its patron?|Amsterdam|Madrid|Vienna|Stockholm|He’s the patron of sailors and merchants, perfect for a port.
+b144|What do reindeer dig out from under the snow in winter?|Lichen|Carrots|Palm roots|Fish|They can smell reindeer lichen even through thick snow.
+b145|What is the reindeer called in North America?|Caribou|Bison|Elk|Mustang|It’s the same species.
+b146|Which bird rules British Christmas cards?|The robin|The peacock|The seagull|The cuckoo|Victorian postmen wore red jackets and were nicknamed “robins”.
+b147|Which red-breasted bird visits Polish bird feeders in winter?|The bullfinch|The starling|The sparrow|The blackbird|Only the males are red; the females are grey-brown.
+b148|Which vegetable is a snowman’s traditional nose?|A carrot|A parsnip|A beetroot|A courgette|Until the first hungry hare comes by.
+b149|Which tree drops its needles fastest in a warm room?|Norway spruce|Nordmann fir|Pine|A plastic tree|A stand with water and a spot away from the radiator will help.
+b150|What was photography pioneer Wilson Bentley famous for?|Photos of snowflakes|Photos of Santa|Photos of the northern lights|Photos of reindeer|He photographed over 5,000 and never found two the same.

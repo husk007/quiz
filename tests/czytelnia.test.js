@@ -35,6 +35,13 @@ test('dane artykułów są kompletne i niepowtarzalne', () => {
   for (const f of readdirSync(new URL('czytelnia/tresc/', ROOT))) assert.ok(slugi.has(f), `${f} nie ma wpisu w dane.js`);
 });
 
+test('spis według zegara Wigilii: każdy artykuł ma swoją porę, a tematy się mieszają', () => {
+  const minuty = ARTYKULY.map((a) => { const [g, m] = a.godzina.split(':').map(Number); return (g < 6 ? g + 24 : g) * 60 + m; });
+  minuty.forEach((m, i) => assert.ok(!i || m > minuty[i - 1], ARTYKULY[i].slug));
+  assert.equal(new Set(ARTYKULY.map((a) => a.chwila)).size, 41);
+  ARTYKULY.forEach((a, i) => assert.notEqual(a.kategoria, ARTYKULY[i + 1]?.kategoria, `${a.slug}: obok siebie dwa artykuły z tego samego tematu`));
+});
+
 test('podpisy pytań są różne', () => {
   assert.equal(new Set(QUESTIONS.map((q) => podpis(q.q))).size, 800);
 });

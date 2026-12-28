@@ -77,6 +77,7 @@ export function zloz() {
     const sasiad = (b, klasa, napis) => (b ? `<a class="${klasa}" rel="${klasa}" href="${b.slug}.html"><small>${napis}</small>${esc(b.tytul)}</a>` : '');
     pliki.set(`czytelnia/${a.slug}.html`, strona({ tytul: a.tytul, opis: a.zajawka, v, glos: true, tresc: `<nav class="gora"><a href="./">← Spis treści</a><a href="./#${encodeURIComponent(a.kategoria)}">${esc(a.kategoria)}</a></nav>
 <main class="card artykul" id="tresc" tabindex="-1">
+<p class="pora"><b>${a.godzina}</b> ${esc(a.chwila)}</p>
 <h1>${esc(a.tytul)}</h1>
 <p class="lead">${esc(a.zajawka)}</p>
 <p class="meta">${a.minuty} min czytania · Łączy ${pytan(a.ids.length)} z quizu</p>
@@ -98,14 +99,14 @@ ${STOPKA}
   const ile = `${gotowe.length} ${odmiana(gotowe.length, 'artykuł', 'artykuły', 'artykułów')}`;
   pliki.set('czytelnia/index.html', strona({ tytul: 'Świąteczna Czytelnia', opis: 'Zabawne artykuły o świętach i tradycjach z całego świata, zrobione z pytań świątecznego quizu.', v, tresc: `<nav class="gora"><a href="../">← Świąteczny quiz</a></nav>
 <main class="spis-tresci" id="tresc" tabindex="-1">
-<header><h1>Świąteczna Czytelnia</h1><p>Tradycje z całego świata, opowiedziane tak, jak się je opowiada przy stole.</p></header>
+<header><h1>Świąteczna Czytelnia</h1><p>Tradycje z całego świata, opowiedziane tak, jak się je opowiada przy stole. Ułożone według zegara Wigilii: od budzika, przez pierwszą gwiazdkę, po powrót z pasterki.</p></header>
 <search class="filtry" hidden>
 <label for="szukaj">Szukaj</label><input id="szukaj" type="search" placeholder="np. karp, Islandia, Kevin" autocomplete="off">
 <div class="kat" role="group" aria-label="Temat"><button type="button" data-kat="" aria-pressed="true">Wszystkie</button>${kategorie.map((k) => `<button type="button" data-kat="${esc(k)}" aria-pressed="false">${esc(k)}</button>`).join('')}</div>
 </search>
 <p class="ile" id="ile" role="status">${ile}</p>
 <ul class="karty">
-${gotowe.map((a) => `<li data-kat="${esc(a.kategoria)}" data-szukaj="${esc(proste([a.tytul, a.zajawka, a.slowa, a.kategoria, ...a.naglowki.map((n) => n.tekst)].join(' ')))}"><a href="${a.slug}.html"><small>${esc(a.kategoria)}</small><h2>${esc(a.tytul)}</h2><p>${esc(a.zajawka)}</p><span class="meta">${a.minuty} min czytania · Łączy ${pytan(a.ids.length)} z quizu</span></a></li>`).join('\n')}
+${gotowe.map((a) => `<li data-kat="${esc(a.kategoria)}" data-szukaj="${esc(proste([a.tytul, a.zajawka, a.slowa, a.kategoria, a.chwila, ...a.naglowki.map((n) => n.tekst)].join(' ')))}"><a href="${a.slug}.html"><span class="pora"><b>${a.godzina}</b> ${esc(a.chwila)}</span><h2>${esc(a.tytul)}</h2><p>${esc(a.zajawka)}</p><span class="meta">${esc(a.kategoria)} · ${a.minuty} min czytania</span></a></li>`).join('\n')}
 </ul>
 <p class="pusto" id="pusto" hidden>Nic tu nie pasuje. Spróbuj krótszego słowa albo <button type="button" class="link" id="wyczysc">pokaż wszystkie artykuły</button>.</p>
 ${STOPKA}

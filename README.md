@@ -29,6 +29,8 @@ Pytania i wyniki może pokazywać telewizor, a gra dalej działa na telefonie, n
 
 Od drugiej wspólnej gry widać też klasyfikację wieczoru: najpierw liczy się liczba wygranych gier, potem suma punktów. **Zakończ wieczór** pokazuje wszystkim zwycięzcę.
 
+**Czytaj na głos** (przycisk przy numerze pytania, osobno na każdym telefonie, u prowadzącego i na telewizorze) czyta pytania, odpowiedzi i ciekawostki głosem wbudowanym w urządzenie. Bez tego przycisku te same komunikaty dostaje czytnik ekranu (VoiceOver, TalkBack, NVDA). Opcja **Gra z czytaniem na głos** w ustawieniach sprawia, że czas rusza dopiero po odczytaniu pytania, a za szybkość nie ma punktów.
+
 Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.
 W jednej grze żadne pytanie się nie powtarza. W kolejnych grach losowane są najpierw pytania, których jeszcze nie było, także po zamknięciu pokoju. Pula odnawia się po 12 godzinach przerwy albo przyciskiem „Przywróć całą pulę” w ustawieniach.
 

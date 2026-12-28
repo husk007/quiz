@@ -1,6 +1,7 @@
 // Ekran na telewizor: tylko pokazuje grę, niczego nie wysyła i nie zdradza odpowiedzi przed czasem.
 import { rank, rankEvening } from './logic.js';
 import { ILE } from './czytelnia.js';
+import { czytajGre, przyciski, uwagaGlosu, wlaczCzytanie } from './czytaj.js';
 import { openRoom } from './net.js';
 import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, joinUrl, keepAwake, lights, optionList, qrSvg, setLights, toggleFull } from './ui.js';
 
@@ -13,6 +14,7 @@ export async function startTv(c) {
   opened = Date.now();
   document.body.classList.add('tv');
   keepAwake();
+  wlaczCzytanie(draw);
   draw();
   setInterval(tick, 200);
   room = await openRoom(code, 'player', onState, (n) => { net = n; draw(); });
@@ -29,12 +31,14 @@ function onState(s) {
   heardAt = Date.now();
   state = s;
   draw();
+  czytajGre(s);
 }
 
 function close(why) {
   state = { seq: Infinity, phase: 'closed', why };
   room?.close();
   draw();
+  czytajGre(state);
 }
 
 const seconds = (until) => Math.max(0, Math.ceil((until - Date.now()) / 1000));
@@ -54,7 +58,7 @@ function lobby() {
   return `<main class="lobby"><section class="invite"><h1>Dołącz do gry!</h1><div class="qr" id="qr">${qrSvg(joinUrl(code))}</div>
       <p>Zeskanuj aparatem telefonu.<br>${codeLine()}</p></section>
     <section class="crowd"><h2>Gracze: ${all.length}</h2><ul class="chips ${all.length > 8 ? 'many' : ''}">${all.slice(0, 24).map((p) => `<li>${esc(p.name)}</li>`).join('') || '<li class="empty">Czekamy na pierwszego gracza…</li>'}${all.length > 24 ? `<li class="empty">…i jeszcze ${all.length - 24}</li>` : ''}</ul>
-      <button class="btn ghost" id="full">Pełny ekran</button>${credit}</section></main>`;
+      <button class="btn ghost" id="full">Pełny ekran</button>${przyciski(false)}${uwagaGlosu()}${credit}</section></main>`;
 }
 
 /** Gra stoi, bo ktoś wraca: na telewizorze jest wtedy duży kod do zeskanowania. */
@@ -67,12 +71,12 @@ function game() {
   const answered = all.filter((p) => p.choice !== null).length;
   const status = s.phase === 'question' ? `Odpowiedzi: ${answered} z ${all.length}` : !shown ? '' : s.paused ? '⏸️ Pauza' : '<span id="left"></span>';
   return `<main class="game ${s.phase}">
-    <header><span class="nr">Pytanie ${s.qi + 1} z ${s.qn}</span><span class="cat">${esc(s.cat || '')}</span><span class="tools">${codeLine()}</span></header>
+    <header><span class="nr">Pytanie ${s.qi + 1} z ${s.qn}</span><span class="cat">${esc(s.cat || '')}</span><span class="tools">${przyciski()} ${codeLine()}</span></header>
     <section class="stage">
       <div class="ask"><h1 class="${s.question.length > 85 ? 'long' : ''}">${esc(s.question)}</h1>${s.phase === 'question' ? '<div class="clock" id="clock" role="timer"></div>' : ''}</div>
       ${s.phase === 'read' ? '<p class="soon">Przygotujcie telefony…</p>' : optionList(s.options, shown ? s.correct : null, all.map((p) => p.choice))}
       ${shown ? `<p class="note">${esc(s.note)}</p>` : ''}
-      <p class="hint" role="status">${status}</p>
+      <p class="hint" role="status">${status}</p>${uwagaGlosu()}
     </section>
     <aside><h2>Wyniki</h2><ol class="board">${rows.slice(0, ROWS).map((p) => `<li><b>${p.place}.</b><span>${esc(p.name)}</span>${shown ? `<i>${p.delta ? '+' + p.delta : '–'}</i>` : p.choice !== null ? '<i title="Odpowiedź oddana">✓</i>' : ''}<strong>${p.score}</strong></li>`).join('')}</ol>${more(rows)}</aside></main>`;
 }
@@ -117,7 +121,7 @@ function draw() {
     if (other) other.onclick = goHome;
   }
   const clock = $('#clock'), left = $('#left');
-  if (clock) clock.textContent = seconds(deadline);
+  if (clock) clock.textContent = Math.min(seconds(deadline), state.total / 1000);
   if (left) left.textContent = Number.isFinite(state.next) ? `${state.qi + 1 < state.qn ? 'Następne pytanie' : 'Wyniki'} za ${seconds(nextAt)} s` : '';
   if (state?.phase === 'question' && !state.paused) setLights(Math.max(0, deadline - Date.now()) / state.total);
 }

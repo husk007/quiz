@@ -10,6 +10,7 @@
     "e2e:powrot": "node tests/e2e-back.js",
     "e2e:koniec": "node tests/e2e-close.js",
     "e2e:czytelnia": "node tests/e2e-read.js",
+    "e2e:glos": "node tests/e2e-voice.js",
     "czytelnia": "node tests/make-czytelnia.js",
     "lista": "node tests/make-list.js"
   },

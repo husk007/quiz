@@ -54,8 +54,11 @@ summary{cursor:pointer;font-weight:800;padding:.8rem 0}
 .ile{color:var(--mist);font-weight:700;margin:1rem 0 .7rem}
 .karty{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
 .karty a{display:flex;flex-direction:column;height:100%;background:var(--snow);color:var(--ink);border-radius:20px;padding:1.1rem 1.2rem;text-decoration:none}
-.karty small{color:#1b6b40;font-weight:800}.karty h2{color:var(--red);font-size:1.55rem;margin:.15rem 0 .4rem}
+.karty h2{color:var(--red);font-size:1.55rem;margin:.15rem 0 .4rem}
 .karty a:hover h2{text-decoration:underline}.karty p{margin:0 0 .9rem}.karty .meta{margin-top:auto}
 .karty li[hidden]{display:none}
 .pusto{font-size:1.15rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* zegar Wigilii */
+.pora{margin:0;color:#1b6b40;font-weight:700;line-height:1.3}.pora b{display:inline-block;margin-right:.35rem;padding:.05rem .5rem;border-radius:8px;background:var(--fir);color:var(--gold);font-weight:800}

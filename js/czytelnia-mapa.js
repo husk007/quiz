@@ -15,5 +15,10 @@ export const MAPA = [
   ["niemcy-francja-holandia","Jarmark, ogórek i litera z czekolady","1xduhli 1dxng8f r5y5b9 wryt6d 10b2mul 15ckymg 1fv10px 2933sk 1ynr5gz 1lg24x4 1g8z65a k2klsh 7se1oj 1letvxa"],
   ["poludnie","Kłoda, którą trzeba zbić kijem","1aq63x7 1hck8l7 y31vrc ghz21l 1iudhrk 1x8n9nt 166jcpo 15521o4 1r0i9zp 15j6z02 1h0e2ib d176ye 1k90yer 1unmb6o"],
   ["srodkowa-wschodnia","Złote prosię i but przez ramię","16157uu qpqrry 1grevii 1lmz3z4 1308jlw st72s1 4p7gc iwaymu 1iyhhy3 9wvcob 1a1ohkt red6th htgeun 9dbj8x xii78u"],
+  ["ameryki","Na pasterkę na rolkach","15ejj0t kegb55 12ynv4k g8drey 134yj10 1x4ze5s 1t6ldsq aucq1g c8be5a 1hn0qob fyx5qj 1ho9kxi 1oiegc3 q25xuk 14cmpsp 1jxst9m"],
+  ["azja-afryka","Kurczak w Tokio, jabłko w Pekinie","20541m 19fob4h bwadky 1k5aac9 1s6rrzg 1b40yj9 12fn3ue 7siso0 1g8afgb t78icg ifkpcg 1ov7jn3 jx0cj0 1h01vrt r3mrbl hyvuw3 1ejek2e oezd4b rw5i1s"],
+  ["pacyfik","Święta w klapkach","1n8l3nh 3i7myj 1srky13 yx5mq0 1fgoy10 glqz3h 8v7uvl nos97h 1if7j5p 437foj 18rx5bl 167rcj0 i9twuj"],
+  ["sylwester","Sylwester: skok z krzesła i pusta walizka","q8jt4l 1oh58o7 er9jk7 1aazbzi 1bz9bzy hedd38 tzki9w 4hab9q pfney9 1jgst95 1fy22ce 12ge4bz 16y8wnd 1uk5bwe 1m768qs zace0b 18q8szd 7r6wvq 1pi6nmo sucn3b jhmuta"],
+  ["zyczenia","Jak powiedzieć „Wesołych Świąt” i się nie zbłaźnić","1b1u4t4 1o0daj6 owiucf 1fdi97i grp9ui kssofc 170f77k 1bi9x0i 1hml81j 16re8a2 7v189q yev3v5 72c8y4 5iqnx1"],
   ["snieg","Bałwan pod lupą","12agj5k luy2t8 9sfr2n 106thlr 6j0x8z 12up6p3 1w7tbiv tart8t 1g8uikb 1kggo7k 4em0gh stxs9d"],
 ];

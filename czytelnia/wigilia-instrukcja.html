@@ -14,14 +14,18 @@
 <link rel="stylesheet" href="../css/style.css?v=12">
 <link rel="stylesheet" href="czytelnia.css?v=12">
 <script type="module" src="czytelnia.js?v=12"></script>
+<script type="module" src="sluchaj.js?v=12"></script>
 </head>
 <body class="czytelnia">
+<a class="skok" href="#tresc">Przejdź do treści</a>
 <div id="app"><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <nav class="gora"><a href="./">← Spis treści</a><a href="./#Polska">Polska</a></nav>
-<main class="card artykul">
+<main class="card artykul" id="tresc" tabindex="-1">
 <h1>Wigilia: instrukcja obsługi</h1>
 <p class="lead">Dwanaście potraw, sianko, puste krzesło i zakaz jedzenia przed gwiazdką, czyli regulamin, którego nikt nie czytał, a wszyscy znają.</p>
 <p class="meta">4 min czytania · Łączy 20 pytań z quizu</p>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#1-zanim-wlaczysz">Zanim włączysz</a></li><li><a href="#2-podlacz-sianko-i-policz-ludzi">Podłącz sianko i policz ludzi</a></li><li><a href="#3-nie-uruchamiaj-przed-gwiazdka">Nie uruchamiaj przed gwiazdką</a></li><li><a href="#4-oplatek-jedyny-moment-bez-instrukcji">Opłatek: jedyny moment bez instrukcji</a></li><li><a href="#5-dwanascie-potraw-czyli-matematyka-stosowana">Dwanaście potraw, czyli matematyka stosowana</a></li><li><a href="#6-tryb-nocny">Tryb nocny</a></li><li><a href="#7-rozwiazywanie-problemow">Rozwiązywanie problemów</a></li></ol></details>
 <article>
 <p>Gratulujemy zakupu Wigilii. Urządzenie działa raz w roku, wymaga montażu przez całą rodzinę i nie podlega zwrotowi. Przed uruchomieniem prosimy zapoznać się z instrukcją. Wiemy, że nikt tego nie zrobi, bo „u nas zawsze robiło się inaczej”.</p>
@@ -53,7 +57,6 @@
 <p><b>Nikt nie pamięta drugiej zwrotki.</b> Zupełnie normalne. Trzeba zaśpiewać pierwszą jeszcze raz, tylko głośniej.</p>
 <p>Następny przegląd urządzenia: za rok, przy tym samym stole.</p>
 </article>
-<details class="spoilery" data-pytania="a001 a002 a003 a004 a005 a006 a008 a022 a023 t003 u002 u003 u004 v066 v067 c245 c251 c258 a007 u006"><summary>Powiązane pytania z quizu (uwaga, spoilery!)</summary><div class="lista" aria-live="polite"><p>Wczytujemy pytania…</p></div></details>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="next" rel="next" href="wrozby.html"><small>Następny</small>Szczeka pies, będzie mąż</a></nav>

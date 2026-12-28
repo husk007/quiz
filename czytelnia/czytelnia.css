@@ -14,12 +14,25 @@ article{font-size:1.12rem;line-height:1.65}
 article p{margin:0 0 1.05em;max-width:38em}
 article h2{color:var(--fir);font-size:clamp(1.5rem,6vw,2rem);margin:1.6em 0 .5em}
 article b{font-weight:800}
-.toc,.spoilery{border:2px solid #cfdccf;border-radius:14px;margin:1.3rem 0;padding:0 1rem}
+.skok{position:absolute;left:1rem;top:-5rem;z-index:9;background:var(--gold);color:#2b1c00;font-weight:800;padding:.7rem 1rem;border-radius:0 0 12px 12px}
+.skok:focus{top:0}
+main:focus{outline:none}
+.sluchaj{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:1rem 0;background:var(--snow)}
+.sluchaj[hidden]{display:none}
+.sluchaj.dziala{position:sticky;top:0;z-index:5;padding:.6rem 0;border-bottom:2px solid #cfdccf}
+.sluchaj .btn{background:var(--fir)}.sluchaj .btn.ghost{background:transparent}
+.sluchaj i{font-style:normal}.sluchaj .btn{white-space:nowrap}
+.sluchaj label{font-weight:700;margin-left:auto}.artykul .sluchaj select{width:auto;padding:.5rem .4rem}
+.sluchaj.dziala{flex-wrap:nowrap}.sluchaj.dziala label{font-size:0}.sluchaj.dziala select{font-size:1rem}
+@media (max-width:420px){.sluchaj.dziala{gap:.4rem;font-size:.92rem}.sluchaj.dziala .btn{padding:.6em .7em}.artykul .sluchaj.dziala select{max-width:6.5rem}}
+.uwaga{background:#fbe2a6;border-radius:12px;padding:.8rem 1rem;font-weight:700}
+.czytane{background:#fff1c4;box-shadow:0 0 0 .35rem #fff1c4;border-radius:4px}
+.ramka .czytane{background:#fff6dc;box-shadow:0 0 0 .35rem #fff6dc}
+.toc{border:2px solid #cfdccf;border-radius:14px;margin:1.3rem 0;padding:0 1rem}
 summary{cursor:pointer;font-weight:800;padding:.8rem 0}
 .toc ol{margin:0 0 .8rem;padding-left:1.4rem}.toc a{display:block;padding:.35rem 0;color:var(--fir);font-weight:700}
 .ramka{display:block;background:#fbe2a6;border-radius:18px;padding:1rem 1.2rem;margin:1.5rem 0}
 .ramka b:first-child{display:block;font:400 1.3rem/1.2 Swash,Georgia,serif;color:#8c1f28;margin-bottom:.35rem}.ramka p{margin:0}
-.spoilery ol{padding-left:1.5rem}.spoilery li{margin-bottom:.8rem}.spoilery li b{display:block;color:#1b6b40}
 .powrot{text-align:center;margin:1.8rem 0 .5rem}.powrot .btn{display:inline-block;text-decoration:none}
 #czeka{text-align:center;font-weight:800}
 .obok{display:grid;gap:.8rem;margin:1.6rem 0 .6rem}

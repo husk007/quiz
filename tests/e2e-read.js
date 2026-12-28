@@ -41,15 +41,11 @@ await play(async () => {
   await p.click('.karty a[href="islandia.html"]');
   console.log('✓ spis treści: szukanie, tematy i powrót');
 
-  // Artykuł: spis śródtytułów, spoilery, sąsiedzi, powrót do quizu
+  // Artykuł: spis śródtytułów, sąsiedzi, powrót do quizu
   await p.click('.toc summary');
   await p.locator('.toc a').last().click();
   assert.match(p.url(), /#/);
-  assert.equal(await p.locator('.spoilery li:visible').count(), 0); // spoilery zwinięte
-  await p.click('.spoilery summary');
-  const islandia = ARTYKULY.find((a) => a.slug === 'islandia');
-  await p.locator('.spoilery li').first().waitFor();
-  assert.equal(await p.locator('.spoilery li').count(), rozwin(islandia.pytania).length + rozwin(islandia.takze).length);
+  assert.equal(await p.getByText('spoiler').count(), 0); // pytań i odpowiedzi w artykule nie ma
   for (const a of gotowe) {
     await p.goto(`${base}czytelnia/${a.slug}.html`);
     await noOverflow(p, a.slug);
@@ -64,7 +60,56 @@ await play(async () => {
   await p.waitForURL(base);
   await p.locator('#host').waitFor();
   assert.deepEqual(brak, []);
-  console.log('✓ artykuły: śródtytuły, spoilery, sąsiedzi i powrót do quizu');
+  console.log('✓ artykuły: śródtytuły, sąsiedzi i powrót do quizu');
+
+  // „Posłuchaj” z udawanym głosem: czyta po kolei, pamięta miejsce po pauzie, mówi, gdy polskiego głosu brakuje
+  const glosnik = (jezyk) => {
+    const m = { mowi: null, log: [], getVoices: () => [{ lang: jezyk, name: 'Test', localService: true }],
+      speak(u) { m.mowi = u; m.log.push({ t: u.text, tempo: u.rate }); setTimeout(() => u.onstart?.({}), 0); },
+      cancel() { const u = m.mowi; m.mowi = null; if (u) setTimeout(() => u.onerror?.({ error: 'interrupted' }), 0); },
+      dalej() { const u = m.mowi; m.mowi = null; u.onend({}); } };
+    Object.defineProperty(window, 'speechSynthesis', { value: m });
+    window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+  };
+  const s = await device('Słuchacz', SMALL), obcy = await device('Bez głosu', SMALL);
+  await s.addInitScript(glosnik, 'pl_PL');
+  await obcy.addInitScript(glosnik, 'en-US');
+  await Promise.all([s, obcy].map((x) => x.goto(`${base}czytelnia/islandia.html`)));
+  const log = () => s.evaluate(() => speechSynthesis.log), dalej = () => s.evaluate(() => speechSynthesis.dalej());
+  const graj = s.locator('#graj');
+  await graj.click();
+  assert.equal((await log())[0].t, 'Islandia: trzynastu łobuzów i kot');
+  for (let i = 0; i < 6; i++) await dalej();
+  const miejsce = (await log()).at(-1).t;
+  assert.ok((await s.locator('.czytane').textContent()).includes(miejsce));
+  await graj.click();
+  await s.waitForTimeout(50); // spóźnione zdarzenie przerwania nic nie psuje
+  assert.match(await graj.textContent(), /Wznów/);
+  await graj.click();
+  assert.equal((await log()).at(-1).t, miejsce);
+  await s.selectOption('#tempo', '1.25');
+  assert.deepEqual((await log()).at(-1), { t: miejsce, tempo: 1.25 });
+  await s.waitForTimeout(50);
+  assert.match(await graj.textContent(), /Pauza/);
+  await noOverflow(s, 'czytanie na głos');
+  await shot(s, 'czyt-glos');
+  const calosc = await s.evaluate(() => {
+    while (speechSynthesis.mowi) speechSynthesis.dalej();
+    const norm = (t) => t.replace(/\s+/g, '');
+    const czytane = [...new Set(speechSynthesis.log.map((x) => x.t))];
+    return { ok: norm(czytane.join('')) === norm(['.artykul h1', '.lead', 'article'].map((x) => document.querySelector(x).textContent).join('')), max: Math.max(...czytane.map((t) => t.length)) };
+  });
+  assert.ok(calosc.ok, 'przeczytany tekst różni się od artykułu');
+  assert.ok(calosc.max < 320, `za długi kawałek: ${calosc.max}`);
+  assert.match(await graj.textContent(), /Posłuchaj/);
+  assert.equal(await s.locator('.czytane').count(), 0);
+  await obcy.click('#graj');
+  await obcy.locator('#glos', { hasText: 'nie ma polskiego głosu' }).waitFor();
+  assert.equal(await obcy.evaluate(() => speechSynthesis.log.length), 0);
+  await s.reload();
+  await s.keyboard.press('Tab');
+  assert.equal(await s.locator('.skok:focus').count(), 1); // klawiaturą najpierw „Przejdź do treści”
+  console.log('✓ „Posłuchaj”: kolejność, pauza, tempo i brak polskiego głosu');
 
   // Gra z ręcznie wybranymi pytaniami: rozdział przy ciekawostce i artykuły na koniec
   const [dobry, zly] = ['snieg', 'islandia'].map((s) => ARTYKULY.find((a) => a.slug === s));

@@ -36,7 +36,7 @@ export const jestTresc = (a) => existsSync(new URL(`czytelnia/tresc/${a.slug}.md
 const LAMPKI = `<div class="lights" aria-hidden="true">${'<i></i>'.repeat(24)}</div>`;
 const STOPKA = `<footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>`;
 
-const strona = ({ tytul, opis, v, tresc }) => `<!DOCTYPE html>
+const strona = ({ tytul, opis, v, tresc, glos = false }) => `<!DOCTYPE html>
 <!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
 <html lang="pl">
 <head>
@@ -51,9 +51,11 @@ const strona = ({ tytul, opis, v, tresc }) => `<!DOCTYPE html>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
 <link rel="stylesheet" href="../css/style.css?v=${v}">
 <link rel="stylesheet" href="czytelnia.css?v=${v}">
-<script type="module" src="czytelnia.js?v=${v}"></script>
+<script type="module" src="czytelnia.js?v=${v}"></script>${glos ? `
+<script type="module" src="sluchaj.js?v=${v}"></script>` : ''}
 </head>
 <body class="czytelnia">
+<a class="skok" href="#tresc">Przejdź do treści</a>
 <div id="app">${LAMPKI}
 ${tresc}
 </div>
@@ -73,16 +75,17 @@ export function zloz() {
 
   gotowe.forEach((a, i) => {
     const sasiad = (b, klasa, napis) => (b ? `<a class="${klasa}" rel="${klasa}" href="${b.slug}.html"><small>${napis}</small>${esc(b.tytul)}</a>` : '');
-    pliki.set(`czytelnia/${a.slug}.html`, strona({ tytul: a.tytul, opis: a.zajawka, v, tresc: `<nav class="gora"><a href="./">← Spis treści</a><a href="./#${encodeURIComponent(a.kategoria)}">${esc(a.kategoria)}</a></nav>
-<main class="card artykul">
+    pliki.set(`czytelnia/${a.slug}.html`, strona({ tytul: a.tytul, opis: a.zajawka, v, glos: true, tresc: `<nav class="gora"><a href="./">← Spis treści</a><a href="./#${encodeURIComponent(a.kategoria)}">${esc(a.kategoria)}</a></nav>
+<main class="card artykul" id="tresc" tabindex="-1">
 <h1>${esc(a.tytul)}</h1>
 <p class="lead">${esc(a.zajawka)}</p>
 <p class="meta">${a.minuty} min czytania · Łączy ${pytan(a.ids.length)} z quizu</p>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol>${a.naglowki.map((n) => `<li><a href="#${n.id}">${esc(n.tekst.replace(/^\d+\.\s*/, ''))}</a></li>`).join('')}</ol></details>
 <article>
 ${a.html}
 </article>
-<details class="spoilery" data-pytania="${a.ids.join(' ')}"><summary>Powiązane pytania z quizu (uwaga, spoilery!)</summary><div class="lista" aria-live="polite"><p>Wczytujemy pytania…</p></div></details>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły">${sasiad(gotowe[i - 1], 'prev', 'Poprzedni')}${sasiad(gotowe[i + 1], 'next', 'Następny')}</nav>
@@ -94,7 +97,7 @@ ${STOPKA}
   const kategorie = KATEGORIE.filter((k) => gotowe.some((a) => a.kategoria === k));
   const ile = `${gotowe.length} ${odmiana(gotowe.length, 'artykuł', 'artykuły', 'artykułów')}`;
   pliki.set('czytelnia/index.html', strona({ tytul: 'Świąteczna Czytelnia', opis: 'Zabawne artykuły o świętach i tradycjach z całego świata, zrobione z pytań świątecznego quizu.', v, tresc: `<nav class="gora"><a href="../">← Świąteczny quiz</a></nav>
-<main class="spis-tresci">
+<main class="spis-tresci" id="tresc" tabindex="-1">
 <header><h1>Świąteczna Czytelnia</h1><p>Tradycje z całego świata, opowiedziane tak, jak się je opowiada przy stole.</p></header>
 <search class="filtry" hidden>
 <label for="szukaj">Szukaj</label><input id="szukaj" type="search" placeholder="np. karp, Islandia, Kevin" autocomplete="off">

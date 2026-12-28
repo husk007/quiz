@@ -14,14 +14,18 @@
 <link rel="stylesheet" href="../css/style.css?v=12">
 <link rel="stylesheet" href="czytelnia.css?v=12">
 <script type="module" src="czytelnia.js?v=12"></script>
+<script type="module" src="sluchaj.js?v=12"></script>
 </head>
 <body class="czytelnia">
+<a class="skok" href="#tresc">Przejdź do treści</a>
 <div id="app"><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <nav class="gora"><a href="./">← Spis treści</a><a href="./#Polska">Polska</a></nav>
-<main class="card artykul">
+<main class="card artykul" id="tresc" tabindex="-1">
 <h1>Karp w wannie, Kevin w telewizji</h1>
 <p class="lead">Kolejka po szynkę, pomarańcze z Kuby i pytanie, kto u was nosi prezenty: Gwiazdor, Aniołek czy Dzieciątko.</p>
 <p class="meta">4 min czytania · Łączy 16 pytań z quizu</p>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#karp-lokator-tymczasowy">Karp, lokator tymczasowy</a></li><li><a href="#kolejka-jako-forma-zycia-towarzyskiego">Kolejka jako forma życia towarzyskiego</a></li><li><a href="#kto-w-koncu-przynosi-te-prezenty">Kto w końcu przynosi te prezenty</a></li><li><a href="#rozga-w-wersji-premium">Rózga w wersji premium</a></li><li><a href="#szlachecki-korek-na-drodze">Szlachecki korek na drodze</a></li><li><a href="#a-potem-przyszedl-kevin">A potem przyszedł Kevin</a></li><li><a href="#tradycje-z-ktorych-mozna-byc-dumnym">Tradycje, z których można być dumnym</a></li></ol></details>
 <article>
 <p>Dziś najtrudniejsze w świątecznych zakupach jest znalezienie miejsca na parkingu. Kiedyś najtrudniejsze było znalezienie czegokolwiek. Poniżej krótka opowieść o czasach, gdy karp miał własną łazienkę, a cytrusy trafiały do wiadomości.</p>
@@ -56,7 +60,6 @@
 <p>A gdy choinka zaczyna już podejrzanie rzednąć, w styczniu gra Wielka Orkiestra Świątecznej Pomocy. Pierwszy finał odbył się 3 stycznia 1993 roku. Czerwone serduszka na kurtkach trzymają się potem do wiosny, a w niektórych pralkach nawet dłużej.</p>
 <p>I chyba na tym polega cały sekret. Można nie mieć szynki, można czekać na statek z Kuby i kąpać się po rybie. Byle było z kim się z tego później pośmiać.</p>
 </article>
-<details class="spoilery" data-pytania="a009 a010 a041 a100 b010 b011 b012 b088 c137 c138 c263 c264 c265 v062 a125 c216"><summary>Powiązane pytania z quizu (uwaga, spoilery!)</summary><div class="lista" aria-live="polite"><p>Wczytujemy pytania…</p></div></details>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="koledniczy.html"><small>Poprzedni</small>Turoń, koza i Śmierć pukają do drzwi</a><a class="next" rel="next" href="polski-stol.html"><small>Następny</small>Barszcz, karp i ryba po grecku, która nie była w Grecji</a></nav>

@@ -42,6 +42,8 @@ Artykuły o świętach na podstawie pytań z quizu: https://husk007.github.io/qu
 - `czytelnia/tresc/<slug>.md`: teksty. Działają akapity, `## śródtytuł`, `**mocno**`, `*kursywa*` i ramka: `> **Tytuł**`, a w następnym wierszu `> treść`.
 - `npm run czytelnia` składa z tego gotowe strony. Artykuł bez pliku z tekstem nie pojawia się ani w spisie, ani w quizie.
 
+- `czytelnia/sluchaj.js`: przycisk „Posłuchaj”. Czyta głosem wbudowanym w urządzenie, bez dodatkowych usług.
+
 Nowe pytanie w quizie trzeba dopisać do artykułu w `dane.js`; pilnuje tego `npm test`.
 
 ## Uruchomienie na GitHub Pages
@@ -64,7 +66,7 @@ npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
 npm run e2e:gram  # cała gra, w której mistrz też odpowiada
 npm run e2e:powrot  # pauza z kodem QR i powrót gracza
 npm run e2e:koniec  # zamykanie gry, ręczne i po 24 godzinach
-npm run e2e:czytelnia  # spis, artykuły i odnośniki po grze
+npm run e2e:czytelnia  # spis, artykuły, „Posłuchaj” i odnośniki po grze
 npm run czytelnia  # składa strony Czytelni
 ```
 

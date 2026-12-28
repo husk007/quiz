@@ -14,14 +14,18 @@
 <link rel="stylesheet" href="../css/style.css?v=12">
 <link rel="stylesheet" href="czytelnia.css?v=12">
 <script type="module" src="czytelnia.js?v=12"></script>
+<script type="module" src="sluchaj.js?v=12"></script>
 </head>
 <body class="czytelnia">
+<a class="skok" href="#tresc">Przejdź do treści</a>
 <div id="app"><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <nav class="gora"><a href="./">← Spis treści</a><a href="./#Kuchnia">Kuchnia</a></nav>
-<main class="card artykul">
+<main class="card artykul" id="tresc" tabindex="-1">
 <h1>Barszcz, karp i ryba po grecku, która nie była w Grecji</h1>
 <p class="lead">Uszka, kutia, moczka i karp bez żołądka. Oraz śledztwo w sprawie ryby po grecku.</p>
 <p class="meta">4 min czytania · Łączy 26 pytań z quizu</p>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#barszcz-i-jego-uszy">Barszcz i jego uszy</a></li><li><a href="#karp-czyli-kto-tu-nie-ma-zoladka">Karp, czyli kto tu nie ma żołądka</a></li><li><a href="#sledztwo-w-sprawie-ryby-po-grecku">Śledztwo w sprawie ryby po grecku</a></li><li><a href="#mak-mak-i-jeszcze-troche-maku">Mak, mak i jeszcze trochę maku</a></li><li><a href="#slask-poziom-ekspert">Śląsk poziom ekspert</a></li><li><a href="#zupa-z-owocow-i-kompot-z-dymem">Zupa z owoców i kompot z dymem</a></li><li><a href="#a-ziemniaki">A ziemniaki?</a></li></ol></details>
 <article>
 <p>Polski stół wigilijny ma swoje świętości, swoje tajemnice i jedną rybę z fałszywym paszportem. Zapraszamy na obchód. Prosimy nie jeść w trakcie czytania, bo zabraknie na wieczór.</p>
@@ -56,7 +60,6 @@
 <p>Ziemniaki na wigilijnym stole pierwszych Piastów to czysta fantazja. Przywieziono je z Ameryki dopiero w XVI wieku, więc Mieszko I musiał sobie jakoś radzić bez purée. I bez frytek.</p>
 <p>Jakoś założył państwo. Ale wyobraź sobie, co by było, gdyby miał jeszcze sałatkę jarzynową.</p>
 </article>
-<details class="spoilery" data-pytania="a025 a026 a027 a038 a039 a042 b018 b019 b020 c215 c216 c217 c218 c219 c233 c240 c295 t005 u006 u012 v054 v055 v056 v060 a041 a007"><summary>Powiązane pytania z quizu (uwaga, spoilery!)</summary><div class="lista" aria-live="polite"><p>Wczytujemy pytania…</p></div></details>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="prl.html"><small>Poprzedni</small>Karp w wannie, Kevin w telewizji</a><a class="next" rel="next" href="pierniki.html"><small>Następny</small>Piernik z apteki</a></nav>

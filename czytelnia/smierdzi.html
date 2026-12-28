@@ -14,14 +14,18 @@
 <link rel="stylesheet" href="../css/style.css?v=12">
 <link rel="stylesheet" href="czytelnia.css?v=12">
 <script type="module" src="czytelnia.js?v=12"></script>
+<script type="module" src="sluchaj.js?v=12"></script>
 </head>
 <body class="czytelnia">
+<a class="skok" href="#tresc">Przejdź do treści</a>
 <div id="app"><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <nav class="gora"><a href="./">← Spis treści</a><a href="./#Kuchnia">Kuchnia</a></nav>
-<main class="card artykul">
+<main class="card artykul" id="tresc" tabindex="-1">
 <h1>Smacznego, jeśli masz odwagę</h1>
 <p class="lead">Ptaki w skórze foki, ryba w ługu i płaszczka, po której wietrzy się dom. Dla równowagi także rzeczy pyszne.</p>
 <p class="meta">4 min czytania · Łączy 20 pytań z quizu</p>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#oddzial-intensywnej-terapii">Oddział intensywnej terapii</a></li><li><a href="#polnoc-wersja-dla-poczatkujacych">Północ, wersja dla początkujących</a></li><li><a href="#wszyscy-zawijaja">Wszyscy zawijają</a></li><li><a href="#dania-z-zagadka">Dania z zagadką</a></li><li><a href="#ryby-na-siedem-sposobow-a-nawet-na-365">Ryby na siedem sposobów, a nawet na 365</a></li><li><a href="#nagroda-za-cierpliwosc">Nagroda za cierpliwość</a></li></ol></details>
 <article>
 <p>Każdy kraj ma potrawę, którą kocha całym sercem i której wstydzi się przed gośćmi. My mamy karpia w galarecie. Zanim ktoś powie coś przykrego o naszej galarecie, prosimy uprzejmie rozejrzeć się po świecie.</p>
@@ -57,7 +61,6 @@
 <p>Bez foki, bez ługu, bez kamieni. Można oddychać normalnie.</p>
 <p>A teraz spójrz jeszcze raz na karpia w galarecie. Prawda, że jakoś sympatyczniej na Ciebie patrzy?</p>
 </article>
-<details class="spoilery" data-pytania="a033 a034 c225 c226 c239 b030 b024 b025 b029 b032 c223 c227 c228 c229 c231 a045 a046 a043 b042 b037"><summary>Powiązane pytania z quizu (uwaga, spoilery!)</summary><div class="lista" aria-live="polite"><p>Wczytujemy pytania…</p></div></details>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="pierniki.html"><small>Poprzedni</small>Piernik z apteki</a><a class="next" rel="next" href="slodkosci.html"><small>Następny</small>Uwaga na ząb: w cieście jest moneta</a></nav>

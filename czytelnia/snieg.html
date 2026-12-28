@@ -14,14 +14,18 @@
 <link rel="stylesheet" href="../css/style.css?v=12">
 <link rel="stylesheet" href="czytelnia.css?v=12">
 <script type="module" src="czytelnia.js?v=12"></script>
+<script type="module" src="sluchaj.js?v=12"></script>
 </head>
 <body class="czytelnia">
+<a class="skok" href="#tresc">Przejdź do treści</a>
 <div id="app"><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <nav class="gora"><a href="./">← Spis treści</a><a href="./#Przyroda%20i%20nauka">Przyroda i nauka</a></nav>
-<main class="card artykul">
+<main class="card artykul" id="tresc" tabindex="-1">
 <h1>Bałwan pod lupą</h1>
 <p class="lead">Sześć ramion, przezroczyste kryształki, skrzypienie pod butem i bałwanica wyższa od bloku.</p>
 <p class="meta">3 min czytania · Łączy 13 pytań z quizu</p>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#snieg-wcale-nie-jest-bialy">Śnieg wcale nie jest biały</a></li><li><a href="#szesc-ramion-i-ani-jednego-sobowtora">Sześć ramion i ani jednego sobowtóra</a></li><li><a href="#dzwieki-zimy-skrzyp-i-cisza">Dźwięki zimy: skrzyp i cisza</a></li><li><a href="#szyba-z-epoki-przed-plastikowymi-oknami">Szyba z epoki przed plastikowymi oknami</a></li><li><a href="#dom-ze-sniegu-w-ktorym-jest-cieplej">Dom ze śniegu, w którym jest cieplej</a></li><li><a href="#olympia-krolowa-balwanow">Olympia, królowa bałwanów</a></li><li><a href="#wyposazenie-standardowe">Wyposażenie standardowe</a></li><li><a href="#a-jesli-ktos-tego-wszystkiego-nie-znosi">A jeśli ktoś tego wszystkiego nie znosi</a></li></ol></details>
 <article>
 <p>Bałwan to najbardziej niedoceniany projekt inżynieryjny świata. Żadnych planów, żadnych pozwoleń, ekipa ma średnio siedem lat i mokre rękawiczki, a budowla i tak staje przed obiadem. Pora przyjrzeć się, z czego właściwie jest zrobiona.</p>
@@ -50,10 +54,9 @@
 <h2 id="a-jesli-ktos-tego-wszystkiego-nie-znosi">A jeśli ktoś tego wszystkiego nie znosi</h2>
 <p>To też ma swoją nazwę. Lęk przed śniegiem to chionofobia, od greckiego <em>chion</em>, czyli śnieg. Nie mylić z niechęcią do odśnieżania, która jest całkowicie zdrowym odruchem i dotyka większości dorosłych około piątej trzydzieści rano.</p>
 </article>
-<details class="spoilery" data-pytania="a152 b148 b150 t036 t037 u036 c288 c289 c292 c299 v074 v076 b101"><summary>Powiązane pytania z quizu (uwaga, spoilery!)</summary><div class="lista" aria-live="polite"><p>Wczytujemy pytania…</p></div></details>
 <p class="powrot"><a class="btn gold big" id="powrot" href="../">Wróć do gry i sprawdź się przy stole</a></p>
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
-<nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="islandia.html"><small>Poprzedni</small>Islandia: trzynastu łobuzów i kot</a></nav>
+<nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="srodkowa-wschodnia.html"><small>Poprzedni</small>Złote prosię i but przez ramię</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>

@@ -1,4 +1,4 @@
-// Artykuły Czytelni i przydział pytań quizu. Kolejność = kolejność w spisie treści.
+// Artykuły Czytelni i przydział pytań quizu. Kolejność w spisie treści ustala PLAN na dole pliku.
 // pytania: każde pytanie z bazy ma dokładnie jeden artykuł główny; takze: pytania zazębiające się z innym artykułem.
 // Zakres „a001-a006” obejmuje wszystkie numery po drodze. Po zmianie: npm run czytelnia
 export const KATEGORIE = ['Polska', 'Kuchnia', 'Europa', 'Świat', 'Postacie i Mikołaj', 'Historia', 'Przyroda i nauka', 'Muzyka', 'Film i książka'];
@@ -278,3 +278,51 @@ export const rozwin = (zapis) => zapis.split(' ').filter(Boolean).flatMap((z) =>
   for (let n = +od.slice(1); n <= +koniec.slice(1); n++) ids.push(od[0] + String(n).padStart(3, '0'));
   return ids;
 });
+
+// Klucz spisu treści: zegar Wigilii. Każdy artykuł ma swoją godzinę i chwilę, w której najlepiej pasuje do rozmowy.
+const PLAN = [
+  ['snieg', '6:30', 'Budzik. Czy napadało?'],
+  ['prl', '7:15', 'Karp zajmuje łazienkę'],
+  ['pierniki', '8:00', 'Pierniki na śniadanie, bo kto zabroni'],
+  ['last-christmas', '8:40', 'Radio gra to pierwszy raz dzisiaj'],
+  ['choinka', '9:15', 'Drzewko nie mieści się w drzwiach'],
+  ['logistyka', '10:00', 'Kurier „będzie do dwunastej”'],
+  ['srodkowa-wschodnia', '10:30', 'Sprzątanie butów w przedpokoju'],
+  ['kevin', '11:00', 'Wszyscy wyszli. Jesteś sam w domu'],
+  ['rosliny', '11:30', 'Kto wiesza jemiołę?'],
+  ['niemcy-francja-holandia', '12:00', 'Ostatni wypad na jarmark'],
+  ['smierdzi', '12:30', 'Coś dziwnie pachnie w kuchni'],
+  ['grinch-i-spolka', '13:00', 'Ktoś ma już dość świąt'],
+  ['pacyfik', '13:30', 'W Sydney dochodzi północ'],
+  ['wrozby', '13:50', 'Ręce w mące, plotki przy stolnicy'],
+  ['azja-afryka', '14:15', 'W Tokio kurczak już zjedzony'],
+  ['skandynawia', '15:00', 'Cała Szwecja siada przed telewizorem'],
+  ['kosmos', '15:30', 'Dzieci z nosami przy szybie'],
+  ['wigilia-instrukcja', '16:00', 'Jest gwiazdka, siadamy'],
+  ['zyczenia', '16:15', 'Opłatek i „no, to wszystkiego…”'],
+  ['polski-stol', '16:30', 'Barszcz wjeżdża na stół'],
+  ['zwierzeta', '17:00', 'Pies siedzi pod stołem i czeka'],
+  ['betlejem', '17:20', 'Ktoś zagląda do szopki pod choinką'],
+  ['straszydla', '17:40', 'A kto był w tym roku niegrzeczny?'],
+  ['slodkosci', '18:00', 'Na ciasto zawsze jest miejsce'],
+  ['kto-przynosi', '18:30', 'Dzwonek! Są prezenty'],
+  ['historia', '18:50', 'Wujek zaczyna: „A wiecie, że…”'],
+  ['biskup', '19:10', 'Czy ktoś podziękował Mikołajowi?'],
+  ['cicha-noc', '19:30', 'Pierwsza kolęda, ostrożnie'],
+  ['koledniczy', '19:50', 'Puk, puk. Kto tam?'],
+  ['polskie-koledy', '20:10', 'Kolęda z przytupem'],
+  ['islandia', '20:30', 'Kto zabrał łyżkę?'],
+  ['karaoke', '20:45', 'Druga zwrotka. Nagła cisza'],
+  ['dorosli', '21:00', 'Walka o pilota'],
+  ['brytyjski-stol', '21:30', 'Kto podpala deser?'],
+  ['klasyki', '21:45', 'Ostatnia paczka pod choinką'],
+  ['poludnie', '22:00', 'W Hiszpanii dopiero siadają do stołu'],
+  ['ekran-rozny', '22:20', 'W telewizji leci coś dziwnego'],
+  ['wyspy-brytyjskie', '22:45', 'Komuś została papierowa korona'],
+  ['ameryki', '23:15', 'Wychodzimy na pasterkę'],
+  ['ksiazki', '1:00', 'Po pasterce, z książką pod koc'],
+  ['sylwester', '1:30', 'Leżysz i już planujesz Sylwestra'],
+];
+const miejsce = (a) => PLAN.findIndex(([slug]) => slug === a.slug);
+ARTYKULY.sort((a, b) => miejsce(a) - miejsce(b));
+for (const a of ARTYKULY) [, a.godzina, a.chwila] = PLAN[miejsce(a)] || [];

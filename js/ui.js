@@ -27,7 +27,7 @@ export function qrSvg(text) {
   const qr = window.qrcode(0, 'M');
   qr.addData(text);
   qr.make();
-  return qr.createSvgTag({ cellSize: 8, margin: 24, scalable: true });
+  return qr.createSvgTag({ cellSize: 8, margin: 24, scalable: true }).replace('<svg', '<svg role="img" aria-label="Kod QR do gry"');
 }
 /** Odpowiedzi na dużym ekranie; correct = null, dopóki trwa pytanie. choices = wybory graczy. */
 export function optionList(options, correct, choices) {

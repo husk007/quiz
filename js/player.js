@@ -1,5 +1,6 @@
 import { grade, LETTERS, newRecord, rank, rankEvening } from './logic.js';
 import { doPoczytania, rozdzial, wczytajMape, zapamietaj, zapamietane } from './czytelnia.js';
+import { czytajGre, komunikat, przyciski, uwagaGlosu, wlaczCzytanie } from './czytaj.js';
 import { openRoom } from './net.js';
 import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, keepAwake, lights, setLights, store } from './ui.js';
 
@@ -14,7 +15,7 @@ export function localPlayer(pid, name, onSend, controls) {
   extras = controls;
   wczytajMape(() => state && draw());
   setInterval(tick, 150);
-  return { show: onState, reset() { view = ''; } };
+  return { show: onState, reset() { view = ''; }, redraw: draw };
 }
 
 export function startPlayer(code) {
@@ -44,6 +45,7 @@ async function enter(code) {
   store('husk-last', { code, at: Date.now() }); // strona główna pokaże „Wróć do gry”
   guardExit(() => !isClosed());
   wczytajMape(draw);
+  wlaczCzytanie(draw, true);
   room = await openRoom(code, 'player', onState, (n) => { net = n; if (n) send(); draw(); });
   let beat = 0;
   setInterval(() => {
@@ -83,6 +85,16 @@ function onState(s) {
   }
   if (!mine() && !s.kicked.includes(me.pid)) send();
   draw();
+  if (mine()) czytajGre(s, spokenResult());
+}
+
+/** Wynik gracza jednym zdaniem, do przeczytania na głos. */
+function spokenResult() {
+  const [, , score, delta, chosen] = mine();
+  if (state.phase === 'reveal') return chosen === state.correct ? `Dobrze! Plus ${delta} punktów.` : chosen === null ? 'Bez odpowiedzi.' : 'Tym razem nie.';
+  if (state.phase !== 'end') return '';
+  const rows = rank(state.players.map((p) => ({ pid: p[0], name: p[1], score: p[2] })));
+  return `Koniec gry. ${rows.length > 1 ? `Twoje miejsce: ${rows.find((p) => p.pid === me.pid).place} z ${rows.length}. ` : ''}Punkty: ${score}.`;
 }
 
 function close(why, s = state) {
@@ -92,6 +104,7 @@ function close(why, s = state) {
   store('husk-last', null);
   room?.close();
   draw();
+  czytajGre(state);
 }
 
 function choose(c) {
@@ -100,6 +113,7 @@ function choose(c) {
   navigator.vibrate?.(30);
   send();
   draw();
+  komunikat(`Wybrano: ${state.options[c]}.`);
 }
 
 function tick() {
@@ -109,14 +123,17 @@ function tick() {
   }
   if (state?.phase !== 'question' || state.paused) return;
   setLights(Math.max(0, deadline - Date.now()) / state.total);
-  if (Date.now() >= deadline) draw();
+  if (Date.now() >= deadline || listening() !== wasListening) draw();
 }
+// Gra z czytaniem: odpowiedzi już widać, ale zegar ruszy dopiero po ich odczytaniu
+const listening = () => deadline - Date.now() > state.total;
+let wasListening = false;
 
 const message = (icon, title, text = '') => `<main class="wait"><div class="icon" aria-hidden="true">${icon}</div><h1>${title}</h1><p>${text}</p></main>`;
 
 // Brak treści = mistrz gry ma na telefonie starą wersję strony
 const question = () => state.question || 'Pytanie jest na dużym ekranie. (Mistrz gry: odśwież stronę u siebie)';
-const counter = () => `<p class="nr">Pytanie ${state.qi + 1} z ${state.qn}</p>`;
+const counter = () => `<div class="rzad"><p class="nr">Pytanie ${state.qi + 1} z ${state.qn}</p>${przyciski()}</div>${uwagaGlosu()}`;
 
 /** Zakończenie samotnej gry: ocena i rekord zapisany na tym telefonie, osobny dla każdej liczby pytań. */
 function soloEnd(score, right) {
@@ -148,13 +165,14 @@ function body() {
   const top = `<header class="me"><b>${esc(name)}</b><span>${state.phase === 'lobby' ? '' : `${score} pkt${rows.length > 1 ? ` · ${place}. miejsce` : ''}`}</span></header>`;
   if (state.paused && state.phase !== 'reveal') return top + message('⏸️', 'Pauza', 'Czekamy, aż ktoś wróci do gry. Pytanie nie przepadnie.');
   switch (state.phase) {
-    case 'lobby': return top + message('🎄', 'Jesteś w grze!', 'Czekamy, aż mistrz gry kliknie Start.');
+    case 'lobby': return top + message('🎄', 'Jesteś w grze!', `Czekamy, aż mistrz gry kliknie Start.</p>${state.slow ? '<p class="hint">To gra z czytaniem: czas rusza dopiero po odczytaniu pytania.</p>' : ''}${uwagaGlosu()}${przyciski(false)}<p>`);
     case 'read': return top + `<main class="wait">${counter()}<h1 class="q">${esc(question())}</h1><p>Zaraz pojawią się odpowiedzi…</p></main>`;
     case 'question': {
       const late = Date.now() >= deadline;
       const tf = state.options.length === 2;
-      return `${top}${counter()}<h1 class="q">${esc(question())}</h1><main class="pick ${tf ? 'tf' : 'abcd'}">${state.options.map((o, i) => `<button class="o${i} ${answer ? (answer.c === i ? 'mine' : 'dim') : ''}" data-c="${i}" ${answer || late ? 'disabled' : ''}><b>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
-        <p class="status" role="status">${answer ? (chosen === null ? 'Wysyłamy odpowiedź…' : 'Odpowiedź przyjęta. Czekamy na resztę.') : late ? 'Czas minął!' : 'Wybierz odpowiedź'}</p>`;
+      wasListening = listening();
+      return `${top}${counter()}<h1 class="q">${esc(question())}</h1><main class="pick ${tf ? 'tf' : 'abcd'}">${state.options.map((o, i) => `<button class="o${i} ${answer ? (answer.c === i ? 'mine' : 'dim') : ''}" data-c="${i}" aria-pressed="${answer?.c === i}" ${answer || late ? 'disabled' : ''}><b ${tf ? 'aria-hidden="true"' : ''}>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
+        <p class="status">${answer ? (chosen === null ? 'Wysyłamy odpowiedź…' : 'Odpowiedź przyjęta. Czekamy na resztę.') : late ? 'Czas minął!' : wasListening ? 'Najpierw czytanie, czas jeszcze stoi. Już możesz odpowiadać.' : 'Wybierz odpowiedź'}</p>`;
     }
     case 'reveal': {
       const good = chosen === state.correct;
@@ -182,7 +200,9 @@ function draw() {
   const html = body() + reads + (lost ? '<p class="lost" role="alert">Czekamy na telefon, na którym założono grę…</p>' : '') + (extras && state ? extras.html() : '') + (['lobby', 'end', 'final'].includes(state?.phase) ? credit : '');
   if (html === view) return; // bez zbędnego przerysowania, żeby nie gubić dotknięć
   view = html;
+  const had = document.activeElement, focus = had?.dataset.c ? `[data-c="${had.dataset.c}"]` : had?.id && app.contains(had) ? '#' + had.id : '';
   app.innerHTML = `${lights()}<div class="phone">${html}</div>`;
+  if (focus) $(focus)?.focus({ preventScroll: true }); // czytnik ekranu i klawiatura zostają w tym samym miejscu
   const home = $('#home');
   if (home) home.onclick = goHome;
   const again = $('#rejoin');

@@ -77,6 +77,7 @@ test('punkty zależą od szybkości', () => {
   assert.equal(points(20000, 20000), 500);
   assert.equal(points(99999, 20000), 500);
   assert.equal(points(-5, 20000), 1000);
+  assert.equal(points(0, 20000, true), 500); // gra z czytaniem: bez premii za szybkość
 });
 
 test('ranking z remisem', () => {

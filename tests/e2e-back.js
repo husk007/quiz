@@ -31,7 +31,7 @@ await play(async () => {
     await p.locator('.pick button').nth(good ? right : (right + 1) % labels.length).click();
   };
   await Promise.all([answer(mama, false), answer(ala, true), answer(ola, false)]);
-  await ala.getByText('Dobrze!').waitFor();
+  await ala.locator('.result h2', { hasText: 'Dobrze!' }).waitFor();
   const points = parseInt(await text(ala, '.me span'));
   assert.ok(points >= 500);
 
@@ -75,7 +75,7 @@ await play(async () => {
   assert.equal(await text(back, 'h1.q'), asked);
   assert.equal(await back.locator('.pick button:enabled').count(), await back.locator('.pick button').count());
   await Promise.all([answer(back, true), answer(mama, false), answer(ola, false), answer(other, false)]);
-  await back.getByText('Dobrze!').waitFor();
+  await back.locator('.result h2', { hasText: 'Dobrze!' }).waitFor();
   await mama.click('#next');
   await back.getByText('Wygrana!').waitFor();
   assert.deepEqual(await mama.locator('.final li').evaluateAll((l) => l.map((x) => x.querySelector('span').firstChild.textContent).sort()), ['Ala', 'Ala 2', 'Mama', 'Ola']);

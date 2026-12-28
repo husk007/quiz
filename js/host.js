@@ -1,6 +1,7 @@
 import { QUESTIONS } from './questions.js';
-import { makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName } from './logic.js';
+import { czasCzytania, makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName } from './logic.js';
 import { doPoczytania, wczytajMape, wynikiPytan } from './czytelnia.js';
+import { czytajGre, przyciski, tekstOdpowiedzi, tekstPytania, tekstWyniku, uwagaGlosu, wlaczCzytanie } from './czytaj.js';
 import { openRoom } from './net.js';
 import { localPlayer } from './player.js';
 import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, joinUrl, keepAwake, lights, optionList, plural, qrSvg, setLights, store, toggleFull } from './ui.js';
@@ -14,7 +15,7 @@ const MAX_PLAYERS = 60;
 
 const fresh = () => ({
   createdAt: Date.now(), code: makeCode(), hostPid: '', games: 0, screen: 'setup', players: {}, kicked: [], seq: 0,
-  cfg: { play: false, hostName: '', count: 15, time: 20, mode: 'random', picked: [], auto: false },
+  cfg: { play: false, hostName: '', count: 15, time: 20, mode: 'random', picked: [], auto: false, slow: false },
   order: [], qi: -1, answers: {}, readUntil: 0, deadline: 0, nextAt: 0, pausedAt: null, pausedByQr: false, gid: '',
 });
 
@@ -61,7 +62,7 @@ function payload() {
   const playing = inGame();
   return {
     seq: S.seq, gid: S.gid, phase: S.screen === 'setup' ? 'lobby' : S.screen, kicked: S.kicked,
-    qi: S.qi, qn: S.order.length, total: totalMs(),
+    qi: S.qi, qn: S.order.length, total: totalMs(), slow: !!S.cfg.slow,
     left: S.screen === 'question' ? Math.max(0, S.deadline - clock()) : 0,
     cat: playing ? BY_ID.get(q.id).cat : null,
     question: playing ? BY_ID.get(q.id).q : null,
@@ -153,13 +154,18 @@ function startGame() {
   nextQuestion();
 }
 
+/** Bieżące pytanie w kształcie, w jakim jest czytane na głos. */
+const spoken = () => ({ ...current(), qi: S.qi, qn: S.order.length, question: BY_ID.get(current().id).q, note: BY_ID.get(current().id).note });
+/** W grze z czytaniem: tyle czasu dajemy na odczytanie tekstu. */
+const slowMs = (text) => (S.cfg.slow ? czasCzytania(text()) : 0);
+
 function nextQuestion() {
   if (S.qi + 1 >= S.order.length) { finishGame(); return; }
   S.qi++;
   markUsed(current().id);
   S.answers = {};
   for (const p of Object.values(S.players)) p.delta = 0;
-  S.readUntil = Date.now() + READ_MS;
+  S.readUntil = Date.now() + Math.max(READ_MS, slowMs(() => tekstPytania(spoken())));
   S.pausedAt = null;
   setScreen('read');
 }
@@ -203,11 +209,11 @@ function reveal() {
   for (const [pid, a] of Object.entries(S.answers)) {
     const p = S.players[pid];
     if (!p || a.c !== q.correct) continue;
-    p.delta = points(a.ms, totalMs());
+    p.delta = points(a.ms, totalMs(), S.cfg.slow);
     p.score += p.delta;
     p.right++;
   }
-  S.nextAt = Date.now() + AUTO_MS;
+  S.nextAt = Date.now() + Math.max(AUTO_MS, slowMs(() => tekstWyniku(spoken()) + ' '.repeat(60)));
   S.pausedAt = null;
   setScreen('reveal');
 }
@@ -228,13 +234,13 @@ function tick() {
   if (inGame() && S.pausedAt !== null) {
     // stoimy; czekamy na wznowienie
   } else if (S.screen === 'read' && now >= S.readUntil) {
-    S.deadline = now + totalMs();
+    S.deadline = now + slowMs(() => tekstOdpowiedzi(current().options)) + totalMs();
     setScreen('question');
   } else if (S.screen === 'question') {
     const left = Math.max(0, S.deadline - now);
     setLights(left / totalMs());
     const el = $('#clock');
-    if (el) el.textContent = Math.ceil(left / 1000);
+    if (el) el.textContent = Math.min(Math.ceil(left / 1000), S.cfg.time);
     const active = Object.keys(S.players).filter(online);
     const everyone = active.length > 0 && active.every((pid) => S.answers[pid]);
     if (everyone || now > S.deadline + GRACE_MS) reveal();
@@ -257,6 +263,7 @@ function render() {
   document.body.dataset.screen = S.screen;
   app.innerHTML = { setup, lobby, read: game, question: game, reveal: game, end, final }[S.screen]();
   bind();
+  if (S.screen !== 'setup') czytajGre(payload());
   updatePlayers();
   setLights(S.screen === 'question' ? Math.max(0, S.deadline - clock()) / totalMs() : 1);
 }
@@ -292,6 +299,7 @@ function setup() {
     ${random ? `<label class="field">Liczba pytań <input id="count" type="number" inputmode="numeric" min="1" max="${QUESTIONS.length}" value="${n}"></label>` : ''}
     <label class="field">Czas na odpowiedź (sekundy) <input id="time" type="number" inputmode="numeric" min="5" max="120" value="${c.time}"></label>
     ${c.play ? '' : `<label class="check"><input id="auto" type="checkbox" ${c.auto ? 'checked' : ''}> Przechodź do następnego pytania automatycznie</label>`}
+    <label class="check"><input id="slow" type="checkbox" ${c.slow ? 'checked' : ''}> <span>Gra z czytaniem na głos<small>Czas rusza dopiero po odczytaniu pytania, a za szybkość nie ma dodatkowych punktów.</small></span></label>
     ${poolHint()}
     ${random ? '' : picker()}
     <div class="sticky"><button class="btn gold big" id="toLobby" ${n ? '' : 'disabled'}>${n ? nextLabel(n) : 'Zaznacz co najmniej jedno pytanie'}</button></div>
@@ -338,7 +346,7 @@ function lobby() {
       <p>Zeskanuj aparatem telefonu.<br>Kod gry: <b class="code">${S.code}</b></p></section>
     <section class="crowd">${netWarning}<h2>Gracze: <span id="num">0</span></h2><ul id="players" class="chips"></ul>
       <div class="actions"><button class="btn gold big" id="start">Start!</button>
-      <button class="btn ghost" id="back">Ustawienia</button><button class="btn ghost" id="full">Pełny ekran</button></div>${killLink}
+      <button class="btn ghost" id="back">Ustawienia</button><button class="btn ghost" id="full">Pełny ekran</button></div>${S.cfg.play ? '' : `<p class="hint">${przyciski(false)}</p>${uwagaGlosu()}`}${killLink}
       <p class="hint tvhint">📺 Pytania i wyniki na telewizorze: otwórz tam <b>${esc(location.host + location.pathname.replace(/\/$/, ''))}</b>, wpisz kod gry i wybierz „Ekran na TV”.</p>${credit}</section></main>`;
 }
 
@@ -347,12 +355,12 @@ function game() {
   const last = S.qi + 1 === S.order.length;
   return `${lights()}<main class="game ${S.screen}">
     <header><span>Pytanie ${S.qi + 1} z ${S.order.length}</span><span class="cat">${esc(q.cat)}</span>
-      <span class="tools"><button class="link" id="showQr">⏸️ Kod QR</button><button class="link" id="full">Pełny ekran</button>${killLink}</span></header>
+      <span class="tools"><button class="link" id="showQr">⏸️ Kod QR</button>${przyciski()}<button class="link" id="full">Pełny ekran</button>${killLink}</span></header>
     <section class="stage">
       <div class="ask"><h1 class="${q.q.length > 85 ? 'long' : ''}">${esc(q.q)}</h1>${S.screen === 'question' ? `<div class="clock" id="clock" role="timer">${S.cfg.time}</div>` : ''}</div>
       ${S.screen === 'read' ? '<p class="soon">Przygotujcie telefony…</p>' : optionList(g.options, shown ? g.correct : null, Object.values(S.answers).map((a) => a.c))}
       ${shown ? `<p class="note">${esc(q.note)}</p>` : ''}
-      <div class="actions">${netWarning}${shown ? `<button class="btn gold big" id="next">${last ? 'Pokaż wyniki' : 'Następne pytanie'}</button>${S.cfg.auto ? pauseControls() : ''}` : S.screen === 'question' ? '<span class="hint" id="count"></span><button class="btn ghost" id="stop">Zakończ czas</button>' : ''}</div>
+      ${uwagaGlosu()}<div class="actions">${netWarning}${shown ? `<button class="btn gold big" id="next">${last ? 'Pokaż wyniki' : 'Następne pytanie'}</button>${S.cfg.auto ? pauseControls() : ''}` : S.screen === 'question' ? '<span class="hint" id="count"></span><button class="btn ghost" id="stop">Zakończ czas</button>' : ''}</div>
     </section>
     <aside><h2>Wyniki</h2><ol id="players" class="board"></ol></aside>
   </main>`;
@@ -442,6 +450,7 @@ function bind() {
   };
   number('#count[type=number]', 'count', 1, QUESTIONS.length);
   number('#time', 'time', 5, 120);
+  on('#slow', 'onchange', (e) => { S.cfg.slow = e.target.checked; save(); });
   on('#auto', 'onchange', (e) => { S.cfg.auto = e.target.checked; save(); });
   const list = () => { $('#list').innerHTML = pickerList(); };
   on('#search', 'oninput', (e) => { filter.text = e.target.value; list(); });
@@ -494,6 +503,7 @@ export async function startHost() {
   S.hostPid ||= Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(16).padStart(2, '0')).join('');
   wakeUp();
   view = localPlayer(S.hostPid, S.cfg.hostName, onMessage, { html: hostBar, bind });
+  wlaczCzytanie(() => { if (asPlayer()) view.redraw(); else if (!closed) render(); }, true);
   render();
   wczytajMape(() => { if (!asPlayer() && !closed && ['end', 'final'].includes(S.screen)) render(); });
   if (inGame() && S.pausedByQr) openQr(); // strona odświeżona przy otwartym kodzie

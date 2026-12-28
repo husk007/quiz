@@ -8,7 +8,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 18
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
@@ -43,6 +43,12 @@ jobs:
       - name: Pauza i powrót do gry
         if: ${{ !cancelled() }}
         run: npm run e2e:powrot
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Czytanie na głos
+        if: ${{ !cancelled() }}
+        run: npm run e2e:glos
         env:
           LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
           FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}

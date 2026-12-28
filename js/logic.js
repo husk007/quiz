@@ -38,9 +38,12 @@ export function prepare(q, rnd = Math.random) {
   return { id: q.id, options: order.map((i) => q.options[i]), correct: order.indexOf(q.correct) };
 }
 
-/** 500 pkt za poprawną odpowiedź + do 500 za szybkość. */
-export const points = (ms, total) =>
-  500 + Math.round((500 * (1 - Math.min(Math.max(ms, 0), total) / total)) / 10) * 10;
+/** 500 pkt za poprawną odpowiedź + do 500 za szybkość (w grze z czytaniem bez premii). */
+export const points = (ms, total, slow = false) =>
+  500 + (slow ? 0 : Math.round((500 * (1 - Math.min(Math.max(ms, 0), total) / total)) / 10) * 10);
+
+/** Ile trwa spokojne przeczytanie tekstu na głos (z zapasem na wolniejszy głos). */
+export const czasCzytania = (tekst) => 1500 + tekst.length * 80;
 
 /** Ranking malejąco; remis = to samo miejsce (1, 1, 3). */
 export function rank(players) {

@@ -98,7 +98,7 @@ await play(async () => {
         else assert.equal(gain, 0, `${name} dostał(a) punkty za złą odpowiedź`);
         total[name] = now[name];
         const p = players[name];
-        await p.getByText(plan[name](i) ? 'Dobrze!' : 'Tym razem nie').waitFor();
+        await p.locator('.result h2', { hasText: plan[name](i) ? 'Dobrze!' : 'Tym razem nie' }).waitFor();
         assert.ok((await p.locator('.right').textContent()).endsWith(right), 'zła poprawna odpowiedź na telefonie');
         assert.ok((await p.locator('.fact').textContent()).endsWith(q.note), 'brak ciekawostki na telefonie');
         assert.equal(await p.locator('.nr').textContent(), `Pytanie ${i + 1} z ${count}`);
@@ -145,7 +145,7 @@ await play(async () => {
   await host.locator('.game.question').waitFor();
   assert.equal(await host.locator('.ask h1').textContent(), only.q, 'powtórzone pytanie mimo niezagranego w puli');
   await host.locator('.game.reveal').waitFor();
-  await players.Ala.getByText('Bez odpowiedzi').waitFor();
+  await players.Ala.locator('.result h2', { hasText: 'Bez odpowiedzi' }).waitFor();
   assert.ok(await players.Ala.locator('.right').isVisible() && await players.Ala.locator('.fact').isVisible(), 'brak wyjaśnienia po upływie czasu');
   assert.deepEqual(await board(host), { Ala: 0, Bartek: 0, Celina: 0 });
   console.log('✓ koniec czasu bez odpowiedzi = 0 punktów');

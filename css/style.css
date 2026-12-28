@@ -225,3 +225,9 @@ html,body{overscroll-behavior-y:none}
 .reads h2{font-size:1.5rem;color:var(--fir);margin:0}.reads ul{list-style:none;margin:.5rem 0;padding:0}
 .reads li+li{border-top:1px solid #dbe4da}.reads a{display:block;padding:.65rem 0;color:var(--red);font-weight:800}
 .card .reads{padding:1rem 0 0;margin:1.2rem 0 0;width:auto;border-top:2px dashed #cfd9cf;border-radius:0}
+
+/* czytanie na głos */
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.rzad{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0 .5rem;padding-right:.3rem}
+.glosy{display:inline-flex;gap:.8rem}.tv .crowd>.glosy{display:flex;justify-content:center;margin-top:1.5vh}.rzad .link{padding:.3rem 0;font-size:.9rem;white-space:nowrap}.wait .glosy .link{padding:.6rem 1rem}
+.check small{display:block;font-weight:600;opacity:.85}

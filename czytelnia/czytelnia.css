@@ -1,0 +1,48 @@
+/* Dokłada do ../css/style.css tylko to, czego potrzebuje czytanie */
+html{scroll-behavior:smooth;scroll-padding-top:1rem;height:auto}
+.czytelnia{font-weight:500}
+.gora{display:flex;justify-content:space-between;gap:1rem;width:min(94vw,46rem);margin:.6rem auto 0}
+.gora:has(+.spis-tresci){width:min(94vw,72rem)}
+.gora a{color:var(--snow);font-weight:800;padding:.6rem 0}
+.credit .at{margin-left:.5rem}
+
+.artykul{width:min(94vw,46rem);margin:.4rem auto 2rem}
+.artykul h1{font-size:clamp(2rem,8vw,3.3rem)}
+.lead{font-size:1.2rem;font-weight:700;margin:.8rem 0 .4rem}
+.meta{color:#4d6259;font-size:.92rem;font-weight:700;margin:0}
+article{font-size:1.12rem;line-height:1.65}
+article p{margin:0 0 1.05em;max-width:38em}
+article h2{color:var(--fir);font-size:clamp(1.5rem,6vw,2rem);margin:1.6em 0 .5em}
+article b{font-weight:800}
+.toc,.spoilery{border:2px solid #cfdccf;border-radius:14px;margin:1.3rem 0;padding:0 1rem}
+summary{cursor:pointer;font-weight:800;padding:.8rem 0}
+.toc ol{margin:0 0 .8rem;padding-left:1.4rem}.toc a{display:block;padding:.35rem 0;color:var(--fir);font-weight:700}
+.ramka{display:block;background:#fbe2a6;border-radius:18px;padding:1rem 1.2rem;margin:1.5rem 0}
+.ramka b:first-child{display:block;font:400 1.3rem/1.2 Swash,Georgia,serif;color:#8c1f28;margin-bottom:.35rem}.ramka p{margin:0}
+.spoilery ol{padding-left:1.5rem}.spoilery li{margin-bottom:.8rem}.spoilery li b{display:block;color:#1b6b40}
+.powrot{text-align:center;margin:1.8rem 0 .5rem}.powrot .btn{display:inline-block;text-decoration:none}
+#czeka{text-align:center;font-weight:800}
+.obok{display:grid;gap:.8rem;margin:1.6rem 0 .6rem}
+.obok a{border:2px solid #cfdccf;border-radius:14px;padding:.8rem 1rem;color:var(--fir);font-weight:800;text-decoration:none}
+.obok a:hover{border-color:var(--fir)}.obok small{display:block;color:#4d6259;font-weight:700}
+.spis{text-align:center}.spis a{color:var(--fir);font-weight:800;padding:.5rem;display:inline-block}
+@media (min-width:640px){.obok{grid-template-columns:1fr 1fr}.obok .next{text-align:right;grid-column:2}}
+
+.spis-tresci{width:min(94vw,72rem);margin:0 auto 2rem}
+.spis-tresci header h1{color:var(--gold);font-size:clamp(2.3rem,9vw,4rem)}
+.spis-tresci header p{font-size:1.2rem;margin:.4rem 0 1.2rem;max-width:34em}
+.filtry{display:block}
+.filtry label{font-weight:800}
+.filtry[hidden]{display:none}
+.filtry input{display:block;width:100%;max-width:30rem;margin:.3rem 0 .9rem;border:2px solid #9db3a8;border-radius:12px;padding:.7rem .9rem;background:#fff;color:var(--ink)}
+.kat{display:flex;flex-wrap:wrap;gap:.5rem}
+.kat button{border:2px solid var(--mist);border-radius:99px;background:transparent;color:var(--snow);padding:.5rem .95rem;font-weight:700}
+.kat button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#2b1c00}
+.ile{color:var(--mist);font-weight:700;margin:1rem 0 .7rem}
+.karty{list-style:none;margin:0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
+.karty a{display:flex;flex-direction:column;height:100%;background:var(--snow);color:var(--ink);border-radius:20px;padding:1.1rem 1.2rem;text-decoration:none}
+.karty small{color:#1b6b40;font-weight:800}.karty h2{color:var(--red);font-size:1.55rem;margin:.15rem 0 .4rem}
+.karty a:hover h2{text-decoration:underline}.karty p{margin:0 0 .9rem}.karty .meta{margin-top:auto}
+.karty li[hidden]{display:none}
+.pusto{font-size:1.15rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

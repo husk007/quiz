@@ -1,5 +1,6 @@
 import { QUESTIONS } from './questions.js';
 import { makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName } from './logic.js';
+import { doPoczytania, wczytajMape, wynikiPytan } from './czytelnia.js';
 import { openRoom } from './net.js';
 import { localPlayer } from './player.js';
 import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, joinUrl, keepAwake, lights, optionList, plural, qrSvg, setLights, store, toggleFull } from './ui.js';
@@ -393,18 +394,21 @@ function openQr() {
   d.showModal();
 }
 
+/** Artykuły do pytań z całej gry, gdy mistrz tylko prowadzi. */
+const reads = () => doPoczytania(wynikiPytan(S.order.map((q) => BY_ID.get(q.id).q)));
+
 function end() {
   const r = ranking();
   return `${lights()}<main class="card end"><h1>${r.filter((p) => p.place === 1).length > 1 ? 'Mamy remis!' : r[0] ? `Wygrywa ${esc(r[0].name)}!` : 'Koniec gry'}</h1>
     ${finalTable(r, S.order.length)}
     ${S.games > 1 ? `<h2>Klasyfikacja wieczoru</h2><p class="hint">Po ${S.games} grach: najpierw wygrane, potem suma punktów.</p>${eveningTable(evening())}` : ''}
-    ${endButtons()}${credit}</main>`;
+    ${endButtons()}${reads()}${credit}</main>`;
 }
 
 function final() {
   if (!S.games) return `${lights()}<main class="card end"><h1>🎄 Dziękujemy za grę!</h1><p>Wesołych Świąt!</p>${finalButtons()}${credit}</main>`;
   return `${lights()}<main class="card end"><h1>🎄 ${eveningTitle(evening())}</h1><p class="hint">Rozegrane gry: ${S.games}. Dziękujemy za wspólną zabawę!</p>
-    ${eveningTable(evening())}${finalButtons()}${credit}</main>`;
+    ${eveningTable(evening())}${finalButtons()}${reads()}${credit}</main>`;
 }
 
 function updatePlayers() {
@@ -491,6 +495,7 @@ export async function startHost() {
   wakeUp();
   view = localPlayer(S.hostPid, S.cfg.hostName, onMessage, { html: hostBar, bind });
   render();
+  wczytajMape(() => { if (!asPlayer() && !closed && ['end', 'final'].includes(S.screen)) render(); });
   if (inGame() && S.pausedByQr) openQr(); // strona odświeżona przy otwartym kodzie
   keepAwake();
   guardExit(() => !closed && S.screen !== 'setup');

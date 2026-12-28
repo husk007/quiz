@@ -34,6 +34,16 @@ W jednej grze żadne pytanie się nie powtarza. W kolejnych grach losowane są n
 
 Lista 800 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/questions.js`, `js/questions2.js` i `js/questions3.js`.
 
+## Świąteczna Czytelnia
+
+Artykuły o świętach na podstawie pytań z quizu: https://husk007.github.io/quiz/czytelnia/. Po grze quiz podpowiada te, które pasują do pytań z rundy, najpierw do pomyłek.
+
+- `czytelnia/dane.js`: tytuły, zajawki, słowa do wyszukiwarki i przydział wszystkich 800 pytań.
+- `czytelnia/tresc/<slug>.md`: teksty. Działają akapity, `## śródtytuł`, `**mocno**`, `*kursywa*` i ramka: `> **Tytuł**`, a w następnym wierszu `> treść`.
+- `npm run czytelnia` składa z tego gotowe strony. Artykuł bez pliku z tekstem nie pojawia się ani w spisie, ani w quizie.
+
+Nowe pytanie w quizie trzeba dopisać do artykułu w `dane.js`; pilnuje tego `npm test`.
+
 ## Uruchomienie na GitHub Pages
 
 *Settings → Pages → Source: Deploy from a branch → `main`, `/ (root)` → Save*. Po minucie lub dwóch strona działa.
@@ -49,11 +59,13 @@ Lista 800 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Tr
 ```
 npm install
 npm start      # http://localhost:8080
-npm test       # baza pytań i logika
+npm test       # baza pytań, logika i Czytelnia
 npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
 npm run e2e:gram  # cała gra, w której mistrz też odpowiada
 npm run e2e:powrot  # pauza z kodem QR i powrót gracza
 npm run e2e:koniec  # zamykanie gry, ręczne i po 24 godzinach
+npm run e2e:czytelnia  # spis, artykuły i odnośniki po grze
+npm run czytelnia  # składa strony Czytelni
 ```
 
 `LIVE=1 npm run e2e` gra przez prawdziwe publiczne brokery. Wykorzystane biblioteki: [MQTT.js](https://github.com/mqttjs/MQTT.js) (MIT), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) (MIT); kroje Nunito i Berkshire Swash (OFL).

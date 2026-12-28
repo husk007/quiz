@@ -1,4 +1,5 @@
 import { grade, LETTERS, newRecord, rank, rankEvening } from './logic.js';
+import { doPoczytania, rozdzial, wczytajMape, zapamietaj, zapamietane } from './czytelnia.js';
 import { openRoom } from './net.js';
 import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, keepAwake, lights, setLights, store } from './ui.js';
 
@@ -11,6 +12,7 @@ export function localPlayer(pid, name, onSend, controls) {
   me = { pid, name };
   room = { send: onSend };
   extras = controls;
+  wczytajMape(() => state && draw());
   setInterval(tick, 150);
   return { show: onState, reset() { view = ''; } };
 }
@@ -41,6 +43,7 @@ async function enter(code) {
   if (me.closed) return;
   store('husk-last', { code, at: Date.now() }); // strona główna pokaże „Wróć do gry”
   guardExit(() => !isClosed());
+  wczytajMape(draw);
   room = await openRoom(code, 'player', onState, (n) => { net = n; if (n) send(); draw(); });
   let beat = 0;
   setInterval(() => {
@@ -74,6 +77,10 @@ function onState(s) {
     if (!answer || answer.gid !== s.gid || answer.qi !== s.qi) answer = row && row[4] !== null ? { gid: s.gid, qi: s.qi, c: row[4], ms: 0 } : null;
   }
   state = s;
+  if (s.phase === 'reveal' && s.question) {
+    const row = mine();
+    if (row) zapamietaj(s.gid, s.question, row[4] !== s.correct);
+  }
   if (!mine() && !s.kicked.includes(me.pid)) send();
   draw();
 }
@@ -156,7 +163,7 @@ function body() {
         <h2><span aria-hidden="true">${good ? '🎁' : none ? '⏳' : '🧦'}</span> ${good ? `Dobrze! +${delta} pkt` : none ? 'Bez odpowiedzi' : 'Tym razem nie'}</h2>
         <p class="right"><small>Poprawna odpowiedź</small>${esc(state.options[state.correct])}</p>
         ${good || none ? '' : `<p class="yours">Twoja odpowiedź: ${esc(state.options[chosen])}</p>`}
-        ${state.note ? `<p class="fact"><small>Ciekawostka</small>${esc(state.note)}</p>` : ''}</main>
+        ${state.note ? `<p class="fact"><small>Ciekawostka</small>${esc(state.note)}</p>${rozdzial(question())}` : ''}</main>
         ${state.paused ? '<p class="status">⏸️ Pauza</p>' : Number.isFinite(state.next) ? '<p class="status" id="left"></p>' : ''}`;
     }
     case 'end': if (rows.length === 1) return top + soloEnd(score, row[5] ?? 0);
@@ -171,7 +178,8 @@ function body() {
 function draw() {
   if (!extras && !isClosed() && Date.now() >= endsAt) { close('24h'); return; }
   const lost = !extras && state && !isClosed() && Date.now() - heardAt > 10000;
-  const html = body() + (lost ? '<p class="lost" role="alert">Czekamy na telefon, na którym założono grę…</p>' : '') + (extras && state ? extras.html() : '') + (['lobby', 'end', 'final'].includes(state?.phase) ? credit : '');
+  const reads = mine() && ['end', 'final'].includes(state.phase) ? doPoczytania(zapamietane(state.gid)) : '';
+  const html = body() + reads + (lost ? '<p class="lost" role="alert">Czekamy na telefon, na którym założono grę…</p>' : '') + (extras && state ? extras.html() : '') + (['lobby', 'end', 'final'].includes(state?.phase) ? credit : '');
   if (html === view) return; // bez zbędnego przerysowania, żeby nie gubić dotknięć
   view = html;
   app.innerHTML = `${lights()}<div class="phone">${html}</div>`;

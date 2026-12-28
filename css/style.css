@@ -216,3 +216,12 @@ html,body{overscroll-behavior-y:none}
 .gone{margin:0 0 .4rem;text-align:center;font-weight:800;color:var(--gold);font-size:.95rem}
 #dlg{max-width:min(92vw,30rem)}#dlg .who{font-weight:800;font-size:1.15rem;margin:.4rem 0}#dlg .qr{width:min(70vw,48vh);margin:.4rem auto}
 .tv .back{font-size:clamp(1.2rem,4vh,3rem);margin:1.5vh 0}
+
+/* Świąteczna Czytelnia: wejście ze strony głównej, dopisek przy ciekawostce i linki po grze */
+.shelf{display:block;margin-top:1.4rem;padding:.8rem 1rem;border:2px dashed #b9c8bd;border-radius:14px;color:var(--fir);text-decoration:none}
+.shelf b{display:block}.shelf small{font-size:.9rem;color:#4d6259}.shelf:hover b{text-decoration:underline}
+.result .chapter{margin-top:-.35rem;padding:0 1.1rem;font-size:.85rem;color:var(--mist)}
+.reads{background:var(--snow);color:var(--ink);border-radius:24px;padding:1rem 1.2rem;margin:1.2rem auto;width:min(94vw,42rem);text-align:left}
+.reads h2{font-size:1.5rem;color:var(--fir);margin:0}.reads ul{list-style:none;margin:.5rem 0;padding:0}
+.reads li+li{border-top:1px solid #dbe4da}.reads a{display:block;padding:.65rem 0;color:var(--red);font-weight:800}
+.card .reads{padding:1rem 0 0;margin:1.2rem 0 0;width:auto;border-top:2px dashed #cfd9cf;border-radius:0}

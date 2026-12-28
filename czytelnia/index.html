@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c2f27">
+<meta name="description" content="Zabawne artykuły o świętach i tradycjach z całego świata, zrobione z pytań świątecznego quizu.">
+<meta property="og:title" content="Świąteczna Czytelnia">
+<meta property="og:description" content="Zabawne artykuły o świętach i tradycjach z całego świata, zrobione z pytań świątecznego quizu.">
+<meta property="og:locale" content="pl_PL">
+<title>Świąteczna Czytelnia | Świąteczna Czytelnia</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<link rel="stylesheet" href="../css/style.css?v=12">
+<link rel="stylesheet" href="czytelnia.css?v=12">
+<script type="module" src="czytelnia.js?v=12"></script>
+</head>
+<body class="czytelnia">
+<div id="app"><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<nav class="gora"><a href="../">← Świąteczny quiz</a></nav>
+<main class="spis-tresci">
+<header><h1>Świąteczna Czytelnia</h1><p>Tradycje z całego świata, opowiedziane tak, jak się je opowiada przy stole.</p></header>
+<search class="filtry" hidden>
+<label for="szukaj">Szukaj</label><input id="szukaj" type="search" placeholder="np. karp, Islandia, Kevin" autocomplete="off">
+<div class="kat" role="group" aria-label="Temat"><button type="button" data-kat="" aria-pressed="true">Wszystkie</button><button type="button" data-kat="Polska" aria-pressed="false">Polska</button><button type="button" data-kat="Europa" aria-pressed="false">Europa</button><button type="button" data-kat="Przyroda i nauka" aria-pressed="false">Przyroda i nauka</button></div>
+</search>
+<p class="ile" id="ile" role="status">3 artykuły</p>
+<ul class="karty">
+<li data-kat="Polska" data-szukaj="wigilia instrukcja obslugi dwanascie potraw sianko puste krzeslo i zakaz jedzenia przed gwiazdka czyli regulamin ktorego nikt nie czytal a wszyscy znaja wigilia oplatek sianko pasterka pierwsza gwiazdka potrawy post puste miejsce zwierzeta mowia polska 1 zanim wlaczysz 2 podlacz sianko i policz ludzi 3 nie uruchamiaj przed gwiazdka 4 oplatek jedyny moment bez instrukcji 5 dwanascie potraw czyli matematyka stosowana 6 tryb nocny 7 rozwiazywanie problemow"><a href="wigilia-instrukcja.html"><small>Polska</small><h2>Wigilia: instrukcja obsługi</h2><p>Dwanaście potraw, sianko, puste krzesło i zakaz jedzenia przed gwiazdką, czyli regulamin, którego nikt nie czytał, a wszyscy znają.</p><span class="meta">4 min czytania · Łączy 20 pytań z quizu</span></a></li>
+<li data-kat="Europa" data-szukaj="islandia trzynastu lobuzow i kot zgnily ziemniak w bucie lizacz lyzek trzaskacz drzwiami i kot przez ktorego oplaca sie dostac skarpety yule lads jolasveinar gryla kot swiateczny ksiazki ziemniak reykjavik wyspa europa trzynastu wspollokatorow z piekla rodem ziemniak jako forma pisemnej uwagi mama gotuje tata lezy kot przez ktorego warto dostac skarpety wieczor kiedy wszyscy milcza i wszystkim to pasuje chleb jak koronka i ryba jak bron co odpisac na kartke"><a href="islandia.html"><small>Europa</small><h2>Islandia: trzynastu łobuzów i kot</h2><p>Zgniły ziemniak w bucie, lizacz łyżek, trzaskacz drzwiami i kot, przez którego opłaca się dostać skarpety.</p><span class="meta">4 min czytania · Łączy 12 pytań z quizu</span></a></li>
+<li data-kat="Przyroda i nauka" data-szukaj="balwan pod lupa szesc ramion przezroczyste krysztalki skrzypienie pod butem i balwanica wyzsza od bloku snieg balwan platki sniegu lod igloo mroz szron przyroda i nauka snieg wcale nie jest bialy szesc ramion i ani jednego sobowtora dzwieki zimy skrzyp i cisza szyba z epoki przed plastikowymi oknami dom ze sniegu w ktorym jest cieplej olympia krolowa balwanow wyposazenie standardowe a jesli ktos tego wszystkiego nie znosi"><a href="snieg.html"><small>Przyroda i nauka</small><h2>Bałwan pod lupą</h2><p>Sześć ramion, przezroczyste kryształki, skrzypienie pod butem i bałwanica wyższa od bloku.</p><span class="meta">3 min czytania · Łączy 13 pytań z quizu</span></a></li>
+</ul>
+<p class="pusto" id="pusto" hidden>Nic tu nie pasuje. Spróbuj krótszego słowa albo <button type="button" class="link" id="wyczysc">pokaż wszystkie artykuły</button>.</p>
+<footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
+</main>
+</div>
+</body>
+</html>

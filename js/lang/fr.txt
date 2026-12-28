@@ -709,3 +709,93 @@ c307|Quels oiseaux a-t-on offerts lors de la présentation de Jésus au temple ?
 c308|Qui était roi de Judée à la naissance de Jésus ?|Hérode le Grand|Salomon|Néron|Saül|Il redoutait la naissance d’un nouveau roi.
 c309|Dans quel document le Canada a-t-il reconnu, pour rire, le père Noël comme citoyen ?|Un passeport|Un permis de conduire|Un bulletin scolaire|Un permis vélo|En 2013, on lui a remis un passeport électronique.
 c310|Quelle exclamation associe-t-on au père Noël américain ?|Ho, ho, ho !|Hip, hip, hip, hourra !|Abracadabra !|Ohé !|Le Canada l’a même mise dans son code postal : H0H 0H0.
+c311|En quelle langue le père Noël s’appelle-t-il « Weihnachtsmann » ?|En allemand|En norvégien|En italien|En tchèque|Mot à mot, cela veut dire « homme de Noël ».
+c312|En quoi se déguisent les participants des « Santa Run » caritatives ?|En père Noël|En renne|En bonhomme de neige|En pyjama|Les plus grandes courses réunissent des milliers de personnes.
+c313|À quelle plante sont les feuilles piquantes et les boules rouges des couronnes anglaises ?|Au houx|Au lierre|À l’aubépine|Au genévrier|En anglais, c’est « holly ».
+c314|Quel objet du ciel les astronomes ont-ils appelé « l’Arbre de Noël » ?|Un amas d’étoiles|Un cratère de Mars|Une lune de Saturne|Une comète|Il est dans la constellation de la Licorne.
+c315|Comment s’appelle le classique pull de Noël britannique, parfois garni de lumières ?|=|Une fois par an, on le porte pour la bonne cause.
+c316|Avec quoi cuisine-t-on le plus souvent le repas de Noël sur la plage en Australie ?|Un barbecue|Une cheminée|Un chaudron sur un traîneau|Un four à pain|En australien, on dit « barbie ».
+c317|Comment s’appelle en anglais le jeu où l’on tire un nom pour offrir un cadeau anonyme ?|=|En France, c’est « le père Noël secret ».
+c318|Quelle forme a le julbock, une décoration de Noël suédoise en paille ?|Un bouc|Un élan|Un cheval|Une baleine|Le plus grand se dresse à Gävle.
+c319|Qui est apparu aux bergers la nuit de la naissance de Jésus ?|Un ange|Le prophète Élie|Moïse|Une colombe|L’instant d’après, toute une armée céleste l’a rejoint.
+c320|Qu’est-ce qui a guidé les mages jusqu’à Bethléem ?|Une étoile|Une colonne de feu|Un oiseau blanc|La carte d’Hérode|Elle s’arrêta au-dessus de l’endroit où était l’Enfant.
+v001|« Piège de cristal » est tiré d’un roman.|C’est « Nothing Lasts Forever », de Roderick Thorp.
+v002|« Batman : Le Défi », en 1992, se passe à Noël.|Gotham y est pleine de neige et de sapins.
+v003|« Iron Man 3 » se passe pendant les vacances d’été.|L’histoire se déroule autour de Noël.
+v004|Il existe un téléfilm de Noël avec les héros de « Star Wars ».|Diffusé en 1978, il a longtemps fait honte à tout le monde.
+v005|La maison de « Maman, j’ai raté l’avion » existe vraiment.|Elle est à Winnetka ; l’intérieur a été en partie refait en studio.
+v006|Macaulay Culkin a joué Kevin dans tous les films de la série.|Seulement dans les deux premiers.
+v007|Le cousin Fuller de Kevin est joué par un vrai frère de Macaulay Culkin.|C’est Kieran Culkin, futur lauréat d’un Oscar.
+v008|« La vie est belle » de Capra a tout de suite été un énorme succès en salle.|Il n’est devenu populaire que grâce aux rediffusions à la télé.
+v009|« Klaus » est un long métrage d’animation nommé aux Oscars.|Il a perdu face à « Toy Story 4 ».
+v010|« Casse-Noisette » a tout de suite été reconnu comme un chef-d’œuvre.|La première de 1892 a reçu un accueil mitigé.
+v011|« Un chant de Noël » se passe à Paris.|Scrooge vit et travaille à Londres.
+v012|Jim Carrey passait de longues heures au maquillage pour devenir le Grinch.|Un spécialiste qui formait des agents lui a appris à le supporter.
+v013|La scène de neige du « Magicien d’Oz » a été tournée avec de la vraie neige.|Dans le vieil Hollywood, on imitait la neige avec, entre autres, de l’amiante.
+v014|La première adaptation filmée d’« Un chant de Noël » date du cinéma muet.|Elle a été tournée dès 1901.
+v015|Le film de Noël polonais « Lettres au père Noël » n’a eu qu’un seul épisode.|C’est toute une série.
+v016|« Douce nuit » figure sur la liste autrichienne du patrimoine de l’UNESCO.|Depuis 2011.
+v017|« Last Christmas » a été numéro un au Royaume-Uni dès 1984.|Il lui a fallu plus de 36 ans pour y arriver.
+v018|En 1984, « Do They Know It’s Christmas? » a devancé « Last Christmas ».|George Michael chantait sur les deux.
+v019|Jean-Paul II ajoutait ses propres couplets au chant polonais « Oj, maluśki ».|L’une de ses prestations, pleine de blagues, est restée célèbre.
+v020|Frédéric Chopin a écrit la mélodie de « Douce nuit ».|Elle est de l’Autrichien Franz Xaver Gruber.
+v021|Le refrain « Gloria in excelsis Deo » se chante en latin.|On l’entend dans « Les anges dans nos campagnes ».
+v022|« White Christmas » est l’un des singles les plus vendus de l’histoire.|On estime la version de Crosby à plus de 50 millions d’exemplaires.
+v023|« Jingle Bells » est une chanson populaire anglaise.|Elle est de l’Américain James Lord Pierpont.
+v024|Mariah Carey a coécrit « All I Want for Christmas Is You ».|Avec Walter Afanasieff.
+v025|Il existe tout au plus vingt chants de Noël polonais.|On en connaît des centaines.
+v026|« Feliz Navidad » se chante en deux langues.|En espagnol et en anglais.
+v027|Le Grinch habite depuis sa naissance au beau milieu de Chouville.|Il vit dans une grotte, sur la montagne au-dessus du village.
+v028|En Suède, sainte Lucie est associée à la lumière.|Sa fête éclaire la période la plus sombre de l’hiver.
+v029|Krampus offre aux enfants les cadeaux les plus chers.|Lui, il fait peur ; les cadeaux, c’est saint Nicolas.
+v030|En Autriche, il y a des défilés de gens déguisés en Krampus.|Ils portent des masques de bois sculptés à la main.
+v031|Grand-père Gel se déplace dans un traîneau tiré par trois chevaux.|Un tel attelage s’appelle une troïka.
+v032|Frosty est le nom d’un renne célèbre.|Frosty est un bonhomme de neige.
+v033|Rudolph était l’un des rennes du poème de 1823.|Il n’a été inventé qu’en 1939.
+v034|Les Yule Lads islandais viennent voir les enfants un par un, nuit après nuit.|Le premier arrive dans la nuit du 11 au 12 décembre.
+v035|Befana passe chez les enfants la nuit d’avant le réveillon de Noël.|Elle vient dans la nuit du 5 au 6 janvier.
+v036|Saint Nicolas est l’un des patrons de la Grèce.|Ses chapelles abondent dans les ports, car il protège les marins.
+v037|À Rovaniemi, en Finlande, on peut aussi rendre visite au père Noël en été.|Son bureau est ouvert toute l’année.
+v038|Sur les dessins anciens, le père Noël ne portait que du rouge.|Il lui arrivait aussi d’être en vert, en marron ou en bleu.
+v039|Des lettres au père Noël arrivent du monde entier à la poste de Rovaniemi.|Il y en a des centaines de milliers par an.
+v040|Le nom « Santa Claus » vient du Sinterklaas néerlandais.|Les colons néerlandais ont emporté la coutume en Amérique.
+v041|En Corée du Sud, le 25 décembre est férié.|Au Japon voisin, non.
+v042|Les coptes d’Égypte fêtent Noël le 7 janvier.|Un long jeûne sans produits animaux le précède.
+v043|En Éthiopie, on mange surtout à Noël de la soupe de betterave aux petits raviolis.|C’est un ragoût épicé avec des galettes injera qui domine. La soupe est polonaise.
+v044|Au Brésil, Noël tombe en été.|Malgré la chaleur, on décore les magasins de fausse neige.
+v045|En Espagne, les principaux cadeaux s’offrent traditionnellement à l’Épiphanie.|De plus en plus souvent aussi la veille de Noël.
+v046|En Grande-Bretagne, on ouvre en général les cadeaux le matin du 25 décembre.|Les Polonais le font dès le soir du 24.
+v047|Le Boxing Day doit son nom aux combats de boxe.|Il s’agit plutôt de boîtes de dons pour les domestiques et les pauvres.
+v048|En Finlande, les bus passent plus souvent l’après-midi du 24 décembre.|Tout s’arrête, et certaines lignes ne circulent pas du tout.
+v049|Les Islandais sont les premiers au monde à fêter le Nouvel An.|Les premiers sont les habitants des Kiribati, dans le Pacifique.
+v050|Pour porter chance, les Danois jettent des assiettes à la porte de leurs amis le 31 décembre.|Plus il y a de morceaux, plus on a d’amis.
+v051|Il y a plus de chameaux que de rennes en Laponie.|Il y a là-bas à peu près autant de rennes que d’habitants.
+v052|En Allemagne, le 26 décembre est un jour de travail ordinaire.|Il est férié là-bas aussi.
+v053|Dans bien des maisons italiennes, on ne pose Jésus dans la crèche que la nuit de Noël.|Jusque-là, la mangeoire reste vide.
+v054|Le barszcz, la soupe de betterave du réveillon polonais, doit être fait avec du bœuf.|La version traditionnelle du réveillon est sans viande.
+v055|La compote polonaise de fruits secs contient souvent des prunes fumées.|C’est à elles qu’elle doit son goût fumé.
+v056|La carpe est un poisson d’origine polonaise, connu depuis les dinosaures.|Ce sont les moines qui en ont répandu l’élevage au Moyen Âge.
+v057|Au début, le pain d’épices se vendait aussi chez les apothicaires.|On prenait les épices pour des médicaments.
+v058|Les mandarines sont des agrumes.|Les meilleures arrivent justement en hiver.
+v059|Élisabeth Ire aurait servi à ses invités des biscuits d’épices à leur effigie.|C’est l’une des plus vieilles histoires sur ces petits bonshommes.
+v060|La kutia est un plat de riz inventé par les Japonais.|Elle vient d’Europe de l’Est : blé, pavot et miel.
+v061|Eggnog est le nom américain de l’œuf dur.|C’est une boisson sucrée au lait et aux œufs.
+v062|Le kulig polonais est une promenade en traîneau.|Les nobles allaient ainsi de manoir en manoir.
+v063|La première carte de Noël du monde a été imprimée à Cracovie.|La première carte vendue dans le commerce est née à Londres.
+v064|Le premier jour de l’Avent est toujours un dimanche.|L’Avent commence le quatrième dimanche avant Noël.
+v065|Les célèbres crèches de Cracovie sont surtout faites en pain d’épices.|Elles sont en carton, en bois et en papier métallisé coloré.
+v066|Le foin sous la nappe du réveillon polonais rappelle la mangeoire de Bethléem.|Il servait aussi à prédire l’avenir.
+v067|En Pologne, la « pasterka » est un sapin apporté par des bergers.|C’est la messe de la nuit de Noël, la messe des bergers.
+v068|Le concours des crèches de Cracovie existe depuis 1937.|Avec une pause pendant la guerre.
+v069|La trêve de Noël de 1914 a été annoncée ensemble par les généraux des deux camps.|Les soldats l’ont lancée eux-mêmes, et leurs chefs n’étaient pas contents.
+v070|Les premières guirlandes électriques étaient un luxe coûteux.|C’est pourquoi on a longtemps gardé les bougies.
+v071|Les Romains de l’Antiquité décoraient leurs maisons de branches vertes en hiver.|Notamment pendant les Saturnales.
+v072|Les boules de Noël ont été inventées en Chine au XXe siècle.|On en soufflait déjà au XIXe à Lauscha, en Allemagne, et à Meisenthal, en Lorraine.
+v073|Pendant l’hiver européen, la Terre est au plus loin du Soleil.|Début janvier, elle en est justement au plus près.
+v074|La neige fraîche étouffe les sons.|Les ondes sonores restent prises entre les flocons.
+v075|Sous sa fourrure blanche, l’ours polaire a la peau noire.|La fourrure elle-même est faite de poils transparents.
+v076|Deux flocons de neige ne sont presque jamais identiques.|Chacun traverse le nuage par un chemin un peu différent.
+v077|L’ambre est de la résine d’arbre fossilisée.|Celui de la Baltique a plus de 30 millions d’années.
+v078|Le gui est une espèce de conifère.|C’est une plante à moitié parasite qui pousse sur les branches.
+v079|L’Évangile de Marc décrit en détail la naissance de Jésus.|Il commence avec Jésus adulte et Jean-Baptiste.
+v080|L’Évangile dit que les mages étaient des rois.|C’est la tradition qui en a fait des rois, bien plus tard.

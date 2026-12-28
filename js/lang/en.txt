@@ -709,3 +709,93 @@ c307|Which birds were offered when Jesus was presented at the temple?|Turtle dov
 c308|Who was king of Judea when Jesus was born?|Herod the Great|Solomon|Nero|Saul|He was afraid of the birth of a new king.
 c309|In which document did Canada jokingly recognise Santa as its citizen?|A passport|A driving licence|A school report|A cycling licence|In 2013 he was issued an electronic passport.
 c310|Which exclamation goes with the American Santa?|Ho, ho, ho!|Hip, hip, hooray!|Abracadabra!|Ahoy!|Canada even used it in Santa’s postcode: H0H 0H0.
+c311|In which language is Santa called “Weihnachtsmann”?|German|Norwegian|Italian|Czech|It literally means “Christmas man”.
+c312|What do people dress up as in charity “Santa Runs”?|Santa|A reindeer|A snowman|Someone in pyjamas|The biggest runs attract thousands of people.
+c313|Which plant do the prickly leaves and red berries on English wreaths come from?|Holly|Ivy|Hawthorn|Juniper|The prickly leaves mostly grow low down, where animals might nibble.
+c314|What object in the sky did astronomers name the “Christmas Tree”?|A star cluster|A crater on Mars|A moon of Saturn|A comet|It’s in the constellation Monoceros, the Unicorn.
+c315|What is the classic British festive sweater, sometimes with lights, called?|=|Once a year people wear it for a good cause.
+c316|What do Australians most often use to cook Christmas dinner on the beach?|A barbecue|A fireplace|A cauldron on a sleigh|A bread oven|In Australia it’s called a “barbie”.
+c317|What is the game called where you draw a name and give an anonymous present?|=|In Poland it’s simply called drawing for presents.
+c318|What shape is the julbock, a Swedish Christmas decoration made of straw?|A goat|A moose|A horse|A whale|The biggest goat like that stands in Gävle.
+c319|Who appeared to the shepherds on the night Jesus was born?|An angel|The prophet Elijah|Moses|A dove|A moment later a whole heavenly host joined him.
+c320|What led the wise men to Bethlehem?|A star|A pillar of fire|A white bird|Herod’s map|It stopped over the place where the Child was.
+v001|“Die Hard” is based on a novel.|It’s “Nothing Lasts Forever” by Roderick Thorp.
+v002|“Batman Returns” from 1992 is set at Christmas time.|Gotham is full of snow and Christmas trees in it.
+v003|“Iron Man 3” is set during the summer holidays.|It’s set around Christmas.
+v004|There is a Christmas TV film with the “Star Wars” heroes.|It was shown in 1978 and was an embarrassment for a long time.
+v005|The house from “Home Alone” really exists.|It’s in Winnetka, and the interiors were partly recreated in a studio.
+v006|Macaulay Culkin played Kevin in every film in the series.|He only played him in the first two.
+v007|Cousin Fuller in “Home Alone” was played by Macaulay Culkin’s real brother.|It’s Kieran Culkin, who later won an Oscar.
+v008|“It’s a Wonderful Life” was a huge box-office hit straight away.|It only became popular thanks to TV repeats.
+v009|“Klaus” is a feature-length animation that was nominated for an Oscar.|It lost to “Toy Story 4”.
+v010|“The Nutcracker” was hailed as a masterpiece straight away.|The 1892 premiere got mixed reviews.
+v011|“A Christmas Carol” is set in Paris.|Scrooge lives and works in London.
+v012|Jim Carrey spent many hours in make-up to become the Grinch.|He was taught to endure it by a specialist who trained agents.
+v013|The “snow” scene in “The Wizard of Oz” used real snow.|In old Hollywood, snow was faked with asbestos, among other things.
+v014|The first film version of “A Christmas Carol” dates from the silent era.|It was shot as early as 1901.
+v015|There is only one film in the Polish Christmas series “Letters to Santa”.|There’s a whole series of them.
+v016|“Silent Night” is on Austria’s UNESCO heritage list.|It was added in 2011.
+v017|“Last Christmas” went straight to number one in the UK in 1984.|It took more than 36 years to reach the top.
+v018|In 1984 “Last Christmas” was beaten by “Do They Know It’s Christmas?”.|George Michael sang on both records.
+v019|Pope John Paul II used to add his own verses to the Polish carol “Oj, maluśki”.|One performance with his jokes became famous.
+v020|Frédéric Chopin wrote the tune of “Silent Night”.|It was composed by the Austrian Franz Xaver Gruber.
+v021|The chorus “Gloria in excelsis Deo” is sung in Latin.|It means “Glory to God in the highest”.
+v022|“White Christmas” is one of the best-selling singles in history.|Crosby’s version is estimated at over 50 million copies.
+v023|“Jingle Bells” is a folk song from England.|It was written by the American James Lord Pierpont.
+v024|Mariah Carey co-wrote “All I Want for Christmas Is You”.|She wrote it with Walter Afanasieff.
+v025|There are at most twenty Polish carols.|There are hundreds of them.
+v026|“Feliz Navidad” is sung in two languages.|Spanish and English.
+v027|The Grinch has lived in the middle of Whoville since he was born.|He lives in a cave on a mountain above the town.
+v028|In Sweden, St Lucy is associated with light.|Her day brightens the darkest part of winter.
+v029|Krampus gives children the most expensive presents.|He does the scaring; St Nicholas brings the presents.
+v030|In Austria there are parades of people dressed as Krampus.|They wear hand-carved wooden masks.
+v031|Grandfather Frost rides in a sleigh pulled by three horses.|That kind of team is called a troika.
+v032|Frosty is the name of a famous reindeer.|Frosty is a snowman.
+v033|Rudolph was one of the reindeer in the 1823 poem.|He was only invented in 1939.
+v034|Iceland’s Yule Lads come to children one at a time, night after night.|The first one turns up on the night before 12 December.
+v035|Befana comes to children on the night before Christmas Eve.|She comes on the night of 5 to 6 January.
+v036|St Nicholas is one of the patron saints of Greece.|Harbours there are full of his chapels, because he looks after sailors.
+v037|You can visit Santa in Rovaniemi, Finland, in summer too.|His office is open all year round.
+v038|In old drawings Santa only ever wore red.|He also turned up in green, brown and blue.
+v039|Letters to Santa arrive at the post office in Rovaniemi from all over the world.|There are hundreds of thousands every year.
+v040|The name “Santa Claus” comes from the Dutch Sinterklaas.|Dutch settlers took the custom to America.
+v041|25 December is a public holiday in South Korea.|In neighbouring Japan it isn’t.
+v042|The Copts in Egypt celebrate Christmas on 7 January.|It’s preceded by a long fast without any animal products.
+v043|In Ethiopia the main Christmas food is beetroot soup with little dumplings.|The star is a spicy stew with injera flatbread. The soup is Polish.
+v044|In Brazil, Christmas falls in summer.|Despite the heat, shops are decorated with fake snow.
+v045|In Spain, the main presents are traditionally given at Epiphany.|More and more often on Christmas Eve too.
+v046|In Britain, presents are usually opened on the morning of 25 December.|Poles do it the evening before, on Christmas Eve.
+v047|Boxing Day gets its name from boxing matches.|It’s more about boxes of gifts for servants and the poor.
+v048|In Finland, buses run more often on Christmas Eve afternoon.|Everything winds down, and some lines don’t run at all.
+v049|The people of Iceland are the first in the world to greet the New Year.|The Kiribati islands in the Pacific are first.
+v050|For luck, Danes throw plates at their friends’ doors on New Year’s Eve.|The more broken pieces, the more friends you have.
+v051|There are more camels than reindeer in Lapland.|There are roughly as many reindeer there as people.
+v052|In Germany, 26 December is an ordinary working day.|It’s a public holiday there too.
+v053|In many Italian homes Jesus is only placed in the nativity scene on Christmas night.|Until then the manger stands empty.
+v054|Barszcz, the beetroot soup for Polish Christmas Eve, should be cooked with beef.|The traditional Christmas Eve version is meatless.
+v055|Polish Christmas dried-fruit compote often contains smoked plums.|They’re what gives it its smoky smell.
+v056|Carp are native to Poland and have lived there since the dinosaurs.|Monks spread carp farming there in the Middle Ages.
+v057|Gingerbread was once also sold in pharmacies.|Spices were thought to be medicine.
+v058|Mandarins are citrus fruit.|The tastiest ones reach Europe in winter.
+v059|Queen Elizabeth I is said to have served guests gingerbread figures that looked like them.|It’s one of the oldest stories about gingerbread men.
+v060|Kutia is a rice dish invented by the Japanese.|It’s from Eastern Europe: wheat, poppy seeds and honey.
+v061|Eggnog is the American name for a hard-boiled egg.|It’s a sweet drink made with milk and eggs.
+v062|The Polish kulig is a sleigh ride.|Nobles once rode like that from manor to manor.
+v063|The world’s first Christmas card was printed in Kraków.|The first commercial one was made in London.
+v064|The first day of Advent is always a Sunday.|Advent starts on the fourth Sunday before Christmas.
+v065|Kraków’s famous nativity scenes are made mainly of gingerbread.|They’re built from cardboard, wood and coloured foil.
+v066|The hay under the tablecloth on a Polish Christmas Eve recalls the manger in Bethlehem.|It was once used for fortune-telling, too.
+v067|In Poland, “pasterka” is the name of a Christmas tree brought by shepherds.|It’s the mass held on Christmas night, the shepherds’ mass.
+v068|The Kraków nativity scene contest has been held since 1937.|With a break for the war years.
+v069|The Christmas truce of 1914 was announced jointly by the generals of both sides.|Soldiers started it themselves, and their commanders weren’t happy.
+v070|The first electric Christmas tree lights were an expensive luxury.|That’s why people used candles for a long time.
+v071|The ancient Romans decorated their homes with green branches in winter.|They did it during Saturnalia, for example.
+v072|Glass baubles were invented in China in the 20th century.|They were blown in the 19th century in Lauscha, a small German town.
+v073|In winter in Europe, the Earth is farthest from the Sun.|In fact, it’s closest in early January.
+v074|Fresh snow muffles sounds.|Sound waves get trapped between the flakes.
+v075|A polar bear has black skin under its white fur.|The fur itself is made of see-through hairs.
+v076|Two snowflakes are almost never identical.|Each one takes a slightly different route through the cloud.
+v077|Amber is fossilised tree resin.|Baltic amber is more than 30 million years old.
+v078|Mistletoe is a species of conifer.|It’s a semi-parasite that grows on tree branches.
+v079|The Gospel of Mark describes the birth of Jesus in detail.|It starts with the adult Jesus and John the Baptist.
+v080|The Gospel says the wise men were kings.|Only later tradition called them kings.

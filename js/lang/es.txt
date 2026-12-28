@@ -709,3 +709,93 @@ c307|¿Qué aves se ofrecieron en la presentación de Jesús en el templo?|Tórt
 c308|¿Quién era rey de Judea cuando nació Jesús?|Herodes el Grande|Salomón|Nerón|Saúl|Temía el nacimiento de un nuevo rey.
 c309|¿En qué documento reconoció Canadá, en broma, a Papá Noel como ciudadano?|En un pasaporte|En un carné de conducir|En un boletín escolar|En un carné de ciclista|En 2013 le dieron un pasaporte electrónico.
 c310|¿Qué exclamación se asocia al Papá Noel estadounidense?|¡Jo, jo, jo!|¡Hip, hip, hurra!|¡Abracadabra!|¡Al abordaje!|Canadá la usó hasta en su código postal: H0H 0H0.
+c311|¿En qué idioma se llama Papá Noel «Weihnachtsmann»?|En alemán|En noruego|En italiano|En checo|Significa literalmente «hombre de Navidad».
+c312|¿De qué se disfrazan quienes corren las «Santa Run» solidarias?|De Papá Noel|De reno|De muñeco de nieve|De pijama|Las más grandes reúnen a miles de personas.
+c313|¿De qué planta son las hojas que pinchan y las bolitas rojas de las coronas inglesas?|Del acebo|De la hiedra|Del espino|Del enebro|En inglés es «holly».
+c314|¿Qué objeto del cielo llamaron los astrónomos «Árbol de Navidad»?|Un cúmulo de estrellas|Un cráter de Marte|Una luna de Saturno|Un cometa|Está en la constelación del Unicornio.
+c315|¿Cómo se llama el clásico jersey navideño británico, a veces con lucecitas?|=|Una vez al año se lleva por una buena causa.
+c316|¿Con qué se suele cocinar en Australia la comida de Navidad en la playa?|Con una barbacoa|Con una chimenea|Con un caldero en un trineo|Con un horno de pan|En Australia la llaman «barbie».
+c317|¿Cómo se llama en inglés el juego del amigo invisible?|=|El de toda la vida: te toca alguien y le haces un regalo en secreto.
+c318|¿Qué forma tiene el julbock, adorno navideño sueco de paja?|De cabra|De alce|De caballo|De ballena|La más grande está en Gävle.
+c319|¿Quién se apareció a los pastores la noche en que nació Jesús?|Un ángel|El profeta Elías|Moisés|Una paloma|Al momento se le unió todo un ejército celestial.
+c320|¿Qué guio a los magos hasta Belén?|Una estrella|Una columna de fuego|Un pájaro blanco|El mapa de Herodes|Se paró sobre el lugar donde estaba el Niño.
+v001|«La jungla de cristal» se basa en una novela.|Es «Nothing Lasts Forever», de Roderick Thorp.
+v002|«Batman vuelve», de 1992, transcurre en Navidad.|Gotham está llena de nieve y de árboles de Navidad.
+v003|«Iron Man 3» transcurre en las vacaciones de verano.|Transcurre alrededor de la Navidad.
+v004|Existe una película navideña de televisión con los héroes de «Star Wars».|Se emitió en 1978 y durante mucho tiempo dio vergüenza.
+v005|La casa de «Solo en casa» existe de verdad.|Está en Winnetka, y los interiores se recrearon en parte en un estudio.
+v006|Macaulay Culkin hizo de Kevin en todas las películas de la serie.|Solo en las dos primeras.
+v007|Al primo Fuller de «Solo en casa» lo interpretó un hermano de verdad de Macaulay Culkin.|Es Kieran Culkin, que después ganó un Óscar.
+v008|«¡Qué bello es vivir!» fue enseguida un gran éxito de taquilla.|Se hizo popular gracias a las reposiciones en la tele.
+v009|«Klaus» es un largometraje animado que estuvo nominado al Óscar.|Perdió ante «Toy Story 4».
+v010|«El cascanueces» se consideró enseguida una obra maestra.|El estreno de 1892 tuvo críticas de todo tipo.
+v011|«Cuento de Navidad» transcurre en París.|Scrooge vive y trabaja en Londres.
+v012|Jim Carrey pasaba muchas horas en maquillaje para convertirse en el Grinch.|Le enseñó a aguantarlo un especialista que entrenaba a agentes.
+v013|La escena de la nieve de «El mago de Oz» se hizo con nieve de verdad.|En el viejo Hollywood la nieve se imitaba, entre otras cosas, con amianto.
+v014|La primera película de «Cuento de Navidad» es de la época del cine mudo.|Se rodó ya en 1901.
+v015|De la película navideña polaca «Cartas a Papá Noel» solo se hizo una parte.|Hay toda una serie.
+v016|«Noche de paz» está en la lista austriaca de patrimonio de la UNESCO.|Entró en 2011.
+v017|«Last Christmas» fue número uno en el Reino Unido nada más salir, en 1984.|Tardó más de 36 años en llegar a lo más alto.
+v018|En 1984, «Do They Know It’s Christmas?» quedó por delante de «Last Christmas».|George Michael cantaba en las dos.
+v019|Juan Pablo II añadía estrofas suyas al villancico polaco «Oj, maluśki».|Es famosa una actuación llena de bromas.
+v020|Frédéric Chopin escribió la melodía de «Noche de paz».|La compuso el austriaco Franz Xaver Gruber.
+v021|El estribillo «Gloria in excelsis Deo» se canta en latín.|Significa «Gloria a Dios en las alturas».
+v022|«White Christmas» es uno de los sencillos más vendidos de la historia.|Se calculan más de 50 millones de copias de la versión de Crosby.
+v023|«Jingle Bells» es una canción popular de Inglaterra.|La escribió el estadounidense James Lord Pierpont.
+v024|Mariah Carey es coautora de «All I Want for Christmas Is You».|La escribió con Walter Afanasieff.
+v025|Hay como mucho veinte villancicos polacos.|Se conocen cientos.
+v026|«Feliz Navidad», de José Feliciano, se canta en dos idiomas.|En español y en inglés.
+v027|El Grinch vive en el centro de Villaquién desde que nació.|Vive en una cueva en la montaña, encima del pueblo.
+v028|En Suecia, Santa Lucía se asocia con la luz.|Su día ilumina la época más oscura del invierno.
+v029|Krampus reparte a los niños los regalos más caros.|Él da los sustos; los regalos los trae San Nicolás.
+v030|En Austria hay desfiles de gente disfrazada de Krampus.|Llevan máscaras de madera talladas a mano.
+v031|El Abuelo del Frío va en un trineo tirado por tres caballos.|Ese tiro se llama troika.
+v032|Frosty es el nombre de un reno famoso.|Frosty es un muñeco de nieve.
+v033|Rudolph era uno de los renos del poema de 1823.|No se lo inventaron hasta 1939.
+v034|Los Yule Lads islandeses visitan a los niños de uno en uno, noche tras noche.|El primero aparece la noche antes del 12 de diciembre.
+v035|Befana visita a los niños la noche antes de Nochebuena.|Llega la noche del 5 al 6 de enero.
+v036|San Nicolás es uno de los patronos de Grecia.|En los puertos hay muchísimas capillas suyas, porque cuida de los marineros.
+v037|En Rovaniemi, Finlandia, se puede visitar a Papá Noel también en verano.|Su oficina abre todo el año.
+v038|En los dibujos antiguos Papá Noel solo vestía de rojo.|También iba de verde, de marrón y de azul.
+v039|A la oficina de correos de Rovaniemi llegan cartas a Papá Noel de todo el mundo.|Son cientos de miles al año.
+v040|El nombre «Santa Claus» viene del Sinterklaas neerlandés.|La costumbre la llevaron a América los colonos neerlandeses.
+v041|En Corea del Sur el 25 de diciembre es festivo.|En el vecino Japón, no.
+v042|Los coptos de Egipto celebran la Navidad el 7 de enero.|Antes hay un largo ayuno sin productos animales.
+v043|En Etiopía, en Navidad se come sobre todo sopa de remolacha con pasta rellena.|Manda un guiso picante con pan injera. La sopa es polaca.
+v044|En Brasil la Navidad cae en verano.|A pesar del calor, las tiendas se adornan con nieve artificial.
+v045|En España los regalos principales se dan tradicionalmente en Reyes.|Cada vez más, también en Nochebuena.
+v046|En Gran Bretaña los regalos suelen abrirse la mañana del 25 de diciembre.|Los polacos los abren ya en Nochebuena.
+v047|Boxing Day debe su nombre a los combates de boxeo.|Tiene que ver más bien con las cajas de donativos para criados y pobres.
+v048|En Finlandia, la tarde de Nochebuena los autobuses pasan más a menudo.|Todo se para, y algunas líneas ni siquiera circulan.
+v049|Los islandeses son los primeros del mundo en recibir el Año Nuevo.|Los primeros son los de Kiribati, en el Pacífico.
+v050|Para dar suerte, los daneses tiran platos a la puerta de sus amigos en Nochevieja.|Cuantos más trozos rotos, más amigos.
+v051|En Laponia viven más camellos que renos.|Allí hay más o menos tantos renos como personas.
+v052|En Alemania el 26 de diciembre es un día de trabajo normal.|Allí también es festivo.
+v053|En muchas casas italianas el Niño Jesús se pone en el belén en la noche de Nochebuena.|Hasta entonces el pesebre está vacío.
+v054|El barszcz, la sopa de remolacha de la Nochebuena polaca, debe hacerse con ternera.|El tradicional de Nochebuena no lleva carne.
+v055|La compota navideña polaca de fruta seca suele llevar ciruelas ahumadas.|A ellas les debe su aroma a humo.
+v056|La carpa es un pez autóctono de Polonia, de tiempos de los dinosaurios.|Allí su cría la extendieron los monjes en la Edad Media.
+v057|El pan de jengibre se vendía al principio también en las boticas.|Las especias se tenían por medicina.
+v058|Las mandarinas son cítricos.|Las más ricas llegan justo en invierno.
+v059|Dicen que Isabel I ofrecía a sus invitados galletas de jengibre con su propia figura.|Es una de las historias más antiguas sobre esas galletas.
+v060|La kutia es un plato de arroz que inventaron los japoneses.|Es de Europa del Este: trigo, semillas de amapola y miel.
+v061|Eggnog es como llaman los estadounidenses al huevo duro.|Es una bebida dulce de leche y huevo.
+v062|El kulig polaco es un paseo en trineo.|Así iban antes los nobles de mansión en mansión.
+v063|La primera postal navideña del mundo se imprimió en Cracovia.|La primera postal comercial es de Londres.
+v064|El primer día de Adviento es siempre domingo.|El Adviento empieza el cuarto domingo antes de Navidad.
+v065|Los famosos belenes de Cracovia se hacen sobre todo con pan de jengibre.|Son de cartón, madera y papel de aluminio de colores.
+v066|El heno bajo el mantel de la Nochebuena polaca recuerda el pesebre de Belén.|Antes también servía para adivinar el futuro.
+v067|En Polonia, «pasterka» es un árbol de Navidad que traen los pastores.|Es la misa de la noche de Navidad: la misa del gallo.
+v068|El concurso de belenes de Cracovia se celebra desde 1937.|Con una pausa durante la guerra.
+v069|La tregua de Navidad de 1914 la anunciaron juntos los generales de ambos bandos.|La empezaron los propios soldados, y a los mandos no les hizo gracia.
+v070|Las primeras luces eléctricas del árbol eran un lujo caro.|Por eso durante mucho tiempo se usaron velitas.
+v071|Los antiguos romanos adornaban sus casas en invierno con ramas verdes.|Lo hacían, por ejemplo, durante las Saturnales.
+v072|Las bolas de Navidad se inventaron en China en el siglo XX.|En el siglo XIX ya las soplaban en Lauscha, un pueblo alemán.
+v073|En el invierno europeo la Tierra está más lejos del Sol que nunca.|Justo a principios de enero es cuando está más cerca.
+v074|La nieve recién caída amortigua los sonidos.|Las ondas sonoras se quedan atrapadas entre los copos.
+v075|El oso polar tiene la piel negra debajo del pelo blanco.|El pelo en sí es transparente.
+v076|Casi nunca hay dos copos de nieve idénticos.|Cada uno cruza la nube por un camino algo distinto.
+v077|El ámbar es resina de árbol fosilizada.|El del Báltico tiene más de 30 millones de años.
+v078|El muérdago es una especie de conífera.|Es una planta semiparásita que crece en las ramas de los árboles.
+v079|El Evangelio de Marcos describe con detalle el nacimiento de Jesús.|Empieza con Jesús adulto y Juan el Bautista.
+v080|El Evangelio dice que los magos eran reyes.|Reyes los llamó la tradición posterior.

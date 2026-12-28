@@ -709,3 +709,93 @@ c307|Welche Vögel opferte man bei der Darstellung Jesu im Tempel?|Turteltauben 
 c308|Wer war König von Judäa, als Jesus geboren wurde?|Herodes der Große|Salomo|Nero|Saul|Er fürchtete die Geburt eines neuen Königs.
 c309|In welchem Dokument erkannte Kanada den Weihnachtsmann im Scherz als Bürger an?|Im Reisepass|Im Führerschein|Im Schulzeugnis|Im Fahrradpass|2013 bekam er einen elektronischen Pass.
 c310|Welcher Ruf gehört zum amerikanischen Weihnachtsmann?|Ho, ho, ho!|Hipp, hipp, hurra!|Abrakadabra!|Ahoi!|Kanada baute ihn sogar in seine Postleitzahl ein: H0H 0H0.
+c311|In welcher Sprache heißt Santa Claus „Weihnachtsmann“?|Auf Deutsch|Auf Norwegisch|Auf Italienisch|Auf Tschechisch|Tja, diese Frage war ein Geschenk. Frohes Fest!
+c312|Als was verkleiden sich die Teilnehmer der „Santa Runs“ für den guten Zweck?|Als Weihnachtsmann|Als Rentier|Als Schneemann|Im Schlafanzug|Bei den größten Läufen sind Tausende dabei.
+c313|Zu welcher Pflanze gehören die stacheligen Blätter mit roten Beeren an englischen Kränzen?|Zur Stechpalme|Zum Efeu|Zum Weißdorn|Zum Wacholder|Auf Englisch heißt sie „holly“.
+c314|Welches Himmelsobjekt nannten Astronomen „Weihnachtsbaum“?|Einen Sternhaufen|Einen Marskrater|Einen Saturnmond|Einen Kometen|Er steht im Sternbild Einhorn.
+c315|Wie heißt der klassische britische Weihnachtspulli, manchmal sogar mit Lämpchen?|=|Einmal im Jahr trägt man ihn für einen guten Zweck.
+c316|Womit kocht man in Australien das Weihnachtsessen am Strand meistens?|Mit dem Grill|Mit dem Kamin|Mit einem Kessel auf dem Schlitten|Mit dem Brotofen|Auf Australisch heißt der Grill „barbie“.
+c317|Wie heißt Wichteln auf Englisch?|=|Man zieht einen Namen und macht dieser Person heimlich ein Geschenk.
+c318|Welche Form hat der schwedische Weihnachtsschmuck Julbock aus Stroh?|Ziegenbock|Elch|Pferd|Wal|Der größte steht in Gävle.
+c319|Wer erschien den Hirten in der Nacht von Jesu Geburt?|Ein Engel|Der Prophet Elija|Mose|Eine Taube|Kurz darauf kamen die himmlischen Heerscharen dazu.
+c320|Was führte die Weisen nach Bethlehem?|Ein Stern|Eine Feuersäule|Ein weißer Vogel|Die Karte des Herodes|Er blieb über dem Ort stehen, wo das Kind war.
+v001|„Stirb langsam“ beruht auf einem Roman.|Es ist „Nothing Lasts Forever“ von Roderick Thorp.
+v002|„Batmans Rückkehr“ von 1992 spielt in der Weihnachtszeit.|Gotham ist darin voller Schnee und Weihnachtsbäume.
+v003|„Iron Man 3“ spielt in den Sommerferien.|Der Film spielt rund um Weihnachten.
+v004|Es gibt einen weihnachtlichen Fernsehfilm mit den Helden aus „Star Wars“.|Er lief 1978, und lange Zeit schämte man sich dafür.
+v005|Das Haus aus „Kevin – Allein zu Haus“ gibt es wirklich.|Es steht in Winnetka, die Innenräume wurden teils im Studio nachgebaut.
+v006|Macaulay Culkin spielte Kevin in allen Filmen der Reihe.|Nur in den ersten beiden Teilen.
+v007|Kevins Cousin Fuller spielte ein echter Bruder von Macaulay Culkin.|Das ist Kieran Culkin, später Oscar-Preisträger.
+v008|„Ist das Leben nicht schön?“ war sofort ein riesiger Kassenerfolg.|Beliebt wurde der Film erst durch Wiederholungen im Fernsehen.
+v009|„Klaus“ ist ein abendfüllender Trickfilm und war für den Oscar nominiert.|Er verlor gegen „Toy Story 4“.
+v010|„Der Nussknacker“ galt sofort als Meisterwerk.|Die Premiere 1892 bekam gemischte Kritiken.
+v011|„Eine Weihnachtsgeschichte“ spielt in Paris.|Scrooge lebt und arbeitet in London.
+v012|Jim Carrey saß für die Rolle des Grinch viele Stunden in der Maske.|Ein Spezialist, der Agenten ausbildete, brachte ihm bei, das auszuhalten.
+v013|Die Schneeszene in „Der Zauberer von Oz“ entstand mit echtem Schnee.|Im alten Hollywood nahm man als Schnee unter anderem Asbest.
+v014|Die erste Verfilmung von „Eine Weihnachtsgeschichte“ stammt aus der Stummfilmzeit.|Gedreht wurde sie schon 1901.
+v015|Vom polnischen Weihnachtsfilm „Briefe an M.“ gibt es nur einen Teil.|Es gibt eine ganze Reihe.
+v016|„Stille Nacht“ steht auf Österreichs Liste des UNESCO-Kulturerbes.|Seit 2011.
+v017|„Last Christmas“ kam 1984 in Großbritannien sofort auf Platz eins.|Das gelang erst nach über 36 Jahren.
+v018|1984 lag „Do They Know It’s Christmas?“ vor „Last Christmas“.|George Michael sang bei beiden mit.
+v019|Papst Johannes Paul II. dichtete eigene Strophen zum polnischen Lied „Oj, maluśki“.|Berühmt ist ein Auftritt voller Scherze.
+v020|Frédéric Chopin schrieb die Melodie von „Stille Nacht“.|Sie stammt vom Österreicher Franz Xaver Gruber.
+v021|Der Refrain „Gloria in excelsis Deo“ wird auf Latein gesungen.|Er bedeutet „Ehre sei Gott in der Höhe“.
+v022|„White Christmas“ gehört zu den meistverkauften Singles der Geschichte.|Von Crosbys Version sollen es über 50 Millionen sein.
+v023|„Jingle Bells“ ist ein Volkslied aus England.|Geschrieben hat es der Amerikaner James Lord Pierpont.
+v024|Mariah Carey hat „All I Want for Christmas Is You“ mitgeschrieben.|Zusammen mit Walter Afanasieff.
+v025|Es gibt höchstens zwanzig polnische Weihnachtslieder.|Man kennt Hunderte.
+v026|„Feliz Navidad“ wird in zwei Sprachen gesungen.|Auf Spanisch und Englisch.
+v027|Der Grinch wohnt seit seiner Geburt mitten in Whoville.|Er haust in einer Höhle auf dem Berg über dem Städtchen.
+v028|In Schweden ist die heilige Lucia mit Licht verbunden.|Ihr Tag erhellt die dunkelste Zeit des Winters.
+v029|Krampus verteilt an Kinder die teuersten Geschenke.|Er erschreckt nur, die Geschenke bringt der Nikolaus.
+v030|In Österreich gibt es Umzüge mit verkleideten Krampussen.|Sie tragen handgeschnitzte Holzmasken.
+v031|Väterchen Frost fährt in einem Schlitten mit drei Pferden.|So ein Gespann heißt Troika.
+v032|Frosty heißt ein berühmtes Rentier.|Frosty ist ein Schneemann.
+v033|Rudolph war eines der Rentiere im Gedicht von 1823.|Erfunden wurde er erst 1939.
+v034|Die isländischen Yule Lads kommen einzeln zu den Kindern, Nacht für Nacht.|Der erste taucht in der Nacht zum 12. Dezember auf.
+v035|Befana kommt in der Nacht vor Heiligabend zu den Kindern.|Sie kommt in der Nacht vom 5. auf den 6. Januar.
+v036|Der heilige Nikolaus ist einer der Schutzpatrone Griechenlands.|In den Häfen stehen viele Nikolauskapellen, denn er beschützt die Seeleute.
+v037|Im finnischen Rovaniemi kann man den Weihnachtsmann auch im Sommer besuchen.|Sein Büro ist das ganze Jahr geöffnet.
+v038|Auf alten Bildern trug der Weihnachtsmann immer nur Rot.|Er kam auch in Grün, Braun und Blau daher.
+v039|Im Postamt von Rovaniemi landen Briefe an den Weihnachtsmann aus aller Welt.|Hunderttausende pro Jahr.
+v040|Der Name „Santa Claus“ kommt vom niederländischen Sinterklaas.|Niederländische Siedler nahmen den Brauch mit nach Amerika.
+v041|In Südkorea ist der 25. Dezember arbeitsfrei.|Im benachbarten Japan nicht.
+v042|Die Kopten in Ägypten feiern Weihnachten am 7. Januar.|Davor liegt eine lange Fastenzeit ohne tierische Produkte.
+v043|In Äthiopien isst man zu Weihnachten vor allem Rote-Bete-Suppe mit Teigtäschchen.|Dort regiert scharfer Eintopf mit Injera-Fladen. Die Suppe ist polnisch.
+v044|In Brasilien fällt Weihnachten in den Sommer.|Trotz der Hitze liegt in den Läden Kunstschnee.
+v045|In Spanien gibt es die Hauptgeschenke traditionell am Dreikönigstag.|Immer öfter auch schon an Heiligabend.
+v046|In Großbritannien packt man die Geschenke meist am Morgen des 25. Dezember aus.|In Polen gibt es sie schon an Heiligabend, genau wie in Deutschland.
+v047|Der Boxing Day hat seinen Namen von Boxkämpfen.|Es geht eher um Schachteln mit Gaben für Dienstboten und Arme.
+v048|In Finnland fahren die Busse am Nachmittag des Heiligabends öfter.|Alles steht still, und manche Linien fahren gar nicht.
+v049|Die Isländer begrüßen das neue Jahr als Erste auf der Welt.|Zuerst sind die Kiribati-Inseln im Pazifik dran.
+v050|Als Glücksbringer werfen die Dänen an Silvester Teller an die Türen ihrer Freunde.|Je mehr Scherben, desto mehr Freunde.
+v051|In Lappland leben mehr Kamele als Rentiere.|Rentiere gibt es dort ungefähr so viele wie Menschen.
+v052|In Deutschland ist der 26. Dezember ein normaler Arbeitstag.|Zum Glück nicht: Der zweite Weihnachtsfeiertag ist frei.
+v053|In vielen italienischen Häusern kommt das Jesuskind erst in der Heiligen Nacht in die Krippe.|Bis dahin bleibt die Krippe leer.
+v054|Barszcz, die Rote-Bete-Suppe zum polnischen Heiligabend, gehört mit Rindfleisch gekocht.|Traditionell ist sie an Heiligabend fleischlos.
+v055|Im polnischen Weihnachtskompott aus Dörrobst stecken oft geräucherte Pflaumen.|Ihnen verdankt es sein Raucharoma.
+v056|Der Karpfen ist in Polen heimisch, seit der Zeit der Dinosaurier.|Die Zucht verbreiteten dort im Mittelalter Mönche.
+v057|Lebkuchen verkaufte man anfangs auch in Apotheken.|Gewürze galten als Arznei.
+v058|Mandarinen sind Zitrusfrüchte.|Die leckersten kommen ausgerechnet im Winter zu uns.
+v059|Königin Elisabeth I. soll Gästen Lebkuchenfiguren serviert haben, die ihnen ähnlich sahen.|Das ist eine der ältesten Geschichten über solche Männchen.
+v060|Kutia ist ein Reisgericht, das die Japaner erfunden haben.|Es kommt aus Osteuropa: Weizen, Mohn und Honig.
+v061|Eggnog ist der amerikanische Name für ein hart gekochtes Ei.|Es ist ein süßes Getränk aus Milch und Ei.
+v062|Der polnische Kulig ist eine Schlittenfahrt.|So fuhr früher der Adel von Gutshof zu Gutshof.
+v063|Die erste Weihnachtskarte der Welt wurde in Krakau gedruckt.|Die erste kommerzielle Karte entstand in London.
+v064|Der erste Advent ist immer ein Sonntag.|Der Advent beginnt am vierten Sonntag vor Weihnachten.
+v065|Die berühmten Krakauer Krippen bestehen vor allem aus Lebkuchen.|Man baut sie aus Pappe, Holz und bunter Folie.
+v066|Das Heu unter der Tischdecke am polnischen Heiligabend erinnert an die Krippe von Bethlehem.|Früher sagte man damit auch die Zukunft voraus.
+v067|„Pasterka“ heißt in Polen ein Weihnachtsbaum, den Hirten bringen.|Das ist die Messe in der Weihnachtsnacht, die Hirtenmesse.
+v068|Den Krakauer Krippenwettbewerb gibt es seit 1937.|Mit einer Pause in den Kriegsjahren.
+v069|Den Weihnachtsfrieden von 1914 verkündeten die Generäle beider Seiten gemeinsam.|Die Soldaten fingen von selbst an, und ihre Kommandeure waren nicht erfreut.
+v070|Die ersten elektrischen Baumlichter waren teurer Luxus.|Deshalb brannten noch lange Kerzen.
+v071|Schon die alten Römer schmückten im Winter ihre Häuser mit grünen Zweigen.|Zum Beispiel bei den Saturnalien.
+v072|Christbaumkugeln wurden im 20. Jahrhundert in China erfunden.|Man blies sie im 19. Jahrhundert in Lauscha in Thüringen.
+v073|Im europäischen Winter ist die Erde am weitesten von der Sonne entfernt.|Anfang Januar ist sie ihr sogar am nächsten.
+v074|Frischer Schnee dämpft Geräusche.|Die Schallwellen bleiben zwischen den Flocken stecken.
+v075|Der Eisbär hat unter dem weißen Fell schwarze Haut.|Das Fell selbst besteht aus durchsichtigen Haaren.
+v076|Zwei Schneeflocken sind so gut wie nie identisch.|Jede fliegt auf einem etwas anderen Weg durch die Wolke.
+v077|Bernstein ist versteinertes Baumharz.|Der von der Ostsee ist über 30 Millionen Jahre alt.
+v078|Die Mistel ist ein Nadelbaum.|Sie ist ein Halbschmarotzer und wächst auf Ästen.
+v079|Das Markusevangelium beschreibt die Geburt Jesu ausführlich.|Es beginnt mit dem erwachsenen Jesus und Johannes dem Täufer.
+v080|Im Evangelium steht, dass die Weisen Könige waren.|Zu Königen machte sie erst die spätere Tradition.

@@ -52,9 +52,9 @@ Otóż nie. Czerwony Mikołaj pojawiał się wcześniej. Na dawnych rysunkach by
 
 ## Renifer z gazetki promocyjnej
 
-Coca-Cola niewinna, ale handel i tak swoje dołożył. Rudolf z czerwonym nosem nie wyszedł z prastarej legendy północnych ludów. Powstał w 1939 roku, w książeczce rozdawanej klientom przez sieć domów towarowych Montgomery Ward. Napisał ją Robert L. May.
+Coca-Cola niewinna, ale handel i tak swoje dołożył. Rudolfa z czerwonym nosem świat poznał dopiero w 1939 roku, dzięki książeczce rozdawanej klientom przez sieć domów towarowych Montgomery Ward. Napisał ją Robert L. May.
 
-Najbardziej wzruszający renifer świata to zatem gadżet promocyjny. Mimo to każdemu robi się go żal, kiedy inne renifery się z niego śmieją. Dobra historia nie pyta, czy leżała przy kasie.
+Najbardziej wzruszający renifer świata zadebiutował więc przy kasie. I każdemu robi się go żal, kiedy inne renifery się z niego śmieją. Dobra historia nie pyta, gdzie ją rozdawali.
 
 ## Co zostało z biskupa
 

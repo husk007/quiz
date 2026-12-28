@@ -4,11 +4,11 @@ Jeden kierownik, jedna noc, cały świat. Żaden dział dostaw tego nie zatwierd
 
 Za oficjalną siedzibę Świętego Mikołaja uchodzi Rovaniemi w Finlandii. Obok wioski Mikołaja przebiega koło podbiegunowe, zaznaczone białą linią, na której turyści robią sobie zdjęcia. Jedna noga w Arktyce, druga jeszcze nie, obie zmarznięte.
 
-Biuro działa przez cały rok, więc szefa można odwiedzić także w lipcu. Po fińsku nazywa się *Joulupukki*, co dosłownie znaczy „świąteczny kozioł”. Dawniej po domach chodził przebieraniec w masce kozła. Potem kozioł awansował, dostał brodę i gabinet, ale imię w papierach zostało.
+Biuro działa przez cały rok, więc szefa można odwiedzić także w lipcu. Po fińsku nazywa się *Joulupukki*, co dosłownie znaczy „świąteczny kozioł”. Dawniej po fińskich domach chodził zimą kozioł, a dziś zostało po nim już tylko imię w papierach. Szef nie lubi o tym rozmawiać.
 
 W innych krajach wizytówkę ma skromniejszą. Po niemiecku jest *Weihnachtsmannem*, „świątecznym człowiekiem”.
 
-Są też oddziały. Na Alasce leży miasto North Pole, w którym latarnie wyglądają jak cukrowe laski. Do prawdziwego bieguna jest stamtąd daleko, ale adres na kopercie robi wrażenie. W Indianie działa miasteczko Santa Claus, zasypywane listami, na które odpisują wolontariusze.
+Są też oddziały. Na Alasce leży miasto North Pole, w którym latarnie wyglądają jak cukrowe laski. Do prawdziwego bieguna jest stamtąd daleko, ale adres na kopercie robi wrażenie. W Indianie działa miasteczko Santa Claus, zasypywane listami, przy których szefowi pomagają wolontariusze.
 
 > **Do rzucenia przy karpiu**
 > Mikołaj po fińsku to kozioł. Jeśli znasz Fina, zapytaj go o to dopiero po drugim kieliszku. Jego odpowiedź zajmie resztę wieczoru.
@@ -19,7 +19,7 @@ Listów przychodzi do Rovaniemi setki tysięcy rocznie, z całego świata. Kanad
 
 Kanada w 2013 roku wydała mu też żartobliwie elektroniczny paszport. Można sobie tylko wyobrazić zdjęcie: bez czapki, usta zamknięte, broda nie może zasłaniać twarzy.
 
-Dawni Brytyjczycy mieli metodę bez znaczka. Palili listy w kominku, a wiadomość leciała do Mikołaja z dymem. Szybko, za darmo i bez śladu. Bardzo praktyczne, zwłaszcza gdy lista życzeń trafiła w ręce rodziców.
+Dawni Brytyjczycy mieli metodę bez znaczka. Palili listy w kominku, a wiadomość leciała do Mikołaja z dymem. Szybko, za darmo i bez śladu, choć trudno potem udowodnić, że w liście był kucyk.
 
 ## Flota: osiem reniferów i jeden na okresie próbnym
 
@@ -54,9 +54,9 @@ Oficer przy takim telefonie miał dwa wyjścia. Mógł powiedzieć „pomyłka�
 
 ## Szkolenia i integracja
 
-Co roku w lipcu Mikołaje z całego świata zjeżdżają się pod Kopenhagę, do parku rozrywki Bakken. Lato, słońce, tłum brodaczy w kolejce na karuzelę. Dziecko, które trafi tam przypadkiem, ma materiał do przemyśleń na lata.
+Co roku w lipcu brodacze w czerwonych strojach z całego świata zjeżdżają się pod Kopenhagę, do parku rozrywki Bakken. Lato, słońce i kolejka czerwonych czapek na karuzelę. Pomocników szkoli się widać w terenie.
 
-Działa też wolontariat. W biegach *Santa Run* uczestnicy zakładają strój Mikołaja i biegną w szczytnym celu. Największe gromadzą tysiące ludzi. Tysiące Mikołajów pędzących jedną ulicą. Kierowca, który stoi na światłach, już nigdy nikomu nie opowie, co widział.
+Działa też wolontariat. W biegach *Santa Run* uczestnicy zakładają strój Mikołaja i biegną w szczytnym celu. Największe gromadzą tysiące ludzi. Tysiące czerwonych czapek na jednej ulicy. Kierowca, który stoi na światłach, już nigdy nikomu nie opowie, co widział.
 
 ## Sprawozdanie roczne
 

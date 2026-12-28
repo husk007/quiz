@@ -38,7 +38,7 @@ Wtedy rzucają piły, wychodzą na powierzchnię i przez dwanaście dni psocą l
 
 Część postaci przeszła na nowocześniejsze metody. Japoński **Hoteiosho** ma oczy z tyłu głowy i widzi, czy dzieci są grzeczne. Bez kamer, bez abonamentu.
 
-Amerykanie mają elfa, który siedzi na półce i donosi Mikołajowi. *Elf on the Shelf*, znany z książki, stał się modny po 2005 roku. Każdej nocy zmienia miejsce, co oznacza, że każdego wieczoru jakiś rodzic zrywa się o wpół do dwunastej z okrzykiem: „Elf!”. Pilnuje więc głównie dorosłych i robi to bezlitośnie.
+Amerykanie mają elfa, który siedzi na półce i donosi Mikołajowi. *Elf on the Shelf*, znany z książki, stał się modny po 2005 roku. Każdego ranka siedzi gdzie indziej, więc szukanie elfa potrafi zastąpić śniadanie. Prosimy nie ukrywać przed nim makowca. On już wie.
 
 ## Ci, którzy tylko wyglądają groźnie
 

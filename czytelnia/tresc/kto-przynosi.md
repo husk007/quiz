@@ -12,7 +12,7 @@ Granice tych rejonów nie są zaznaczone na żadnej mapie, ale spróbuj przy sto
 
 ## Czechy i dzwoneczek
 
-U Czechów prezenty zostawia *Ježíšek*, Dzieciątko Jezus. Nikt go nie widzi, a przyjście ogłasza dzwoneczek. Dzieci wpadają do pokoju, okno uchylone, prezenty leżą, ktoś z dorosłych ma podejrzanie zadowoloną minę.
+U Czechów prezenty zostawia *Ježíšek*, Dzieciątko Jezus. Nikt go nie widzi, a przyjście ogłasza dzwoneczek. Dzieci wpadają do pokoju, okno uchylone, prezenty leżą, a po gościu ani śladu. Pełen profesjonalizm.
 
 A teraz smaczek dla fanów amerykańskich filmów. Mikołaj w USA bywa nazywany *Kris Kringle*. Skąd to imię? Od niemieckiego *Christkindl*, Dzieciątko Jezus. Czyli niewidzialne dziecko popłynęło za ocean i wysiadło jako starszy pan z brodą i nadwagą. Podróże zmieniają ludzi.
 
@@ -51,7 +51,7 @@ Greckim dzieciom prezenty przynosi święty Bazyli, *Agios Vasilis*, i to dopier
 
 A teraz usiądź, zwłaszcza jeśli masz mniej niż dwanaście lat. W Słowenii prezenty może przynieść aż trzech różnych „mikołajów”: Święty Mikołaj, *Božiček* i Dziadek Mróz. Każdy w innym terminie.
 
-Trzech! Dzieci zyskują, sklepy zyskują, a rodzice stoją przy kalendarzu z miną człowieka, który właśnie policzył raty.
+Trzech! Dzieci zyskują, sklepy zyskują, a w kominie trzeba chyba wprowadzić ruch wahadłowy.
 
 > **Absurd poziomu 100**
 > Teoretycznie polsko-słoweńska rodzina z babcią Włoszką może liczyć na Aniołka, Gwiazdora, Mikołaja, Božička, Mroza i Befanę. Przy szóstym dostawcy warto pomyśleć o portierni.

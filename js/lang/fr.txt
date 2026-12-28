@@ -439,3 +439,93 @@ c037|Quel cadeau n’a pas été livré dans « Mission : Noël » ?|Un vélo|Un
 c038|Qu’a le père Noël sur les avant-bras dans « Les Cinq Légendes » ?|Des tatouages|Des grelots|Des bracelets|Des guirlandes|Sur l’un, on lit « nice » (sage), sur l’autre « naughty » (pas sage).
 c039|Quelle marionnette joue Bob Cratchit dans « Noël chez les Muppets » ?|Kermit la grenouille|L’ours Fozzie|Animal|Le chef suédois|Scrooge était joué par Michael Caine.
 c040|Où travaille Mikołaj, joué par Maciej Stuhr, dans le film polonais « Lettres au père Noël » ?|À la radio|À l’hôpital|À la poste|Dans une banque|Il présente une émission de Noël.
+c041|Combien de fantômes rendent visite à Scrooge, celui de Marley compris ?|=|Marley annonce trois autres visites.
+c042|Que traîne le fantôme de Marley dans « Un chant de Noël » ?|Des chaînes|Un sac de cadeaux|Une grande horloge|Une croix de bois|Il les a gagnées par toute une vie d’avarice.
+c043|Qu’achète Scrooge, une fois transformé, à la famille Cratchit ?|Une énorme dinde|Une nouvelle maison|Un piano|Un sapin|On dit qu’elle était plus grosse que Tiny Tim.
+c044|À quoi ressemble l’Esprit des Noëls à venir dans le livre de Dickens ?|Une silhouette muette en noir|Un géant jovial|Un enfant avec une lumière sur la tête|Un loup blanc|Il ne dit rien, il montre du doigt.
+c045|Comment s’appelle en général la fillette du ballet « Casse-Noisette » ?|Clara|Gerda|Sophie|Heidi|Dans le conte d’origine, elle s’appelle Marie.
+c046|Qui a écrit le conte dont est tiré « Casse-Noisette » ?|E.T.A. Hoffmann|Les frères Grimm|Hans Christian Andersen|Charles Perrault|« Casse-Noisette et le Roi des souris » est paru en 1816.
+c047|Qui voit la petite fille aux allumettes dans la lueur de la flamme ?|Sa grand-mère adorée|Le père Noël|La Reine des neiges|Un poisson d’or|Avant cela, elle voit un poêle, une oie rôtie et un sapin.
+c048|Quel mot Kay doit-il former avec de la glace dans « La Reine des neiges » ?|Éternité|Amour|Hiver|Liberté|En récompense, il aurait reçu le monde entier et une paire de patins neufs.
+c049|Qui porte Gerda sur son dos jusqu’au pays de la Reine des neiges ?|Un renne|Un ours|Un loup|Un cygne|C’est la petite brigande qui l’a aidée à l’obtenir.
+c050|Que donne le père Noël à Lucy dans « Le Lion, la Sorcière blanche et l’Armoire magique » ?|Un élixir guérisseur|Un tapis volant|Une couronne d’or|Une carte de Narnia|Elle reçoit aussi un petit poignard.
+c051|Qu’y a-t-il dans la neige juste à la sortie de l’armoire, à Narnia ?|Un réverbère|Une fontaine|Un sapin décoré|Un moulin à vent|C’est là que Lucy rencontre le faune Tumnus.
+c052|Que tricote Mrs Weasley à Harry Potter pour Noël ?|Un pull|Des chaussettes|Un bonnet|Une écharpe|Tous ses enfants en ont un, et Harry fait partie de la famille.
+c053|Qui habite dans le sapin de Mickey dans « L’Arbre de Noël de Pluto » ?|Tic et Tac|Riri et Fifi|Tom et Jerry|Bernard et Bianca|Les tamias rendent Pluto fou.
+c054|Quel animal les Simpson adoptent-ils dans l’épisode de Noël de 1989 ?|Un lévrier|Un chat|Un cochon|Un perroquet|Il s’appelle Petit Papa Noël.
+c055|En quel animal Ross se déguise-t-il dans l’épisode de fête de « Friends » ?|En tatou|En renne|En pingouin|En kangourou|Il voulait parler de Hanoucca à son fils.
+c056|Qui se fait kidnapper dans « Red One » avec Dwayne Johnson ?|Le père Noël|Rudolph|Le roi d’Angleterre|Dame Hiver|Le père Noël est joué par J.K. Simmons.
+c057|Où travaille le personnage d’Emilia Clarke dans le film « Last Christmas » ?|Dans un magasin de décorations de Noël|Dans une boulangerie à pain d’épices|À la patinoire|Au zoo|Elle y travaille en costume de lutin.
+c058|À quoi reste collée la langue du garçon dans « Christmas Story », en 1983 ?|À un poteau en métal|À une sculpture de glace|À une luge|À la poignée d’une église|C’est l’un des films de Noël les plus rediffusés aux États-Unis.
+c059|Que font le garçon et le bonhomme de neige dans le dessin animé anglais « The Snowman » ?|Ils survolent le monde|Ils construisent un bateau|Ils montent un cirque|Ils cherchent un trésor|La chanson « Walking in the Air » les accompagne.
+c060|Pour quoi les Moumines ont-ils pris Noël quand on les a réveillés en plein hiver ?|Pour un danger|Pour un poisson|Pour un nouveau voisin|Pour un nom de bateau|Ils ont décoré un arbre pour amadouer cette menace inconnue.
+c061|Qui a écrit « Les Enfants de Bullerbyn », où l’on cuit des biscuits de Noël ?|=|Elle a aussi créé Fifi Brindacier.
+c062|Sur quoi trébuche sans cesse le majordome du sketch du Nouvel An « Dinner for One » ?|Une tête de tigre|Un sapin|Un chat|Un parapluie|Les Allemands le regardent à la télé chaque 31 décembre.
+c063|Quel poteau remplace le sapin à la fête de Festivus dans « Seinfeld » ?|En aluminium|En bois|En glace|En marbre|Festivus tombe le 23 décembre, et certains le fêtent vraiment pour rire.
+c064|Quel était le métier de Joseph Mohr, auteur des paroles de « Douce nuit » ?|Prêtre|Boulanger|Médecin|Soldat|La mélodie est de l’instituteur et organiste Franz Xaver Gruber.
+c065|Sur quel rythme de danse va le chant de Noël polonais « Bóg się rodzi » (« Dieu naît ») ?|La polonaise|La valse|Le tango|L’oberek|D’où son air si solennel.
+c066|Dans quelle ville polonaise « Bóg się rodzi » a-t-il résonné pour la première fois ?|=|C’était dans l’ancienne église paroissiale, en 1792.
+c067|La berceuse polonaise « Lulajże, Jezuniu » commence ainsi : « Dors, petit Jésus, ma… »|petite perle|petite miette|petite enfance|petite joie|Et elle continue : « dors, mon petit trésor adoré ».
+c068|Qu’entendent les bergers dans le chant qui ouvre la messe de minuit polonaise : « Dieu … »|naît pour vous|rit avec vous|vous salue|rêve de vous|C’est le début de « Wśród nocnej ciszy » (« Dans le silence de la nuit »).
+c069|Dans la version polonaise de « Douce nuit », comment la Vierge veille-t-elle près de la crèche ?|souriante|pensive|en chantant|à l’écoute|Ces mots sont dans le premier couplet.
+c070|De quoi jouent les bergers pour l’Enfant dans le chant polonais « Przybieżeli do Betlejem » ?|de la lyre|de la flûte|du violon|du tambour|En polonais, la rime est simple : « pasterze » et « lirze ».
+c071|Que font les anges joyeux dans le chant polonais « Gdy się Chrystus rodzi » (« Quand naît le Christ ») ?|ils chantent jusqu’aux cieux|ils s’envolent|ils crient|ils sautillent|Ils chantent « Gloria in excelsis Deo ».
+c072|Pour qui le chant polonais « W żłobie leży » (« Il repose dans la crèche ») invite-t-il à chanter ?|pour le Tout-Petit|pour les joyeux|pour la fenêtre|pour le roi|Ensuite, les pastoureaux doivent jouer gentiment pour lui.
+c073|« Les Triomphes du Roi… » est le titre d’un chant polonais. Quel roi ?|céleste|polonais|immense|argenté|Il parle de bergers réveillés par un chant.
+c074|Comment est le jour de la naissance du Seigneur dans le chant polonais « Z narodzenia Pana » ?|joyeux|glacial|paisible|lumineux|Ensuite, même les éléments chantent la gloire de Dieu.
+c075|De quoi est remplie la pauvre étable silencieuse du chant polonais « Mizerna, cicha » ?|de gloire céleste|de couleur céleste|de brume céleste|de silence céleste|Les paroles sont du poète Teofil Lenartowicz.
+c076|« Le Nouvel An accourt, et dans la crèche, Il… » : que fait-Il dans le chant polonais ?|est couché|chante|danse|somnole|En polonais, ça rime : « bieży » et « leży ».
+c077|Qui a composé le chant polonais « Kolęda dla nieobecnych » (« Noël pour les absents ») ?|=|Cette chanson évoque les proches qui manquent à table.
+c078|Un tube polonais dit : « Il est un jour très chaud, bien qu’il soit… »|de décembre|pluvieux|sinistre|de janvier|La musique est de Seweryn Krajewski.
+c079|Quel groupe polonais chante « Kto wie? » (« Qui sait ? »), sur un ange au coin de la rue ?|=|C’est l’un des tubes de Noël polonais.
+c080|Quel groupe polonais a enregistré « Z kopyta kulig rwie », sur une course de traîneaux au galop ?|=|Il a été fondé à Cracovie par les frères Zieliński.
+c081|Qui a écrit le poème polonais pour enfants « Hou ! Hou ! Ha ! Notre hiver est méchant ! » ?|=|L’hiver « pince les nez, pince les oreilles ».
+c082|Dans une comptine polonaise, « je pars en traîneau, et mon traîneau tinte de… »|ses grelots|ses patins|ses chansons|ses sabots|C’est « Zima, zima, zima, pada, pada śnieg » (« L’hiver, l’hiver, la neige tombe »).
+c083|En quoi une pastorałka polonaise diffère-t-elle d’un chant de Noël ordinaire ?|On y trouve plus de vie quotidienne|On ne la chante qu’en latin|Elle n’a pas de mélodie|Elle parle de Pâques|En général, on ne la chante pas pendant la messe.
+c084|Que veut dire mot à mot « Tannenbaum », dans le titre du chant allemand ?|Sapin|Étoile|Cloche|Flocon|Le chant loue l’arbre parce qu’il reste vert même en hiver.
+c085|En quelle langue « Adeste fideles » a-t-il été écrit ?|En latin|En italien|En espagnol|En grec|En anglais, c’est « O Come, All Ye Faithful ».
+c086|De quel pays vient le chant connu dans le monde sous le titre « O Holy Night » ?|De France|D’Irlande|De Suède|Des États-Unis|C’est « Minuit, chrétiens », d’Adolphe Adam, l’auteur du ballet « Giselle ».
+c087|De quel pays vient le chant de Noël « Tu scendi dalle stelle » ?|D’Italie|Du Portugal|De Roumanie|De Malte|Le titre veut dire « Tu descends des étoiles ».
+c088|Que reçoit-on le cinquième jour dans « The Twelve Days of Christmas » ?|Cinq anneaux d’or|Cinq oies|Cinq vaches|Cinq cœurs en pain d’épices|C’est toujours le vers qu’on chante le plus lentement et le plus fort.
+c089|Combien de cadeaux en tout offre l’amoureux de « The Twelve Days of Christmas » ?|=|Les cadeaux des jours précédents reviennent chaque jour.
+c090|Qui a lancé en 1949 la chanson de Rudolph au nez rouge ?|=|On l’appelait le cow-boy chantant.
+c091|Qui a composé « White Christmas » ?|=|L’auteur était juif et ne fêtait pas Noël.
+c092|Combien de fois le père Noël vérifie-t-il sa liste dans « Santa Claus Is Coming to Town » ?|Deux fois|Trois fois|Dix fois|Jamais|Il veut savoir qui a été sage et qui ne l’a pas été.
+c093|Quelle chanteuse a enregistré la première « Santa Baby » ?|=|Elle demande au père Noël, entre autres, une fourrure et un yacht.
+c094|Dans quel film des filles dansent-elles sur « Jingle Bell Rock » sur la scène du lycée ?|Lolita malgré moi|Grease|High School Musical|La Revanche d’une blonde|La mère de l’une d’elles refait les pas dans la salle.
+c095|Quel Canadien revient chaque décembre dans les classements avec l’album « Christmas » ?|=|L’album est sorti en 2011.
+c096|Qui chante « Step into Christmas » ?|=|La chanson date de 1973.
+c097|Quel groupe a enregistré le tube britannique « Merry Xmas Everybody » ?|=|Il s’achève sur le cri « It’s Christmas! ».
+c098|Qui chante « Santa Tell Me » ?|=|La chanson est sortie en 2014.
+c099|Qui a enregistré la chanson de Noël « Mistletoe », c’est-à-dire « Le Gui » ?|=|Il avait alors 17 ans.
+c100|Qui chante « Underneath the Tree » ?|=|Elle a gagné la première saison d’« American Idol ».
+c101|Quelle chanteuse au visage caché sous une perruque a enregistré « Snowman » ?|=|Le clip est une animation image par image.
+c102|Avec qui Ed Sheeran a-t-il enregistré « Merry Christmas » en 2021 ?|Avec Elton John|Avec Paul McCartney|Avec Sting|Avec Robbie Williams|Dans le clip, ils parodient des vidéos de Noël célèbres.
+c103|Sous quel nom les stars ont-elles enregistré « Do They Know It’s Christmas? » ?|=|L’idée est de Bob Geldof et Midge Ure.
+c104|Dans quel pays a été tourné le clip enneigé de « Last Christmas » ?|En Suisse|En Suède|En Pologne|Au Canada|L’équipe a travaillé dans la station de Saas-Fee.
+c105|Qui a arrangé pour chœur le célèbre « Chtchedryk » ?|Mykola Leontovytch|Frédéric Chopin|Piotr Tchaïkovski|Antonín Dvořák|Il a été chanté pour la première fois en 1916.
+c106|Avec qui David Bowie a-t-il enregistré un duo de Noël en 1977 ?|Avec Bing Crosby|Avec Frank Sinatra|Avec Freddie Mercury|Avec Elvis Presley|Ils ont mêlé « The Little Drummer Boy » et « Peace on Earth ».
+c107|Qu’est-il arrivé à mamie dans une chanson de Noël américaine pour rire ?|Un renne l’a renversée|Elle est restée coincée dans la cheminée|Elle a mangé tout le sapin|Elle s’est envolée en traîneau|C’est « Grandma Got Run Over by a Reindeer ».
+c108|Quel animal une petite fille veut-elle pour Noël dans une chanson de 1953 ?|Un hippopotame|Un éléphant|Un crocodile|Un pingouin|Gayla Peevey avait 10 ans, et un zoo a vraiment reçu un hippopotame.
+c109|Que demande l’enfant édenté de « All I Want for Christmas Is… » ?|Ses deux dents de devant|Un sac de bonbons|Des patins neufs|Un petit frère|Un instituteur l’a écrite en regardant ses élèves édentés.
+c110|Quel animal aide le père Noël en Italie dans la chanson « Dominick » ?|Un âne|Un bouc|Un cheval|Un chien|Les rennes n’arrivent pas à grimper les collines italiennes.
+c111|Qui a composé « Les Quatre Saisons », avec son célèbre « Hiver » ?|Antonio Vivaldi|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Joseph Haydn|On y entend des dents qui claquent et des glissades sur la glace.
+c112|Quel morceau à applaudir clôt le concert du Nouvel An à Vienne ?|La Marche de Radetzky|L’Hymne à la joie|Le Boléro|La Marche turque|Le public tape des mains aux signes du chef.
+c113|Quel groupe a enregistré la chanson du Nouvel An « Happy New Year » ?|=|Contrairement aux apparences, les paroles sont plutôt tristes.
+c114|Qui a noté les paroles d’« Auld Lang Syne », chantée à minuit le 31 décembre ?|Robert Burns|William Shakespeare|Oscar Wilde|Walter Scott|C’est le poète national de l’Écosse. En français, l’air est celui de « Ce n’est qu’un au revoir ».
+c115|Quel instrument entend-on dans la « Danse de la fée Dragée » de Tchaïkovski ?|Le célesta|L’orgue|L’accordéon|Le xylophone|Le compositeur l’a découvert à Paris et a gardé le secret.
+c116|Comment finit « We Wish You a Merry Christmas and a Happy… » ?|=|Ensuite, les chanteurs réclament du pudding aux figues.
+c117|Quel est le métier d’Olentzero, qui apporte les cadeaux au Pays basque ?|Charbonnier|Pêcheur|Ramoneur|Forgeron|Il descend des montagnes avec un sac et le visage noir de charbon.
+c118|Que fait l’Apalpador, le géant de la Galice espagnole, aux enfants endormis ?|Il leur tâte le ventre|Il leur chatouille les pieds|Il leur fait des tresses|Il leur chuchote des contes|Il vérifie s’ils ont bien mangé et laisse des châtaignes.
+c119|Sur quoi vole la Befana italienne ?|Sur un balai|Sur une oie|Sur un tapis|Sur un traîneau|Elle entre dans les maisons par la cheminée.
+c120|Que laisse Befana aux enfants pas sages ?|Du charbon|Un oignon|Un caillou|Une chaussette seule|Aujourd’hui, c’est surtout du sucre noir qui se fait passer pour du charbon.
+c121|Que porte Krampus sur son dos pour emmener les vilains enfants ?|Une hotte|Une cage à oiseaux|Une tente|Un tonneau de bière|Il a aussi des chaînes, des cloches et des verges.
+c122|Quel jour tombe la Krampusnacht, la nuit de Krampus ?|Le 5 décembre|Le 31 octobre|Le 24 décembre|Le 1er janvier|C’est la veille de la Saint-Nicolas.
+c123|Dans quel pays le sinistre Père Fouettard accompagne-t-il saint Nicolas ?|En France|En Norvège|En Grèce|En Tchéquie|Son nom vient du fouet.
+c124|De quel pays vient Knecht Ruprecht, l’assistant de saint Nicolas ?|D’Allemagne|D’Espagne|Du Danemark|De Roumanie|Il demande aux enfants s’ils savent prier.
+c125|Que tient à la main Grand-père Gel ?|Un bâton magique|Un trident|Un luth|Un sablier|Dans les contes, il gèle les rivières avec.
+c126|Qui est la patronne de la vue, fêtée le 13 décembre ?|Sainte Lucie|Sainte Barbe|Sainte Cécile|Sainte Agnès|Son nom vient du latin « lux », la lumière.
+c127|De quelle île venait sainte Lucie, si aimée en Suède ?|De Sicile|D’Islande|De Gotland|De Crète|Elle vivait à Syracuse.
+c128|Qui apporte les cadeaux aux petits Espagnols le 6 janvier ?|Les Rois mages|La petite souris|Grand-père Gel|Le lapin de Pâques|La veille, ils traversent les villes dans un défilé haut en couleur.
+c129|Que laissent les petits Espagnols la nuit pour les chameaux des Rois mages ?|De l’eau|Du chocolat|Des raviolis|Des couvertures chaudes|Aux Rois, on laisse une douceur ou un petit verre.
+c130|Qui apporte les cadeaux en Tchéquie ?|=|C’est l’Enfant Jésus ; une clochette annonce sa venue.

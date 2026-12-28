@@ -439,3 +439,93 @@ c037|Which present was not delivered in “Arthur Christmas”?|A bike|A doll|A 
 c038|What does Santa have on his forearms in “Rise of the Guardians”?|Tattoos|Bells|Bracelets|Fairy lights|One says “nice”, the other “naughty”.
 c039|Which puppet plays Bob Cratchit in “The Muppet Christmas Carol”?|Kermit the Frog|Fozzie Bear|Animal|The Swedish Chef|Scrooge was played by Michael Caine.
 c040|In the Polish film “Letters to Santa”, where does Mikołaj, played by Maciej Stuhr, work?|At a radio station|In a hospital|At the post office|In a bank|He presents a Christmas show.
+c041|How many ghosts visit Scrooge, counting Marley’s ghost?|=|Marley announces three more visitors.
+c042|What does Marley’s ghost drag along in “A Christmas Carol”?|Chains|A sack of presents|A big clock|A wooden cross|He earned them with a lifetime of greed.
+c043|What does the reformed Scrooge buy for the Cratchit family?|An enormous turkey|A new house|A piano|A Christmas tree|It was said to be bigger than Tiny Tim.
+c044|What does the Ghost of Christmas Yet to Come look like in Dickens’s book?|A silent figure in a black robe|A jolly giant|A child with a light on its head|A white wolf|It says nothing, it only points.
+c045|What is the girl in the ballet “The Nutcracker” usually called?|Clara|Gerda|Sophie|Heidi|In the original story her name is Marie.
+c046|Who wrote the story behind the ballet “The Nutcracker”?|E.T.A. Hoffmann|The Brothers Grimm|Hans Christian Andersen|Charles Perrault|“The Nutcracker and the Mouse King” was published in 1816.
+c047|Whom does the Little Match Girl see in the glow of the flame?|Her beloved grandmother|Santa Claus|The Snow Queen|A goldfish|Before that she sees a stove, a roast goose and a Christmas tree.
+c048|Which word must Kay spell out in ice in “The Snow Queen”?|Eternity|Love|Winter|Freedom|His reward would be the whole world and a new pair of skates.
+c049|Who carries Gerda on his back to the Snow Queen’s land?|A reindeer|A bear|A wolf|A swan|The little robber girl helped her get him.
+c050|What does Father Christmas give Lucy in “The Lion, the Witch and the Wardrobe”?|A healing cordial|A flying carpet|A golden crown|A map of Narnia|She also gets a small dagger.
+c051|What stands in the snow just past the wardrobe in Narnia?|A lamp-post|A fountain|A tree with baubles|A windmill|Under it Lucy meets the faun Tumnus.
+c052|What does Mrs Weasley knit for Harry Potter at Christmas?|A jumper|Socks|A hat|A scarf|All her children get one, and Harry is like family.
+c053|Who lives in Mickey Mouse’s tree in the cartoon “Pluto’s Christmas Tree”?|Chip ’n’ Dale|Huey and Dewey|Tom and Jerry|Bernard and Bianca|The chipmunks drive Pluto mad.
+c054|Which animal do the Simpsons take in during the 1989 Christmas episode?|A greyhound|A cat|A pig|A parrot|His name is Santa’s Little Helper.
+c055|Which animal does Ross dress up as in the “Friends” holiday episode?|An armadillo|A reindeer|A penguin|A kangaroo|He wanted to tell his son about Hanukkah.
+c056|Who gets kidnapped in “Red One” with Dwayne Johnson?|Santa Claus|Rudolph|The King of England|Mother Winter|Santa was played by J.K. Simmons.
+c057|Where does Emilia Clarke’s character work in the film “Last Christmas”?|In a Christmas decorations shop|In a gingerbread bakery|At the city ice rink|At the zoo|She works there dressed as an elf.
+c058|What does the boy’s tongue freeze to in the 1983 film “A Christmas Story”?|A metal pole|An ice sculpture|A sledge|A church door handle|It’s one of the most repeated Christmas films in the USA.
+c059|What do the boy and the snowman do in the English cartoon “The Snowman”?|Fly over the world|Build a ship|Start a circus|Look for treasure|The song “Walking in the Air” goes with them.
+c060|What did the Moomins take Christmas for when they were woken in midwinter?|Something dangerous|A kind of fish|A new neighbour|The name of a ship|They decorated a tree to appease the unknown danger.
+c061|Who wrote “The Children of Noisy Village”, where children bake Christmas biscuits?|=|She also created Pippi Longstocking.
+c062|What does the butler keep tripping over in the New Year sketch “Dinner for One”?|A tiger’s head|A Christmas tree|A cat|An umbrella|Germans watch it on TV every New Year’s Eve.
+c063|What kind of pole replaces the Christmas tree at Festivus in “Seinfeld”?|Aluminium|Wooden|Ice|Marble|Festivus is on 23 December, and some people really celebrate it for fun.
+c064|What was the job of Joseph Mohr, who wrote the words of “Silent Night”?|Priest|Baker|Doctor|Soldier|The tune was by a teacher and organist, Franz Xaver Gruber.
+c065|Which dance rhythm does the Polish carol “Bóg się rodzi” (“God Is Born”) follow?|A polonaise|A waltz|A tango|An oberek|That’s why it sounds so stately.
+c066|In which Polish city was the carol “Bóg się rodzi” first heard?|=|It was in the old parish church, in 1792.
+c067|The Polish lullaby carol “Lulajże, Jezuniu” begins: “Hush, little Jesus, my…”|little pearl|little crumb|little child|little joy|It goes on: “hush, my beloved little darling”.
+c068|What do the shepherds hear in the carol from the start of Polish midnight mass: “God is … for you”?|being born|laughing|bowing|dreaming|It’s the start of “Wśród nocnej ciszy” (“In the Silence of the Night”).
+c069|In the Polish “Silent Night”, how does the Holy Mother keep watch by the manger?|smiling|lost in thought|singing|listening|The words come from the first verse.
+c070|Which instrument do the shepherds play for the Child in the Polish carol “Przybieżeli do Betlejem”?|the lyre|the flute|the violin|the drum|It’s a simple rhyme in Polish: “pasterze” and “lirze”.
+c071|What do the joyful angels do in the Polish carol “Gdy się Chrystus rodzi” (“When Christ Is Born”)?|sing to the heavens|fly up|shout|jump up and down|Their song is “Gloria in excelsis Deo”.
+c072|Whom does the Polish carol “W żłobie leży” (“He Lies in a Manger”) call us to sing for?|the Little One|the merry ones|the window|the king|Then the shepherds are to play sweetly for Him.
+c073|“The Triumphs of the … King” is the title of a Polish carol. Which king?|Heavenly|Polish|Great|Silver|The carol tells of shepherds woken by singing.
+c074|What is the day of the Lord’s birth like in the Polish carol “Z narodzenia Pana”?|joyful|frosty|calm|bright|Next, the elements themselves sing God’s praise.
+c075|What is the poor, quiet stable full of in the Polish carol “Mizerna, cicha”?|heavenly glory|heavenly colour|heavenly mist|heavenly silence|The words were written by the poet Teofil Lenartowicz.
+c076|“The New Year runs along, and in the crib He…” does what in a Polish carol?|lies|sings|dances|dozes|In Polish it rhymes: “bieży” and “leży”.
+c077|Who composed the Polish “Kolęda dla nieobecnych” (“Carol for the Absent”)?|=|The song remembers loved ones missing from the table.
+c078|A Polish hit sings: “There is such a day, a very warm one, though it’s in…”|December|the rain|the gloom|January|The music was written by Seweryn Krajewski.
+c079|Which Polish band sings “Kto wie?” (“Who Knows?”), about an angel waiting round the corner?|=|It’s one of Poland’s favourite Christmas hits.
+c080|Which Polish band recorded “Z kopyta kulig rwie”, a song about a galloping sleigh ride?|=|The band was founded in Kraków by the Zieliński brothers.
+c081|Who wrote the Polish children’s poem “Hu! Hu! Ha! Our winter is bad!”?|=|Winter “nips our noses, nips our ears”.
+c082|In a Polish children’s song, “I’m riding into the world on my sledge, and it rings with…”|little bells|its runners|songs|hooves|The song is “Zima, zima, zima, pada, pada śnieg” (“Winter, Winter, the Snow Is Falling”).
+c083|How does a Polish pastorałka differ from an ordinary carol?|It has more scenes from everyday life|It’s only sung in Latin|It has no tune|It’s about Easter|Pastorałkas aren’t usually sung during mass.
+c084|What does the German word “Tannenbaum” in the song title literally mean?|Fir tree|Star|Bell|Snowflake|The song praises the tree for being green in winter too.
+c085|In which language was “Adeste fideles” written?|Latin|Italian|Spanish|Greek|In English it’s “O Come, All Ye Faithful”.
+c086|Which country does the song now known as “O Holy Night” come from?|France|Ireland|Sweden|The USA|The music is by Adolphe Adam, who wrote the ballet “Giselle”.
+c087|Which country does the carol “Tu scendi dalle stelle” come from?|Italy|Portugal|Romania|Malta|The title means “You Come Down from the Stars”.
+c088|What do you get on the fifth day in “The Twelve Days of Christmas”?|Five gold rings|Five geese|Five cows|Five gingerbread hearts|That line is always sung the slowest and the loudest.
+c089|How many presents in total does the true love give in “The Twelve Days of Christmas”?|=|Gifts from earlier days are given again every day.
+c090|Who made the song about red-nosed Rudolph a hit in 1949?|=|He was known as the Singing Cowboy.
+c091|Who composed “White Christmas”?|=|The author was Jewish and didn’t celebrate Christmas.
+c092|How many times does Santa check his list in “Santa Claus Is Coming to Town”?|Twice|Three times|Ten times|Never|He wants to know who’s been naughty or nice.
+c093|Which singer first recorded “Santa Baby”?|=|She asks Santa for a fur coat and a yacht, among other things.
+c094|In which film do girls dance to “Jingle Bell Rock” on the school stage?|Mean Girls|Grease|High School Musical|Legally Blonde|One girl’s mum copies the moves in the audience.
+c095|Which Canadian returns to the charts every December with the album “Christmas”?|=|The album came out in 2011.
+c096|Who sings “Step into Christmas”?|=|The song is from 1973.
+c097|Which band recorded the British hit “Merry Xmas Everybody”?|=|It ends with the shout “It’s Christmas!”.
+c098|Who sings “Santa Tell Me”?|=|The song came out in 2014.
+c099|Who recorded the Christmas song “Mistletoe”?|=|He was 17 at the time.
+c100|Who sings “Underneath the Tree”?|=|She won the first season of “American Idol”.
+c101|Which singer who hides her face under a wig recorded the hit “Snowman”?|=|The video was made in stop-motion animation.
+c102|With whom did Ed Sheeran record “Merry Christmas” in 2021?|Elton John|Paul McCartney|Sting|Robbie Williams|In the video they spoof famous Christmas clips.
+c103|Under what name did the stars record “Do They Know It’s Christmas?”?|=|It was the idea of Bob Geldof and Midge Ure.
+c104|In which country was the wintry “Last Christmas” video shot?|Switzerland|Sweden|Poland|Canada|The crew worked in the mountain resort of Saas-Fee.
+c105|Who arranged the famous “Shchedryk” for choir?|Mykola Leontovych|Frédéric Chopin|Pyotr Tchaikovsky|Antonín Dvořák|It was first performed in 1916.
+c106|With whom did David Bowie record a Christmas duet in 1977?|Bing Crosby|Frank Sinatra|Freddie Mercury|Elvis Presley|They combined “The Little Drummer Boy” with “Peace on Earth”.
+c107|What happened to Grandma in a jokey American Christmas song?|She was run over by a reindeer|She got stuck in the chimney|She ate the whole tree|She flew off on the sleigh|It’s “Grandma Got Run Over by a Reindeer”.
+c108|Which animal does a little girl want for Christmas in a song from 1953?|A hippopotamus|An elephant|A crocodile|A penguin|Gayla Peevey was 10, and a zoo really did get a hippo.
+c109|What does the gap-toothed child ask for in “All I Want for Christmas Is…”?|My two front teeth|A bag of sweets|New skates|A baby brother|A teacher wrote it while looking at his gap-toothed pupils.
+c110|Which animal helps Santa in Italy in the song “Dominick”?|A donkey|A goat|A horse|A dog|The reindeer can’t cope with the Italian hills.
+c111|Who composed “The Four Seasons”, with its famous “Winter”?|Antonio Vivaldi|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Joseph Haydn|You can hear chattering teeth and slipping on the ice in the music.
+c112|Which piece with clapping ends the Vienna New Year’s Concert?|Radetzky March|Ode to Joy|Boléro|Turkish March|The audience claps when the conductor tells them to.
+c113|Which band recorded the New Year song “Happy New Year”?|=|Despite the title, the words are rather sad.
+c114|Who wrote down the words of “Auld Lang Syne”, sung at midnight on New Year’s Eve?|Robert Burns|William Shakespeare|Oscar Wilde|Walter Scott|He’s Scotland’s national poet.
+c115|Which instrument do you hear in Tchaikovsky’s “Dance of the Sugar Plum Fairy”?|The celesta|The organ|The accordion|The xylophone|The composer discovered it in Paris and kept it a secret.
+c116|How does “We Wish You a Merry Christmas and a Happy…” end?|=|After that the singers demand figgy pudding.
+c117|What is the job of Olentzero, who brings presents to the Basque Country?|Charcoal burner|Fisherman|Chimney sweep|Blacksmith|He comes down from the mountains with a sack and a sooty face.
+c118|What does Apalpador, the giant from Spanish Galicia, do to sleeping children?|Feels their tummies|Tickles their feet|Plaits their hair|Whispers stories|He checks whether they’ve eaten well and leaves chestnuts.
+c119|What does Italy’s Befana fly on?|A broom|A goose|A carpet|A sleigh|She gets into houses through the chimney.
+c120|What does Befana leave for naughty children?|Coal|An onion|A stone|An odd sock|These days it’s usually black sugar pretending to be coal.
+c121|What does Krampus carry on his back to take away naughty children?|A basket|A birdcage|A tent|A barrel of beer|He also has chains, bells and birch rods.
+c122|On which day is Krampusnacht, Krampus Night?|5 December|31 October|24 December|1 January|It’s the evening before St Nicholas’ Day.
+c123|In which country is St Nicholas accompanied by the grim Père Fouettard?|France|Norway|Greece|Czechia|His name means roughly “Father Whipper”.
+c124|Which country does St Nicholas’s helper Knecht Ruprecht come from?|Germany|Spain|Denmark|Romania|He asks children whether they can say their prayers.
+c125|What does Grandfather Frost hold in his hand?|A magic staff|A trident|A lute|An hourglass|In fairy tales he freezes rivers with it.
+c126|Who is the patron saint of eyesight, remembered on 13 December?|St Lucy|St Barbara|St Cecilia|St Agnes|Her name comes from the Latin “lux”, light.
+c127|Which island did St Lucy, so loved in Sweden, come from?|Sicily|Iceland|Gotland|Crete|She lived in Syracuse.
+c128|Who brings presents to Spanish children on 6 January?|The Three Kings|The Tooth Fairy|Grandfather Frost|The Easter Bunny|The day before, they ride through towns in a colourful parade.
+c129|What do Spanish children leave out at night for the Three Kings’ camels?|Water|Chocolate|Dumplings|Warm blankets|The Kings get something sweet or a glass of something stronger.
+c130|Who brings the presents in Czechia?|=|He’s Baby Jesus; a little bell announces his arrival.

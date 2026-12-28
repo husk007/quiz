@@ -439,3 +439,93 @@ c037|¿Qué regalo quedó sin entregar en «Arthur Christmas: Operación regalo�
 c038|¿Qué lleva Papá Noel en los antebrazos en «El origen de los guardianes»?|Tatuajes|Cascabeles|Pulseras|Lucecitas|En uno pone «bueno» y en el otro «malo» (en inglés).
 c039|¿Qué muñeco hace de Bob Cratchit en «Los teleñecos en Cuento de Navidad»?|La rana Gustavo|El oso Fozzie|Animal|El cocinero sueco|Scrooge fue Michael Caine.
 c040|En la película polaca «Cartas a Papá Noel», ¿dónde trabaja Mikołaj, el personaje de Maciej Stuhr?|En la radio|En un hospital|En correos|En un banco|Presenta un programa navideño.
+c041|¿Cuántos fantasmas visitan a Scrooge, contando el de Marley?|=|Marley le anuncia tres visitas más.
+c042|¿Qué arrastra el fantasma de Marley en «Cuento de Navidad»?|Cadenas|Un saco de regalos|Un reloj enorme|Una cruz de madera|Se las ganó con toda una vida de avaricia.
+c043|¿Qué les compra el nuevo Scrooge a los Cratchit?|Un pavo enorme|Una casa nueva|Un piano|Un árbol de Navidad|Dicen que era más grande que el pequeño Tim.
+c044|¿Cómo es el Fantasma de las Navidades Futuras en el libro de Dickens?|Una figura callada con túnica negra|Un gigante alegre|Un niño con una luz en la cabeza|Un lobo blanco|No dice nada, solo señala con la mano.
+c045|¿Cómo suele llamarse la niña del ballet «El cascanueces»?|Clara|Gerda|Sofía|Heidi|En el cuento original se llama Marie.
+c046|¿Quién escribió el cuento en que se basa «El cascanueces»?|E.T.A. Hoffmann|Los hermanos Grimm|Hans Christian Andersen|Charles Perrault|«El cascanueces y el rey de los ratones» salió en 1816.
+c047|¿A quién ve la pequeña cerillera a la luz de la llama?|A su querida abuela|A Papá Noel|A la Reina de las Nieves|A un pez dorado|Antes ve una estufa, un ganso asado y un árbol de Navidad.
+c048|¿Qué palabra tiene que formar Kay con hielo en «La Reina de las Nieves»?|Eternidad|Amor|Invierno|Libertad|Como premio recibiría el mundo entero y unos patines nuevos.
+c049|¿Quién lleva a Gerda a cuestas hasta el país de la Reina de las Nieves?|Un reno|Un oso|Un lobo|Un cisne|Lo consiguió gracias a la pequeña bandolera.
+c050|¿Qué le da Papá Noel a Lucy en «El león, la bruja y el armario»?|Un elixir curativo|Una alfombra voladora|Una corona de oro|Un mapa de Narnia|También recibe un pequeño puñal.
+c051|¿Qué hay en la nieve nada más salir del armario a Narnia?|Una farola|Una fuente|Un árbol con bolas|Un molino de viento|Debajo, Lucy conoce al fauno Tumnus.
+c052|¿Qué le teje la señora Weasley a Harry Potter por Navidad?|Un jersey|Unos calcetines|Un gorro|Una bufanda|Lo reciben todos sus hijos, y Harry es como de la familia.
+c053|¿Quién vive en el árbol de Mickey en el corto «El árbol de Navidad de Pluto»?|Chip y Chop|Jorgito y Juanito|Tom y Jerry|Bernardo y Bianca|Las ardillas sacan de quicio a Pluto.
+c054|¿Qué animal adoptan los Simpson en el episodio navideño de 1989?|Un galgo|Un gato|Un cerdito|Un loro|Se llama Pequeño Ayudante de Santa Claus.
+c055|¿De qué animal se disfraza Ross en el episodio festivo de «Friends»?|De armadillo|De reno|De pingüino|De canguro|Quería hablarle a su hijo de la Janucá.
+c056|¿A quién secuestran en «Red One», con Dwayne Johnson?|A Papá Noel|A Rudolph|Al rey de Inglaterra|A la señora Invierno|Papá Noel fue J.K. Simmons.
+c057|¿Dónde trabaja el personaje de Emilia Clarke en la película «Last Christmas»?|En una tienda de adornos navideños|En una pastelería de jengibre|En la pista de hielo|En el zoo|Trabaja allí vestida de elfo.
+c058|¿A qué se le queda pegada la lengua al niño en «Historias de Navidad», de 1983?|A un poste metálico|A una escultura de hielo|A un trineo|Al pomo de una iglesia|En EE. UU. es una de las películas navideñas más repetidas.
+c059|¿Qué hacen el niño y el muñeco de nieve en los dibujos ingleses «The Snowman»?|Vuelan sobre el mundo|Construyen un barco|Montan un circo|Buscan un tesoro|Los acompaña la canción «Walking in the Air».
+c060|¿Qué creyeron los Mumins que era la Navidad cuando los despertaron en pleno invierno?|Algo peligroso|Un tipo de pez|Un vecino nuevo|El nombre de un barco|Adornaron un árbol para calmar a ese peligro desconocido.
+c061|¿Quién escribió «Los niños de Bullerbyn», donde los niños hacen galletas de Navidad?|=|También creó a Pippi Calzaslargas.
+c062|¿Con qué tropieza sin parar el mayordomo del sketch de Nochevieja «Dinner for One»?|Con una cabeza de tigre|Con un árbol de Navidad|Con un gato|Con un paraguas|Los alemanes lo ven en la tele cada Nochevieja.
+c063|¿Qué poste sustituye al árbol en la fiesta de Festivus de «Seinfeld»?|Uno de aluminio|Uno de madera|Uno de hielo|Uno de mármol|Festivus es el 23 de diciembre, y hay quien lo celebra de verdad por hacer la gracia.
+c064|¿A qué se dedicaba Joseph Mohr, autor de la letra de «Noche de paz»?|Era sacerdote|Era panadero|Era médico|Era soldado|La melodía es del maestro y organista Franz Xaver Gruber.
+c065|¿Qué ritmo de baile lleva el villancico polaco «Bóg się rodzi» («Dios nace»)?|De polonesa|De vals|De tango|De oberek|Por eso suena tan solemne.
+c066|¿En qué ciudad polaca sonó por primera vez el villancico «Bóg się rodzi»?|=|Fue en la antigua iglesia parroquial, en 1792.
+c067|La nana navideña polaca «Lulajże, Jezuniu» empieza: «Duerme, Jesusito, mi…»|perlita|miguita|niñito|alegría|Y sigue: «duerme, tesorito querido».
+c068|¿Qué oyen los pastores en el villancico que abre la misa del gallo polaca: «Dios os…»?|nace|sonríe|saluda|sueña|Es el principio de «Wśród nocnej ciszy» («En el silencio de la noche»).
+c069|En la versión polaca de «Noche de paz», ¿cómo vela la Virgen junto al pesebre?|sonriente|pensativa|cantando|escuchando|Son palabras de la primera estrofa.
+c070|¿Qué instrumento tocan los pastores al Niño en el villancico polaco «Przybieżeli do Betlejem»?|la lira|la flauta|el violín|el tambor|En polaco la rima es sencilla: «pasterze» y «lirze».
+c071|¿Qué hacen los ángeles, llenos de alegría, en el villancico polaco «Gdy się Chrystus rodzi»?|cantan hasta el cielo|levantan el vuelo|gritan|dan saltitos|Lo que cantan es «Gloria in excelsis Deo».
+c072|¿A quién llama a cantar el villancico polaco «W żłobie leży» («Está en el pesebre»)?|al Pequeñín|a los alegres|a la ventana|al rey|Después los pastorcillos deben tocarle con mucha gracia.
+c073|«Los triunfos del Rey…» es el título de un villancico polaco. ¿De qué rey?|celestial|polaco|grande|plateado|Habla de unos pastores a los que despierta un canto.
+c074|¿Cómo es el día del nacimiento del Señor en el villancico polaco «Z narodzenia Pana»?|alegre|helado|tranquilo|luminoso|Después hasta los elementos cantan la gloria de Dios.
+c075|¿De qué está lleno el humilde y callado establo del villancico polaco «Mizerna, cicha»?|de gloria celestial|de color celestial|de niebla celestial|de silencio celestial|La letra es del poeta Teofil Lenartowicz.
+c076|«El Año Nuevo corre, y en el pesebre Él…» ¿qué hace, según un villancico polaco?|está acostado|canta|baila|dormita|En polaco rima: «bieży» y «leży».
+c077|¿Quién compuso el villancico polaco «Kolęda dla nieobecnych» («Para los ausentes»)?|=|La canción recuerda a los seres queridos que faltan en la mesa.
+c078|Un éxito polaco dice: «Hay un día así, muy cálido, aunque es…»|de diciembre|de lluvia|sombrío|de enero|La música es de Seweryn Krajewski.
+c079|¿Qué grupo polaco canta «Kto wie?» («¿Quién sabe?»), sobre un ángel que espera a la vuelta de la esquina?|=|Es uno de los éxitos navideños polacos.
+c080|¿Qué grupo polaco grabó «Z kopyta kulig rwie», sobre un paseo en trineo a todo galope?|=|Lo fundaron en Cracovia los hermanos Zieliński.
+c081|¿Quién escribió el poema infantil polaco «¡Hu! ¡Hu! ¡Ja! ¡Qué malo es nuestro invierno!»?|=|El invierno «pellizca las narices, pellizca las orejas».
+c082|En una canción infantil polaca, «voy por el mundo en trineo, y el trineo suena con…»|cascabeles|sus patines|canciones|cascos|Es «Zima, zima, zima, pada, pada śnieg» («Invierno, invierno, cae la nieve»).
+c083|¿En qué se diferencia una pastorałka polaca de un villancico corriente?|Tiene más escenas de la vida diaria|Solo se canta en latín|No tiene melodía|Habla de la Pascua|Las pastorałkas no suelen cantarse en misa.
+c084|¿Qué significa literalmente «Tannenbaum», del título de la canción alemana?|Abeto|Estrella|Campana|Copo de nieve|La canción alaba al árbol porque también está verde en invierno.
+c085|¿En qué idioma se escribió «Adeste fideles»?|En latín|En italiano|En español|En griego|En inglés es «O Come, All Ye Faithful».
+c086|¿De qué país viene la canción que hoy se conoce como «O Holy Night»?|De Francia|De Irlanda|De Suecia|De EE. UU.|La música es de Adolphe Adam, autor del ballet «Giselle».
+c087|¿De qué país es el villancico «Tu scendi dalle stelle»?|De Italia|De Portugal|De Rumanía|De Malta|El título significa «Bajas de las estrellas».
+c088|¿Qué se recibe el quinto día en «The Twelve Days of Christmas»?|Cinco anillos de oro|Cinco gansos|Cinco vacas|Cinco corazones de jengibre|Ese verso siempre se canta más lento y más fuerte.
+c089|¿Cuántos regalos hace en total el enamorado de «The Twelve Days of Christmas»?|=|Los regalos de los días anteriores se repiten cada día.
+c090|¿Quién hizo famosa en 1949 la canción de Rudolph, el reno de la nariz roja?|=|Lo llamaban el vaquero cantante.
+c091|¿Quién compuso «White Christmas»?|=|El autor era judío y no celebraba la Navidad.
+c092|¿Cuántas veces repasa la lista Papá Noel en «Santa Claus Is Coming to Town»?|Dos|Tres|Diez|Ninguna|Quiere saber quién se ha portado bien y quién no.
+c093|¿Qué cantante grabó primero «Santa Baby»?|=|Le pide a Papá Noel, entre otras cosas, un abrigo de pieles y un yate.
+c094|¿En qué película unas chicas bailan «Jingle Bell Rock» en el escenario del instituto?|Chicas malas|Grease|High School Musical|Una rubia muy legal|La madre de una de ellas repite los pasos entre el público.
+c095|¿Qué canadiense vuelve cada diciembre a las listas con el disco «Christmas»?|=|El disco salió en 2011.
+c096|¿Quién canta «Step into Christmas»?|=|La canción es de 1973.
+c097|¿Qué grupo grabó el éxito británico «Merry Xmas Everybody»?|=|Termina con el grito «It’s Christmas!».
+c098|¿Quién canta «Santa Tell Me»?|=|La canción salió en 2014.
+c099|¿Quién grabó la canción navideña «Mistletoe», es decir, «Muérdago»?|=|Tenía entonces 17 años.
+c100|¿Quién canta «Underneath the Tree»?|=|Ganó la primera edición de «American Idol».
+c101|¿Qué cantante que esconde la cara bajo una peluca grabó el éxito «Snowman»?|=|El vídeo se hizo con animación fotograma a fotograma.
+c102|¿Con quién grabó Ed Sheeran en 2021 «Merry Christmas»?|Con Elton John|Con Paul McCartney|Con Sting|Con Robbie Williams|En el vídeo parodian famosos clips navideños.
+c103|¿Con qué nombre grabaron las estrellas «Do They Know It’s Christmas?»?|=|La idea fue de Bob Geldof y Midge Ure.
+c104|¿En qué país se rodó el vídeo invernal de «Last Christmas»?|En Suiza|En Suecia|En Polonia|En Canadá|El equipo trabajó en la estación de montaña de Saas-Fee.
+c105|¿Quién arregló para coro el famoso «Shchedryk»?|Mykola Leontóvych|Frédéric Chopin|Piotr Chaikovski|Antonín Dvořák|Se estrenó en 1916.
+c106|¿Con quién grabó David Bowie un dúo navideño en 1977?|Con Bing Crosby|Con Frank Sinatra|Con Freddie Mercury|Con Elvis Presley|Unieron «The Little Drummer Boy» y «Peace on Earth».
+c107|¿Qué le pasó a la abuela en una canción navideña humorística de EE. UU.?|La atropelló un reno|Se atascó en la chimenea|Se comió el árbol entero|Se fue volando en trineo|Es «Grandma Got Run Over by a Reindeer».
+c108|¿Qué animal quiere por Navidad la niña de una canción de 1953?|Un hipopótamo|Un elefante|Un cocodrilo|Un pingüino|Gayla Peevey tenía 10 años, y un zoo recibió de verdad un hipopótamo.
+c109|¿Qué pide el niño mellado en «All I Want for Christmas Is…»?|Dos dientes delanteros|Una bolsa de caramelos|Unos patines nuevos|Un hermanito|La escribió un maestro mirando a sus alumnos mellados.
+c110|¿Qué animal ayuda a Papá Noel en Italia en la canción «Dominick»?|Un burrito|Una cabra|Un caballo|Un perro|Los renos no pueden con las colinas italianas.
+c111|¿Quién compuso «Las cuatro estaciones», con su famoso «Invierno»?|Antonio Vivaldi|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Joseph Haydn|En la música se oye castañetear los dientes y resbalar por el hielo.
+c112|¿Qué pieza con palmas cierra el Concierto de Año Nuevo de Viena?|Marcha Radetzky|Himno a la alegría|Bolero|Marcha turca|El público da palmas cuando el director lo indica.
+c113|¿Qué grupo grabó la canción de Nochevieja «Happy New Year»?|=|Aunque no lo parezca, la letra es bastante triste.
+c114|¿Quién escribió la letra de «Auld Lang Syne», que se canta a medianoche en Nochevieja?|Robert Burns|William Shakespeare|Oscar Wilde|Walter Scott|Es el poeta nacional de Escocia.
+c115|¿Qué instrumento suena en la «Danza del Hada de Azúcar» de Chaikovski?|La celesta|El órgano|El acordeón|El xilófono|El compositor la descubrió en París y lo mantuvo en secreto.
+c116|¿Cómo acaba «We Wish You a Merry Christmas and a Happy…»?|=|Después los cantores exigen pudin de higos.
+c117|¿Qué oficio tiene Olentzero, que trae los regalos en el País Vasco?|Carbonero|Pescador|Deshollinador|Herrero|Baja del monte con un saco y la cara tiznada de carbón.
+c118|¿Qué les hace a los niños dormidos el Apalpador, el gigante gallego?|Les palpa la barriga|Les hace cosquillas en los pies|Les hace trenzas|Les susurra cuentos|Comprueba si han comido bien y les deja castañas.
+c119|¿En qué vuela la Befana italiana?|En una escoba|En un ganso|En una alfombra|En un trineo|Entra en las casas por la chimenea.
+c120|¿Qué les deja la Befana a los niños traviesos?|Carbón|Una cebolla|Una piedra|Un calcetín desparejado|Hoy suele ser azúcar negro que se hace pasar por carbón.
+c121|¿Qué lleva Krampus a la espalda para llevarse a los niños malos?|Un cesto|Una jaula|Una tienda de campaña|Un barril de cerveza|También lleva cadenas, campanas y varas.
+c122|¿Qué día es la Krampusnacht, la Noche de Krampus?|El 5 de diciembre|El 31 de octubre|El 24 de diciembre|El 1 de enero|Es la víspera de San Nicolás.
+c123|¿En qué país acompaña a San Nicolás el sombrío Père Fouettard?|En Francia|En Noruega|En Grecia|En Chequia|Su nombre significa algo así como «Padre Azotador».
+c124|¿De qué país es Knecht Ruprecht, el ayudante de San Nicolás?|De Alemania|De España|De Dinamarca|De Rumanía|Les pregunta a los niños si saben rezar.
+c125|¿Qué lleva en la mano el Abuelo del Frío?|Un bastón mágico|Un tridente|Un laúd|Un reloj de arena|Según los cuentos, con él congela los ríos.
+c126|¿Quién es la patrona de la vista, que se celebra el 13 de diciembre?|Santa Lucía|Santa Bárbara|Santa Cecilia|Santa Inés|Su nombre viene del latín «lux», luz.
+c127|¿De qué isla era Santa Lucía, tan querida en Suecia?|De Sicilia|De Islandia|De Gotland|De Creta|Vivió en Siracusa.
+c128|¿Quién trae los regalos a los niños españoles el 6 de enero?|Los Reyes Magos|El Ratoncito Pérez|El Abuelo del Frío|El conejo de Pascua|La víspera recorren las ciudades en una colorida cabalgata.
+c129|¿Qué dejan los niños españoles por la noche para los camellos de los Reyes?|Agua|Chocolate|Empanadillas|Mantas calentitas|A los Reyes se les deja algo dulce o una copita.
+c130|¿Quién trae los regalos en Chequia?|=|Es el Niño Jesús; una campanilla anuncia su llegada.

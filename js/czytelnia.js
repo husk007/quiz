@@ -2,7 +2,7 @@
 import { podpis } from './podpis.js';
 import { esc, plural, store } from './ui.js';
 
-export const ILE = 36; // liczba gotowych artykułów; wpisuje ją npm run czytelnia
+export const ILE = 41; // liczba gotowych artykułów; wpisuje ją npm run czytelnia
 export const ileArtykulow = `${ILE} ${plural(ILE, 'artykuł', 'artykuły', 'artykułów')}`;
 
 let mapa = null; // podpis pytania -> { slug, tytul }

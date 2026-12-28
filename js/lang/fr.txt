@@ -39,7 +39,7 @@ a037|Quelle ville polonaise est la plus réputée pour son pain d’épices ?|=|
 a038|Qu’est-ce que la moczka de Silésie ?|Un dessert de pain d’épices et de fruits secs|Une serviette mouillée pour la carpe|Une soupe de têtes de carpe au lait|Une liqueur de sapin|On trempe le pain d’épices, par exemple dans du kompot ou de la bière brune, d’où son nom.
 a039|Avec quoi fait-on la siemieniotka, la soupe silésienne du réveillon ?|Des graines de chanvre|Des graines de courge|De la semoule|Des aiguilles de pin|On la sert avec des céréales. Pas de panique, c’est du chanvre agricole !
 a040|De qui la pavlova, dessert de Noël en Australie et en Nouvelle-Zélande, tient-elle son nom ?|D’une ballerine|D’une tsarine|D’une cosmonaute|Du chien de Pavlov|Anna Pavlova y a dansé dans les années 1920.
-a041|À quel homme politique associe-t-on le slogan polonais d’après-guerre « Une carpe sur chaque table du réveillon » ?|=|La carpe était bon marché et facile à élever : elle a vite conquis le réveillon.
+a041|À quel homme politique associe-t-on le slogan polonais d’après-guerre « Une carpe sur chaque table du réveillon » ?|Hilary Minc|Edward Gierek|Lech Wałęsa|Wojciech Jaruzelski|La carpe était bon marché et facile à élever : elle a vite conquis le réveillon.
 a042|Avec quoi les Tchèques mangent-ils le plus souvent la carpe de Noël ?|Une salade de pommes de terre|Des knedlíky à la confiture|Des frites au ketchup|Des pâtes au pavot|Avant Noël, en Tchéquie, les carpes se vendent dans la rue, à même la cuve.
 a043|Que sont les kūčiukai lituaniens ?|De petits biscuits dans du lait de pavot|Des raviolis au poisson|Des coqs fumés|Des chapeaux de chanteurs|On trempe ces petites billes dures dans l’« aguonpienas », un lait de graines de pavot.
 a044|Quel goût a le sucre d’orge classique, rouge et blanc ?|Menthe|Betterave|Banane|Cannelle|C’est aux États-Unis qu’il est le plus aimé : on l’accroche au sapin.
@@ -207,7 +207,7 @@ b005|Selon un proverbe polonais, si la Sainte-Barbe est sous l’eau, que nous r
 b006|Selon un proverbe polonais, au Nouvel An le jour s’allonge d’un…|saut de bélier|pas de lièvre|siècle entier|flanc de carpe|Après le solstice d’hiver, les jours rallongent d’abord très lentement.
 b007|Quels travailleurs fêtent la Barbórka en Pologne le 4 décembre ?|Les mineurs|Les boulangers|Les cheminots|Les facteurs|Sainte Barbe protège ceux qui font un métier dangereux.
 b008|Les rameaux de quel arbre met-on dans l’eau le 4 décembre pour qu’ils fleurissent à Noël ?|Du cerisier|Du pin|Du chêne|Du saule|Ce sont les rameaux de la Sainte-Barbe ; fleuris, ils annonçaient un mariage.
-b009|Lors de quelle soirée polonaise de divination, juste avant l’Avent, verse-t-on de la cire ?|=|On verse la cire dans l’eau froide, par tradition à travers un trou de serrure.
+b009|Lors de quelle soirée polonaise de divination, juste avant l’Avent, verse-t-on de la cire ?|Andrzejki|Zaduszki|Sobótki|Ostatki|On verse la cire dans l’eau froide, par tradition à travers un trou de serrure.
 b010|Où beaucoup de familles de la Pologne communiste gardaient-elles une carpe vivante avant Noël ?|Dans la baignoire|Dans la machine à laver|Sur le balcon|Dans l’aquarium|Et pour prendre un bain, il fallait faire la queue derrière le poisson.
 b011|De quel pays venaient par bateau les fameuses oranges de Noël de la Pologne communiste ?|De Cuba|De Finlande|De Mongolie|De RDA|Même les médias annonçaient l’approche du bateau d’agrumes.
 b012|Quelle chaîne polonaise diffuse « Maman, j’ai raté l’avion » chaque Noël ?|=|Le jour où elle y a renoncé, les téléspectateurs ont protesté.

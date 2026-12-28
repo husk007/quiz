@@ -52,6 +52,12 @@ jobs:
         env:
           LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
           FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Jedna gra w sześciu językach
+        if: ${{ !cancelled() }}
+        run: npm run e2e:jezyki
+        env:
+          LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
       - name: Świąteczna Czytelnia
         if: ${{ !cancelled() }}
         run: npm run e2e:czytelnia

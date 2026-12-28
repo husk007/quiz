@@ -36,6 +36,17 @@ W jednej grze żadne pytanie się nie powtarza. W kolejnych grach losowane są n
 
 Lista 800 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/questions.js`, `js/questions2.js` i `js/questions3.js`.
 
+## Języki
+
+Gra działa po polsku, angielsku, hiszpańsku, niemiecku, ukraińsku i francusku. Każdy telefon i telewizor ma własny język: gra bierze go z ustawień przeglądarki, a zmienić go można na stronie głównej, przy wpisywaniu imienia, w ustawieniach gry i w poczekalni. W jednej grze każdy może więc czytać to samo pytanie po swojemu, a czytanie na głos przechodzi na wybrany język. Czytelnia jest na razie tylko po polsku.
+
+Tłumaczenia poprawia się w katalogu `js/lang`, a przy każdej zmianie trzeba podbić `v=` w `index.html`:
+
+- `de.txt` (i podobnie pozostałe) to pytania, po jednym w wierszu: `numer|pytanie|odpowiedź|odpowiedź|odpowiedź|odpowiedź|ciekawostka`. Odpowiedzi stoją w tej samej kolejności co po polsku. Jeden znak `=` zamiast czterech odpowiedzi oznacza „takie same jak po polsku”. Prawda/fałsz: `numer|pytanie|ciekawostka`.
+- `de.js` to przyciski i komunikaty: po lewej tekst polski, po prawej tłumaczenie. `{0}` i `{1}` to miejsca na liczby i imiona.
+
+Gdy dojdzie nowe pytanie albo napis, `npm test` wskaże, czego brakuje w którym języku.
+
 ## Świąteczna Czytelnia
 
 Artykuły o świętach na podstawie pytań z quizu: https://husk007.github.io/quiz/czytelnia/. Po grze quiz podpowiada te, które pasują do pytań z rundy, najpierw do pomyłek.
@@ -68,6 +79,7 @@ npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
 npm run e2e:gram  # cała gra, w której mistrz też odpowiada
 npm run e2e:powrot  # pauza z kodem QR i powrót gracza
 npm run e2e:koniec  # zamykanie gry, ręczne i po 24 godzinach
+npm run e2e:jezyki  # jedna gra w sześciu językach
 npm run e2e:czytelnia  # spis, artykuły, „Posłuchaj” i odnośniki po grze
 npm run czytelnia  # składa strony Czytelni
 ```

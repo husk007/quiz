@@ -37,8 +37,8 @@ if (!LIVE) {
 export const pages = {};
 const browser = await chromium.launch();
 export const errors = [];
-export async function device(name, viewport, mobile = true) {
-  const ctx = await browser.newContext({ viewport, hasTouch: mobile, isMobile: mobile, locale: 'pl-PL' });
+export async function device(name, viewport, mobile = true, locale = 'pl-PL') {
+  const ctx = await browser.newContext({ viewport, hasTouch: mobile, isMobile: mobile, locale });
   const page = pages[name] = await ctx.newPage();
   page.on('pageerror', (e) => errors.push(`${name}: ${e.message}`));
   page.on('dialog', (d) => d.accept());

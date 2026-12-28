@@ -39,7 +39,7 @@ a037|Which Polish city is most famous for its gingerbread?|=|The best-known shap
 a038|What is Silesian moczka?|A gingerbread and dried fruit dessert|A wet towel for the carp|Carp-head soup with milk|Christmas tree liqueur|The gingerbread is soaked, for example in kompot or dark beer. The name means “soaked”.
 a039|What is siemieniotka, the Silesian Christmas Eve soup, made from?|Hemp seeds|Pumpkin seeds|Semolina|Pine needles|It is served with groats. Relax, it’s only the industrial kind of hemp!
 a040|Who was Pavlova, the popular Christmas dessert in Australia and New Zealand, named after?|A ballerina|A tsarina|A cosmonaut|Pavlov’s dog|Anna Pavlova danced there in the 1920s.
-a041|Which politician is linked with the post-war Polish slogan “A carp on every Christmas Eve table”?|=|Carp was cheap and easy to farm, so it quickly took over Christmas Eve after the war.
+a041|Which politician is linked with the post-war Polish slogan “A carp on every Christmas Eve table”?|Hilary Minc|Edward Gierek|Lech Wałęsa|Wojciech Jaruzelski|Carp was cheap and easy to farm, so it quickly took over Christmas Eve after the war.
 a042|What do Czechs most often eat with their Christmas carp?|Potato salad|Dumplings with jam|Chips with ketchup|Pasta with poppy seeds|Before Christmas, carp are sold straight from tubs in the street in Czechia.
 a043|What are Lithuanian kūčiukai?|Tiny biscuits in poppy milk|Fish dumplings|Smoked cockerels|Carollers’ hats|The hard little balls are dunked in “aguonpienas”, milk made from poppy seeds.
 a044|What flavour is the classic red-and-white candy cane?|Mint|Beetroot|Banana|Cinnamon|It’s most popular in the USA, where people hang them on the tree.
@@ -207,7 +207,7 @@ b005|A Polish proverb: if St Barbara’s Day is wet, what will Christmas bring?|
 b006|According to a Polish proverb, by New Year the day is longer by a…|ram’s leap|hare’s step|month of Sundays|carp’s side|After the winter solstice the days grow very slowly at first.
 b007|Which workers celebrate Barbórka in Poland on 4 December?|Miners|Bakers|Railway workers|Postmen|St Barbara protects people in dangerous jobs.
 b008|Twigs of which tree are put in water on 4 December so they bloom at Christmas?|Cherry|Pine|Oak|Willow|They’re St Barbara’s twigs; if they bloomed, a wedding was coming.
-b009|On which Polish fortune-telling night just before Advent do people pour wax?|=|Wax is poured into cold water, traditionally through a keyhole.
+b009|On which Polish fortune-telling night just before Advent do people pour wax?|Andrzejki|Zaduszki|Sobótki|Ostatki|Wax is poured into cold water, traditionally through a keyhole.
 b010|Where did many families in communist Poland keep a live carp before Christmas?|In the bath|In the washing machine|On the balcony|In the fish tank|If you wanted a bath, you had to queue behind the fish.
 b011|Which country shipped the famous Christmas oranges to communist Poland?|Cuba|Finland|Mongolia|East Germany|Even the news reported that a ship with citrus fruit was on its way.
 b012|Which Polish TV channel shows “Home Alone” every Christmas?|=|When it was once left out, viewers protested.

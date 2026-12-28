@@ -39,7 +39,7 @@ a037|¿Qué ciudad polaca es la más famosa por su pan de jengibre?|=|La forma m
 a038|¿Qué es la moczka de Silesia?|Un postre de pan de jengibre y frutos secos|Una toalla mojada para la carpa|Una sopa de cabezas de carpa con leche|Un licor de abeto|El pan de jengibre se remoja, por ejemplo, en compota o cerveza negra. De ahí el nombre.
 a039|¿Con qué se hace la siemieniotka, la sopa silesia de Nochebuena?|Con semillas de cáñamo|Con pipas de calabaza|Con sémola|Con agujas de pino|Se sirve con cereal cocido. Tranquilidad, ¡es cáñamo del legal!
 a040|¿De quién toma su nombre la pavlova, postre navideño de Australia y Nueva Zelanda?|De una bailarina|De una zarina|De una cosmonauta|Del perro de Pávlov|Anna Pávlova bailó allí en los años veinte.
-a041|¿Con qué político se relaciona el lema polaco de posguerra «Una carpa en cada mesa de Nochebuena»?|=|La carpa era barata y fácil de criar, así que conquistó enseguida la Nochebuena.
+a041|¿Con qué político se relaciona el lema polaco de posguerra «Una carpa en cada mesa de Nochebuena»?|Hilary Minc|Edward Gierek|Lech Wałęsa|Wojciech Jaruzelski|La carpa era barata y fácil de criar, así que conquistó enseguida la Nochebuena.
 a042|¿Con qué suelen comer los checos la carpa de Nochebuena?|Con ensalada de patata|Con dumplings y mermelada|Con patatas fritas y kétchup|Con pasta y amapola|Antes de Navidad, en Chequia las carpas se venden en la calle, directamente de la cuba.
 a043|¿Qué son los kūčiukai lituanos?|Galletitas en leche de amapola|Empanadillas de pescado|Gallos ahumados|Sombreros de cantores|Las bolitas duras se mojan en «aguonpienas», leche de semillas de amapola.
 a044|¿A qué sabe el clásico bastón de caramelo rojo y blanco?|A menta|A remolacha|A plátano|A canela|Donde más gusta es en EE. UU., y se cuelga del árbol.
@@ -207,7 +207,7 @@ b005|Según un refrán polaco, si Santa Bárbara viene con agua, ¿con qué vien
 b006|Según un refrán polaco, por Año Nuevo el día crece…|un salto de carnero|un paso de liebre|una eternidad|un lomo de carpa|Tras el solsticio de invierno, al principio los días se alargan muy despacio.
 b007|¿Qué trabajadores celebran en Polonia la Barbórka, el 4 de diciembre?|Los mineros|Los panaderos|Los ferroviarios|Los carteros|Santa Bárbara protege a quienes tienen trabajos peligrosos.
 b008|¿Ramas de qué árbol se ponen en agua el 4 de diciembre para que florezcan en Navidad?|De cerezo|De pino|De roble|De sauce|Son las ramas de Santa Bárbara; si florecían, habría boda.
-b009|¿En qué noche polaca de adivinación, justo antes del Adviento, se vierte cera?|=|La cera se echa en agua fría, por tradición a través del ojo de una llave.
+b009|¿En qué noche polaca de adivinación, justo antes del Adviento, se vierte cera?|Andrzejki|Zaduszki|Sobótki|Ostatki|La cera se echa en agua fría, por tradición a través del ojo de una llave.
 b010|¿Dónde guardaban muchas familias de la Polonia comunista la carpa viva antes de Navidad?|En la bañera|En la lavadora|En el balcón|En la pecera|Y para bañarse había que hacer cola detrás del pez.
 b011|¿De qué país llegaban en barco las famosas naranjas navideñas a la Polonia comunista?|De Cuba|De Finlandia|De Mongolia|De Alemania Oriental|Hasta las noticias avisaban de que se acercaba el barco con los cítricos.
 b012|¿Qué canal polaco emite «Solo en casa» cada Navidad?|=|Cuando una vez no la pusieron, los espectadores protestaron.

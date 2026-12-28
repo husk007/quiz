@@ -4,13 +4,14 @@
   "type": "module",
   "scripts": {
     "start": "node tests/server.js",
-    "test": "node --test tests/logic.test.js tests/czytelnia.test.js",
+    "test": "node --test tests/logic.test.js tests/czytelnia.test.js tests/jezyki.test.js",
     "e2e": "node tests/e2e.js",
     "e2e:gram": "node tests/e2e-play.js",
     "e2e:powrot": "node tests/e2e-back.js",
     "e2e:koniec": "node tests/e2e-close.js",
     "e2e:czytelnia": "node tests/e2e-read.js",
     "e2e:glos": "node tests/e2e-voice.js",
+    "e2e:jezyki": "node tests/e2e-lang.js",
     "czytelnia": "node tests/make-czytelnia.js",
     "lista": "node tests/make-list.js"
   },

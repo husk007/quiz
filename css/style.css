@@ -235,5 +235,5 @@ html,body{overscroll-behavior-y:none}
 .check small{display:block;font-weight:600;opacity:.85}
 
 /* wybór języka */
-.jezyk{display:flex;justify-content:flex-end;align-items:center;gap:.4rem;margin:0 0 .4rem}.wait .jezyk{justify-content:center;margin-top:.6rem}
-.jezyk select{border:2px solid #b9c8bd;border-radius:10px;padding:.3rem .5rem;background:var(--snow);color:var(--ink);font-size:1rem;font-weight:700}
+.jezyk,.home .jezyk{display:flex;justify-content:flex-end;align-items:center;gap:.4rem;margin:0 0 .4rem}.wait .jezyk{justify-content:center;margin-top:.6rem}
+.jezyk select{width:auto;border:2px solid #b9c8bd;border-radius:10px;padding:.3rem .5rem;background:var(--snow);color:var(--ink);font-size:1rem;font-weight:700}

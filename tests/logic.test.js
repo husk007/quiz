@@ -103,7 +103,7 @@ test('imiona i kody', () => {
 test('wszystkie pliki js i css mają w index.html ten sam numer wersji', () => {
   const root = new URL('../', import.meta.url);
   const html = readFileSync(new URL('index.html', root), 'utf8');
-  for (const f of readdirSync(new URL('js/', root))) assert.match(html, new RegExp(`js/${f.replace('.', '\\.')}\\?v=\\d+`), f);
+  for (const f of readdirSync(new URL('js/', root)).filter((x) => x.endsWith('.js'))) assert.match(html, new RegExp(`js/${f.replace('.', '\\.')}\\?v=\\d+`), f);
   assert.equal(new Set(html.match(/\?v=\d+/g)).size, 1);
 });
 

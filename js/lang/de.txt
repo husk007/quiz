@@ -39,7 +39,7 @@ a037|Welche polnische Stadt ist am bekanntesten für ihren Lebkuchen?|=|Die ber�
 a038|Was ist die schlesische Moczka?|Ein Dessert aus Lebkuchen und Trockenfrüchten|Ein nasses Handtuch für den Karpfen|Karpfenkopfsuppe mit Milch|Tannenlikör|Der Lebkuchen wird zum Beispiel in Kompott oder dunklem Bier eingeweicht, daher der Name.
 a039|Woraus kocht man die schlesische Heiligabendsuppe Siemieniotka?|Aus Hanfsamen|Aus Kürbiskernen|Aus Grieß|Aus Kiefernnadeln|Dazu gibt es Grütze. Keine Sorge, es ist Nutzhanf!
 a040|Nach wem ist Pavlova benannt, das Weihnachtsdessert in Australien und Neuseeland?|Nach einer Ballerina|Nach einer Zarin|Nach einer Kosmonautin|Nach dem Pawlowschen Hund|Anna Pawlowa tanzte dort in den 1920er-Jahren.
-a041|Mit welchem Politiker verbindet man die polnische Nachkriegsparole „Ein Karpfen auf jedem Heiligabendtisch“?|=|Karpfen war billig und leicht zu züchten, also eroberte er nach dem Krieg schnell den Heiligabend.
+a041|Mit welchem Politiker verbindet man die polnische Nachkriegsparole „Ein Karpfen auf jedem Heiligabendtisch“?|Hilary Minc|Edward Gierek|Lech Wałęsa|Wojciech Jaruzelski|Karpfen war billig und leicht zu züchten, also eroberte er nach dem Krieg schnell den Heiligabend.
 a042|Womit essen die Tschechen ihren Weihnachtskarpfen am liebsten?|Mit Kartoffelsalat|Mit Knödeln und Marmelade|Mit Pommes und Ketchup|Mit Mohnnudeln|Vor Weihnachten verkauft man Karpfen in Tschechien auf der Straße direkt aus dem Bottich.
 a043|Was sind litauische Kūčiukai?|Kleine Kekse in Mohnmilch|Teigtaschen mit Fisch|Geräucherte Hähne|Hüte der Sternsinger|Die harten Kügelchen tunkt man in „aguonpienas“, Milch aus Mohn.
 a044|Wonach schmeckt die klassische rot-weiße Zuckerstange?|Nach Pfefferminz|Nach Roter Bete|Nach Banane|Nach Zimt|Am beliebtesten ist sie in den USA, wo man sie an den Baum hängt.
@@ -207,7 +207,7 @@ b005|Ein polnisches Sprichwort: Ist Sankt Barbara nass, was bringt dann Weihnach
 b006|Laut einem polnischen Sprichwort ist der Tag zu Neujahr länger um einen…|Widdersprung|Hasenschritt|Sankt-Nimmerleins-Tag|Karpfenrücken|Nach der Wintersonnenwende werden die Tage anfangs nur ganz langsam länger.
 b007|Welche Berufsgruppe feiert in Polen am 4. Dezember die Barbórka?|Bergleute|Bäcker|Eisenbahner|Briefträger|Die heilige Barbara beschützt Menschen in gefährlichen Berufen.
 b008|Zweige welches Baums stellt man am 4. Dezember ins Wasser, damit sie an Weihnachten blühen?|Kirsche|Kiefer|Eiche|Weide|Das sind Barbarazweige; blühten sie, stand eine Hochzeit bevor.
-b009|An welchem polnischen Orakelabend kurz vor dem Advent gießt man Wachs?|=|Das Wachs gießt man in kaltes Wasser, traditionell durch ein Schlüsselloch.
+b009|An welchem polnischen Orakelabend kurz vor dem Advent gießt man Wachs?|Andrzejki|Zaduszki|Sobótki|Ostatki|Das Wachs gießt man in kaltes Wasser, traditionell durch ein Schlüsselloch.
 b010|Wo hielten viele Familien im kommunistischen Polen vor Weihnachten einen lebenden Karpfen?|In der Badewanne|In der Waschmaschine|Auf dem Balkon|Im Aquarium|Wer baden wollte, musste sich hinter dem Fisch anstellen.
 b011|Aus welchem Land kamen per Schiff die berühmten Weihnachtsorangen ins kommunistische Polen?|Aus Kuba|Aus Finnland|Aus der Mongolei|Aus der DDR|Sogar die Nachrichten meldeten, wenn ein Schiff mit Zitrusfrüchten nahte.
 b012|Welcher polnische Sender zeigt jedes Jahr an Weihnachten „Kevin – Allein zu Haus“?|=|Als er einmal darauf verzichtete, protestierten die Zuschauer.

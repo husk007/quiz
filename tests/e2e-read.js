@@ -164,8 +164,10 @@ await play(async () => {
   await karta.locator('.artykul h1', { hasText: dobry.tytul }).waitFor();
   await karta.locator('.obok a').first().click();
   await karta.locator('.artykul').waitFor();
-  await karta.click('#powrot');
-  await Promise.race([karta.waitForEvent('close'), karta.locator('#czeka').waitFor()]).catch(() => assert.ok(karta.isClosed()));
+  // karta potrafi zamknąć się, zanim Playwright dokończy kliknięcie; każdy inny błąd kliknięcia zostaje błędem
+  const zamknieta = karta.waitForEvent('close').then(() => true, () => false);
+  await karta.click('#powrot').catch(async (e) => { if (!/has been closed/.test(e.message) || !await zamknieta) throw e; });
+  await Promise.race([zamknieta, karta.locator('#czeka').waitFor().catch((e) => { if (!karta.isClosed()) throw e; })]);
   if (!karta.isClosed()) assert.match(karta.url(), /czytelnia/); // nie otworzyła tej samej gry po raz drugi
   await host.bringToFront();
   await host.click('#again');

@@ -31,7 +31,7 @@ Und im Garten blüht mitunter die **Christrose**. Manchmal sogar mitten aus dem 
 
 ## Fichte oder Tanne? Ein Schnellkurs
 
-Du stehst beim Weihnachtsbaumverkauf, es ist kalt, der Mann fragt: „Na, welcher soll's denn sein?“ Keine Panik.
+Du stehst beim Weihnachtsbaumverkauf, es ist kalt, der Mann fragt: „Na, welcher soll’s denn sein?“ Keine Panik.
 
 **Anfassen.** Die Tanne hat weiche, flache Nadeln. Die Fichte piekst in die Finger. Wenn du „Aua“ gesagt hast, ist es eine Fichte.
 

@@ -65,6 +65,7 @@ function strony(kod, pliki, v) {
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
 <link rel="stylesheet" href="${korzen}css/style.css?v=${v}">
 <link rel="stylesheet" href="${tu}czytelnia.css?v=${v}">
+<script async src="https://husk-labs.com/assets/tag.js"></script>
 <script type="module" src="${tu}czytelnia.js?v=${v}"></script>${glos ? `
 <script type="module" src="${tu}sluchaj.js?v=${v}"></script>` : ''}
 </head>

@@ -58,7 +58,7 @@ test('odnośniki i pliki na stronach istnieją i są względne', () => {
   for (const [f, html] of pliki) {
     if (!f.endsWith('.html')) continue;
     for (const [, cel] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
-      if (cel.startsWith('data:')) continue;
+      if (cel.startsWith('data:') || cel === 'https://husk-labs.com/assets/tag.js') continue; // wspólny skrypt reklam i statystyk
       assert.ok(!/^(\/|[a-z]+:)/i.test(cel), `${f}: ${cel} nie jest ścieżką względną`);
       const u = new URL(cel, new URL(f, ROOT));
       const plik = new URL(u.pathname.endsWith('/') ? 'index.html' : '', u);

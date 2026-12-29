@@ -75,7 +75,7 @@ test('odnośniki i pliki na stronach istnieją i są względne', () => {
 });
 
 test('teksty: pełna długość, śródtytuły, ramka, bez resztek znaczników', () => {
-  for (const a of ARTYKULY.filter(jestTresc)) {
+  for (const a of ARTYKULY.filter((a) => jestTresc(a))) {
     const { html, naglowki, dlugosc } = zMarkdown(readFileSync(new URL(`czytelnia/tresc/${a.slug}.md`, ROOT), 'utf8'));
     assert.ok(dlugosc >= 400, `${a.slug}: tylko ${dlugosc} słów`);
     assert.ok(naglowki.length >= 3, a.slug);

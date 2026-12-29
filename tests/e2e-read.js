@@ -6,7 +6,7 @@ import { jestTresc } from './make-czytelnia.js';
 import { serve } from './server.js';
 import { BY_TEXT, device, errors, extra, noFold, noOverflow, play, shot } from './stage.js';
 
-const gotowe = ARTYKULY.filter(jestTresc);
+const gotowe = ARTYKULY.filter((a) => jestTresc(a));
 const port = (+process.env.PORT || 8090) + 2;
 const serwer = await serve(port, '/quiz/');
 const base = `http://localhost:${port}/quiz/`;

@@ -2,7 +2,7 @@
 //   npm run e2e:czytelnia   (te same zmienne co w tests/e2e.js: LIVE, FLAKY, SHOTS, PORT)
 import assert from 'node:assert/strict';
 import { ARTYKULY, rozwin } from '../czytelnia/dane.js';
-import { jestTresc } from './make-czytelnia.js';
+import { GOTOWE, jestTresc } from './make-czytelnia.js';
 import { serve } from './server.js';
 import { BY_TEXT, device, errors, extra, noFold, noOverflow, play, shot } from './stage.js';
 
@@ -26,7 +26,7 @@ await play(async () => {
   assert.equal(await karty.count(), gotowe.length);
   await noOverflow(p, 'spis treści');
   await shot(p, 'czyt-spis');
-  await p.fill('#szukaj', 'balwan'); // bez polskich znaków
+  await p.fill('#szukaj', 'balwan, '); // bez polskich znaków, za to z przecinkiem
   assert.equal(await p.locator('.karty li:visible', { hasText: 'Bałwan pod lupą' }).count(), 1);
   await p.fill('#szukaj', 'qwerty');
   await p.locator('#pusto').waitFor();
@@ -110,6 +110,53 @@ await play(async () => {
   await s.keyboard.press('Tab');
   assert.equal(await s.locator('.skok:focus').count(), 1); // klawiaturą najpierw „Przejdź do treści”
   console.log('✓ „Posłuchaj”: kolejność, pauza, tempo i brak polskiego głosu');
+
+  // Pozostałe języki: ze strony głównej do spisu, szukanie, wszystkie artykuły na małym ekranie, głos i zmiana języka
+  const KODY = { en: 'en-GB', es: 'es-MX', de: 'de-DE', uk: 'uk-UA', fr: 'fr-FR' };
+  assert.deepEqual([...GOTOWE].sort(), ['pl', ...Object.keys(KODY)].sort());
+  await Promise.all(Object.entries(KODY).map(async ([k, kod]) => {
+    const { ART, KAT, NAPISY } = await import(`../czytelnia/lang/${k}.js`);
+    const x = await device(`Czytelnik ${k}`, SMALL, true, kod), nieMa = [];
+    x.on('response', (r) => { if (r.status() >= 400) nieMa.push(r.url()); });
+    await x.addInitScript(glosnik, kod);
+    await x.goto(base);
+    await x.click('.shelf');
+    await x.waitForURL(`**/quiz/czytelnia/${k}/`);
+    assert.equal(await x.locator('html').getAttribute('lang'), k);
+    await noOverflow(x, `${k}: spis treści`);
+    await shot(x, `czyt-${k}-spis`);
+    const widoczne = x.locator('.karty li:visible');
+    assert.equal(await widoczne.count(), gotowe.length);
+    await x.click(`.kat button[data-kat="${KAT.Europa}"]`);
+    assert.equal(await widoczne.count(), gotowe.filter((a) => a.kategoria === 'Europa').length);
+    await x.click('.kat button[data-kat=""]');
+    await x.fill('#szukaj', ART.islandia[0]);
+    assert.equal(await widoczne.locator('a[href="islandia.html"]').count(), 1);
+    for (const a of gotowe) {
+      await x.goto(`${base}czytelnia/${k}/${a.slug}.html`);
+      assert.equal(await x.locator('.artykul h1').textContent(), ART[a.slug][0]);
+      await noOverflow(x, `${k}: ${a.slug}`);
+    }
+    await x.goto(`${base}czytelnia/${k}/islandia.html`);
+    await shot(x, `czyt-${k}-artykul`);
+    await x.click('#graj');
+    assert.ok(ART.islandia[0].startsWith(await x.evaluate(() => speechSynthesis.log[0].t)));
+    assert.equal(await x.evaluate(() => speechSynthesis.mowi.lang), kod);
+    const dlugosci = await x.evaluate(() => {
+      while (speechSynthesis.mowi) speechSynthesis.dalej();
+      return speechSynthesis.log.map((w) => w.t.length);
+    });
+    assert.ok(Math.max(...dlugosci) < 400, `${k}: za długi kawałek: ${Math.max(...dlugosci)}`);
+    assert.ok((await x.locator('#graj').textContent()).includes(NAPISY.posluchaj));
+    // przełącznik prowadzi do tego samego artykułu, a wybór obowiązuje też w grze
+    await x.click('.jezyki [data-jezyk="pl"]');
+    await x.locator('.artykul h1', { hasText: 'Islandia: trzynastu łobuzów i kot' }).waitFor();
+    await x.click('#powrot');
+    await x.locator('h1', { hasText: 'Świąteczny quiz' }).waitFor();
+    assert.deepEqual(nieMa, []);
+    await x.context().close();
+  }));
+  console.log('✓ Czytelnia w pięciu pozostałych językach');
 
   // Gra z ręcznie wybranymi pytaniami: rozdział przy ciekawostce i artykuły na koniec
   const [dobry, zly] = ['snieg', 'islandia'].map((s) => ARTYKULY.find((a) => a.slug === s));

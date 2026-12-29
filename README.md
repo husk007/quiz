@@ -38,7 +38,7 @@ Lista 800 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Tr
 
 ## Języki
 
-Gra działa po polsku, angielsku, hiszpańsku, niemiecku, ukraińsku i francusku. Każdy telefon i telewizor ma własny język: gra bierze go z ustawień przeglądarki, a zmienić go można na stronie głównej, przy wpisywaniu imienia, w ustawieniach gry i w poczekalni. W jednej grze każdy może więc czytać to samo pytanie po swojemu, a czytanie na głos przechodzi na wybrany język. Czytelnia jest na razie tylko po polsku.
+Gra działa po polsku, angielsku, hiszpańsku, niemiecku, ukraińsku i francusku. Każdy telefon i telewizor ma własny język: gra bierze go z ustawień przeglądarki, a zmienić go można na stronie głównej, przy wpisywaniu imienia, w ustawieniach gry i w poczekalni. W jednej grze każdy może więc czytać to samo pytanie po swojemu, a czytanie na głos przechodzi na wybrany język. Czytelnia też ma wszystkie sześć języków.
 
 Tłumaczenia poprawia się w katalogu `js/lang`, a przy każdej zmianie trzeba podbić `v=` w `index.html`:
 
@@ -54,7 +54,8 @@ Artykuły o świętach na podstawie pytań z quizu: https://husk007.github.io/qu
 - `czytelnia/dane.js`: tytuły, zajawki, słowa do wyszukiwarki i przydział wszystkich 800 pytań.
 - `czytelnia/tresc/<slug>.md`: teksty. Działają akapity, `## śródtytuł`, `**mocno**`, `*kursywa*` i ramka: `> **Tytuł**`, a w następnym wierszu `> treść`.
 - `npm run czytelnia` składa z tego gotowe strony. Artykuł bez pliku z tekstem nie pojawia się ani w spisie, ani w quizie.
-
+- `czytelnia/tresc/<język>/<slug>.md`: tłumaczenia tekstów, z tą samą liczbą śródtytułów, akapitów i ramek co po polsku.
+- `czytelnia/lang/<język>.js`: napisy na stronach Czytelni, nazwy tematów oraz tytuły, zajawki i słowa do wyszukiwarki. Język pojawia się na stronie dopiero wtedy, gdy ma komplet artykułów.
 - `czytelnia/sluchaj.js`: przycisk „Posłuchaj”. Czyta głosem wbudowanym w urządzenie, bez dodatkowych usług.
 
 Nowe pytanie w quizie trzeba dopisać do artykułu w `dane.js`; pilnuje tego `npm test`.

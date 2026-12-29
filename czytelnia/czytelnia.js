@@ -10,7 +10,7 @@ if (pole) {
   const jezyk = document.documentElement.lang, formy = $('#ile').dataset.formy.split('|');
   const ile = (n) => `${n} ${formy[(formy.length > 2 ? ['one', 'few'] : ['one']).indexOf(new Intl.PluralRules(jezyk).select(n))] ?? formy.at(-1)}`;
   const pokaz = () => {
-    const slowa = proste(pole.value).split(/\s+/).filter(Boolean);
+    const slowa = proste(pole.value).split(/[^\p{L}\p{N}]+/u).filter(Boolean); // w spisie słowa są bez znaków przestankowych
     let n = 0;
     for (const k of karty) {
       k.hidden = !((!kat || k.dataset.kat === kat) && slowa.every((s) => k.dataset.szukaj.includes(s)));

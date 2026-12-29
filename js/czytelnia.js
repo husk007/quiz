@@ -4,7 +4,7 @@ import { podpis } from './podpis.js';
 import { esc, store } from './ui.js';
 
 export const ILE = 41; // liczba gotowych artykułów; wpisuje ją npm run czytelnia
-const JEZYKI_CZYTELNI = ['pl']; // te języki mają wszystkie artykuły; wpisuje je npm run czytelnia
+const JEZYKI_CZYTELNI = ['pl', 'en', 'es', 'de', 'uk', 'fr']; // te języki mają wszystkie artykuły; wpisuje je npm run czytelnia
 export const jestCzytelnia = () => ILE > 0 && JEZYKI_CZYTELNI.includes(jezyk);
 export const adresCzytelni = () => (jezyk === 'pl' ? 'czytelnia/' : `czytelnia/${jezyk}/`);
 export const ileArtykulow = ile(ILE, 'artykuly');

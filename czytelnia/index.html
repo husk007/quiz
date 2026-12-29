@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,9 +11,9 @@
 <meta property="og:locale" content="pl_PL">
 <title>Świąteczna Czytelnia | Świąteczna Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=14">
-<link rel="stylesheet" href="czytelnia.css?v=14">
-<script type="module" src="czytelnia.js?v=14"></script>
+<link rel="stylesheet" href="../css/style.css?v=15">
+<link rel="stylesheet" href="czytelnia.css?v=15">
+<script type="module" src="czytelnia.js?v=15"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -21,11 +21,12 @@
 <nav class="gora"><a href="../">← Świąteczny quiz</a></nav>
 <main class="spis-tresci" id="tresc" tabindex="-1">
 <header><h1>Świąteczna Czytelnia</h1><p>Tradycje z całego świata, opowiedziane tak, jak się je opowiada przy stole. Ułożone według zegara Wigilii: od budzika, przez pierwszą gwiazdkę, po powrót z pasterki.</p></header>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/">Français</a></nav>
 <search class="filtry" hidden>
 <label for="szukaj">Szukaj</label><input id="szukaj" type="search" placeholder="np. karp, Islandia, Kevin" autocomplete="off">
 <div class="kat" role="group" aria-label="Temat"><button type="button" data-kat="" aria-pressed="true">Wszystkie</button><button type="button" data-kat="Polska" aria-pressed="false">Polska</button><button type="button" data-kat="Kuchnia" aria-pressed="false">Kuchnia</button><button type="button" data-kat="Europa" aria-pressed="false">Europa</button><button type="button" data-kat="Świat" aria-pressed="false">Świat</button><button type="button" data-kat="Postacie i Mikołaj" aria-pressed="false">Postacie i Mikołaj</button><button type="button" data-kat="Historia" aria-pressed="false">Historia</button><button type="button" data-kat="Przyroda i nauka" aria-pressed="false">Przyroda i nauka</button><button type="button" data-kat="Muzyka" aria-pressed="false">Muzyka</button><button type="button" data-kat="Film i książka" aria-pressed="false">Film i książka</button></div>
 </search>
-<p class="ile" id="ile" role="status">41 artykułów</p>
+<p class="ile" id="ile" role="status" data-formy="artykuł|artykuły|artykułów">41 artykułów</p>
 <ul class="karty">
 <li data-kat="Przyroda i nauka" data-szukaj="balwan pod lupa szesc ramion przezroczyste krysztalki skrzypienie pod butem i balwanica wyzsza od bloku snieg balwan platki sniegu lod igloo mroz szron przyroda i nauka budzik czy napadalo snieg wcale nie jest bialy szesc ramion i ani jednego sobowtora dzwieki zimy skrzyp i cisza szyba z epoki przed plastikowymi oknami dom ze sniegu w ktorym jest cieplej olympia krolowa balwanow wyposazenie standardowe a jesli ktos tego wszystkiego nie znosi"><a href="snieg.html"><span class="pora"><b>6:30</b> Budzik. Czy napadało?</span><h2>Bałwan pod lupą</h2><p>Sześć ramion, przezroczyste kryształki, skrzypienie pod butem i bałwanica wyższa od bloku.</p><span class="meta">Przyroda i nauka · 3 min czytania</span></a></li>
 <li data-kat="Polska" data-szukaj="karp w wannie kevin w telewizji kolejka po szynke pomarancze z kuby i pytanie kto u was nosi prezenty gwiazdor aniolek czy dzieciatko prl kolejki pomarancze kuba karp gwiazdor aniolek dzieciatko polsat wosp kulig rozga polska karp zajmuje lazienke karp lokator tymczasowy kolejka jako forma zycia towarzyskiego kto w koncu przynosi te prezenty rozga w wersji premium szlachecki korek na drodze a potem przyszedl kevin tradycje z ktorych mozna byc dumnym"><a href="prl.html"><span class="pora"><b>7:15</b> Karp zajmuje łazienkę</span><h2>Karp w wannie, Kevin w telewizji</h2><p>Kolejka po szynkę, pomarańcze z Kuby i pytanie, kto u was nosi prezenty: Gwiazdor, Aniołek czy Dzieciątko.</p><span class="meta">Polska · 4 min czytania</span></a></li>

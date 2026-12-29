@@ -3,13 +3,13 @@ const pasek = document.querySelector('.sluchaj'), mowa = window.speechSynthesis;
 if (pasek && mowa && window.SpeechSynthesisUtterance) {
   const [graj, stop, tempo] = ['#graj', '#stop', '#tempo'].map((s) => pasek.querySelector(s));
   const napis = pasek.querySelector('#graj span'), ikona = pasek.querySelector('#graj i'), uwaga = document.querySelector('#glos');
-  const BRAK = 'To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę.';
-  const BLAD = 'Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce.';
+  const { brak: BRAK, blad: BLAD, posluchaj, pauza: napisPauza, wznow } = pasek.dataset;
+  const jezyk = document.documentElement.lang, GLOSY = { pl: 'pl-PL', en: 'en-GB', es: 'es-ES', de: 'de-DE', uk: 'uk-UA', fr: 'fr-FR' };
 
   // Czytamy po kawałku, bo długie teksty niektóre przeglądarki urywają w połowie.
   const kawalki = [];
   for (const el of document.querySelectorAll('.artykul h1, .lead, article h2, article > p, .ramka > *')) {
-    const zdania = el.textContent.trim().replace(/([.!?…][”")]*)\s+(?=[\p{Lu}„])/gu, '$1\n').split('\n');
+    const zdania = el.textContent.trim().replace(/([.!?…](?:\s?[”“»")])*)\s+(?=[\p{Lu}„“«¿¡])/gu, '$1\n').split('\n');
     let t = '';
     for (const z of zdania) {
       if (t && t.length + z.length > 160) { kawalki.push({ el, t }); t = ''; }
@@ -19,9 +19,9 @@ if (pasek && mowa && window.SpeechSynthesisUtterance) {
   }
 
   let nr = 0, stan = 'stop', bieg = 0, teraz = null, straz = 0, mowi = null; // mowi: bez odwołania Chrome potrafi zgubić zdarzenie końca
-  const polski = () => {
-    const pl = mowa.getVoices().filter((g) => /^pl\b/i.test(g.lang.replace('_', '-')));
-    return pl.find((g) => g.localService) || pl[0];
+  const mojGlos = () => {
+    const moje = mowa.getVoices().filter((g) => g.lang.toLowerCase().split(/[-_]/)[0] === jezyk);
+    return moje.find((g) => g.localService) || moje[0];
   };
   const widac = (el) => { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; };
   const zaznacz = (el) => {
@@ -36,7 +36,7 @@ if (pasek && mowa && window.SpeechSynthesisUtterance) {
   };
   const ustaw = (s) => {
     stan = s;
-    napis.textContent = s === 'gra' ? 'Pauza' : s === 'pauza' ? 'Wznów' : 'Posłuchaj';
+    napis.textContent = s === 'gra' ? napisPauza : s === 'pauza' ? wznow : posluchaj;
     ikona.textContent = s === 'gra' ? '⏸' : '▶';
     stop.hidden = s === 'stop';
     pasek.classList.toggle('dziala', s !== 'stop');
@@ -49,10 +49,10 @@ if (pasek && mowa && window.SpeechSynthesisUtterance) {
 
   const czytaj = () => {
     if (nr >= kawalki.length) return koniec();
-    const moj = ++bieg, { el, t } = kawalki[nr], glos = polski();
+    const moj = ++bieg, { el, t } = kawalki[nr], glos = mojGlos();
     const nadal = (f) => (e) => { if (moj === bieg) f(e); };
     mowi = new SpeechSynthesisUtterance(t);
-    mowi.lang = 'pl-PL';
+    mowi.lang = glos?.lang.replace('_', '-') || GLOSY[jezyk];
     if (glos) mowi.voice = glos;
     mowi.rate = +tempo.value;
     mowi.onstart = nadal(() => clearTimeout(straz));
@@ -64,14 +64,14 @@ if (pasek && mowa && window.SpeechSynthesisUtterance) {
     zaznacz(el);
     ustaw('gra');
     clearTimeout(straz);
-    straz = setTimeout(nadal(() => blad(polski() ? BLAD : BRAK)), 6000);
+    straz = setTimeout(nadal(() => blad(mojGlos() ? BLAD : BRAK)), 6000);
     mowa.speak(mowi);
   };
 
   graj.onclick = () => {
     uwaga.hidden = true;
     if (stan === 'gra') return pauza();
-    if (mowa.getVoices().length && !polski()) return blad(BRAK);
+    if (mowa.getVoices().length && !mojGlos()) return blad(BRAK);
     mowa.cancel();
     czytaj();
   };

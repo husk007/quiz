@@ -7,9 +7,10 @@ const pole = $('#szukaj');
 if (pole) {
   const karty = [...document.querySelectorAll('.karty li')], tematy = [...document.querySelectorAll('.kat button')];
   let kat = '';
-  const ile = (n) => `${n} ${n === 1 ? 'artykuł' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'artykuły' : 'artykułów'}`;
+  const jezyk = document.documentElement.lang, formy = $('#ile').dataset.formy.split('|');
+  const ile = (n) => `${n} ${formy[(formy.length > 2 ? ['one', 'few'] : ['one']).indexOf(new Intl.PluralRules(jezyk).select(n))] ?? formy.at(-1)}`;
   const pokaz = () => {
-    const slowa = proste(pole.value).split(/\s+/).filter(Boolean);
+    const slowa = proste(pole.value).split(/[^\p{L}\p{N}]+/u).filter(Boolean); // w spisie słowa są bez znaków przestankowych
     let n = 0;
     for (const k of karty) {
       k.hidden = !((!kat || k.dataset.kat === kat) && slowa.every((s) => k.dataset.szukaj.includes(s)));
@@ -35,6 +36,9 @@ if (pole) {
   $('.filtry').hidden = false;
   zAdresu();
 }
+
+// Zmiana języka w Czytelni zmienia go też w grze.
+for (const a of document.querySelectorAll('[data-jezyk]')) a.onclick = () => { try { localStorage.setItem('husk-jezyk', a.dataset.jezyk); } catch { /* tryb prywatny */ } };
 
 // ---------- artykuł ----------
 const toc = $('.toc');

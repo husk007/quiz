@@ -62,3 +62,6 @@ summary{cursor:pointer;font-weight:800;padding:.8rem 0}
 
 /* zegar Wigilii */
 .pora{margin:0;color:#1b6b40;font-weight:700;line-height:1.3}.pora b{display:inline-block;margin-right:.35rem;padding:.05rem .5rem;border-radius:8px;background:var(--fir);color:var(--gold);font-weight:800}
+.jezyki{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.2rem .9rem;margin:0 0 1rem}
+.jezyki a,.jezyki b{padding:.5rem .1rem;color:var(--fir);font-weight:700}.jezyki b{text-decoration:none;font-weight:900}
+.spis-tresci .jezyki{justify-content:flex-start}.spis-tresci .jezyki a,.spis-tresci .jezyki b{color:var(--snow)}

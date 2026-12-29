@@ -1,7 +1,7 @@
 // Strona główna i wybór roli: prowadzący, gracz albo telewizor
-import { jezyk, t, wyborJezyka } from './i18n.js';
+import { t, wyborJezyka } from './i18n.js';
 import { app, credit, lights, snow, store, $ } from './ui.js';
-import { ILE, ileArtykulow } from './czytelnia.js';
+import { adresCzytelni, ileArtykulow, jestCzytelnia } from './czytelnia.js';
 import { cleanCode, timeLeft } from './logic.js';
 
 snow();
@@ -32,7 +32,7 @@ else {
     </form>
     <hr>
     <button class="btn gold big" id="host">${running ? t`Wróć do swojej gry` : t`Załóż grę`}</button>
-    ${ILE && jezyk === 'pl' ? `<a class="shelf" href="czytelnia/"><b>📖 ${t`Świąteczna Czytelnia`}</b><small>${t`Poczytaj o tradycjach z całego świata`} · ${ileArtykulow}</small></a>` : ''}
+    ${jestCzytelnia() ? `<a class="shelf" href="${adresCzytelni()}"><b>📖 ${t`Świąteczna Czytelnia`}</b><small>${t`Poczytaj o tradycjach z całego świata`} · ${ileArtykulow}</small></a>` : ''}
     ${credit}</main>`;
   if (back) $('#comeback').onclick = () => go({ g: back });
   $('#host').onclick = () => go({ host: 1 });

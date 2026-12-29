@@ -4,10 +4,12 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { QUESTIONS } from '../js/questions.js';
 import { czytajPytania } from '../js/i18n.js';
+import { MAPA } from '../js/czytelnia-mapa.js';
+import { podpis } from '../js/podpis.js';
 import { base, device, extra, noFold, noOverflow, play, shot } from './stage.js';
 
 const JEZYK = {};
-for (const k of ['en', 'es', 'de', 'uk', 'fr']) JEZYK[k] = { napisy: (await import(`../js/lang/${k}.js`)).NAPISY, pytania: czytajPytania(readFileSync(new URL(`../js/lang/${k}.txt`, import.meta.url), 'utf8')) };
+for (const k of ['en', 'es', 'de', 'uk', 'fr']) JEZYK[k] = { napisy: (await import(`../js/lang/${k}.js`)).NAPISY, tytuly: (await import(`../js/lang/${k}-tytuly.js`)).TYTULY, pytania: czytajPytania(readFileSync(new URL(`../js/lang/${k}.txt`, import.meta.url), 'utf8')) };
 const T = (k, s) => (k === 'pl' ? s : JEZYK[k].napisy[s]);
 /** Pytanie z bazy, jakie widać na ekranie w danym języku. */
 const zEkranu = (k, tresc) => QUESTIONS.find((q) => (k === 'pl' ? q.q : JEZYK[k].pytania.get(q.id).q) === tresc);
@@ -15,6 +17,11 @@ const wJezyku = (k, q) => {
   if (k === 'pl') return q;
   const p = JEZYK[k].pytania.get(q.id);
   return { ...q, q: p.q, note: p.note, options: q.type === 'tf' ? q.options.map((o) => T(k, o)) : p.options.length ? p.options : q.options };
+};
+/** Tytuł artykułu, do którego należy pytanie, w danym języku. */
+const tytul = (k, q) => {
+  const [slug, pl] = MAPA.find(([, , podpisy]) => podpisy.split(' ').includes(podpis(q.q)));
+  return k === 'pl' ? pl : JEZYK[k].tytuly[slug];
 };
 const text = (p, sel) => p.locator(sel).first().textContent();
 const glosnik = (kod) => {
@@ -96,6 +103,7 @@ await play(async () => {
       await p.locator('.result h2').waitFor();
       await p.getByText(wJezyku(k, q).note).first().waitFor();
       assert.ok((await text(p, '.result h2')).includes(T(k, 'Dobrze! +{0} pkt').split('{0}')[0].trim()), `${k}: dobra odpowiedź nieuznana`);
+      await p.locator('.chapter', { hasText: tytul(k, q) }).waitFor();
       await noOverflow(p, `${k}: wynik ${q.id}`);
       await shot(p, `jezyk-${k}-wynik${nr}`);
     }
@@ -113,6 +121,13 @@ await play(async () => {
     await p.locator('.end').waitFor();
     await noOverflow(p, `${k}: koniec`);
     await shot(p, `jezyk-${k}-koniec`);
+  }
+  for (const [k, p] of Object.entries(G)) {
+    const polecany = p.locator('.reads a').first();
+    await polecany.waitFor();
+    const href = await polecany.getAttribute('href'), slug = href.match(/([\w-]+)\.html/)[1];
+    assert.ok(href.startsWith(k === 'pl' ? 'czytelnia/' : `czytelnia/${k}/`), `${k}: ${href}`);
+    if (k !== 'pl') assert.equal(await polecany.textContent(), JEZYK[k].tytuly[slug]);
   }
   await noFold(tv, 'TV: koniec');
   // zmiana języka w trakcie zabawy nie gubi gracza

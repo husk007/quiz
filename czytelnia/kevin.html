@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js i czytelnia/tresc/. -->
+<!-- Plik składany automatycznie (npm run czytelnia). Zmieniaj czytelnia/dane.js, czytelnia/tresc/ i czytelnia/lang/. -->
 <html lang="pl">
 <head>
 <meta charset="utf-8">
@@ -11,10 +11,10 @@
 <meta property="og:locale" content="pl_PL">
 <title>Kevin: raport z włamania | Świąteczna Czytelnia</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
-<link rel="stylesheet" href="../css/style.css?v=14">
-<link rel="stylesheet" href="czytelnia.css?v=14">
-<script type="module" src="czytelnia.js?v=14"></script>
-<script type="module" src="sluchaj.js?v=14"></script>
+<link rel="stylesheet" href="../css/style.css?v=15">
+<link rel="stylesheet" href="czytelnia.css?v=15">
+<script type="module" src="czytelnia.js?v=15"></script>
+<script type="module" src="sluchaj.js?v=15"></script>
 </head>
 <body class="czytelnia">
 <a class="skok" href="#tresc">Przejdź do treści</a>
@@ -25,7 +25,7 @@
 <h1>Kevin: raport z włamania</h1>
 <p class="lead">Kto, jak, czym i dlaczego woda po goleniu piecze. Akta sprawy McCallisterów.</p>
 <p class="meta">4 min czytania · Łączy 24 pytania z quizu</p>
-<div class="sluchaj" role="group" aria-label="Czytanie na głos" hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
+<div class="sluchaj" role="group" aria-label="Czytanie na głos" data-posluchaj="Posłuchaj" data-pauza="Pauza" data-wznow="Wznów" data-brak="To urządzenie nie ma polskiego głosu. Dodaj go w ustawieniach telefonu (szukaj: „zamiana tekstu na mowę” albo „treść mówiona”) i odśwież stronę." data-blad="Nie udało się uruchomić czytania. Spróbuj jeszcze raz albo otwórz stronę w innej przeglądarce." hidden><button type="button" class="btn" id="graj"><i aria-hidden="true">▶</i> <span>Posłuchaj</span></button><button type="button" class="btn ghost" id="stop" hidden>Stop</button><label>Tempo <select id="tempo"><option value="0.8">wolniej</option><option value="1" selected>zwykłe</option><option value="1.25">szybciej</option><option value="1.5">bardzo szybko</option></select></label></div>
 <p class="uwaga" id="glos" role="alert" hidden></p>
 <details class="toc"><summary>W tym artykule</summary><ol><li><a href="#ustalenia-wstepne-gdzie-sa-wszyscy">Ustalenia wstępne: gdzie są wszyscy</a></li><li><a href="#podejrzani-harry-i-marv">Podejrzani: Harry i Marv</a></li><li><a href="#dowody-rzeczowe">Dowody rzeczowe</a></li><li><a href="#swiadek-matka">Świadek: matka</a></li><li><a href="#recydywa-nowy-jork">Recydywa: Nowy Jork</a></li><li><a href="#ekipa-za-kamera">Ekipa za kamerą</a></li><li><a href="#wniosek-koncowy">Wniosek końcowy</a></li></ol></details>
 <article>
@@ -63,6 +63,7 @@
 <p class="hint" id="czeka" role="status" hidden>Gra czeka w poprzedniej karcie. Tę możesz po prostu zamknąć.</p>
 <nav class="obok" aria-label="Inne artykuły"><a class="prev" rel="prev" href="srodkowa-wschodnia.html"><small>Poprzedni</small>Złote prosię i but przez ramię</a><a class="next" rel="next" href="rosliny.html"><small>Następny</small>Jemioła to pasożyt, a i tak się całujemy</a></nav>
 <p class="spis"><a href="./">Wszystkie artykuły</a></p>
+<nav class="jezyki" aria-label="Język"><span aria-hidden="true">🌐</span><b lang="pl" aria-current="true">Polski</b><a lang="en" hreflang="en" data-jezyk="en" href="en/kevin.html">English</a><a lang="es" hreflang="es" data-jezyk="es" href="es/kevin.html">Español</a><a lang="de" hreflang="de" data-jezyk="de" href="de/kevin.html">Deutsch</a><a lang="uk" hreflang="uk" data-jezyk="uk" href="uk/kevin.html">Українська</a><a lang="fr" hreflang="fr" data-jezyk="fr" href="fr/kevin.html">Français</a></nav>
 <footer class="credit">Wykonanie: <img class="on-light" src="../img/husk-lockup-dark.svg" alt="huSk"><img class="on-dark" src="../img/husk-lockup-light.svg" alt="huSk"><span class="at">@husk</span></footer>
 </main>
 </div>

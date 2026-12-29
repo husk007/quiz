@@ -43,7 +43,7 @@ export const points = (ms, total, slow = false) =>
   500 + (slow ? 0 : Math.round((500 * (1 - Math.min(Math.max(ms, 0), total) / total)) / 10) * 10);
 
 /** Ile trwa spokojne przeczytanie tekstu na głos (z zapasem na wolniejszy głos). */
-export const czasCzytania = (tekst) => 1500 + tekst.length * 80;
+export const czasCzytania = (tekst) => 1500 + tekst.length * 95;
 
 /** Ranking malejąco; remis = to samo miejsce (1, 1, 3). */
 export function rank(players) {

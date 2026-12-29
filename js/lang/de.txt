@@ -1,0 +1,801 @@
+# id|Frage|Antworten in der Reihenfolge der polnischen Basis ("=" wie auf Polnisch)|Wusstest du?
+a001|Wie viele Gerichte gehören traditionell auf den polnischen Heiligabendtisch?|=|Zwölf, wie die Apostel und die Monate des Jahres.
+a002|Worauf wartet man in Polen, bevor man sich an Heiligabend zu Tisch setzt?|Auf den ersten Stern|Auf den ersten Schnee|Auf das Glockenläuten|Auf den Vollmond|Das erinnert an den Stern von Bethlehem.
+a003|Was legt man in Polen traditionell unter die Tischdecke an Heiligabend?|Heu|Mehl|Lorbeerblätter|Die Rechnung für den Karpfen|Das Heu erinnert an die Krippe, in der Jesus lag.
+a004|Für wen bleibt am polnischen Heiligabendtisch ein Platz frei?|Für einen unerwarteten Gast|Für den Briefträger|Für ein Rentier|Für das jüngste Kind|Früher war der Platz auch für die Seelen der verstorbenen Vorfahren gedacht.
+a005|Um wie viel Uhr beginnt traditionell die Pasterka, die polnische Christmette?|Um Mitternacht|Um 18 Uhr|Um 20 Uhr|Um 5 Uhr morgens|Sie erinnert an die Hirten, die in Bethlehem wachten.
+a006|Was können Tiere nach polnischem Volksglauben in der Heiligen Nacht?|Mit menschlicher Stimme sprechen|Fliegen|In die Zukunft sehen|Unsichtbar werden|Sie zu belauschen brachte allerdings Unglück!
+a007|Was vom Heiligabendtisch stecken Polen ins Portemonnaie, damit das Geld nicht ausgeht?|Eine Karpfenschuppe|Eine Teigtasche aus der Suppe|Einen Pflaumenkern|Ein Mohnkorn|Die Schuppe sieht aus wie eine Münze und soll Geld anlocken.
+a008|Seit welchem Jahr ist Heiligabend in Polen gesetzlicher Feiertag?|=|Das Gesetz wurde Ende 2024 beschlossen.
+a009|Wer bringt in Großpolen traditionell die Geschenke?|Der Sternmann (Gwiazdor)|Das Christkind|Ein Engelchen|Die Weihnachtskartoffel|Früher kam er im Schafspelz und fragte die Kinder nach ihren Gebeten.
+a010|Wer bringt in Oberschlesien traditionell die Geschenke an Heiligabend?|Das Christkind|Der Sternmann|Das Schneeflöckchen|Der Berggeist Skarbnik|Das Christkind bringt auch in Tschechien und der Slowakei die Geschenke.
+a011|An wessen Denkmal auf dem Krakauer Hauptmarkt werden jedes Jahr die Wettbewerbskrippen gezeigt?|Adam Mickiewicz, dem Dichter|Nikolaus Kopernikus|Józef Piłsudski|Dem Wawel-Drachen|Der Wettbewerb findet seit 1937 am ersten Donnerstag im Dezember statt.
+a012|Die Türme welcher Kirche sind am häufigsten Vorbild für Krakauer Krippen?|Der Marienkirche|Des Gnesener Doms|Der Kirche Wang|Der Basilika in Licheń|Die ersten bauten im Winter arbeitslose Maurer.
+a013|In welchem Jahr kam die Krakauer Krippenkunst auf die UNESCO-Liste des immateriellen Kulturerbes?|=|Es war der erste polnische Eintrag auf dieser Liste.
+a014|Was war im alten Polen eine podłaźniczka?|Eine an der Decke hängende Baumspitze|Eine festliche Pilzsuppe|Ein Stiefel für Geschenke|Eine nächtliche Schlittenfahrt|Sie hing kopfüber und war in Südpolen die Vorläuferin des Weihnachtsbaums.
+a015|Wer ist der Turoń, der mit den polnischen Sternsingern umherzieht?|Ein gehörntes Wesen mit klapperndem Maul|Ein böser König|Ein betrunkener Hirte|Ein Engel mit Trompete|Der Turoń fiel in Ohnmacht und wurde wiederbelebt, als Zeichen für die erwachende Natur.
+a016|Womit bewarf man sich früher in polnischen Kirchen am Stephanstag, dem 26. Dezember?|Mit Hafer|Mit Schneebällen|Mit Nüssen|Mit Oblaten|Das erinnerte an die Steinigung des Heiligen und wünschte eine gute Ernte. Manchmal flogen auch Erbsen!
+a017|Wofür steht C+M+B, mit Kreide an die Tür geschrieben, nach der bekannten Deutung?|Christus segne dieses Haus|Christbaum, Maria und Bethlehem|Caspar mag Bratwurst|Chor, Musik und Besinnung|Lateinisch: Christus Mansionem Benedicat. Andere lesen darin die Namen der Heiligen Drei Könige.
+a018|Seit welchem Jahr ist der Dreikönigstag in Polen wieder arbeitsfrei?|=|1960 wurde der freie 6. Januar abgeschafft und kam nach über 50 Jahren zurück.
+a019|Bis zu welchem Tag singt man in Polen traditionell Weihnachtslieder?|Bis zum 2. Februar|Bis zum 31. Dezember|Bis zum 6. Januar|Bis Ostern|Am 2. Februar ist Lichtmess, die Darstellung des Herrn.
+a020|Was sind in Polen die Roraty?|Adventsmessen im Morgengrauen|Weihnachtliche Teigtaschen|Schlittenrennen|Strohschmuck|Der Name stammt vom lateinischen Gesang „Rorate caeli“.
+a021|Wie viele Kerzen hat ein klassischer Adventskranz?|=|Eine für jeden Adventssonntag.
+a022|Woraus macht man die polnische Weihnachtsoblate?|Aus Mehl und Wasser|Aus Mehl und Eiern|Aus Reis und Milch|Aus Zucker und Hefe|Ohne Hefe, Salz und Zucker.
+a023|Für wen war die bunte Weihnachtsoblate traditionell gedacht?|Für die Tiere|Für die Kinder|Für den Pfarrer|Für die Schwiegermutter|Die Bauern brachten sie den Kühen und Pferden.
+a024|Wie heißt das polnische Sternsingerspiel, in dem der Tod einen bösen König köpft?|=|Neben Herodes treten unter anderem Engel, Teufel und Tod auf.
+a025|Woraus bereitet man die traditionelle Kutia zu?|Weizen, Mohn und Honig|Grütze, Pilze und Zwiebeln|Reis, Hering und Rosinen|Käse, Vanille und Butter|Eine Leckerei aus dem Osten, auch in der Ukraine und Belarus beliebt.
+a026|Was schwimmt an Heiligabend im polnischen Barszcz, der Rote-Bete-Suppe?|„Öhrchen“|„Näschen“|„Fingerchen“|„Bauchnäbelchen“|Die Teigtaschen in Ohrenform, uszka, sind mit Pilzen gefüllt.
+a027|Woraus macht man in Polen das Kompott z suszu?|Aus Trockenobst|Aus getrockneten Pilzen|Aus Heu|Aus frischen Zitronen|Getrocknete Pflaumen, Äpfel und Birnen, oft mit Raucharoma.
+a028|Welches Fast Food ist in Japan der Weihnachtshit?|Brathähnchen von KFC|Der Hotdog von IKEA|Pizza Hawaii|Döner|Die Kampagne „Kentucky zu Weihnachten“ startete 1974. Bestellt wird Wochen vorher.
+a029|Aus welcher Stadt kommt der italienische Panettone?|Aus Mailand|Aus Neapel|Aus Palermo|Aus Venedig|Verona hat seinen eigenen Kuchen: den sternförmigen Pandoro.
+a030|Welche deutsche Stadt ist für den bekanntesten Christstollen berühmt?|Dresden|Hamburg|Köln|Berlin|Einmal im Jahr backt Dresden einen Riesenstollen, der mehrere Tonnen wiegt.
+a031|Woran erinnert der französische Weihnachtskuchen Bûche de Noël?|An ein Holzscheit|An den Eiffelturm|An einen Schneemann|An den Stiefel vom Weihnachtsmann|Er spielt auf den Brauch an, zu Weihnachten ein großes Scheit im Kamin zu verbrennen.
+a032|Was versteckten die Briten traditionell im Weihnachtspudding?|Eine Silbermünze|Den Ring der Schwiegermutter|Einen Knopf der Königin|Einen Rentierzahn|Wer die Münze fand, sollte Glück haben. Und hoffentlich einen guten Zahnarzt.
+a033|Was ist der skandinavische Lutefisk?|In Lauge eingelegter Trockenfisch|Hering in Schokolade|Rentiersuppe|Fischschnaps|Heraus kommt ein gallertartiger Fisch mit… einmaligem Geruch.
+a034|Worin gärt die grönländische Spezialität Kiviak, mehrere hundert kleine Vögel?|In einer Robbenhaut|In einem Bierfass|In einem Iglu|In einem Gummistiefel|Die zugenähte Robbe liegt einige Monate unter Steinen. Guten Appetit!
+a035|Wie viele Desserts gibt es in der Provence traditionell an Heiligabend?|=|Sie stehen für Jesus und die zwölf Apostel. Man muss jedes probieren!
+a036|Was muss man im dänischen Reisdessert Risalamande finden, um etwas zu gewinnen?|Eine ganze Mandel|Einen goldenen Ring|Eine Bohne|Einen Legostein|Schlaue Dänen verstecken die Mandel in der Backe, damit die anderen weiteressen.
+a037|Welche polnische Stadt ist am bekanntesten für ihren Lebkuchen?|=|Die berühmteste Form heißt Katarzynka, „Kathrinchen“.
+a038|Was ist die schlesische Moczka?|Ein Dessert aus Lebkuchen und Trockenfrüchten|Ein nasses Handtuch für den Karpfen|Karpfenkopfsuppe mit Milch|Tannenlikör|Der Lebkuchen wird zum Beispiel in Kompott oder dunklem Bier eingeweicht, daher der Name.
+a039|Woraus kocht man die schlesische Heiligabendsuppe Siemieniotka?|Aus Hanfsamen|Aus Kürbiskernen|Aus Grieß|Aus Kiefernnadeln|Dazu gibt es Grütze. Keine Sorge, es ist Nutzhanf!
+a040|Nach wem ist Pavlova benannt, das Weihnachtsdessert in Australien und Neuseeland?|Nach einer Ballerina|Nach einer Zarin|Nach einer Kosmonautin|Nach dem Pawlowschen Hund|Anna Pawlowa tanzte dort in den 1920er-Jahren.
+a041|Mit welchem Politiker verbindet man die polnische Nachkriegsparole „Ein Karpfen auf jedem Heiligabendtisch“?|Hilary Minc|Edward Gierek|Lech Wałęsa|Wojciech Jaruzelski|Karpfen war billig und leicht zu züchten, also eroberte er nach dem Krieg schnell den Heiligabend.
+a042|Womit essen die Tschechen ihren Weihnachtskarpfen am liebsten?|Mit Kartoffelsalat|Mit Knödeln und Marmelade|Mit Pommes und Ketchup|Mit Mohnnudeln|Vor Weihnachten verkauft man Karpfen in Tschechien auf der Straße direkt aus dem Bottich.
+a043|Was sind litauische Kūčiukai?|Kleine Kekse in Mohnmilch|Teigtaschen mit Fisch|Geräucherte Hähne|Hüte der Sternsinger|Die harten Kügelchen tunkt man in „aguonpienas“, Milch aus Mohn.
+a044|Wonach schmeckt die klassische rot-weiße Zuckerstange?|Nach Pfefferminz|Nach Roter Bete|Nach Banane|Nach Zimt|Am beliebtesten ist sie in den USA, wo man sie an den Baum hängt.
+a045|Wie heißt der scharfe Hühnereintopf, den man in Äthiopien zu Weihnachten isst?|=|Man isst ihn nach langem Fasten mit Injera, einem säuerlichen Fladenbrot.
+a046|Welcher Fisch regiert in Portugal den Heiligabendtisch?|Stockfisch aus Kabeljau|Karpfen|Thunfisch aus der Dose|Forelle|Es heißt, die Portugiesen hätten 365 Rezepte für Bacalhau.
+a047|Was ist Zimt eigentlich?|Baumrinde|Eine Graswurzel|Ein gemahlener Samen|Eine getrocknete Blüte|Eine Zimtstange ist die gerollte, getrocknete Innenrinde des Zimtbaums.
+a048|Woher kommt piernik, das polnische Wort für Lebkuchen?|Von „pierny“, also pfeffrig|Von „pierze“, Federn|Von „pierwsza gwiazdka“, dem ersten Stern|Von einem Bäcker namens Piernik|Im Altpolnischen hieß „pierny“ scharf und würzig.
+a049|Wie viele freche Weihnachtskerle (Yule Lads) besuchen die Kinder in Island?|=|Sie heißen zum Beispiel Löffellecker, Türzuschlager und Wurststibitzer.
+a050|Wen frisst der isländischen Sage nach die Weihnachtskatze?|Wer keine neuen Kleider bekommen hat|Wer seinen Fisch nicht gegessen hat|Wer beim Singen falsche Töne trifft|Wer einen Hund hat|Deshalb sind Socken in Island ein lebensrettendes Geschenk.
+a051|Was schenken sich Isländer an Heiligabend, um den Abend damit zu verbringen?|Bücher|Pizza|Welpen|Vulkanpuzzles|Das nennt sich Jólabókaflóð, die „Weihnachtsbücherflut“.
+a052|Was macht der katalanische Klotz Caga Tió, wenn Kinder ihn mit Stöcken schlagen?|Er „kackt“ Geschenke|Er singt Weihnachtslieder|Er wird zum Weihnachtsbaum|Er flieht in den Wald|Vorher füttern ihn die Kinder und decken ihn zu, damit er nicht friert.
+a053|Was macht der Caganer, eine versteckte Figur in katalanischen Krippen?|Er verrichtet sein Geschäft|Er klaut das Gold|Er schläft unter der Krippe|Er macht Fotos|Er soll eine gute Ernte bringen. Heute gibt es ihn mit den Gesichtern von Politikern und Fußballern.
+a054|Worauf fahren die Leute in Caracas vor Weihnachten zur Frühmesse?|Auf Rollschuhen|Auf Eseln|Auf Wasserskiern|Auf Rollern|Dafür werden manche Straßen sogar für Autos gesperrt.
+a055|Was tragen die walisischen Sänger mit der Mari Lwyd von Haus zu Haus?|Einen Pferdeschädel am Stock|Ein lebendes Schaf|Eine Kirchenglocke|Einen Riesenlauch|Sie liefern sich mit den Hausbewohnern ein Reimduell, um hineinzukommen.
+a056|Welcher ungewöhnliche Baumschmuck bringt in der Ukraine Glück?|Ein Spinnennetz|Knoblauch|Ein Hufeisen|Eine Gabel|Die Legende erzählt von einer armen Witwe, deren Baum die Spinnen schmückten.
+a057|Wie heißt der gehörnte Begleiter des Nikolaus im Alpenraum, der unartige Kinder erschreckt?|=|Krampusse laufen in der Nacht vor dem 6. Dezember mit Glocken und Ketten umher.
+a058|Wer bringt italienischen Kindern am Dreikönigstag Süßes?|Die Hexe Befana|Pinocchio|Die Wölfin von Rom|Der Papst|Befana fliegt auf dem Besen und lässt den Unartigen Kohle da, heute meist aus Zucker.
+a059|Was verstecken Norweger nach altem Brauch an Heiligabend?|Die Besen|Die Skier|Die Löffel|Die Socken|Damit Hexen und böse Geister sie nicht stehlen.
+a060|Was ist dem riesigen Strohbock im schwedischen Gävle schon oft passiert?|Er ist abgebrannt|Elche haben ihn gefressen|Er trieb nach Finnland davon|Er gewann eine Wahl|Der Bock steht dort seit 1966 und wurde dutzende Male angezündet, verbotenerweise.
+a061|Wen sehen Millionen Schweden jeden Heiligabend um 15 Uhr im Fernsehen?|Donald Duck|Pippi Langstrumpf|Kevin allein zu Haus|Den König in der Sauna|Das ist seit 1960 Tradition, und das ganze Land kann die Dialoge auswendig.
+a062|Wohin gehen Finnen traditionell an Heiligabend, um sich zu entspannen und zu reinigen?|In die Sauna|Zum Zahnarzt|Ins Kino|Auf den Schießstand|Nach den Menschen, so glaubte man, nutzten die Geister der Ahnen die Sauna.
+a063|In welchem Monat beginnt auf den Philippinen die Weihnachtszeit?|Im September|Im November|Im Dezember|Im Juli|Gefeiert wird in allen Monaten, die auf „-ber“ enden.
+a064|Was spielt man bei den mexikanischen Las Posadas nach?|Die Herbergssuche von Maria und Josef|Den Kampf vom Weihnachtsmann mit Krampus|Den Flug der Rentiere|Den Karpfenfang|Die Umzüge dauern neun Abende, vom 16. bis 24. Dezember.
+a065|Aus welchem Gemüse schnitzt man am 23. Dezember im mexikanischen Oaxaca Figuren?|Aus Rettichen|Aus Kürbissen|Aus Auberginen|Aus Blumenkohl|Die Nacht der Rettiche gibt es seit 1897.
+a066|Wofür stehen die sieben Zacken der traditionellen mexikanischen Piñata?|Für die sieben Todsünden|Für die sieben Weltwunder|Für die sieben Zwerge|Für die sieben Wochentage|Die Piñata zu zerschlagen heißt, die Sünde zu besiegen, und die Süßigkeiten sind der Lohn.
+a067|Womit kommt Sinterklaas der Tradition nach jedes Jahr in die Niederlande?|Mit dem Schiff aus Spanien|Mit dem Rad aus Belgien|Mit dem Schlitten aus Lappland|Mit dem Ballon aus Frankreich|Seine Ankunft wird im Fernsehen übertragen.
+a068|Wer ist das Schneemädchen (Snegurotschka) für Väterchen Frost?|Seine Enkelin|Seine Frau|Seine Mutter|Seine Chefin|Zusammen bringen sie die Geschenke zu Neujahr.
+a069|Was schmückt man in Griechenland außer dem Baum traditionell mit Lichtern?|Ein Boot|Einen Esel|Eine Säule|Ein Olivenfass|Die Weihnachtsboote ehren den heiligen Nikolaus, den Schutzpatron der Seeleute.
+a070|Was finden Briten im Knallbonbon und setzen es sich auf den Kopf?|Eine Papierkrone|Eine Badekappe|Ein Rentiergeweih|Eine Perücke|Drin steckt auch ein garantiert schlechter Witz.
+a071|Wie heißt der 26. Dezember in Großbritannien?|=|Der Name kommt wohl von den Schachteln mit Gaben für Dienstboten und Arme.
+a072|Welche Jahreszeit herrscht in Australien an Weihnachten?|Sommer|Winter|Frühling|Herbst|Viele Australier feiern mit einem Grillfest am Strand.
+a073|Zu welchem Staat gehört die Weihnachtsinsel im Indischen Ozean?|Zu Australien|Zu Finnland|Zu Spanien|Zu Japan|Sie heißt so, weil man sie am 25. Dezember 1643 entdeckte.
+a074|Wofür ist die Weihnachtsinsel berühmt?|Für die Wanderung von Millionen roter Krabben|Für wilde Rentiere|Für eine Christbaumkugelfabrik|Für ewigen Schnee|Man baut ihnen sogar eigene Brücken über die Straßen.
+a075|Was ist Heiligabend für viele junge Japaner?|Ein romantisches Date wie am Valentinstag|Ein Putztag|Ein Totenfest|Ein Tag des Schweigens|Beliebt ist auch Erdbeertorte mit Sahne.
+a076|Welche Frucht schenkt man in China an Heiligabend, weil ihr Name wie „Frieden“ klingt?|Einen Apfel|Eine Banane|Eine Wassermelone|Eine Litschi|„Píngguǒ“ heißt Apfel, und Heiligabend heißt „Píng’ān Yè“, friedliche Nacht.
+a077|Wann feiert man in Äthiopien Weihnachten?|Am 7. Januar|Am 25. Dezember|Am 1. November|Am 14. Februar|Das Fest heißt Genna, genau wie ein Spiel, das an Hockey erinnert.
+a078|Was warfen ledige Tschechinnen an Heiligabend über die Schulter, um zu sehen, ob sie heiraten?|Einen Schuh|Einen Karpfen|Einen Topf|Einen Verlobten|Zeigte die Spitze zur Tür, war die Hochzeit nah.
+a079|Welche Postleitzahl hat der Weihnachtsmann in Kanada?|=|Die kanadische Post antwortet Kindern in vielen Sprachen.
+a080|Welcher rot blühende Baum ist Neuseelands „Weihnachtsbaum“?|Pohutukawa|Eukalyptus|Baobab|Mammutbaum|Er blüht genau im Dezember, mitten im Sommer.
+a081|In welcher Sprache heißt „Hyvää joulua“ „Frohe Weihnachten“?|Auf Finnisch|Auf Ungarisch|Auf Türkisch|Auf Hawaiianisch|„Joulu“ ist mit dem skandinavischen „jul“ verwandt.
+a082|Wo hört man den Weihnachtsgruß „Mele Kalikimaka“?|Auf Hawaii|In Griechenland|In Kenia|In Finnland|Das ist „Merry Christmas“, an hawaiianische Laute angepasst.
+a083|Wer verteilt jedes Jahr das Friedenslicht von Bethlehem in Polen?|Die Pfadfinder|Die Feuerwehr|Die Schornsteinfeger|Die Briefträger|Das Licht aus der Geburtsgrotte reist über Wien zu Pfadfindern in vielen Ländern.
+a084|Was trägt das Mädchen, das in Schweden am 13. Dezember die heilige Lucia spielt, auf dem Kopf?|Einen Kranz mit Kerzen|Einen Wikingerhelm|Einen Korb Heringe|Ein Elchgeweih|Dazu isst man Safrangebäck, die Lussekatter.
+a085|Aus welchem Land bekommt London jedes Jahr den Weihnachtsbaum für den Trafalgar Square?|Aus Norwegen|Aus Kanada|Aus Polen|Aus der Schweiz|Seit 1947 ist er ein Dank für die Hilfe im Zweiten Weltkrieg.
+a086|Wer stellte der Überlieferung nach 1223 in Greccio die erste lebende Krippe auf?|Franz von Assisi|Leonardo da Vinci|Der heilige Nikolaus|Kolumbus|Mit echtem Ochsen und echtem Esel.
+a087|In welchem Krieg feierten feindliche Soldaten spontan zusammen und sangen Weihnachtslieder?|Im Ersten Weltkrieg|Im Trojanischen Krieg|In den Napoleonischen Kriegen|Im Amerikanischen Bürgerkrieg|Beim Weihnachtsfrieden von 1914 wurde stellenweise sogar gekickt.
+a088|Was lasen die Astronauten von Apollo 8 an Heiligabend 1968 in der Mondumlaufbahn vor?|Das Buch Genesis|Eine Weihnachtsgeschichte|Die Anleitung der Landefähre|Einen Brief an den Weihnachtsmann|Hunderte Millionen Menschen verfolgten die Übertragung.
+a089|Welche Melodie spielten die Astronauten von Gemini 6 im Dezember 1965 im All?|Jingle Bells|Stille Nacht|Last Christmas|Den Trauermarsch|Mundharmonika und Glöckchen hatten sie eingeschmuggelt. Vorher meldeten sie ein „Objekt, das vom Pol kommt“.
+a090|Wer verbot im 17. Jahrhundert in Boston das Weihnachtsfest?|Die Puritaner|Piraten|Die Ureinwohner|Der König von Frankreich|Von 1659 bis 1681 kostete Feiern 5 Schilling Strafe.
+a091|Was stand in der ersten SMS, verschickt am 3. Dezember 1992?|Merry Christmas|Hello World|Wo bist du?|Kauf den Karpfen|Der Ingenieur Neil Papworth schickte sie von einem Computer.
+a092|In welchem Land erschien 1843 die erste kommerzielle Weihnachtskarte?|In Großbritannien|In den USA|In Russland|In China|Henry Cole bestellte sie, weil er mit dem Beantworten der Briefe nicht hinterherkam.
+a093|Wer wurde am 25. Dezember 800 in Rom zum Kaiser gekrönt?|Karl der Große|Julius Cäsar|Napoleon|Mieszko I. von Polen|Papst Leo III. krönte ihn.
+a094|Wessen Mitarbeiter schmückte 1882 als Erster einen Weihnachtsbaum mit elektrischen Lichtern?|Der von Thomas Edison|Der von Albert Einstein|Der von Henry Ford|Der von Steve Jobs|Edward Johnson hängte 80 rote, weiße und blaue Birnchen auf.
+a095|Aus welchem Land kommen die gläsernen Christbaumkugeln?|Aus Deutschland|Aus Japan|Aus Mexiko|Aus Ägypten|Seit dem 19. Jahrhundert wurden sie in Lauscha in Thüringen geblasen.
+a096|Warum riefen Kinder 1955 plötzlich bei der US-Luftverteidigung wegen des Weihnachtsmanns an?|Wegen einer falschen Telefonnummer in der Werbung|Weil der Schlitten abgeschossen wurde|Wegen eines Scherzes des Präsidenten|Weil der Weihnachtsmann Pilot war|Heute „verfolgt“ NORAD den Schlitten jedes Jahr auf dem Radar.
+a097|Wie hieß das altrömische Fest im Dezember, bei dem Herren ihre Sklaven bedienten?|Saturnalien|Olympiade|Bacchanalien|Kolosseum|Die Römer machten sich dabei auch kleine Geschenke.
+a098|Welcher große Gelehrte wurde nach julianischem Kalender am 25. Dezember 1642 geboren?|Isaac Newton|Nikolaus Kopernikus|Charles Darwin|Galileo Galilei|Nach heutigem Kalender war es schon der 4. Januar 1643.
+a099|Wofür erfand man 1939 das Rentier Rudolph?|Für ein Heftchen, das ein Kaufhaus verschenkte|Für Futterwerbung|Für einen Kriegsfilm|Für eine Streichholzschachtel|Robert L. May schrieb es für die Kette Montgomery Ward.
+a100|Durch wen wollten die kommunistischen Behörden Polens den Nikolaus ersetzen?|Durch Väterchen Frost|Durch den Zwerg Hałabała|Durch Lolek und Bolek|Durch General Schnee|Väterchen Frost kam zu den Weihnachtsfeiern der Betriebe.
+a101|Aus welchem Land stammt der Adventskalender?|Aus Deutschland|Aus Spanien|Aus Kanada|Aus Italien|Vorher machten Familien Kreidestriche an die Tür oder zündeten Kerzen an.
+a102|In welchem Land erklang „Stille Nacht“ zum ersten Mal?|In Österreich|In Deutschland|In Polen|In Frankreich|Das war an Heiligabend 1818 in Oberndorf bei Salzburg.
+a103|Welches Instrument begleitete die Uraufführung von „Stille Nacht“?|Eine Gitarre|Eine Orgel|Eine Geige|Ein Dudelsack|Der Text ist vom Priester Joseph Mohr, die Melodie von Franz Xaver Gruber.
+a104|Wer schrieb den Text des polnischen Weihnachtslieds „Bóg się rodzi“ („Gott wird geboren“)?|=|Das Lied entstand 1792.
+a105|Das polnische Lied „Bóg się rodzi“ beginnt: „Gott wird geboren, die Macht…“ Was tut sie?|erzittert|tobt|schmilzt|lacht|Auf Polnisch „truchleje“: Sie erstarrt vor Angst.
+a106|Welches Weihnachtslied zitierte Chopin in seinem Scherzo h-Moll?|Lulajże, Jezuniu (Schlaf, kleines Jesulein)|Dzisiaj w Betlejem (Heute in Bethlehem)|Przybieżeli do Betlejem (Sie eilten nach Bethlehem)|Jingle Bells|Das ruhige Zitat steht im Kontrast zum stürmischen Rest.
+a107|Wie viele Pferde ziehen den Schlitten in „Jingle Bells“?|Eins|Zwei|Vier|Acht Rentiere|„In a one-horse open sleigh“, also ein Einspänner.
+a108|Wer singt die meistverkaufte Version von „White Christmas“?|=|Sie ist eine der meistverkauften Singles aller Zeiten.
+a109|Welche Band nahm „Last Christmas“ auf?|=|Es singt George Michael, der das Lied selbst schrieb und produzierte.
+a110|Wann hat die geliebte Person in „Last Christmas“ das geschenkte Herz weggegeben?|Schon am nächsten Tag|Nach einer Woche|An Silvester|Nach vierzehn Tagen, mit Kassenbon|„But the very next day, you gave it away“.
+a111|Wer singt „All I Want for Christmas Is You“?|=|Das Lied von 1994 kehrt jeden Dezember in die Charts zurück.
+a112|Wer eilte im polnischen Lied „Przybieżeli do Betlejem“ nach Bethlehem?|Hirten|Ritter|Radfahrer|Köche|Und dann spielten sie dem Kind fröhlich auf der Leier.
+a113|Ein polnisches Weihnachtslied beginnt: „In der Stille der Nacht breitet sich … aus“. Was?|eine Stimme|ein Geruch|das Eis|ein Brautpaar|„Steht auf, ihr Hirten, Gott wird euch geboren!“
+a114|Das polnische Lied „Dzisiaj w Betlejem“ („Heute in Bethlehem“) singt von einer frohen… was?|Nachricht|Familie|Magd|Stunde|Die Nachricht, dass „die reine Jungfrau einen Sohn geboren hat“.
+a115|Was tut in einem polnischen Lied die dunkle Nacht im strahlenden Glanz, wenn Christus geboren wird?|sie watet|sie spaziert|sie süßt|sie stinkt|Die Engel freuen sich derweil und singen bis in den Himmel.
+a116|Von der Polonaise zur Krönung welches Königs soll das Lied „W żłobie leży“ stammen?|Władysław IV.|Mieszko II.|Kasimir der Große|Bolesław der Tapfere|Den Text schreibt man dem Prediger Piotr Skarga zu.
+a117|In einem Lied der polnischen Berge ist das Jesuskind „so winzig klein wie…“ was?|ein Fäustling|ein Würstchen|ein Sternchen|ein Mäuschen|Papst Johannes Paul II. sang es besonders gern.
+a118|In einem polnischen Lied weint das Jesuskind vor Kälte, denn die Mutter gab ihm kein… was?|Kleidchen|Deckchen|Spielzeug|Liedchen|Danach deckt die Mutter es mit einem Zipfel ihres Kopftuchs zu.
+a119|Aus welchem Land stammt die Melodie von „Carol of the Bells“?|Aus der Ukraine|Aus Schottland|Aus den USA|Aus Schweden|Es ist „Schtschedryk“ von Mykola Leontowytsch.
+a120|Von welchem Vogel handelt das ukrainische Original „Schtschedryk“?|Von einer Schwalbe|Von einer Eule|Von einem Storch|Von einem Truthahn|Die Schwalbe verheißt dem Hausherrn Wohlstand. Glocken kommen im Original gar nicht vor!
+a121|Was gibt es am ersten Tag in „The Twelve Days of Christmas“?|Ein Rebhuhn im Birnbaum|Fünf goldene Ringe|Zwei Tauben|Ein Paar Socken|Am Ende wird es richtig voll: 12 Trommler!
+a122|Wer nahm den Hit „Feliz Navidad“ auf?|=|Das Lied von 1970 hat nur ein paar verschiedene Textzeilen.
+a123|Für die Hungeropfer welchen Landes wurde 1984 „Do They Know It’s Christmas?“ aufgenommen?|Äthiopien|Indien|Brasilien|Mongolei|Bei Band Aid sangen unter anderem Bono, Sting und George Michael.
+a124|Welche polnische Band wurde mit „Jest taki dzień“ („Es gibt so einen Tag“) bekannt?|=|Die Musik schrieb Seweryn Krajewski.
+a125|Die polnische Werbung welches Getränks machte den Satz „Weihnachten rückt immer näher“ berühmt?|Coca-Cola|Trockenobstkompott|Orangenlimonade|Tee|Seit Jahren kommen mit dem Lied die leuchtenden Trucks.
+a126|Wer singt „Driving Home for Christmas“?|=|Die Idee kam ihm im Stau auf dem Heimweg.
+a127|Von welchem Wort stammt „kolęda“, polnisch für Weihnachtslied?|Vom lateinischen „calendae“|Vom englischen „cold“|Vom deutschen „Kohl“|Vom griechischen „kolos“|„Calendae“ hieß bei den Römern der erste Tag des Monats.
+a128|Wohin flog die Familie, die Kevin im ersten „Kevin – Allein zu Haus“ vergaß?|Nach Paris|Nach London|Nach Florida|Nach Rom|Die Mutter merkt es erst im Flugzeug: „KEVIN!“
+a129|Wer zeigt Kevin in „Kevin – Allein in New York“ im Plaza Hotel den Weg?|=|Trump gehörte damals das Hotel.
+a130|In welchem Gebäude spielt „Stirb langsam“?|Nakatomi Plaza|Empire State Building|Big Ben|Warschauer Kulturpalast|Seit Jahren wird gestritten, ob das ein Weihnachtsfilm ist.
+a131|Wer stahl den Bewohnern von Whoville das Weihnachtsfest?|Der Grinch|Gargamel|Shrek|Krampus|Dr. Seuss erfand ihn 1957.
+a132|Was passiert laut „Ist das Leben nicht schön?“, wenn ein Glöckchen klingelt?|Ein Engel bekommt seine Flügel|Jemand lügt|Es beginnt zu schneien|Der Weihnachtsmann fährt los|Der Film von 1946 war anfangs gar kein Kassenschlager.
+a133|In welcher Stadt spielt der erste Teil des polnischen Films „Briefe an M.“ (Listy do M.)?|In Warschau|In Krakau|In Danzig|In Pcim|Premiere war 2011.
+a134|Wer spielt den tanzenden Premierminister in „Tatsächlich… Liebe“?|=|Der Schauspieler soll den Dreh dieser Tanzszene gehasst haben.
+a135|Wie heißt Scrooge aus „Eine Weihnachtsgeschichte“ mit Vornamen?|=|Jacob hieß sein verstorbener Partner Marley.
+a136|Wer schrieb „Eine Weihnachtsgeschichte“?|Charles Dickens|Hans Christian Andersen|J.K. Rowling|William Shakespeare|1843 brauchte er dafür etwa sechs Wochen.
+a137|Wer komponierte das Ballett „Der Nussknacker“?|Pjotr Tschaikowski|Wolfgang Amadeus Mozart|Ludwig van Beethoven|Stanisław Moniuszko|Die Premiere 1892 in Sankt Petersburg überzeugte die Kritiker nicht.
+a138|Gegen wen kämpft der Nussknacker?|Gegen den Mausekönig|Gegen den bösen Wolf|Gegen das Eichhörnchen|Gegen die Nuss|Dabei hilft ein Pantoffel, den Clara wirft.
+a139|Was ist Jesper, der Held des Animationsfilms „Klaus“, von Beruf?|Briefträger|Schornsteinfeger|Lehrer|Tischler|Er muss in der zerstrittensten Stadt der Welt das Briefeschreiben in Mode bringen.
+a140|Was darf man in „Gremlins“ nach Mitternacht nicht tun?|Den Mogwai füttern|Weihnachtslieder singen|Geschenke öffnen|Den Baum anzünden|Nass werden und grelles Licht verträgt er auch nicht.
+a141|Was bewirkte der Zauber der Weißen Hexe in Narnia?|Ewigen Winter ohne Weihnachten|Jeden Tag Heiligabend|Weihnachten mitten im Sommer|Das Verschwinden aller Schneemänner|Als der Zauber nachlässt, erscheint der Weihnachtsmann mit Gaben für die Kinder.
+a142|Welches magische Geschenk bekam Harry Potter zu seinem ersten Weihnachten in Hogwarts?|Den Tarnumhang|Einen Besen|Eine Eule|Dobbys Socke|Er gehörte früher seinem Vater. Dazu gab es einen Pullover von Mrs. Weasley.
+a143|Was tauschen die Heldinnen in „Liebe braucht keine Ferien“?|Ihre Häuser|Ihre Männer|Ihre Körper|Ihre Geschenke|Gespielt werden sie von Cameron Diaz und Kate Winslet.
+a144|In welchem heutigen Land lag Myra, wo der heilige Nikolaus Bischof war?|In der Türkei|In Finnland|In Italien|In Ägypten|Heute heißt die Stadt Demre und liegt nahe den Stränden der Türkischen Riviera.
+a145|In welcher italienischen Stadt liegen die Reliquien des heiligen Nikolaus?|In Bari|In Mailand|In Pisa|In Turin|Seeleute brachten sie 1087 aus Myra dorthin.
+a146|Welche finnische Stadt gilt als offizieller Wohnort des Weihnachtsmanns?|=|Das Weihnachtsmanndorf liegt genau am Polarkreis.
+a147|Wie viele Rentiere zogen den Schlitten, bevor Rudolph dazukam?|=|So viele nennt das Gedicht „A Visit from St. Nicholas“ von 1823.
+a148|Welches Rentier gehört NICHT zum ursprünglichen Gespann?|=|Die ersten acht: Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner und Blitzen.
+a149|Was heißt Joulupukki, der finnische Name des Weihnachtsmanns, wörtlich?|Weihnachtsbock|Rotbart|Eisgroßvater|König der Rentiere|Früher ging ein Mann mit Ziegenbockmaske von Haus zu Haus.
+a150|Was stellen Kinder in den USA dem Weihnachtsmann an Heiligabend hin?|Kekse und Milch|Rote-Bete-Suppe|Bier und Chips|Sushi|Und für die Rentiere Möhren.
+a151|An welchem Tag ist in Polen Nikolaustag?|Am 6. Dezember|Am 1. Dezember|Am 13. Dezember|Am 24. Dezember|Der Gedenktag des heiligen Nikolaus, der an einem 6. Dezember starb.
+a152|Wie viele Arme hat eine typische Schneeflocke?|=|Das liegt an der Anordnung der Wassermoleküle im Eiskristall.
+a153|Wie lebt die Mistel, unter der man sich an Weihnachten küsst?|Als halber Schmarotzer auf Bäumen|Auf dem Grund von Seen|Von Insekten|Sie keimt nur im Schnee|Wasser und Mineralien klaut sie dem Baum, Fotosynthese betreibt sie selbst.
+a154|Was ist Myrrhe, eine der Gaben der Weisen?|Ein duftendes Harz|Ein silberner Spiegel|Eine Stoffart|Eine Dattelsorte|Man brauchte sie für Weihrauch, Parfüm und zum Einbalsamieren.
+a155|Aus welchem Land kommt der Weihnachtsstern, die Poinsettie?|Aus Mexiko|Aus Israel|Aus den Niederlanden|Aus China|Die Azteken nannten ihn cuetlaxochitl und gewannen Farbstoff daraus.
+a156|Welcher Maler zeigte den Stern von Bethlehem als Kometen, wohl nachdem er den Halleyschen gesehen hatte?|=|Nach ihm heißt eine Sonde, die 1986 den Halleyschen Kometen erforschte.
+a157|Was sind die „Weihnachtsbäume“ (Christmas tree worms) in den Riffen?|Würmer mit bunten Federkronen|Im Dunkeln leuchtende Korallen|Algen mit Zapfen|Versunkene Fichten|Erschreckt man sie, verschwinden sie blitzschnell in ihrer Röhre.
+a158|Welche Gaben brachten die Weisen aus dem Morgenland Jesus?|Gold, Weihrauch und Myrrhe|Silber, Honig und Brot|Salz, Wein und Seide|Socken, Parfüm und eine Tasse|So steht es im Matthäusevangelium.
+a159|Wohin floh die Heilige Familie vor Herodes?|Nach Ägypten|Nach Rom|Nach Griechenland|Nach Babylon|Ein Engel warnte Josef im Traum.
+t001|In Polen glaubte man: „Wie der Heiligabend, so das ganze Jahr“.|Darum durfte man an Heiligabend weder streiten noch weinen.
+t002|In Polen verriet die Länge eines Halms unter der Heiligabendtischdecke, wie lange man lebt.|Ein grüner Halm versprach außerdem eine baldige Hochzeit.
+t003|Die katholische Kirche in Polen schreibt an Heiligabend immer noch streng fleischloses Essen vor.|Heute ist es nur ein empfohlener Brauch, den aber fast alle pflegen.
+t004|Früher vermied man in Polen an Heiligabend das Nähen und Spinnen.|Man fürchtete, mit der Nadel die Geister im Haus zu stechen.
+t005|Ein Karpfen hat keinen Magen.|Das Futter rutscht von der Speiseröhre direkt in den Darm. Also umgekehrt wie beim Onkel an Weihnachten.
+t006|In englischen Mince Pies war früher wirklich Fleisch.|Heute besteht die Füllung vor allem aus Trockenfrüchten und Gewürzen.
+t007|Der Truthahn stammt aus Indien.|Er stammt aus Nordamerika. Sein polnischer Name „indyk“ erinnert an den Irrtum des Kolumbus.
+t008|In den Niederlanden gibt es die Geschenke von Sinterklaas vor allem am Abend des 5. Dezember.|Das ist der pakjesavond, der „Päckchenabend“.
+t009|Eine Glasgurke am Weihnachtsbaum ist ein Brauch, den man in fast jedem deutschen Haushalt kennt.|Die „deutsche“ Gurke ist in den USA beliebt, die meisten Deutschen haben nie davon gehört.
+t010|Der 25. Dezember ist in Japan ein gesetzlicher Feiertag.|An diesem Tag gehen die Japaner ganz normal zur Arbeit.
+t011|In Australien kann man den Weihnachtsmann auf einem Surfbrett sehen.|Dort ist im Dezember Hochsommer.
+t012|In Russland feiert man das orthodoxe Weihnachtsfest am 7. Januar.|Die russische Kirche richtet sich nach dem julianischen Kalender.
+t013|Iren stellen dem Brauch nach an Heiligabend eine Kerze ins Fenster.|Sie ist eine Einladung an Maria und Josef auf Herbergssuche.
+t014|In Spanien singen am 22. Dezember Kinder die Gewinnzahlen der berühmten Lotterie El Gordo.|„El Gordo“ heißt „der Dicke“: So nennt man den Hauptgewinn.
+t015|„Feliz Navidad“ heißt „Frohe Weihnachten“ auf Finnisch.|Das ist Spanisch!
+t016|Im Vatikan darf man keine Weihnachtsbäume aufstellen.|Seit 1982 steht ein Baum auf dem Petersplatz. Johannes Paul II. führte den Brauch ein.
+t017|Den roten Anzug des Weihnachtsmanns hat Coca-Cola erfunden.|Rot trug er schon vorher; die Werbung ab 1931 machte das Bild nur berühmt.
+t018|Bevor es Lichterketten gab, brannten am Baum echte Kerzen.|Neben dem Baum stand ein Eimer Wasser.
+t019|Wilhelm der Eroberer wurde an Weihnachten zum König von England gekrönt.|Am 25. Dezember 1066 in der Westminster Abbey.
+t020|In polnischen Häusern schmückte man den Baum schon unter Mieszko I., dem ersten Herrscher.|Der Brauch kam erst um 1800 aus Deutschland, rund acht Jahrhunderte später.
+t021|In der Bibel steht, dass Jesus am 25. Dezember geboren wurde.|Die Evangelien nennen kein Geburtsdatum.
+t022|Das Lied „Let It Snow!“ entstand bei Sommerhitze.|Es wurde im Juli 1945 in Hollywood geschrieben. Die Autoren träumten von Abkühlung.
+t023|In „Jingle Bells“ kommt das Wort „Christmas“ kein einziges Mal vor.|Es ist einfach ein Lied über eine wilde Schlittenfahrt.
+t024|„Stille Nacht“ wurde nur in drei Sprachen übersetzt.|Es gibt Fassungen in rund 300 Sprachen und Dialekten.
+t025|Der Text des polnischen Lieds „Mizerna, cicha“ („Ärmlich und still“) ist von Teofil Lenartowicz.|Der Dichter schrieb ihn im 19. Jahrhundert.
+t026|Den alten Gangsterfilm, den Kevin schaut, gibt es wirklich, und er dauert über zwei Stunden.|„Angels with Filthy Souls“ wurde eigens für „Kevin – Allein zu Haus“ gedreht.
+t027|Andersens „Das kleine Mädchen mit den Schwefelhölzern“ spielt in der Silvesternacht.|Es ist der letzte Abend des Jahres und nicht Heiligabend, wie viele glauben.
+t028|Tom Hanks spielte im „Polarexpress“ nur eine einzige Figur.|Er spielte mehrere, darunter den Schaffner und den Weihnachtsmann.
+t029|Scrooge liebt Weihnachten von der ersten Seite an und verteilt Geschenke.|„Bah! Humbug!“ Erst die nächtlichen Geister ändern ihn.
+t030|In Alaska gibt es eine Stadt namens North Pole, also Nordpol.|Die Laternen sehen dort aus wie Zuckerstangen. Zum echten Pol ist es allerdings weit.
+t031|Der echte heilige Nikolaus war König von Lappland.|Er war Bischof von Myra in der heutigen Türkei.
+t032|Auch weibliche Rentiere haben ein Geweih.|Und sie tragen es im Winter, wenn die erwachsenen Männchen ihres schon abgeworfen haben. Der Schlitten wird also wohl von Mädels gezogen!
+t033|Rentieraugen wechseln zwischen Sommer und Winter die Farbe.|Der Augenhintergrund schimmert im Sommer golden, im Winter blau. Das hilft im Dämmerlicht.
+t034|Die roten „Blütenblätter“ des Weihnachtssterns sind seine Blüten.|Es sind gefärbte Laubblätter. Die echten Blüten sind die kleinen gelben Kügelchen in der Mitte.
+t035|Rote Stechpalmenbeeren sind ein gesunder Weihnachtssnack.|Für Menschen sind sie giftig, Vögel lieben sie trotzdem.
+t036|Ein Schneemann am Nordpol stünde auf festem Land.|Der Nordpol liegt auf einem zugefrorenen Ozean.
+t037|Der höchste Schneemann der Welt war eine Schneefrau und über 37 Meter groß.|Olympia entstand 2008 in Bethel, Maine; ihre Wimpern waren Skier.
+t038|Alle Nadelbäume sind den ganzen Winter über grün.|Die Lärche wirft im Winter ihre Nadeln ab.
+t039|Im Evangelium steht, dass es genau drei Weise aus dem Morgenland waren.|Eine Zahl wird nicht genannt. Die Tradition sagt drei, weil es drei Gaben waren.
+t040|Der Name „Bethlehem“ wird aus dem Hebräischen als „Haus des Brotes“ übersetzt.|Auf Hebräisch: Bet Lechem.
+t041|Ochs und Esel an der Krippe werden im Lukasevangelium beschrieben.|Die Evangelien erwähnen bei der Geburt keine Tiere.
+b001|Was stellte man in Polen an Heiligabend in die Zimmerecke, damit die Ernte gut wird?|Eine Getreidegarbe|Ein Fass Kraut|Eine Sense|Einen Eimer Schnee|In manchen Gegenden hieß die Garbe „Großvater“ oder Diduch.
+b002|Was tragen polnische Sternsinger am Stock und drehen es beim Singen?|Einen Stern|Eine Pfanne|Einen Tannenbaum|Eine Glocke|Früher brannte im Stern eine Kerze.
+b003|Woraus machte man die polnischen „Spinnen“, die von der Decke hingen?|Aus Stroh und Seidenpapier|Aus Wolle und Pech|Aus Draht und Glas|Aus Lebkuchen und Zuckerguss|Das zarte Gebilde bewegte sich beim leisesten Lufthauch.
+b004|Was verhieß der Kernstern in einem an Heiligabend aufgeschnittenen Apfel?|Gesundheit|Eine Gehaltserhöhung|Regen|Streit mit dem Nachbarn|Man schneidet den Apfel quer, dann bildet das Kerngehäuse einen Stern.
+b005|Ein polnisches Sprichwort: Ist Sankt Barbara nass, was bringt dann Weihnachten?|Eis|Holzklötze|Treppen|Mittagessen|Der Barbaratag ist am 4. Dezember. Auf Polnisch reimt es sich: „po wodzie“ und „po lodzie“.
+b006|Laut einem polnischen Sprichwort ist der Tag zu Neujahr länger um einen…|Widdersprung|Hasenschritt|Sankt-Nimmerleins-Tag|Karpfenrücken|Nach der Wintersonnenwende werden die Tage anfangs nur ganz langsam länger.
+b007|Welche Berufsgruppe feiert in Polen am 4. Dezember die Barbórka?|Bergleute|Bäcker|Eisenbahner|Briefträger|Die heilige Barbara beschützt Menschen in gefährlichen Berufen.
+b008|Zweige welches Baums stellt man am 4. Dezember ins Wasser, damit sie an Weihnachten blühen?|Kirsche|Kiefer|Eiche|Weide|Das sind Barbarazweige; blühten sie, stand eine Hochzeit bevor.
+b009|An welchem polnischen Orakelabend kurz vor dem Advent gießt man Wachs?|Andrzejki|Zaduszki|Sobótki|Ostatki|Das Wachs gießt man in kaltes Wasser, traditionell durch ein Schlüsselloch.
+b010|Wo hielten viele Familien im kommunistischen Polen vor Weihnachten einen lebenden Karpfen?|In der Badewanne|In der Waschmaschine|Auf dem Balkon|Im Aquarium|Wer baden wollte, musste sich hinter dem Fisch anstellen.
+b011|Aus welchem Land kamen per Schiff die berühmten Weihnachtsorangen ins kommunistische Polen?|Aus Kuba|Aus Finnland|Aus der Mongolei|Aus der DDR|Sogar die Nachrichten meldeten, wenn ein Schiff mit Zitrusfrüchten nahte.
+b012|Welcher polnische Sender zeigt jedes Jahr an Weihnachten „Kevin – Allein zu Haus“?|=|Als er einmal darauf verzichtete, protestierten die Zuschauer.
+b013|Was wird am 27. Dezember, dem Johannistag, in den Kirchen gesegnet?|Wein|Schuhe|Salz|Holz|Der Legende nach trank Johannes vergifteten Wein, und ihm geschah nichts.
+b014|Welcher polnische König wurde an Weihnachten 1076 gekrönt?|Bolesław der Kühne|Kasimir der Große|Władysław Jagiełło|Sigismund der Alte|Die Krönung fand in Gnesen statt.
+b015|Was waren die Szczodre Gody, das „freigebige Fest“?|Ein slawisches Fest zur Wintersonnenwende|Ein Ausverkauf in Galizien|Eine Hochzeit an Heiligabend|Ein Königsball auf dem Wawel|Gefeiert wurde der Sieg des Lichts über die Dunkelheit.
+b016|Was bedeutet das Wort „Advent“ wörtlich?|Ankunft|Fasten|Licht|Vier Kerzen|Es kommt vom lateinischen „adventus“.
+b017|Nach wem heißt der Abend des 31. Dezember Silvester?|Nach Papst Silvester I.|Nach König Silvester dem Kühnen|Nach Kater Sylvester|Nach dem Astronomen Silvester|Papst Silvester I. starb am 31. Dezember 335.
+b018|Welches Gemüse wird für den roten polnischen Barszcz vergoren?|Rote Bete|Möhren|Tomaten|Rotkohl|Die Rüben gären meist ein paar Tage.
+b019|Worunter versteckt sich der Hering im Schichtsalat mit Roter Bete und Kartoffeln?|Unter dem Pelzmantel|Unter der Mütze|Unter dem Zelt|Unter dem Tannenbaum|„Schuba“ ist russisch für Pelzmantel. In Polen sagt man auch „Hering unter der Bettdecke“.
+b020|Woraus macht man die schlesischen Makówki, die Mohnklöße?|Aus Brötchen, Milch und Mohn|Aus Fisch und Mohn|Aus Kartoffeln und Mohn|Aus Kohl und Mohn|Der Nachtisch wird geschichtet und kalt serviert.
+b021|Welches Märchen machte Lebkuchenhäuser berühmt?|Hänsel und Gretel|Aschenputtel|Rotkäppchen|Der gestiefelte Kater|Die Mode brach in Deutschland nach den Märchen der Brüder Grimm aus.
+b022|Welche deutsche Stadt ist für ihre Lebkuchen berühmt?|Nürnberg|Bonn|Hannover|Kiel|Der Name „Nürnberger Lebkuchen“ ist in der EU geschützt.
+b023|Was brennt bei der Feuerzangenbowle über dem Topf?|Ein mit Rum getränkter Zuckerhut|Eine Zimtstange|Ein Stück Speck|Eine Kokosnuss|Der schmelzende Karamell tropft in den heißen Wein.
+b024|Worin dämpft man die mexikanischen Weihnachts-Tamales?|In Maisblättern|In Socken|In Kohlblättern|In Agavenfolie|Zum Einwickeln trifft sich die Familie bei der „tamalada“.
+b025|Für wie viele Fischgerichte ist der Heiligabend der Italoamerikaner berühmt?|=|Es ist das „Feast of the Seven Fishes“, das Fest der sieben Fische.
+b026|Wie viele Weintrauben essen Spanier an Silvester um Mitternacht?|=|Eine zu jedem Glockenschlag. Schwerer, als es klingt!
+b027|Was essen Italiener an Neujahr, damit das Geld reichlich fließt?|Linsen|Spaghetti mit Gold|Oliven|Schokoladentaler|Die flachen Linsen erinnern an kleine Münzen.
+b028|Was tut nach der Tradition, wer im spanischen Dreikönigskuchen die Bohne findet?|Er zahlt den Kuchen|Er wird König|Er spült ab|Er tanzt auf dem Tisch|Wer die Figur findet, bekommt die Krone.
+b029|Welche Limo schlägt in Schweden im Dezember die Coca-Cola?|Julmust|Tymbark|Kwass|Fanta|Das malzig-würzige Getränk wurde 1910 erfunden.
+b030|Welche Wurst ist in Estland ein Weihnachtsschmaus?|Blutwurst|Salami|Wiener Würstchen|Parmaschinken|Verivorst gibt es mit Sauerkraut und Preiselbeeren.
+b031|Womit füllt man Bejgli, die ungarische Weihnachtsrolle?|Mit Mohn oder Walnüssen|Mit Paprika|Mit Gulasch|Mit saurer Sahne|Beide Sorten liegen meist nebeneinander auf einem Teller.
+b032|Welchem polnischen Gericht ähneln die rumänischen Sarmale?|Gołąbki, den Kohlrouladen|Piroggen|Bigos|Kartoffelpuffern|Man wickelt sie in Sauerkrautblätter.
+b033|Was sind die britischen „pigs in blankets“, die „Schweinchen im Schlafrock“?|Würstchen im Speckmantel|Marzipanschweinchen|Teigtaschen mit Grieben|Kuscheltiere für unter den Baum|Viele Briten können sich das Weihnachtsessen ohne sie nicht vorstellen.
+b034|Welches kleine grüne Gemüse ist auf britischen Weihnachtstischen Pflicht?|Rosenkohl|Gurke|Spargel|Backerbse|Geliebt oder gehasst: Kalt lässt er niemanden.
+b035|Womit wird der britische Christmas Pudding übergossen und angezündet?|Mit Brandy|Mit Benzin|Mit Olivenöl|Mit Tee|Er brennt blau, am schönsten bei gelöschtem Licht.
+b036|Was tun Briten am „Stir-up Sunday“, dem letzten Sonntag vor dem Advent?|Den Puddingteig rühren|Den Dachboden aufräumen|Den Baum aussuchen|Auf Vorrat streiten|Jeder in der Familie rührt um und wünscht sich etwas.
+b037|Welche Meeresfrüchte landen in Australien oft auf dem Weihnachtsgrill?|Garnelen|Schnecken|Quallen|Austern im Teig|Es ist Hochsommer, also hat der Ofen frei.
+b038|Was sind die Gewürznelken, nach denen Lebkuchen duftet?|Getrocknete Blütenknospen|Samen der Gartennelke|Rindenstückchen|Getrocknete Insekten|Man pflückt sie vom Baum, bevor sie aufgehen.
+b039|Von welcher Pflanze stammt Vanille?|Von einer Orchidee|Von einer Palme|Von einem Gras|Von einem Kaktus|Vanille wird von Hand bestäubt, darum ist sie so teuer.
+b040|Aus welchen Nüssen oder Kernen macht man Marzipan?|Aus Mandeln|Aus Pistazien|Aus Erdnüssen|Aus Kürbiskernen|Das berühmteste kommt aus Lübeck.
+b041|Was ist die Grundlage des amerikanischen Eggnog?|Eier und Milch|Ingwer und Cola|Cranberrys und Tee|Kaffee und Minze|Er ist ein Verwandter des Eierlikörs, oft mit Rum oder Brandy.
+b042|Was ist das Besondere am isländischen Weihnachtsbrot Laufabrauð?|Es ist dünn und hat ausgeschnittene Muster|Man backt es im Vulkan|Es ist schwarz und salzig|Es wiegt genau 13 Kilo|Das „Blätterbrot“ zu verzieren ist ein Spaß für die ganze Familie.
+b043|Was ist die Hauptzutat des spanischen Weihnachts-Turrón?|Mandeln|Kartoffeln|Kastanien|Datteln|Turrón ist Nougat aus Mandeln, Honig und Eiweiß.
+b044|Welche französische Stadt nennt sich „Hauptstadt der Weihnacht“?|Straßburg|Marseille|Nizza|Bordeaux|Ihr Weihnachtsmarkt geht auf das Jahr 1570 zurück.
+b045|Auf welchem Tier reitet der niederländische Sinterklaas?|Auf einem Schimmel|Auf einem Elch|Auf einem Kamel|Auf einer Kuh|Die Kinder legen dem Pferd eine Möhre in den Schuh.
+b046|Wie viele verschiedene Gabenbringer können Kinder in Slowenien besuchen?|Drei|Keiner|Zwölf|Sieben|Nikolaus, Božiček und Väterchen Frost, jeder an seinem Termin.
+b047|Welchen Märchenfilm sehen Tschechen, Deutsche und Norweger jedes Jahr an Weihnachten?|Drei Haselnüsse für Aschenbrödel|Schneewittchen|Die Akademie des Herrn Klecks|Die Schöne und das Biest|Der Film aus der ČSSR und der DDR entstand 1973.
+b048|Was lassen Tschechen an Heiligabend auf Wasser schwimmen, um die Zukunft zu erfahren?|Nussschalen mit Kerzen|Papierfische|Möhrenscheiben|Münzen auf Blättern|Wessen Schiffchen davonschwimmt, auf den wartet eine Reise.
+b049|Was bekommt der skandinavische Wichtel Nisse dem Brauch nach von den Hausbewohnern?|Grütze mit Butter|Bier mit Chips|Einen Hering|Eine neue Mütze|Ohne Butter obendrauf kann der beleidigte Wichtel Unfug treiben.
+b050|Was machen Dänen an Heiligabend rund um den Baum?|Sie tanzen Hand in Hand|Sie laufen Ski|Sie machen ein Lagerfeuer|Sie schlafen unter einer Decke|Dazu singen sie Weihnachtslieder, erst danach gibt es die Geschenke.
+b051|Wo zünden Finnen an Heiligabend scharenweise Kerzen an?|Auf Friedhöfen|Auf Flughäfen|In Stadionkabinen|Auf Dächern|Tausende Lichter im Schnee sind ein besonderer Anblick.
+b052|Welche zwei Städte streiten darum, wo der erste öffentliche Weihnachtsbaum stand?|Tallinn und Riga|Rom und Paris|Oslo und Stockholm|Krakau und Prag|Tallinn nennt das Jahr 1441, Riga 1510.
+b053|Wer hat in Irland am 6. Januar traditionell frei von der Hausarbeit?|Die Frauen|Die Fischer|Die Hütehunde|Die Schwiegerväter|Nollaig na mBan heißt „Weihnachten der Frauen“.
+b054|Wer hält jedes Jahr an Weihnachten eine berühmte Ansprache an die Briten?|Der König oder die Königin|Der Bürgermeister von London|Mr. Bean|Der Kapitän der Nationalelf|Georg V. begann damit 1932 im Radio.
+b055|Nach welchem US-Feiertag kommt der Black Friday, der Start der Weihnachtseinkäufe?|Nach Thanksgiving|Nach Halloween|Nach dem Unabhängigkeitstag|Nach dem Super Bowl|Thanksgiving ist am vierten Donnerstag im November.
+b056|Was entzündet man in Louisiana am Mississippi, um Papa Noël den Weg zu leuchten?|Lagerfeuer|Leuchttürme|Sumpffackeln|Neonröhren|Die Holzstapel haben oft Pyramidenform.
+b057|Woraus bauen die Leute in Chandler in der Wüste Arizonas ihren Weihnachtsbaum?|Aus Steppenläufern|Aus Kakteen|Aus Reifen|Aus Cowboyhüten|Das sind die Büsche, die durch jeden Western rollen.
+b058|Womit kommt der Weihnachtsmann traditionell an Hawaiis Strände?|Mit dem Auslegerkanu|Mit dem U-Boot|Mit dem Eisbrecher|Auf einer Schildkröte|Eine Mütze trägt er nicht immer, Blumen aber sehr oft.
+b059|Welches Tier steckt im spanischen Namen der Christmette, „Misa del Gallo“?|Der Hahn|Der Esel|Der Stier|Die Katze|Der Legende nach verkündete ein Hahn als Erster die Geburt Jesu.
+b060|Wessen Puppe verbrennen Guatemalteken am 7. Dezember, um das Haus vor Weihnachten zu reinigen?|Die des Teufels|Die des Weihnachtsmanns|Die der Schwiegermutter|Die des Schneemonsters|Der Brauch heißt „La Quema del Diablo“.
+b061|Was machen die Leute bei einer puerto-ricanischen Parranda?|Mitten in der Nacht Nachbarn mit Musik wecken|Eselrennen|Den ganzen Tag schweigen|Häuser rot streichen|Der geweckte Nachbar schließt sich an, und gemeinsam geht es zum nächsten.
+b062|Was säen Libanesen vor Weihnachten auf Watte, um die Krippe zu schmücken?|Weizen und Linsen|Tulpen|Kresse und Pfeffer|Baumwolle|Die grünen Keime stehen für neues Leben.
+b063|Welches Instrument „spielt“ der Weihnachtsmann in China auf Dekorationen oft?|Saxofon|Dudelsack|Harfe|Schlagzeug|Warum, weiß keiner so genau!
+b064|Was finden unartige Kinder in Island im Schuh?|Eine faule Kartoffel|Lava|Einen Heringskopf|Einen Strafzettel|Brave Kinder finden in den 13 Nächten vor Weihnachten kleine Geschenke.
+b065|Wer ist die isländische Grýla?|Eine Riesin, Mutter der Weihnachtskerle|Die Elfenkönigin|Die Frau vom Weihnachtsmann|Eine Milchkuh|Angeblich kocht sie Gulasch aus unartigen Kindern.
+b066|Was stellen deutsche Kinder am Abend des 5. Dezember vor die Tür?|Geputzte Schuhe|Einen Teller Suppe|Die jüngeren Geschwister|Den Schlitten|Nachts füllt der Nikolaus sie mit Süßigkeiten.
+b067|Wofür ist die Straße San Gregorio Armeno in Neapel berühmt?|Für ihre Krippenwerkstätten|Für die größte Pizza|Für eine Eisbahn|Für ein Rentierdenkmal|Neben Heiligen gibt es dort auch Figuren von Fußballern und Promis.
+b068|Wo „steht“ der riesige Weihnachtsbaum der italienischen Stadt Gubbio?|An einem Berghang|Auf dem Grund eines Sees|Auf dem Domdach|Auf der Autobahn|Er besteht aus Hunderten Lichtern und ist über 700 Meter hoch.
+b069|Womit kämpfen Verkleidete am 28. Dezember im spanischen Ibi?|Mit Mehl und Eiern|Mit Tomaten|Mit Kissen|Mit Schneebällen|Das Fest heißt Els Enfarinats, „die Bemehlten“.
+b070|Welches Instrument spielen griechische Kinder zu den weihnachtlichen Kalanda?|Triangel|Flöte|Orgel|Kontrabass|Fürs Singen gibt es Süßes oder Kleingeld.
+b071|Welche Frucht schmettern Griechen an Neujahr als Glücksbringer auf die Schwelle?|Einen Granatapfel|Eine Wassermelone|Eine Honigmelone|Eine Kokosnuss|Je mehr Kerne herausspringen, desto besser wird das Jahr.
+b072|Woraus besteht das georgische Weihnachtsbäumchen Tschitschilaki?|Aus Holzspänen|Aus Schafwolle|Aus Trauben|Aus Salz|Man schnitzt es aus Zweigen, bis es aussieht wie der weiße Bart des heiligen Basilius.
+b073|Wohin klopfen bulgarische Kinder Erwachsenen an Neujahr mit einem geschmückten Zweig?|Auf den Rücken|Auf die Nase|Aufs Portemonnaie|Auf die Füße|So wünschen sie Gesundheit und bekommen dafür Kleinigkeiten.
+b074|Welche Tiere ersetzen im australischen Lied „Six White Boomers“ die Rentiere?|Kängurus|Koalas|Emus|Haie|Ein „Boomer“ ist ein ausgewachsenes Kängurumännchen.
+b075|Was veranstaltet man an Weihnachten auf der Station am Südpol?|Einen Lauf „um die Welt“|Ein Pinguinrennen|Karpfenangeln|Einen Bräunungswettbewerb|Einmal um den Pol gelaufen, und man hat alle Meridiane überquert.
+b076|Wie viele Zacken hat der Silberstern in der Geburtsgrotte in Bethlehem?|=|Er zeigt die Stelle, an der Jesus der Überlieferung nach geboren wurde.
+b077|Was muss man tun, um durch den Haupteingang der Geburtskirche in Bethlehem zu kommen?|Sich tief bücken|An einem Seil klettern|Die Uhr ablegen|Ein Passwort nennen|Die Tür der Demut ist nur gut einen Meter hoch.
+b078|Wie heißt das Städtchen in Indiana, das mit Kinderbriefen überschüttet wird?|=|Freiwillige beantworten dort Tausende Briefe.
+b079|In welcher Sprache heißt „Boldog karácsonyt“ „Frohe Weihnachten“?|Auf Ungarisch|Auf Türkisch|Auf Finnisch|Auf Tschechisch|Viel Glück bei der Aussprache!
+b080|In welchem Land hört man „Buon Natale“?|In Italien|In Portugal|In Schweden|In den Niederlanden|Und der Weihnachtsmann heißt dort Babbo Natale.
+b081|Woher kommt das „X“ in der englischen Abkürzung „Xmas“?|Vom griechischen Buchstaben Chi|Vom Abstreichen der Tage|Vom Kreuz auf der Karte|Von der römischen Zehn|Mit „Chi“ beginnt das griechische Wort Christos.
+b082|Wer sind die griechischen Kallikantzaroi?|Boshafte Weihnachtskobolde|Honigkekse|Weihnachtssänger|Hirten aus der Krippe|An den 12 Weihnachtstagen treiben sie auf der Erde Unfug, sonst sägen sie am Weltenbaum.
+b083|Wessen Mann, Prinz Albert, machte den Weihnachtsbaum in Großbritannien beliebt?|Der von Königin Victoria|Der von Elisabeth II.|Der von Marie Antoinette|Der von Katharina der Großen|Ein Bild der Königsfamilie am Baum löste 1848 die Mode aus.
+b084|Woraus bestanden die ersten künstlichen Weihnachtsbäume in Deutschland?|Aus gefärbten Gänsefedern|Aus grünem Gummi|Aus Seegras|Aus Klopapier|Sie sollten die Wälder vor zu viel Abholzung schützen.
+b085|Was stellte die Firma Addis her, bevor sie mit denselben Maschinen Weihnachtsbäume machte?|Klobürsten|Regenschirme|Panzer|Perücken|Stimmt, die Ähnlichkeit ist verblüffend…
+b086|Welches Weltraumteleskop startete am 25. Dezember 2021?|James-Webb-Teleskop|Hubble-Teleskop|Kopernikus-Teleskop|Rudolph-Teleskop|Es arbeitet rund 1,5 Millionen Kilometer von der Erde entfernt.
+b087|Um wie viele Tage „hinkt“ der julianische Kalender unserem heute hinterher?|Um 13|Um 3|Um 7|Um 30|Darum ist der julianische 25. Dezember bei uns der 7. Januar.
+b088|Was lag in Polen zur Warnung für unartige Kinder bei den Geschenken?|Eine Rute|Eine leere Schüssel|Eine schwarze Katze|Das Schulzeugnis|Manchmal war sie sogar vergoldet, damit es elegant aussah.
+b089|Wie heißt das älteste bekannte polnische Weihnachtslied, aufgeschrieben 1424?|Zdrów bądź, Królu Anielski (Sei gegrüßt, König der Engel)|Bóg się rodzi (Gott wird geboren)|Cicha noc (Stille Nacht)|Lulajże, Jezuniu (Schlaf, kleines Jesulein)|Vorbild war ein lateinisches, vielleicht auch ein tschechisches Lied.
+b090|Ein polnisches Lied lädt ein: „Lasst uns alle in den Stall gehen, zu Jesus und…“|der Jungfrau|den Josefinchen|den Rehen|den Liedern|„Begrüßen wir den Kleinen und Maria, seine Mutter“.
+b091|Ein polnisches Lied ruft: „Zum Stall, ihr Hirten, denn dort ist…“|ein Wunder|Honig|Eis|Arbeit|„Gottes Sohn liegt in der Krippe, um die Menschen zu retten“.
+b092|Wo lodert in einem flotten polnischen Lied der Stern Jesu?|in einer Wolke|in einem Bach|im Eifer des Gefechts|mitten im Hopser|„Josef und die Jungfrau stehen ihm zur Seite“.
+b093|In einem polnischen Lied kam gestern Abend die frohe Botschaft vom himmlischen…|Hof|See|Kloster|Sack|„Uns kam die Kunde: Die Jungfrau gebiert einen Sohn“.
+b094|Was fragt ein polnisches Lied die Weisen und Könige der Welt?|Wohin eilt ihr so?|Wohin tanzt ihr so?|Wohin schwimmt ihr so?|Wovon träumt ihr so?|„Sagt uns, ihr drei Könige, wollt ihr das Kind sehen?“
+b095|Ein polnisches Lied ruft: „Brüder, seht nur, wie der Himmel…“|glüht|lacht|verrücktspielt|finster wird|„In Bethlehem muss etwas Wunderbares geschehen“.
+b096|Wem bringt die Heilige Nacht in der polnischen „Stillen Nacht“ Frieden?|allen Menschen|den Schläfern|den Bläsern|den Bäckern|Auf Polnisch: „pokój niesie ludziom wszem“. „Wszem“ ist ein altes Wort für „allen“.
+b097|In einem polnischen Lied ist der Anblick in der armen Krippe kostbarer als alles, was… hat|der Himmel|das Silber|der Baum|die Stadt|„In solch einer kleinen Person“.
+b098|In einem polnischen Lied verkündet der Engel, Christus sei in Bethlehem geboren, einer recht armen…|Stadt|Schwiegermutter|Geste|Zelle|Im Original steht „podły“: Heute heißt das „gemein“, früher bedeutete es einfach „ärmlich“.
+b099|Was klingelt in der polnischen Fassung von „Jingle Bells“: „Schnee fällt, Schnee fällt…“?|Schlittenglöckchen|Telefone|die Nachbarn|die Zähne vor Kälte|Auf Polnisch: „Pada śnieg, pada śnieg, dzwonią dzwonki sań“.
+b100|Wer schrieb den Text des „Warschauer Weihnachtslieds 1939“?|=|Es beginnt mit: „O Mutter, verschiebe den Tag der Geburt“.
+b101|Was erweckte den Schneemann Frosty im amerikanischen Lied zum Leben?|Ein Zauberhut|Heiße Schokolade|Ein Kuss|Ein Blitzschlag|Der Schneemann tanzte, bis die Sonne zu warm wurde.
+b102|Wie alt war Brenda Lee, als sie „Rockin’ Around the Christmas Tree“ aufnahm?|=|An die Spitze der US-Charts kam das Lied erst nach 65 Jahren.
+b103|Welche Band nahm mit Kirsty MacColl „Fairytale of New York“ auf?|=|Ein Weihnachtslied über ein streitendes Liebespaar.
+b104|Welcher Ex-Beatle nahm „Wonderful Christmastime“ auf?|=|Alle Instrumente spielte er selbst.
+b105|Wer nahm mit Yoko Ono „Happy Xmas (War Is Over)“ auf?|=|Das Lied war ein Protest gegen den Vietnamkrieg.
+b106|Was schenkt der kleine Held aus „The Little Drummer Boy“ dem Jesuskind?|Er spielt auf seiner Trommel|Er gibt seine Schuhe her|Er backt Brot|Er zeichnet ein Porträt|Der Junge ist arm und hat kein anderes Geschenk.
+b107|Wen küsste Mama in dem bekannten Lied unter dem Mistelzweig?|Den Weihnachtsmann|Den Briefträger|Ein Rentier|Einen Schneemann|„I Saw Mommy Kissing Santa Claus“. Hoffentlich war es der verkleidete Papa.
+b108|Mit wem verbindet man das Lied „Blue Christmas“ am ehesten?|Mit Elvis Presley|Mit Elton John|Mit den Schlümpfen|Mit Rod Stewart|Ein trauriges Lied über Weihnachten ohne die Liebste.
+b109|Welche Discoband machte „Mary’s Boy Child“ bekannt?|=|1978 war es der Weihnachts-Nummer-eins-Hit in Großbritannien.
+b110|Was röstet in den ersten Worten von „The Christmas Song“ am offenen Feuer?|Kastanien|Würstchen|Äpfel|Marshmallows|„Chestnuts roasting on an open fire“, am berühmtesten von Nat King Cole gesungen.
+b111|Wer komponierte das berühmte „Halleluja“ aus dem Oratorium „Messias“?|Georg Friedrich Händel|Leonard Cohen|Antonio Vivaldi|Frédéric Chopin|Beim „Halleluja“ steht das Publikum traditionell auf.
+b112|Von wem stammt das barocke „Weihnachtsoratorium“?|Johann Sebastian Bach|Johann Strauss|Richard Wagner|Claude Debussy|Es besteht aus sechs Kantaten für die einzelnen Festtage.
+b113|Worum geht es beim Spiel „Whamageddon“?|„Last Christmas“ bis Heiligabend nicht zu hören|Piroggen um die Wette zu essen|Schneebälle zu werfen|Ohne Pause zu singen|Wer das Original von Wham! hört, ist raus und kommt nach „Whamhalla“.
+b114|Was heißt „Gloria in excelsis Deo“?|Ehre sei Gott in der Höhe|Gloria ist die Beste|Stille und heilige Nacht|Friede diesem Haus|In vielen Weihnachtsliedern ist es der Refrain der Engel.
+b115|Wie nannten sich die Einbrecher im ersten „Kevin – Allein zu Haus“?|Die feuchten Banditen|Die Schnellen und Furiosen|Die schwarzen Weihnachtsmänner|Die Langfinger|Nach jedem Einbruch ließen sie das Wasser laufen. In Teil zwei sind sie die klebrigen Banditen.
+b116|Wie alt ist Kevin in „Kevin – Allein zu Haus“?|=|Und er kauft besser ein als mancher Erwachsene.
+b117|Welcher Schauspieler spielte Kevin, der allein zu Haus war?|=|Für den zweiten Teil bekam er schon mehrere Millionen Dollar.
+b118|Was macht die Frau im Central Park, mit der Kevin sich anfreundet?|Sie füttert Tauben|Sie verkauft Hotdogs|Sie schnitzt Eis|Sie führt Hunde aus|Am Ende schenkt Kevin ihr eine Turteltaubenfigur.
+b119|Wie heißt der Hund des Grinch?|Max|Rex|Bello|Rudolph|Der Grinch band ihm ein Geweih an und ließ ihn den Schlitten ziehen.
+b120|Welcher Schauspieler spielte den Grinch im Film von 2000?|=|Die Maske dauerte jeden Tag mehrere Stunden.
+b121|Was stimmte mit dem Herzen des Grinch nicht?|Es war zwei Nummern zu klein|Es war aus Stein|Es saß rechts|Es schlug nur im Dezember|Am Ende der Geschichte wuchs es um drei Nummern.
+b122|Wer spielte Buddy im Film „Buddy – Der Weihnachtself“?|=|Buddy ist ein Mensch, den Elfen am Nordpol großgezogen haben.
+b123|Was wünscht sich der Junge im „Polarexpress“ als erstes Weihnachtsgeschenk?|Ein Glöckchen vom Schlitten|Eine Spielzeugeisenbahn|Ein Fahrrad|Eine Lokführermütze|Sein Klang ist nur für die zu hören, die wirklich glauben.
+b124|Was verpackt Rowan Atkinson in „Tatsächlich… Liebe“ endlos lange?|Eine Halskette|Ein Fahrrad|Einen Schal|Einen Hummer|Sogar Zimt und getrocknete Blüten kommen dazu.
+b125|Wer spielt den Pechvogel Clark Griswold in „Schöne Bescherung“?|=|Sein Haus erstrahlt mit 25.000 Glühbirnen.
+b126|Wie heißt der Kürbiskönig aus „Nightmare Before Christmas“, der Weihnachten an sich reißt?|Jack Skellington|Edward mit den Scherenhänden|Freddy Krueger|Beetlejuice|Er will den Weihnachtsmann vertreten, mit kläglichem Ergebnis.
+b127|Woher kommt der Schnee in „Edward mit den Scherenhänden“?|Von Edwards Eisskulpturen|Aus der Schneekanone|Aus einem zerrissenen Kissen|Vom Zauber des Weihnachtsmanns|Tim Burtons Märchen spielt um die Weihnachtszeit.
+b128|Wovon träumt der Schneemann Olaf aus „Die Eiskönigin“?|Vom Sommer|Von einer neuen Nase|Vom Fliegen|Davon, König zu sein|Niemand bringt es übers Herz, es ihm zu sagen…
+b129|Was geriet Kay in „Die Schneekönigin“ ins Auge und ins Herz?|Ein Spiegelsplitter|Ein Sandkorn|Eine Tannennadel|Ein Rosenblatt|Der Teufelsspiegel zeigte alles verzerrt.
+b130|Was machen die Mumins normalerweise im Winter?|Sie schlafen|Sie fahren Ski|Sie segeln nach Süden|Sie bauen Trolle|Vor dem Einschlafen futtern sie sich mit Tannennadeln satt.
+b131|Wer ist der kleine Tim aus „Eine Weihnachtsgeschichte“?|Der Sohn von Scrooges Angestelltem|Ein Weihnachtsgeist|Scrooges Hund|Marleys Partner|Sein Vater ist Bob Cratchit.
+b132|Welche Disney-Figur verdankt ihren Originalnamen Ebenezer Scrooge?|Dagobert Duck|Goofy|Micky Maus|Pluto|Auf Englisch heißt Dagobert Scrooge McDuck.
+b133|Welcher Fantasyautor schrieb seinen Kindern „Briefe vom Weihnachtsmann“?|=|Über 20 Jahre lang schrieb und illustrierte er sie.
+b134|Welcher Detektiv löst in einem Roman von Agatha Christie einen Weihnachtsfall?|Hercule Poirot|Sherlock Holmes|Kommissar Maigret|Pater Brown|Das Buch heißt „Hercule Poirots Weihnachten“ und ist von 1938.
+b135|Was verkauft die Heldin in O. Henrys „Das Geschenk der Weisen“, um ihrem Mann etwas zu kaufen?|Ihre Haare|Ihren Ring|Die Katze|Das Klavier|Sie kaufte eine Kette für seine Uhr, und er verkaufte die Uhr, um ihr Kämme zu schenken.
+b136|Was hat Mr. Bean in der Weihnachtsfolge plötzlich auf dem Kopf?|Einen rohen Truthahn|Eine Christbaumkugel|Einen Schlitten|Einen Topf Pudding|Er suchte darin seine verlorene Uhr.
+b137|Was muss in „Das Wunder von Manhattan“ vor Gericht bewiesen werden?|Dass Kris der echte Weihnachtsmann ist|Dass der Baum gestohlen war|Dass die Elfen volljährig sind|Dass Rentiere nicht fliegen können|Dabei helfen säckeweise Briefe, die die Post bringt.
+b138|Wer spielte den Weihnachtsmann im Netflix-Film „The Christmas Chronicles“?|=|Seine Frau spielt Goldie Hawn, auch im echten Leben seine Partnerin.
+b139|Was ließ der heilige Nikolaus der Legende nach drei armen Schwestern zukommen?|Gold für die Mitgift|Drei Puppen|Einen Sack Mehl|Schuhe|Das Gold soll in Strümpfe gefallen sein, die zum Trocknen hingen. Daher die Weihnachtssocken.
+b140|Womit wird der wackelnde Bauch des Weihnachtsmanns im Gedicht von 1823 verglichen?|Mit einer Schüssel Götterspeise|Mit einem Kartoffelsack|Mit einem Ballon|Mit einem Heringsfass|„Like a bowl full of jelly“.
+b141|Welcher Heilige bringt griechischen Kindern an Neujahr Geschenke?|Der heilige Basilius|Der heilige Valentin|Der heilige Florian|Der heilige Christophorus|Auf Griechisch heißt er Agios Vasilis.
+b142|Wer hilft dem Weihnachtsmann beim Spielzeugbauen?|Elfen|Hobbits|Minions|Schlümpfe|Die Elfengewerkschaft äußert sich nicht zu Überstunden.
+b143|Von welcher europäischen Stadt ist der heilige Nikolaus Schutzpatron?|Amsterdam|Madrid|Wien|Stockholm|Er beschützt Seeleute und Kaufleute, ideal für eine Hafenstadt.
+b144|Was scharren Rentiere im Winter unter dem Schnee hervor?|Flechten|Möhren|Palmenwurzeln|Fische|Rentierflechte riechen sie sogar unter dickem Schnee.
+b145|Wie heißt das Rentier in Nordamerika?|Karibu|Bison|Wapiti|Mustang|Es ist dieselbe Art.
+b146|Welcher Vogel ist der Star auf britischen Weihnachtskarten?|Das Rotkehlchen|Der Pfau|Die Möwe|Der Kuckuck|Viktorianische Briefträger trugen rote Jacken und hießen „robins“, Rotkehlchen.
+b147|Welcher Vogel mit rotem Bauch besucht im Winter polnische Futterhäuschen?|Der Gimpel|Der Star|Der Spatz|Die Amsel|Rot sind nur die Männchen, die Weibchen sind graubraun.
+b148|Aus welchem Gemüse ist traditionell die Nase eines Schneemanns?|Aus einer Möhre|Aus einer Pastinake|Aus einer Roten Bete|Aus einer Zucchini|Bis der erste hungrige Hase kommt.
+b149|Welcher Baum verliert im warmen Zimmer am schnellsten die Nadeln?|Die Rotfichte|Die Nordmanntanne|Die Kiefer|Der Plastikbaum|Es hilft ein Ständer mit Wasser und ein Platz weit weg von der Heizung.
+b150|Wofür wurde der Fotopionier Wilson Bentley berühmt?|Für Fotos von Schneeflocken|Für Fotos vom Weihnachtsmann|Für Fotos von Polarlichtern|Für Fotos von Rentieren|Er fotografierte über 5000 und fand keine zwei gleichen.
+b151|Wie heißt der Topfkaktus, der rund um die Feiertage blüht?|Weihnachtskaktus|Januarkaktus|Schneekaktus|Nikolauskaktus|In der Natur wächst er in Brasilien auf Bäumen.
+b152|Welche Pflanze nennt man „Christrose“?|Die Nieswurz|Die Tulpe|Das Veilchen|Den Lavendel|Sie blüht sogar unter dem Schnee hervor.
+b153|Welche Planeten kamen sich im Dezember 2020 am Himmel als „Stern von Bethlehem“ ganz nah?|Jupiter und Saturn|Mars und Venus|Erde und Mond|Uranus und Neptun|So dicht beieinander sah man sie seit dem Mittelalter nicht.
+b154|Welcher Erzengel verkündete Maria die Geburt Jesu?|Gabriel|Michael|Raphael|Uriel|Er ist Schutzpatron der Nachrichtentechnik und heute also auf unserer Seite.
+b155|In welcher Stadt lebte Maria zur Zeit der Verkündigung?|In Nazareth|In Bethlehem|In Jerusalem|In Jericho|Nach Bethlehem gingen Maria und Josef wegen der Volkszählung.
+b156|Welchen Beruf schreibt man dem heiligen Josef zu?|Zimmermann|Fischer|Bäcker|Zöllner|Das griechische Wort kann Handwerker oder Baumeister bedeuten.
+b157|Welcher Evangelist beschrieb die Hirten an der Krippe?|Lukas|Matthäus|Markus|Johannes|Matthäus beschrieb dafür die Weisen.
+b158|Was bedeutet der Name Emmanuel?|Gott mit uns|Friedensfürst|Erster Stern|Guter Hirte|Der Name kommt in der Prophezeiung des Jesaja vor.
+b159|Welcher Kaiser ordnete die Volkszählung an, von der die Weihnachtsgeschichte erzählt?|Augustus|Nero|Julius Cäsar|Konstantin der Große|„Es ging ein Gebot von dem Kaiser Augustus aus…“
+b160|Wer war die Mutter Johannes des Täufers und eine Verwandte Marias?|Elisabeth|Marta|Susanna|Eva|Johannes kam etwa ein halbes Jahr vor Jesus zur Welt.
+u001|An polnischen Weihnachtsbäumen hingen früher Äpfel und Nüsse.|Dazu Lebkuchen und Schmuck aus Stroh und Seidenpapier.
+u002|In der ganzen katholischen Welt teilt man an Heiligabend eine Oblate.|Das ist vor allem in Polen und einigen Nachbarländern Tradition.
+u003|Auch Litauer teilen an Heiligabend eine Oblate.|Den Brauch kennt man auch in der Slowakei.
+u004|In Polen ist der 24. Dezember der erste Weihnachtsfeiertag.|Das ist Heiligabend. Der erste Feiertag ist der 25. Dezember.
+u005|Der Advent dauert immer genau 24 Tage.|Er dauert 22 bis 28 Tage, je nachdem, auf welchen Wochentag Weihnachten fällt.
+u006|Auf dem Heiligabendtisch von Mieszko I. im Polen des 10. Jahrhunderts konnten Kartoffeln stehen.|Kartoffeln kamen erst im 16. Jahrhundert aus Amerika.
+u007|Reifender Lebkuchenteig gehörte in Polen früher manchmal zur Mitgift.|Man setzte ihn sogar schon zur Geburt einer Tochter an.
+u008|Silvester verdankt seinen Namen Sylvester Stallone.|Das Feuerwerk ist allerdings wirklich wie in „Rambo“.
+u009|Panettone ist eine italienische Käsesorte.|Es ist ein hoher Hefekuchen mit Früchten.
+u010|Im englischen „Plum Pudding“ sind normalerweise keine frischen Pflaumen.|„Plum“ sagte man früher auch zu Rosinen.
+u011|Ein echter Christmas Pudding muss am selben Tag gemacht werden, an dem man ihn isst.|Er reift meist einige Wochen, manchmal sogar ein Jahr.
+u012|Der Hering ist ein Süßwasserfisch.|Er lebt im Meer, auch in der Ostsee.
+u013|Befana ist die Frau vom Weihnachtsmann.|Sie ist eine einsame Hexe, die der Legende nach das Christkind sucht.
+u014|Dänemark gehört zu den größten Weihnachtsbaum-Exporteuren Europas.|Jedes Jahr verkauft es viele Millionen Bäume.
+u015|Grönland ist berühmt für Fichtenwälder, aus denen Europas Weihnachtsbäume kommen.|Wälder gibt es dort kaum, und die Weihnachtsbäume kommen per Schiff.
+u016|Der Baum vom Rockefeller Center wird nach den Feiertagen zu Bauholz für Häuser.|Seit 2007 geht er an die Organisation Habitat for Humanity.
+u017|In Schweden verabschiedet man den Baum offiziell erst am 13. Januar.|Am Knutstag futtern die Kinder die Süßigkeiten vom Baum und „tanzen“ ihn aus dem Haus.
+u018|In Spanien spielt man sich am 28. Dezember Streiche wie am 1. April.|Das ist der Día de los Santos Inocentes, der Tag der Unschuldigen Kinder.
+u019|Der 25. Dezember ist in allen Ländern der Welt arbeitsfrei.|In China und Japan zum Beispiel ist er ein ganz normaler Arbeitstag.
+u020|Im Dezember herrscht in Bethlehem meist vierzig Grad Hitze.|Es ist eher kühl und regnerisch, manchmal fällt sogar Schnee.
+u021|Im 17. Jahrhundert verbot das englische Parlament das Weihnachtsfest.|Den Puritanern war es zu ausschweifend. In Canterbury gab es deshalb Krawalle.
+u022|In Schottland ist der 25. Dezember erst seit 1958 frei.|Wichtiger war dort Hogmanay, also Silvester.
+u023|Auf Kuba war Weihnachten fast 30 Jahre lang kein freier Tag.|Der Feiertag kam mit dem Besuch von Johannes Paul II. 1998 zurück.
+u024|In der UdSSR waren Weihnachtsbäume immer erlaubt und gern gesehen.|Ende der 1920er galten sie als überholt; 1935 kehrten sie als Neujahrsbäume zurück.
+u025|Im Kölner Dom liegen die Reliquien, die den Heiligen Drei Königen zugeschrieben werden.|Sie kamen 1164 aus Mailand.
+u026|George Washington überquerte den Delaware in der Weihnachtsnacht.|So überraschte er 1776 die hessischen Truppen bei Trenton.
+u027|„All I Want for Christmas Is You“ war schon 1994 Nummer eins in den USA.|An die Spitze der Billboard-Charts kam es erst 2019, nach 25 Jahren!
+u028|George Michael nahm „Last Christmas“ an einem verschneiten Dezemberabend auf.|Aufgenommen wurde im August, das Studio hatte man für die Stimmung geschmückt.
+u029|Die Tarantel im Gesicht des Einbrechers in „Kevin – Allein zu Haus“ war echt.|Schauspieler Daniel Stern nahm den Schrei extra auf, um die Spinne nicht zu erschrecken.
+u030|Im ersten Grinch-Buch war der Held gar nicht grün.|Die Bilder waren schwarz, weiß und rot. Das Grün kam erst 1966 mit dem Film.
+u031|Die erste Auflage von „Eine Weihnachtsgeschichte“ war in wenigen Tagen ausverkauft.|Alle 6000 Exemplare waren bis Heiligabend 1843 weg.
+u032|Der kürzeste Tag des Jahres ist immer der 24. Dezember.|Die Wintersonnenwende ist meist am 21. oder 22. Dezember.
+u033|Bei Rentieren „klicken“ beim Gehen die Beine.|Das Geräusch machen die Sehnen; so bleibt die Herde im Schneesturm zusammen.
+u034|Wilde Rentiere leben von Natur aus in der Antarktis.|Sie leben im Norden Europas, Asiens und Amerikas.
+u035|Pinguine besuchen den Weihnachtsmann am Nordpol.|Wilde Pinguine leben fast nur auf der Südhalbkugel.
+u036|Ein einzelner Schneekristall ist durchsichtig.|Schnee wirkt weiß, weil unzählige Kristalle das Licht streuen.
+u037|Aus jungen Fichtentrieben kann man Sirup machen.|Das ist ein Hausmittel gegen Husten.
+u038|Die Weihnachtsbeleuchtung amerikanischer Städte sieht man vom Weltall aus.|Laut Satellitenmessungen leuchten viele Städte dann um 20 bis 50 % heller.
+u039|In den Evangelien steht, dass Maria auf einem Esel nach Bethlehem ritt.|Der Esel kam erst durch die spätere Tradition dazu.
+u040|Die Namen Caspar, Melchior und Balthasar stehen in der Bibel.|Sie tauchten erst einige Jahrhunderte später in der Tradition auf.
+c001|Wie heißt Kevins Familie in „Kevin – Allein zu Haus“ mit Nachnamen?|=|Die Griswolds sind die Familie aus „Schöne Bescherung“.
+c002|Wie heißt Kevins nervigster großer Bruder?|=|Seine Tarantel büxt aus dem Terrarium aus.
+c003|Wer komponierte die Musik zu „Kevin – Allein zu Haus“?|=|Derselbe Komponist schrieb die Musik zu „Star Wars“.
+c004|In der Nähe welcher Stadt wohnt Kevins Familie?|=|Das echte Haus aus dem Film steht in Winnetka.
+c005|Was bestellt Kevin nach Hause und erschreckt den Boten mit einem Filmdialog?|Pizza|Sushi|Hähnchen|Hamburger|Es war eine reine Käsepizza, nur für ihn.
+c006|Was hat der Nachbar Marley, vor dem Kevin Angst hat, immer dabei?|Eine Schneeschaufel|Eine Axt|Eine Laterne|Einen schwarzen Regenschirm|Er streut Salz auf die Gehwege und ist in Wahrheit ein sehr netter Mann.
+c007|Wie heißen die Einbrecher aus „Kevin – Allein zu Haus“?|Harry und Marv|Tom und Jerry|Bill und Ted|Bob und Frank|Gespielt wurden sie von Joe Pesci und Daniel Stern.
+c008|Was hinterlässt Einbrecher Marv in den ausgeraubten Häusern als „Markenzeichen“?|Laufendes Wasser|Einen schwarzen Handschuh|Eine Weihnachtskarte|Eine Bananenschale|Dadurch wusste die Polizei, welche Häuser sie ausgeraubt hatten.
+c009|Mit was für einer Band fährt Kevins Mutter an Weihnachten nach Hause?|Mit einer Polkaband|Mit einer Rockband|Mit einer Militärkapelle|Mit einem Gospelchor|Ihren Chef, den Polkakönig, spielte John Candy.
+c010|Warum landet Kevin im zweiten Teil in New York?|Er folgte einem Fremden mit ähnlichem Mantel|Er kaufte sich das Ticket selbst|Er schlief im Taxi ein|Er gewann eine Reise|Der Mann hatte denselben Mantel wie Kevins Vater.
+c011|Welchen Baumschmuck bekommt Kevin vom Besitzer des Spielzeugladens?|Zwei Turteltauben|Zwei Schneemänner|Zwei Rentiere|Zwei Engel|Eine davon schenkt er später der Taubenfrau.
+c012|Was tut sich Kevin auf die Wangen, bevor er das ganze Haus zusammenschreit?|Rasierwasser|Zahnpasta|Sonnencreme|Haarspray|Sein Schrei wurde zum Symbol des Films.
+c013|Wer spielte John McClane in „Stirb langsam“?|=|McClane kommt über Weihnachten zu seiner Frau.
+c014|Was trägt der Held von „Stirb langsam“ fast den ganzen Film über nicht?|Schuhe|Hosen|Eine Uhr|Einen Gürtel|Er zog sie aus, um sich nach dem Flug zu entspannen.
+c015|Welcher Schauspieler war Hans Gruber in „Stirb langsam“ und später Snape?|=|Es war seine erste große Filmrolle.
+c016|Wer hat den Grinch erfunden?|=|Das Buch „Wie der Grinch Weihnachten gestohlen hat“ erschien 1957.
+c017|Als was verkleidet der Grinch seinen Hund?|Als Rentier|Als Elf|Als Schneemann|Als Schaf|Er band ihm ein einzelnes Horn an den Kopf.
+c018|Wie heißt das Mädchen aus Whoville, das dem Grinch begegnet?|=|Im Buch ist sie gerade mal zwei Jahre alt.
+c019|Wie heißt der Engel in „Ist das Leben nicht schön?“?|=|Er hilft dem Helden, um sich seine Flügel zu verdienen.
+c020|Worauf schreibt Mark in „Tatsächlich… Liebe“ seine Liebeserklärung?|Auf Pappschilder|In den Schnee|Auf Christbaumkugeln|Auf eine Scheibe|Er zeigt sie wortlos vor Juliets Tür.
+c021|Wo beginnt und endet „Tatsächlich… Liebe“?|Am Flughafen Heathrow|Auf der London Bridge|Im Hyde Park|Im Buckingham-Palast|Einige Begrüßungen am Flughafen wurden mit echten Reisenden gedreht.
+c022|Welche Sprache lernt Jamie in „Tatsächlich… Liebe“ für seine Angebetete?|Portugiesisch|Italienisch|Polnisch|Griechisch|Aurélia lernte in derselben Zeit Englisch.
+c023|Was gießt Buddy aus „Buddy – Der Weihnachtself“ über seine Spaghetti?|Ahornsirup|Ketchup|Rote-Bete-Suppe|Minzsoße|Bonbons kommen auch noch drauf.
+c024|In welcher Stadt sucht Weihnachtself Buddy seinen Vater?|In New York|In London|In Chicago|In Paris|Der Vater arbeitet dort bei einem Verlag im Empire State Building.
+c025|Was servieren die tanzenden Kellner im „Polarexpress“?|Heiße Schokolade|Kalte Limonade|Tomatensuppe|Eis|Die Szene hat ein eigenes Lied: „Hot Chocolate“.
+c026|In welchem Land entstand der Animationsfilm „Klaus“?|In Spanien|In Norwegen|In Polen|In Kanada|Regie führte Sergio Pablos.
+c027|Wie heißt der nette Mogwai aus „Gremlins“?|=|Ein Junge bekommt ihn zu Weihnachten geschenkt.
+c028|Was ist für Gremlins tödlich?|Sonnenlicht|Knoblauch|Kaltes Wasser|Zucker|Wasser wirkt genau umgekehrt: Davon vermehren sie sich.
+c029|Wer spielt den Komponisten Miles in „Liebe braucht keine Ferien“?|=|An seiner Seite: Kate Winslet.
+c030|Mit welcher Technik entstand Tim Burtons „Nightmare Before Christmas“?|Mit Stop-Motion|Mit Zeichnungen auf Film|Mit Schattentheater|Mit Videospielgrafik|Vor jedem Bild wurden die Puppen ein winziges Stück bewegt.
+c031|Was leuchtet beim Geisterhund Zero in „Nightmare Before Christmas“?|Die Nase|Der Schwanz|Die Ohren|Das Halsband|Seine Nase ersetzt Rudolphs Licht.
+c032|Was muss man tun, um in „Santa Clause – Eine schöne Bescherung“ Weihnachtsmann zu werden?|Seinen Anzug anziehen|Ein Rentier zähmen|Einen Lebkuchen essen|Ein Schlittenrennen gewinnen|Die Hauptrolle spielte Tim Allen.
+c033|Welcher Schauspieler sucht in „Versprochen ist versprochen“ verzweifelt ein Spielzeug für den Sohn?|=|Es ging um die Figur des Superhelden Turbo Man.
+c034|Wie heißt Kristoffs Rentier in „Die Eiskönigin“?|=|Kristoff spricht oft für ihn, mit dessen „Stimme“.
+c035|Was macht Kristoff aus „Die Eiskönigin“ beruflich, bevor er Anna trifft?|Er verkauft Eisblöcke|Er baut Schlitten|Er züchtet Schafe|Er fängt Fische|Schnee mitten im Sommer ist schlecht fürs Geschäft.
+c036|Wie heißt der weihnachtliche Kurzfilm über Shrek?|Shrek – Oh du Shrekliche|Shrek unterm Baum|Der Winteroger|Shrek und der Weihnachtsmann|Shrek will seiner Familie das erste Weihnachtsfest ausrichten.
+c037|Welches Geschenk wurde in „Arthur Weihnachtsmann“ nicht geliefert?|Ein Fahrrad|Eine Puppe|Ein Zug|Ein Welpe|Arthur, der jüngere Sohn des Weihnachtsmanns, will es persönlich vorbeibringen.
+c038|Was hat der Weihnachtsmann in „Die Hüter des Lichts“ auf den Unterarmen?|Tattoos|Glöckchen|Armbänder|Lichterketten|Auf dem einen steht „nice“ (brav), auf dem anderen „naughty“ (unartig).
+c039|Welche Puppe spielt Bob Cratchit in „Die Muppets-Weihnachtsgeschichte“?|Kermit der Frosch|Fozzie-Bär|Das Tier|Der dänische Koch|Scrooge spielte Michael Caine.
+c040|Wo arbeitet Mikołaj, gespielt von Maciej Stuhr, im polnischen Film „Briefe an M.“?|Beim Radio|Im Krankenhaus|Bei der Post|In der Bank|Er moderiert eine Weihnachtssendung.
+c041|Wie viele Geister besuchen Scrooge, Marleys Geist mitgezählt?|=|Marley kündigt drei weitere Besucher an.
+c042|Was schleppt Marleys Geist in „Eine Weihnachtsgeschichte“ mit sich herum?|Ketten|Einen Sack Geschenke|Eine große Uhr|Ein Holzkreuz|Er hat sie sich mit lebenslanger Gier verdient.
+c043|Was kauft der geläuterte Scrooge der Familie Cratchit?|Einen riesigen Truthahn|Ein neues Haus|Ein Klavier|Einen Weihnachtsbaum|Der war angeblich größer als der kleine Tim.
+c044|Wie sieht der Geist der zukünftigen Weihnacht bei Dickens aus?|Eine stumme Gestalt in Schwarz|Ein fröhlicher Riese|Ein Kind mit Licht auf dem Kopf|Ein weißer Wolf|Er sagt kein Wort, er zeigt nur mit der Hand.
+c045|Wie heißt das Mädchen im Ballett „Der Nussknacker“ meistens?|Clara|Gerda|Sophie|Heidi|In der ursprünglichen Erzählung heißt sie Marie.
+c046|Wer schrieb die Erzählung, auf der „Der Nussknacker“ beruht?|E.T.A. Hoffmann|Die Brüder Grimm|Hans Christian Andersen|Charles Perrault|„Nussknacker und Mausekönig“ erschien 1816.
+c047|Wen sieht das kleine Mädchen mit den Schwefelhölzern im Schein der Flamme?|Seine geliebte Großmutter|Den Weihnachtsmann|Die Schneekönigin|Einen Goldfisch|Vorher sieht es auch einen Ofen, einen Gänsebraten und einen Weihnachtsbaum.
+c048|Welches Wort soll Kay in „Die Schneekönigin“ aus Eis legen?|Ewigkeit|Liebe|Winter|Freiheit|Zur Belohnung sollte er die ganze Welt und neue Schlittschuhe bekommen.
+c049|Wer trägt Gerda auf dem Rücken ins Reich der Schneekönigin?|Ein Rentier|Ein Bär|Ein Wolf|Ein Schwan|Das kleine Räubermädchen half ihr, es zu bekommen.
+c050|Was schenkt der Weihnachtsmann Lucy in „Der König von Narnia“?|Ein heilendes Elixier|Einen fliegenden Teppich|Eine goldene Krone|Eine Karte von Narnia|Sie bekommt auch einen kleinen Dolch.
+c051|Was steht im Schnee, gleich wenn man aus dem Schrank nach Narnia kommt?|Eine Laterne|Ein Brunnen|Ein geschmückter Baum|Eine Windmühle|Darunter trifft Lucy den Faun Tumnus.
+c052|Was strickt Mrs. Weasley Harry Potter zu Weihnachten?|Einen Pullover|Socken|Eine Mütze|Einen Schal|Alle ihre Kinder bekommen einen, und Harry gehört quasi zur Familie.
+c053|Wer wohnt im Zeichentrickfilm „Plutos Weihnachtsbaum“ in Mickys Baum?|A-Hörnchen und B-Hörnchen|Tick und Trick|Tom und Jerry|Bernard und Bianca|Die Hörnchen treiben Pluto zur Weißglut.
+c054|Welches Tier nehmen die Simpsons in der Weihnachtsfolge von 1989 auf?|Einen Windhund|Eine Katze|Ein Schweinchen|Einen Papagei|Er heißt Knecht Ruprecht, im Original „Santa’s Little Helper“.
+c055|Als welches Tier verkleidet sich Ross in der Weihnachtsfolge von „Friends“?|Als Gürteltier|Als Rentier|Als Pinguin|Als Känguru|Er wollte seinem Sohn von Chanukka erzählen.
+c056|Wer wird in „Red One“ mit Dwayne Johnson entführt?|Der Weihnachtsmann|Rudolph|Der König von England|Frau Winter|Den Weihnachtsmann spielte J.K. Simmons.
+c057|Wo arbeitet Emilia Clarkes Figur im Film „Last Christmas“?|In einem Laden für Weihnachtsschmuck|In einer Lebkuchenbäckerei|Auf der Eisbahn|Im Zoo|Sie arbeitet dort im Elfenkostüm.
+c058|Woran friert die Zunge des Jungen im Film „Fröhliche Weihnachten“ von 1983 fest?|An einem Metallpfosten|An einer Eisskulptur|An einem Schlitten|An der Kirchentürklinke|In den USA gehört er zu den meistwiederholten Weihnachtsfilmen.
+c059|Was machen der Junge und der Schneemann im englischen Trickfilm „Der Schneemann“?|Sie fliegen über die Welt|Sie bauen ein Schiff|Sie gründen einen Zirkus|Sie suchen einen Schatz|Dazu erklingt „Walking in the Air“.
+c060|Wofür hielten die Mumins Weihnachten, als man sie mitten im Winter weckte?|Für etwas Gefährliches|Für eine Fischart|Für einen neuen Nachbarn|Für einen Schiffsnamen|Sie schmückten einen Baum, um die unbekannte Gefahr zu besänftigen.
+c061|Wer schrieb „Wir Kinder aus Bullerbü“, in dem Kinder Pfefferkuchen backen?|=|Von ihr stammt auch Pippi Langstrumpf.
+c062|Worüber stolpert der Butler im Silvestersketch „Dinner for One“ ständig?|Über einen Tigerkopf|Über einen Weihnachtsbaum|Über eine Katze|Über einen Regenschirm|Ganz Deutschland sieht ihn jedes Jahr an Silvester.
+c063|Welche Stange ersetzt bei Festivus in „Seinfeld“ den Weihnachtsbaum?|Eine aus Aluminium|Eine aus Holz|Eine aus Eis|Eine aus Marmor|Festivus ist am 23. Dezember, und manche feiern es aus Spaß wirklich.
+c064|Was war Joseph Mohr, der Textdichter von „Stille Nacht“, von Beruf?|Priester|Bäcker|Arzt|Soldat|Die Melodie schuf der Lehrer und Organist Franz Xaver Gruber.
+c065|Welchen Tanzrhythmus hat das polnische Weihnachtslied „Bóg się rodzi“ („Gott wird geboren“)?|Polonaise|Walzer|Tango|Oberek|Darum klingt es so würdevoll.
+c066|In welcher polnischen Stadt erklang „Bóg się rodzi“ zum ersten Mal?|Białystok|Kraków|Gdańsk|Poznań|Das war 1792 in der alten Pfarrkirche.
+c067|Das polnische Wiegenlied „Lulajże, Jezuniu“ beginnt: „Schlaf, kleines Jesulein, mein…“|Perlchen|Krümelchen|Kindlein|Trost|Weiter heißt es: „schlaf, mein liebstes Schätzchen“.
+c068|Was hören die Hirten im Lied, das die polnische Christmette eröffnet: „Gott … euch“?|wird geboren|lacht|verneigt sich vor|träumt von|So beginnt „Wśród nocnej ciszy“ („In der Stille der Nacht“).
+c069|Wie wacht die Mutter Gottes in der polnischen „Stillen Nacht“ an der Krippe?|lächelnd|nachdenklich|singend|lauschend|Das steht in der ersten Strophe.
+c070|Welches Instrument spielen die Hirten dem Kind in „Przybieżeli do Betlejem“?|Leier|Flöte|Geige|Trommel|Auf Polnisch ist der Reim einfach: „pasterze“ und „lirze“.
+c071|Was tun die frohen Engel im polnischen Lied „Gdy się Chrystus rodzi“ („Wenn Christus geboren wird“)?|zum Himmel singen|auffliegen|laut rufen|herumhüpfen|Sie singen „Gloria in excelsis Deo“.
+c072|Für wen soll man laut dem polnischen Lied „W żłobie leży“ („Er liegt in der Krippe“) singen?|für den Kleinen|für die Fröhlichen|fürs Fenster|für den König|Danach sollen ihm die Hirten hübsch aufspielen.
+c073|„Die Triumphe des … Königs“ heißt ein polnisches Weihnachtslied. Welches Königs?|himmlischen|polnischen|großen|silbernen|Es erzählt von Hirten, die ein Gesang weckt.
+c074|Wie ist der Geburtstag des Herrn im polnischen Lied „Z narodzenia Pana“?|fröhlich|frostig|ruhig|hell|Danach singen sogar die Elemente Gottes Lob.
+c075|Wovon ist der ärmliche, stille Stall im polnischen Lied „Mizerna, cicha“ erfüllt?|von himmlischem Glanz|von himmlischer Farbe|von himmlischem Nebel|von himmlischer Stille|Der Text stammt vom Dichter Teofil Lenartowicz.
+c076|„Das neue Jahr läuft herbei, und in der Krippe … er“: Was tut er im polnischen Lied?|liegt|singt|tanzt|schlummert|Auf Polnisch reimt es sich: „bieży“ und „leży“.
+c077|Wer komponierte das polnische „Kolęda dla nieobecnych“ („Lied für die Abwesenden“)?|=|Es erinnert an liebe Menschen, die am Tisch fehlen.
+c078|Ein polnischer Hit singt: „Es gibt so einen Tag, sehr warm, obwohl er … ist“|im Dezember|verregnet|düster|im Januar|Die Musik schrieb Seweryn Krajewski.
+c079|Welche polnische Band singt „Kto wie?“ („Wer weiß?“) über einen Engel gleich um die Ecke?|=|Einer der polnischen Weihnachtshits.
+c080|Welche polnische Band nahm „Z kopyta kulig rwie“ auf, ein Lied über eine rasante Schlittenfahrt?|=|Gegründet wurde sie in Krakau von den Brüdern Zieliński.
+c081|Wer schrieb das polnische Kindergedicht „Hu! Hu! Ha! Unser Winter, der ist böse!“?|=|Der Winter „zwickt in Nasen, zwickt in Ohren“.
+c082|In einem polnischen Kinderlied fährt man Schlitten durch die Welt, und er klingelt mit…|Glöckchen|Kufen|Liedchen|Hufen|Das Lied heißt „Zima, zima, zima, pada, pada śnieg“ („Winter, Winter, es schneit“).
+c083|Wodurch unterscheidet sich eine polnische Pastorałka vom gewöhnlichen Weihnachtslied?|Sie erzählt mehr vom Alltag|Man singt sie nur auf Latein|Sie hat keine Melodie|Sie handelt von Ostern|In der Messe singt man Pastorałkas meist nicht.
+c084|Welcher Baum wird im Lied „O Tannenbaum“ besungen?|Tanne|Birke|Palme|Apfelbaum|Das Lied lobt den Baum, weil er auch im Winter grün ist.
+c085|In welcher Sprache wurde „Adeste fideles“ geschrieben?|Auf Latein|Auf Italienisch|Auf Spanisch|Auf Griechisch|Auf Deutsch singt man „Herbei, o ihr Gläub’gen“.
+c086|Aus welchem Land kommt das Lied, das heute als „O Holy Night“ bekannt ist?|Aus Frankreich|Aus Irland|Aus Schweden|Aus den USA|Die Musik schrieb Adolphe Adam, der Schöpfer des Balletts „Giselle“.
+c087|Aus welchem Land stammt das Weihnachtslied „Tu scendi dalle stelle“?|Aus Italien|Aus Portugal|Aus Rumänien|Aus Malta|Der Titel heißt „Du steigst von den Sternen herab“.
+c088|Was gibt es am fünften Tag in „The Twelve Days of Christmas“?|Fünf goldene Ringe|Fünf Gänse|Fünf Kühe|Fünf Lebkuchenherzen|Diese Zeile singt man immer am langsamsten und lautesten.
+c089|Wie viele Geschenke kommen in „The Twelve Days of Christmas“ insgesamt zusammen?|=|Die Geschenke der Vortage gibt es jeden Tag noch einmal.
+c090|Wer machte 1949 das Lied vom rotnasigen Rudolph berühmt?|=|Man nannte ihn den singenden Cowboy.
+c091|Wer komponierte „White Christmas“?|=|Der Komponist war Jude und feierte kein Weihnachten.
+c092|Wie oft prüft der Weihnachtsmann die Liste in „Santa Claus Is Coming to Town“?|Zweimal|Dreimal|Zehnmal|Nie|Er will wissen, wer brav war und wer nicht.
+c093|Welche Sängerin nahm „Santa Baby“ als Erste auf?|=|Sie wünscht sich unter anderem einen Pelz und eine Jacht.
+c094|In welchem Film tanzen Mädchen auf der Schulbühne zu „Jingle Bell Rock“?|Girls Club|Grease|High School Musical|Natürlich blond|Die Mutter von einer tanzt im Publikum alles mit.
+c095|Welcher Kanadier kehrt jeden Dezember mit dem Album „Christmas“ in die Charts zurück?|=|Das Album erschien 2011.
+c096|Wer singt „Step into Christmas“?|=|Das Lied ist von 1973.
+c097|Welche Band nahm den britischen Hit „Merry Xmas Everybody“ auf?|=|Am Ende ertönt der Ruf „It’s Christmas!“.
+c098|Wer singt „Santa Tell Me“?|=|Das Lied erschien 2014.
+c099|Wer nahm das Weihnachtslied „Mistletoe“, also „Mistelzweig“, auf?|=|Er war damals 17.
+c100|Wer singt „Underneath the Tree“?|=|Sie gewann die erste Staffel von „American Idol“.
+c101|Welche Sängerin mit Perücke vor dem Gesicht nahm den Hit „Snowman“ auf?|=|Das Video ist in Stop-Motion gedreht.
+c102|Mit wem nahm Ed Sheeran 2021 „Merry Christmas“ auf?|Mit Elton John|Mit Paul McCartney|Mit Sting|Mit Robbie Williams|Im Video parodieren sie berühmte Weihnachtsclips.
+c103|Unter welchem Namen nahmen die Stars „Do They Know It’s Christmas?“ auf?|=|Die Idee hatten Bob Geldof und Midge Ure.
+c104|In welchem Land wurde das verschneite Video zu „Last Christmas“ gedreht?|In der Schweiz|In Schweden|In Polen|In Kanada|Gedreht wurde im Bergort Saas-Fee.
+c105|Wer bearbeitete das berühmte „Schtschedryk“ für Chor?|Mykola Leontowytsch|Frédéric Chopin|Pjotr Tschaikowski|Antonín Dvořák|Die Uraufführung war 1916.
+c106|Mit wem nahm David Bowie 1977 ein Weihnachtsduett auf?|Mit Bing Crosby|Mit Frank Sinatra|Mit Freddie Mercury|Mit Elvis Presley|Sie verbanden „The Little Drummer Boy“ mit „Peace on Earth“.
+c107|Was passierte der Oma in einem scherzhaften US-Weihnachtslied?|Ein Rentier überfuhr sie|Sie blieb im Schornstein stecken|Sie aß den ganzen Baum auf|Sie flog mit dem Schlitten davon|Es heißt „Grandma Got Run Over by a Reindeer“.
+c108|Welches Tier wünscht sich ein Mädchen in einem Lied von 1953 zu Weihnachten?|Ein Nilpferd|Einen Elefanten|Ein Krokodil|Einen Pinguin|Gayla Peevey war 10, und ein Zoo bekam wirklich ein Nilpferd.
+c109|Was wünscht sich das zahnlückige Kind in „All I Want for Christmas Is…“?|Zwei Schneidezähne|Eine Tüte Bonbons|Neue Schlittschuhe|Ein Brüderchen|Ein Lehrer schrieb es beim Anblick seiner Schüler mit Zahnlücken.
+c110|Welches Tier hilft dem Weihnachtsmann in Italien im Lied „Dominick“?|Ein Esel|Ein Ziegenbock|Ein Pferd|Ein Hund|Mit den italienischen Hügeln kommen die Rentiere nicht klar.
+c111|Wer komponierte „Die vier Jahreszeiten“ mit dem berühmten „Winter“?|Antonio Vivaldi|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Joseph Haydn|In der Musik hört man Zähneklappern und Rutschen auf dem Eis.
+c112|Welches Stück zum Mitklatschen beendet das Wiener Neujahrskonzert?|Radetzkymarsch|Ode an die Freude|Boléro|Türkischer Marsch|Das Publikum klatscht nach Anweisung des Dirigenten.
+c113|Welche Band nahm das Silvesterlied „Happy New Year“ auf?|=|Der Text ist überraschend traurig.
+c114|Wer schrieb den Text von „Auld Lang Syne“ auf, das man an Silvester um Mitternacht singt?|Robert Burns|William Shakespeare|Oscar Wilde|Walter Scott|Er ist der schottische Nationaldichter.
+c115|Welches Instrument hört man in Tschaikowskis „Tanz der Zuckerfee“?|Celesta|Orgel|Akkordeon|Xylofon|Der Komponist entdeckte sie in Paris und hielt das geheim.
+c116|Wie endet „We Wish You a Merry Christmas and a Happy…“?|=|Danach verlangen die Sänger Feigenpudding.
+c117|Was ist der baskische Olentzero, der Geschenke bringt, von Beruf?|Köhler|Fischer|Schornsteinfeger|Schmied|Mit Sack und rußigem Gesicht kommt er aus den Bergen.
+c118|Was macht der Apalpador, der Riese aus dem spanischen Galicien, mit schlafenden Kindern?|Er befühlt ihre Bäuche|Er kitzelt ihre Füße|Er flicht ihnen Zöpfe|Er flüstert Märchen|Er prüft, ob sie gut gegessen haben, und lässt Kastanien da.
+c119|Worauf fliegt die italienische Befana?|Auf einem Besen|Auf einer Gans|Auf einem Teppich|Auf einem Schlitten|In die Häuser kommt sie durch den Schornstein.
+c120|Was lässt Befana unartigen Kindern da?|Kohle|Eine Zwiebel|Einen Stein|Eine einzelne Socke|Heute ist es meist schwarzer Zucker, der wie Kohle aussieht.
+c121|Was trägt Krampus auf dem Rücken, um unartige Kinder mitzunehmen?|Einen Korb|Einen Vogelkäfig|Ein Zelt|Ein Bierfass|Dazu Ketten, Glocken und Ruten.
+c122|Wann ist die Krampusnacht?|Am 5. Dezember|Am 31. Oktober|Am 24. Dezember|Am 1. Januar|Das ist der Abend vor dem Nikolaustag.
+c123|In welchem Land begleitet der finstere Père Fouettard den Nikolaus?|In Frankreich|In Norwegen|In Griechenland|In Tschechien|Sein Name bedeutet etwa „Vater Peitscher“.
+c124|Aus welchem Land kommt Knecht Ruprecht, der Helfer des Nikolaus?|Aus Deutschland|Aus Spanien|Aus Dänemark|Aus Rumänien|Er fragt die Kinder, ob sie beten können.
+c125|Was hält Väterchen Frost in der Hand?|Einen Zauberstab|Einen Dreizack|Eine Laute|Eine Sanduhr|Im Märchen lässt er damit Flüsse gefrieren.
+c126|Welche Schutzpatronin des Augenlichts ehrt man am 13. Dezember?|Die heilige Lucia|Die heilige Barbara|Die heilige Cäcilia|Die heilige Agnes|Ihr Name kommt vom lateinischen „lux“, Licht.
+c127|Von welcher Insel stammte die in Schweden so beliebte heilige Lucia?|Von Sizilien|Von Island|Von Gotland|Von Kreta|Sie lebte in Syrakus.
+c128|Wer bringt spanischen Kindern am 6. Januar die Geschenke?|Die Heiligen Drei Könige|Die Zahnfee|Väterchen Frost|Der Osterhase|Am Vorabend ziehen sie in einem bunten Umzug durch die Städte.
+c129|Was stellen spanische Kinder nachts für die Kamele der Könige hin?|Wasser|Schokolade|Teigtaschen|Warme Decken|Für die Könige gibt es etwas Süßes oder ein Gläschen.
+c130|Wer bringt in Tschechien die Geschenke?|Ježíšek|Krtek|Rumcajs|Švejk|Das ist das Christkind; ein Glöckchen kündigt es an.
+c131|Was trägt das Mädchen, das als Christkind den Nürnberger Markt eröffnet?|Goldenes Kleid und Krone|Pelz und Mütze|Einen grünen Umhang|Schornsteinfegerkluft|Die Nürnberger wählen es alle zwei Jahre.
+c132|Was leckt der isländische Schelm Þvörusleikir ab?|Holzlöffel|Eiszapfen|Fensterscheiben|Kalte Türklinken|Jeder der 13 Brüder hat seine eigene Schwäche.
+c133|Womit nervt der isländische Schelm Hurðaskellir?|Er knallt Türen zu|Er versteckt Schuhe|Er macht das Licht aus|Er klingelt um Mitternacht|Am liebsten, wenn alle schlafen.
+c134|Wer sitzt laut einem Buch auf dem Regal und petzt beim Weihnachtsmann?|Ein Elf|Ein Schneemann|Ein Engelchen|Ein Teddy|„The Elf on the Shelf“ kam in den USA nach 2005 in Mode.
+c135|Wer schüttelt im Märchen die Betten aus, damit es auf der Erde schneit?|Frau Holle|Baba Jaga|Däumelinchen|Dornröschen|Aufgeschrieben haben es die Brüder Grimm.
+c136|Was macht die Alpenhexe Perchta mit Faulpelzen in den Nächten nach Weihnachten?|Sie stopft ihnen Stroh in den Bauch|Sie verwandelt sie in Schneemänner|Sie klaut ihnen die Träume|Sie bemalt ihnen die Gesichter|Die Fleißigen belohnt sie dafür mit einer Silbermünze.
+c137|Wer bringt der Tradition nach in Südpolen, etwa in Krakau, die Geschenke?|Ein Engelchen|Der Sternmann|Väterchen Frost|Ein Zwerg|In Polen sind mindestens mehrere Gabenbringer unterwegs.
+c138|Was trägt der Sternmann aus der Gegend um Posen traditionell?|Einen Schafpelz|Eine Rüstung|Eine weiße Schürze|Eine Bergmannstracht|Er fragt Kinder nach einem Gebet oder Gedicht und hat manchmal eine Rute dabei.
+c139|Was hat Hoteiosho, Japans Weihnachtsgast, am Hinterkopf?|Augen|Eine zweite Nase|Ein Glöckchen|Einen Lampion|So sieht er, ob die Kinder brav sind.
+c140|Von welchem Wort kommt Kris Kringle, ein Name des Weihnachtsmanns in den USA?|Christkindl|Krampus|Kringel|Kristall|Christkindl ist das Jesuskind; deutsche Auswanderer nahmen es mit über den Ozean.
+c141|Was bereut die russische Babuschka der Legende nach?|Nicht mit den Weisen gegangen zu sein|Den Stock verloren zu haben|Den Lebkuchen verbrannt zu haben|Ein Rentier verjagt zu haben|Seitdem sucht sie das Kind und lässt den Kleinen Geschenke da.
+c142|Wer war der heilige Stephanus, an den man am 26. Dezember denkt?|Der erste Märtyrer|Der erste Papst|Ein König von Böhmen|Der Bruder von Nikolaus|Seine Geschichte steht in der Apostelgeschichte.
+c143|Was tragen die Elfen, die Helfer des Weihnachtsmanns, auf dem Kopf?|Spitze Mützen|Wikingerhelme|Blumenkränze|Baskenmützen|Oft hängt ein Glöckchen dran.
+c144|Was bedeuten die Rentiernamen Donder und Blitzen?|Donner und Blitz|Tag und Nacht|Schnee und Eis|Salz und Pfeffer|Sie kommen aus dem Niederländischen und Deutschen.
+c145|Womit knallen die Dziady Żywieckie, maskierte Neujahrsnarren aus Südpolen?|Mit Peitschen|Mit Kanonen|Mit Bögen|Mit Schleudern|Sie kommen aus der Gegend um Żywiec und Milówka.
+c146|Welches Tier führt der rumänische Neujahrszug Ursul von Haus zu Haus?|Einen Bären|Einen Hirsch|Einen Drachen|Eine Gans|Die Tänzer tragen echte Bärenfelle.
+c147|Worum geht es beim Spiel der verkleideten „Mummers“ in Neufundland?|Der Gastgeber rät, wer sie sind|Sie stehlen den Baum|Sie fahren Skirennen|Sie bauen ein Iglu|Die Gäste verstellen sogar die Stimme, damit niemand sie erkennt.
+c148|Wie sieht der skandinavische Tomte aus?|Ein kleiner Bärtiger mit Mütze|Ein Riese mit Hörnern|Eine Frau in Weiß|Ein sprechender Elch|Er kümmert sich um Hof und Tiere.
+c149|Was trägt der niederländische Sinterklaas auf dem Kopf?|Eine Bischofsmitra|Eine Bommelmütze|Einen Zylinder|Eine Dornenkrone|Schließlich ist er der heilige Bischof Nikolaus.
+c150|Wer ist Leppalúði, der Mann der isländischen Trollfrau Grýla?|Ein Faulpelz in der Höhle|Der Elfenkönig|Ein tapferer Fischer|Ein Dichter|Die ganze Arbeit überlässt er seiner Frau.
+c151|Welche Gestalt mit Sense und Knochen tritt in polnischen Herodesspielen auf?|Der Tod|Der Winter|Marzanna|Die Nacht|Er schlägt dem bösen König den Kopf ab.
+c152|Wessen Schutzpatron ist der heilige Nikolaus unter anderem?|Der Seeleute|Der Astronauten|Der Friseure|Der Programmierer|Er behütet auch Kinder, unverheiratete Frauen und Kaufleute.
+c153|Welcher Zeichner prägte im 19. Jahrhundert das Aussehen des amerikanischen Weihnachtsmanns?|=|Er zeichnete ihn für die Zeitschrift „Harper’s Weekly“. Geboren wurde er in Landau in der Pfalz.
+c154|Was verläuft direkt am Weihnachtsmanndorf in Rovaniemi?|Der Polarkreis|Der Äquator|Die Grenze zu Polen|Der Wendekreis des Krebses|Touristen lassen sich auf der weißen Linie fotografieren.
+c155|Wie kommt der Weihnachtsmann nach amerikanischer Tradition ins Haus?|Durch den Schornstein|Durch den Keller|Durch die Garage|Durchs Küchenfenster|So steht es 1823 in einem berühmten Gedicht über die Nacht vor Weihnachten.
+c156|Was hängen amerikanische Kinder für die Geschenke an den Kamin?|Strümpfe|Mützen|Körbchen|Einkaufstaschen|Der Legende nach warf Nikolaus Gold in Strümpfe, die zum Trocknen hingen.
+c157|Wo treffen sich jedes Jahr im Juli Weihnachtsmänner aus aller Welt?|Bei Kopenhagen|In Rom|In Zakopane|In Sydney|Sie kommen im Vergnügungspark Bakken zusammen.
+c158|Was stellen französische Kinder für Père Noël unter den Baum oder an den Kamin?|Schuhe|Socken|Hüte|Kissen|Morgens liegen die Geschenke darin oder daneben.
+c159|Was machten die Briten früher mit Briefen an den Weihnachtsmann, damit sie ankamen?|Im Kamin verbrennen|Im Garten vergraben|Ins Meer werfen|Dem Postboten mit einer Gans geben|Die Nachricht sollte mit dem Rauch davonfliegen.
+c160|Was tat Nikolaus der Legende nach beim Konzil von Nicäa?|Er ohrfeigte den Ketzer Arius|Er schlief auf der Treppe ein|Er verteilte Spielzeug an alle|Er sang ein Weihnachtslied|Dafür soll er kurz im Gefängnis gesessen haben.
+c161|Was hat der Nikolaus im berühmten Gedicht von 1823 zwischen den Zähnen?|Eine Pfeife|Eine Rose|Eine Möhre|Eine Trillerpfeife|Der Rauch lag wie ein Kranz um seinen Kopf.
+c162|Was wird an Heiligabend um zwölf Uhr im finnischen Turku feierlich verkündet?|Der Weihnachtsfrieden|Die Lottozahlen|Das Wetter|Das Ende des Winters|Die Tradition reicht ins Mittelalter zurück und wird im Fernsehen übertragen.
+c163|Welche Form hat die philippinische Laterne Parol traditionell?|Stern|Fisch|Herz|Schiff|Früher leuchtete sie den Weg zu den Frühmessen.
+c164|Welchen Papierschmuck flechten die Dänen für den Baum?|Herzen|Kleeblätter|Schiffe|Kronen|Eines der ältesten machte Hans Christian Andersen.
+c165|Welche Stadt veranstaltet den Striezelmarkt, einen der ältesten Weihnachtsmärkte?|Dresden|Wien|Prag|Danzig|Zum ersten Mal erwähnt wurde er 1434.
+c166|Was dreht die hölzerne Weihnachtspyramide aus dem Erzgebirge?|Die Wärme der Kerzen|Wasser|Eine Feder|Wind vom Fenster|Warme Luft bewegt das Flügelrad an der Spitze.
+c167|Was kommt aus dem Mund des hölzernen Räuchermännchens?|Rauch vom Räucherkerzchen|Wasser|Ein Weihnachtslied|Bonbons|Das Räucherkerzchen steht im Bauch der Figur.
+c168|Was verspricht man tschechischen Kindern, wenn sie an Heiligabend bis zum Abendessen fasten?|Sie sehen ein goldenes Ferkel|Sie wachsen über Nacht|Sie treffen den kleinen Maulwurf|Sie bekommen ein Pferd|Bis zum Abend durchzuhalten soll schwer sein.
+c169|Was hängen die Ungarn an den Baum und naschen es die ganzen Feiertage?|Szaloncukor-Konfekt|Würstchen|Paprikas|Trockenfisch|Schlaumeier lassen nur die Papierchen hängen.
+c170|Womit macht man slowakischen Kindern an Heiligabend ein Kreuzchen auf die Stirn?|Mit Honig|Mit Asche|Mit Schokolade|Mit Tinte|Der Honig soll sie gut und beliebt machen.
+c171|Den Ast welches Baumes verbrennen die Serben an Heiligabend?|Eiche|Kiefer|Weide|Palme|Er heißt Badnjak, und die Funken verheißen Glück.
+c172|Was versteckt man in Česnica, dem serbischen Weihnachtsbrot?|Eine Münze|Einen Schlüssel|Einen Knopf|Einen Ring|Wer sie findet, hat ein glückliches Jahr.
+c173|Wie muss die Zahl der Gerichte an einem bulgarischen Heiligabend sein?|Ungerade|Durch 10 teilbar|Genau 13|So groß wie die Zahl der Gäste|Die Gerichte sind fleischlos, meist sind es 7, 9 oder 11.
+c174|Was spielen die Zampognari, italienische Hirten, die vor Weihnachten in die Städte kommen?|Dudelsack|Harfe|Trommel|Mandoline|Sie spielen vor Krippen und Bildstöcken.
+c175|Welche Farbe hat die Unterwäsche, die Italiener an Silvester als Glücksbringer tragen?|Rot|Grün|Schwarz|Blau|Am besten sollte sie neu sein.
+c176|Woraus macht man die provenzalischen Santons-Figuren?|Aus Ton|Aus Schokolade|Aus Glas|Aus Eis|In der Krippe stehen neben den Heiligen auch Bäcker, Fischer oder Bürgermeister.
+c177|Was versteckt man in der Galette des Rois, dem französischen Dreikönigskuchen?|Eine kleine Figur|Ein Schlüsselchen|Pfeffer|Einen Brief vom Weihnachtsmann|Wer sie findet, setzt eine Papierkrone auf.
+c178|Was bekommen Niederländer von Sinterklaas in Form ihres Anfangsbuchstabens?|Schokolade|Seife|Eine Kerze|Einen Schlüsselanhänger|Die Läden achten darauf, dass alle Buchstaben gleich viel wiegen.
+c179|Was rufen britische Kinder den Schauspielern bei der Weihnachtspantomime zu?|Er steht hinter dir!|Schlaf gut!|Gib mir ein Bonbon!|Mir ist kalt!|Auf Englisch: „He’s behind you!“
+c180|Was war Tom Smith, der Erfinder der britischen Knallbonbons, von Beruf?|Zuckerbäcker|Bergmann|Feuerwehrmann|Uhrmacher|Französische Bonbons in Papier brachten ihn auf die Idee.
+c181|Wie nennen die Schotten Silvester?|=|Haggis ist ein Gericht aus Schafsinnereien.
+c182|Wer sollte im neuen Jahr als Erster über die Schwelle eines schottischen Hauses treten?|Ein dunkelhaariger Mann|Ein roter Kater|Das jüngste Kind|Der Briefträger|Am besten bringt er ein Stück Kohle mit.
+c183|Welcher Vogel ist in Irland der Held des 26. Dezember?|Der Zaunkönig|Der Storch|Die Eule|Der Schwan|Verkleidete ziehen mit seiner Figur am Stock umher.
+c184|Wer schickt Boston jedes Jahr einen großen Weihnachtsbaum als Dank für Hilfe?|Nova Scotia in Kanada|Das Königreich Norwegen|Die Stadt New York|Finnland|Boston half Halifax 1917 nach der Explosion eines Schiffes.
+c185|Was zünden Kolumbianer am Abend des 7. Dezember auf den Straßen an?|Tausende Kerzen|Weihnachtsbäume|Alte Möbel|Fackeln zu Pferd|Das ist der Día de las Velitas, der Auftakt der Weihnachtszeit.
+c186|Was tun Menschen in Teilen der peruanischen Anden am 25. Dezember bei Takanakuy?|Sie prügeln sich zur Versöhnung|Sie reiten auf Lamas bergab|Sie schweigen den ganzen Tag|Sie bauen Pyramiden|Nach dem Kampf umarmt man sich und startet ohne Groll ins Jahr.
+c187|Wo stand der berühmte Riesenbaum von Rio de Janeiro?|Auf dem Wasser|Im Stadion|In einem Tunnel|Auf dem Flughafendach|Er schwamm auf der Lagune Rodrigo de Freitas.
+c188|An welchen Sport erinnert Ganna, das Weihnachtsspiel der Äthiopier?|Feldhockey|Volleyball|Tennis|Boxen|Der Legende nach spielten es die Hirten bei der Nachricht von Jesu Geburt.
+c189|Welche Bäume schmückt man in Indien oft zu Weihnachten?|Bananen- und Mangobäume|Birken und Eichen|Affenbrotbäume|Kakteen|In den warmen Regionen gibt es schlicht keine Nadelbäume.
+c190|In welchem Land entsteht der meiste Weihnachtsschmuck der Welt?|In China|In Finnland|In Italien|In Mexiko|Das Zentrum der Produktion ist die Stadt Yiwu.
+c191|Warum feiern manche Australier „Christmas in July“?|Um im Kühlen zu feiern|Um Kängurus auszuweichen|Um an Geschenken zu sparen|Weil der Dezember dort verboten ist|Auf der Südhalbkugel ist im Juli tiefster Winter.
+c192|Was bedeutet der Name des Pazifikatolls Kiritimati?|Weihnachten|Weißer Strand|Neujahr|Großer Fisch|Es ist das Wort „Christmas“ in der Schreibweise der Einheimischen.
+c193|Wann feiert die Armenische Apostolische Kirche Weihnachten?|Am 6. Januar|Am 25. November|Am 1. Januar|Am 13. Dezember|Sie verbindet es mit dem Fest der Erscheinung des Herrn.
+c194|Auf welchen Tag verlegte die Ukraine 2023 den staatlichen Weihnachtsfeiertag?|Auf den 25. Dezember|Auf den 7. Januar|Auf den 6. Dezember|Auf den 19. Januar|Einige Jahre davor waren beide Tage frei.
+c195|Was ziehen die Letten traditionell ums Haus und verbrennen es dann?|Einen Holzklotz|Einen Schlitten ohne Pferde|Einen alten Teppich|Einen Strohbock|Mit ihm sollen die Sorgen des alten Jahres verbrennen.
+c196|Was bauen die Menschen im norwegischen Bergen jedes Jahr aus Lebkuchen?|Eine ganze Stadt|Eine Fußgängerbrücke|Ein schwimmfähiges Wikingerschiff|Einen Kirchturm|Die Häuschen backen Kinder, Schulen und Firmen.
+c197|Was feiern die Dänen am ersten Freitag im November, dem J-Dag?|Den Start des Weihnachtsbiers|Den ersten Schnee|Den Tag des Igels|Andersens Geburtstag|Das Bier rollt pünktlich um 20:59 Uhr in die Kneipen.
+c198|Wie beginnen die Dänen das neue Jahr?|Sie springen vom Stuhl|Sie schweigen eine Stunde|Sie putzen Fenster|Sie baden in Bier|Um Mitternacht springen sie wortwörtlich ins neue Jahr.
+c199|Was tragen viele Kolumbianer an Silvester um Mitternacht durchs Viertel?|Einen leeren Koffer|Ein Huhn|Eine Leiter|Einen Fernseher|Das soll ein Jahr voller Reisen bringen.
+c200|Welche Farbe tragen Brasilianer an Silvester am Strand?|Weiß|Schwarz|Lila|Braun|Weiß soll Frieden im neuen Jahr bringen.
+c201|Wie oft schlägt die Glocke japanischer Tempel zum Jahreswechsel?|=|So viele menschliche Versuchungen gibt es laut Buddhismus.
+c202|Was verbrennen Ecuadorianer an Silvester um Mitternacht?|Puppen des alten Jahres|Wandkalender|Die Bäume der Nachbarn|Liebesbriefe|Die Puppen sehen oft aus wie Politiker.
+c203|Was senkt sich an Silvester um Mitternacht auf dem Times Square?|Eine leuchtende Kugel|Ein großer Baum|Eine Flagge|Ein Weihnachtsmannballon|Den Brauch gibt es seit 1907.
+c204|Mit Dingen welcher Form umgeben sich Filipinos an Neujahr?|Runden|Dreieckigen|Sternförmigen|Länglichen|Rundes Obst und Punkte erinnern an Münzen.
+c205|Was heißt „Weihnachten“ eigentlich ganz wörtlich?|Heilige Nächte|Weiße Nächte|Weite Nächte|Weise Nächte|Im Wort steckt das alte „wîh“, also heilig.
+c206|Wo hört man „Joyeux Noël“?|In Frankreich|In Portugal|In Griechenland|In der Türkei|Père Noël ist der französische Weihnachtsmann.
+c207|In welchem Land wünscht man „God Jul“?|In Schweden|In Spanien|In Irland|In Albanien|Die Norweger sagen es genauso, die Dänen ganz ähnlich.
+c208|„Feliz Natal“ ist ein Weihnachtsgruß. In welcher Sprache?|Portugiesisch|Spanisch|Rumänisch|Katalanisch|Die Spanier sagen „Feliz Navidad“.
+c209|Wer sagt „Veselé Vánoce“?|Die Tschechen|Die Litauer|Die Schweden|Die Belarussen|Die Slowaken sagen „Veselé Vianoce“.
+c210|Jemand hat dir „Gleðileg jól“ auf die Karte geschrieben. Welche Sprache ist das?|Isländisch|Estnisch|Walisisch|Maltesisch|„Jól“ ist ein alter Name für das Winterfest.
+c211|Welches Volk begrüßt Weihnachten mit „Crăciun fericit“?|Die Rumänen|Die Letten|Die Finnen|Die Türken|Rumänisch gehört zur selben Familie wie Italienisch und Spanisch.
+c212|Wer sagt zu Weihnachten „Linksmų Kalėdų“?|Die Litauer|Die Letten|Die Finnen|Die Griechen|Kalėdos hat denselben Ursprung wie „kolęda“, das polnische Wort für Weihnachtslied.
+c213|Was muss man tun, wenn man mit jemandem unter dem Mistelzweig steht?|Sich küssen|Tanzen|Die Schuhe tauschen|Die Hymne singen|In England pflückte man für jeden Kuss eine Beere.
+c214|Was nannte man im alten England „Wassailing“?|Umhersingen mit heißem Getränk|Schlittenfahren|Eierbemalen|Die Fuchsjagd|Man sang auch den Apfelbäumen vor, damit sie gut trugen.
+c215|Womit füllt man traditionell Uszka, die kleinen polnischen Teigtaschen zu Heiligabend?|Mit Pilzen|Mit Käse|Mit Apfel|Mit Spinat|Am besten sind getrocknete Steinpilze.
+c216|Aus welchem polnischen Ort kommt der Karpfen mit EU-geschütztem Namen?|Aus Zator|Aus Sopot|Aus Zakopane|Aus Augustów|Man züchtet ihn in Südpolen, im Karpfental.
+c217|Woraus kocht man Brzadowa, eine Suppe der Kaschuben in Nordpolen?|Aus Dörrobst|Aus Dorsch|Aus Pilzen|Aus Zwiebeln|„Brzad“ heißt auf Kaschubisch Obst.
+c218|Aus welchem Land kommt das polnische Weihnachtsgericht „Fisch auf griechische Art“ wirklich?|Aus Polen|Aus Griechenland|Aus der Türkei|Aus Zypern|Die Griechen kennen so ein Gericht eher nicht.
+c219|Welches Gericht mit Mohn und Nudeln oder Brötchen isst man in der Gegend um Posen?|=|Der Mohn sollte Wohlstand bringen.
+c220|Wie lange reift der Teig für traditionellen altpolnischen Lebkuchen?|Einige Wochen|Eine Viertelstunde|Eine Stunde|Drei Jahre|Deshalb knetet man ihn schon im November.
+c221|Welches Gewürz färbt die schwedischen Lucia-Brötchen gelb?|Safran|Zimt|Paprika|Vanille|Lussekatter sind zu einem S gerollt.
+c222|Aus welcher Pflanze gewinnt man Safran?|Aus Krokus|Aus Rosen|Aus Mohn|Aus Tulpen|Für ein Kilo braucht man über 100.000 Blüten.
+c223|Woraus besteht „Janssons Versuchung“, ein schwedischer Auflauf, vor allem?|Kartoffeln und Sprotten|Reis und Hähnchen|Nudeln und Käse|Kohl und Pilze|Auf dem schwedischen Weihnachtstisch darf er nicht fehlen.
+c224|Welche Form hat das finnische Weihnachtsgebäck Joulutorttu?|Windrädchen|Herz|Glocke|Rentier|In der Mitte ist Pflaumenmus.
+c225|Was stinkt am 23. Dezember fürchterlich in isländischen Häusern?|Fermentierter Rochen|Gekochter Rosenkohl|Ziegenkäse|Verbrannte Federn|Das Gericht heißt Skata, und der Geruch hängt noch lange in den Kleidern.
+c226|Woraus besteht die grönländische Delikatesse Mattak?|Aus Walhaut|Aus Moos|Aus Robbeneiern|Aus Birkenrinde|Serviert wird sie mit einer dünnen Speckschicht. Und nein, Robben legen keine Eier.
+c227|Was steckt in den venezolanischen Weihnachts-Hallacas?|Fleischfüllung in Maisteig|Zartbitterschokolade mit Nüssen|Reis mit Obst und Honig|Vanilleeis in der Waffel|Sie werden in Bananenblätter gewickelt.
+c228|Was gießt man beim argentinischen Vitel Toné über das Kalbfleisch?|Thunfischsoße|Schokolade|Mangosoße|Karamell|Das Gericht kam mit italienischen Einwanderern.
+c229|Welche Farbe hat die philippinische Weihnachtsleckerei Puto Bumbong aus Reis?|Lila|Schwarz|Grün|Blau|Man verkauft sie morgens vor den Kirchen.
+c230|Welchen Kuchen kaufen Japaner zu Weihnachten?|Biskuit mit Erdbeeren|Mohnkuchen|Kalten Käsekuchen|Apfelkuchen|Weiße Sahne und rote Früchte: die Farben der japanischen Flagge.
+c231|Was isst man am 26. Dezember in Katalonien?|Cannelloni|Teigtaschen|Pfannkuchen|Sushi|Die Füllung macht man aus dem Fleisch, das von Weihnachten übrig ist.
+c232|Was versteckt sich in der Vasilopita, dem griechischen Neujahrskuchen?|Eine Münze|Eine Olive|Ein Kern|Ein Glöckchen|Die ersten Stücke schneidet man für Jesus und für das Haus.
+c233|Was gehört in Kapustnica, die slowakische Weihnachtssuppe?|Sauerkraut|Schokolade|Erdbeeren|Tintenfisch|Oft kommen Pilze und Wurst dazu.
+c234|Woraus macht man Glühwein, den Hit der Weihnachtsmärkte?|Aus Wein und Gewürzen|Aus Bier und Milch|Aus Rote-Bete-Saft|Aus Kaffee und Zitrone|Kochen darf er nicht, sonst verdunstet der Alkohol.
+c235|Womit klebt und verziert man Lebkuchenhäuser meistens?|Mit Zuckerguss aus Eiweiß|Mit Holzleim|Mit Marmelade|Mit Mayonnaise|Puderzucker mit Eiweiß wird hart wie Stein.
+c236|Welches Gewürz hat die Form eines achtzackigen Sterns?|Sternanis|Kardamom|Ingwer|Muskatnuss|Es ist die Frucht eines Baumes aus Asien.
+c237|Was lässt Honiglebkuchen im Ofen aufgehen?|Natron|Salz|Kartoffelstärke|Essig|Das Natron reagiert mit dem sauren Honig, und es entstehen Bläschen.
+c238|Welcher Vogel landet bei Amerikanern und Briten meist auf dem Weihnachtstisch?|Truthahn|Fasan|Strauß|Wachtel|Früher aß man in England häufiger Gans.
+c239|Welches gedämpfte Fleisch regiert an Heiligabend in Westnorwegen?|Lammrippchen|Hähnchen|Leber|Kaninchen|Pinnekjøtt gart auf Birkenstäbchen.
+c240|Was ist außer dem Teig die Hauptzutat von Makowiec, einer polnischen Weihnachtsrolle?|Mohn|Kakao|Kokos|Kürbis|Vor dem Mahlen muss man den Mohn überbrühen.
+c241|Was ist das portugiesische Bolo Rei?|Ein kronenförmiger Kuchen|Eine Fischsuppe|Ein Schafskäse|Heißer Wein|Der Name heißt „Königskuchen“.
+c242|Was ist das mexikanische Rompope?|Eine Art Eierlikör|Eine scharfe Salsa|Eine Fischtasche|Ein Lutscher|Das Rezept wird Nonnen aus Puebla zugeschrieben.
+c243|Wie heißt der sternförmige italienische Weihnachtskuchen aus Verona?|=|Der Name bedeutet „goldenes Brot“.
+c244|Welcher Teil der Pflanze ist Ingwer, der in Lebkuchen kommt?|Der Wurzelstock|Das Blatt|Die Frucht|Die Blüte|Er wächst unter der Erde und sieht aus wie eine verbogene Wurzel.
+c245|Woher kommt „Wigilia“, der polnische Name für Heiligabend?|Von lateinisch „Wache“|Vom Wort für Weide|Vom altpolnischen „Abendmahl“|Vom Namen Vergil|Vigilia hieß auch die Nachtwache.
+c246|Von welchem Gegenstand haben Jasełka, die polnischen Krippenspiele, ihren Namen?|Von der Futterkrippe|Vom Stern|Vom Glöckchen|Von der Wiege|„Jasło“ ist ein altes Wort für den Futtertrog.
+c247|Was waren die „Welten“, die früher zu Weihnachten in polnischen Häusern hingen?|Kugeln aus bunten Oblaten|Himmelskarten|Glasspiegel|Wachskerzen|Die Scheibchen klebte man mit Spucke zusammen, denn Kleber galt als unwürdig.
+c248|Wer brachte den Weihnachtsbaum nach Polen?|Deutsche Protestanten|Französische Soldaten|Schwedische Fischer|Italienische Köche|Zuerst stand er um 1800 in den Städten.
+c249|Was warfen polnische Bauern früher mit dem Löffel an die Decke, um die Ernte vorherzusagen?|Kutia, eine Weizenspeise|Rote-Bete-Suppe|Hering|Kompott|Je mehr Körner kleben blieben, desto besser die Ernte.
+c250|Womit umwickelte man früher in Polen an Heiligabend die Obstbäume?|Mit Strohseilen|Mit roter Wolle|Mit Ketten|Mit Verbandsmull|So sollten sie besser tragen.
+c251|Welche Personenzahl am polnischen Heiligabendtisch galt als Unglück?|Eine ungerade|Eine gerade|Weniger als fünf|Mehr als zehn|Man glaubte, jemand könnte den nächsten Heiligabend nicht erleben.
+c252|Was lasen polnische Mädchen an Heiligabend aus Hundegebell?|Woher der Ehemann kommt|Wie das Wetter wird|Wie viele Geschenke es gibt|Wann der Winter endet|Vorher gingen sie mit den Resten vom Abendessen vors Haus.
+c253|Was segnet der Priester in Polen am 6. Januar außer Weihrauch?|Kreide|Schuhe|Eier|Schlüssel|Mit der Kreide zeichnet man danach die Haustüren.
+c254|Was bekommt man bei den polnischen Dreikönigsumzügen für den Kopf?|Papierkronen|Helme|Mistelkränze|Zwergenmützen|Der erste Straßenumzug zog 2009 durch Warschau.
+c255|Wie heißt in Polen der Hausbesuch des Priesters im Januar?|Kolęda|Roraty|Odpust|Jasełka|Dasselbe Wort bedeutet also Weihnachtslied und Besuch.
+c256|Welches Fest am 2. Februar beendet in Polen die Zeit der Weihnachtslieder?|Mariä Lichtmess|Mariä Himmelfahrt|Dreikönigstag|Aschermittwoch|Dann werden Kerzen geweiht.
+c257|In welcher Stadt in Südostpolen gibt es ein Christbaumkugel-Museum?|Nowa Dęba|Sanok|Łańcut|Dukla|Die Kugeln werden dort von Hand bemalt.
+c258|Was teilen die Polen vor dem Heiligabendessen, wenn sie sich alles Gute wünschen?|Eine Oblate|Ein Ei|Schmalzbrot|Schokolade|Ein Ei teilt man dort an Ostern.
+c259|Welche Farbe hat das Priestergewand im Advent meistens?|Violett|Grün|Rot|Gold|Am dritten Advent darf es rosa sein.
+c260|Wie heißt die Extrakerze bei den Roraty, den polnischen Adventsmessen im Morgengrauen?|Roratka|Gromnica|Paschał|Znicz|Sie steht für Maria und trägt ein weißes oder blaues Band.
+c261|Welches Tier begleitet polnische Sternsinger als Zeichen für Fruchtbarkeit und gute Ernte?|Eine Ziege|Ein Fuchs|Ein Igel|Ein Wolf|Beim Spiel fällt die Ziege um und wird dann wieder lebendig.
+c262|Wie nannte man auf polnischen Dörfern die Zeit von Weihnachten bis Dreikönig?|Heilige Abende|Trockene Tage|Grüne Feiertage|Die letzten Tage|Schwere Arbeit nach Einbruch der Dunkelheit mied man.
+c263|Was bekam man im kommunistischen Polen vor Weihnachten nur nach stundenlangem Anstehen?|Schinken|Rote Bete|Essig|Einzelne Streichhölzer|Erwachsene und Kinder lösten sich in der Schlange ab.
+c264|Wofür verkauft die polnische Caritas im Dezember Kerzen?|Für Hilfe für Kinder|Für den Straßenbau|Für Raumflüge|Für neue Weihnachtsbäume|Die Aktion heißt Heiligabendwerk der Kinderhilfe.
+c265|Wann ist das Finale des Großen Orchesters der Weihnachtshilfe in Polen?|Im Januar|An Heiligabend|Im März|Am Nikolaustag|Das erste Finale war am 3. Januar 1993.
+c266|Welche Form haben Katarzynki, Lebkuchen aus dem polnischen Toruń?|Sechs verbundene Kreise|Glocke mit Schleife|Schlafende Katze|Stiefel mit Sporn|Der Legende nach kommt der Name von einer Katharina.
+c267|Was sollen Soldaten beim Weihnachtsfrieden 1914 gespielt haben?|Fußball|Hockey|Blitzschach|Kegeln|Das Spiel im Niemandsland wurde zur Legende.
+c268|Was passierte Kolumbus’ Schiff „Santa María“ in der Weihnachtsnacht 1492?|Es lief auf Grund|Es rammte einen Eisberg|Piraten kaperten es|Es erreichte China|Der Mannschaft geschah nichts, aber das Schiff war nicht zu retten.
+c269|Welcher Politiker trat am 25. Dezember 1991 zurück?|Michail Gorbatschow|Lech Wałęsa|Margaret Thatcher|Helmut Kohl|Das war das Ende der Sowjetunion.
+c270|Woraus machte man das erste Lametta?|Aus Silber|Aus Papier|Aus Gummi|Aus Eis|Die hauchdünnen Silberstreifen liefen allerdings schnell an.
+c271|Warum heißt die Weihnachtsinsel so?|Man sichtete sie am 25. Dezember|Dort wachsen Weihnachtsbäume|Sie hat die Form eines Sterns|Dort wohnte der Weihnachtsmann|Den Namen gab ihr 1643 Kapitän William Mynors.
+c272|Welche Uniformfarbe brachte britischen Briefträgern den Vergleich mit Rotkehlchen ein?|Rot|Gelb|Grün|Blau|Darum sitzt das Rotkehlchen mit Brief im Schnabel auf Weihnachtskarten.
+c273|Welcher Schauspieler aus „Casablanca“ wurde an einem 25. Dezember geboren?|=|Er kam 1899 zur Welt.
+c274|Welche Tiere brachte man 1952 aus Schweden in die schottischen Berge?|Rentiere|Pinguine|Lamas|Wisente|Die Herde lebt bis heute in den Cairngorms.
+c275|Was war statt Schokolade hinter den Türchen der ersten gedruckten Adventskalender?|Bildchen|Rezepte|Kreuzworträtsel|Landkarten|Schokolade wurde erst nach dem Krieg beliebt.
+c276|Wie hieß das germanische Fest der Wintersonnenwende?|Jul|Beltane|Samhain|Bacchanalien|Daher haben die Skandinavier ihren Namen für Weihnachten.
+c277|In welchem Jahrhundert begann Rom, Weihnachten am 25. Dezember zu feiern?|Im 4.|Im 1.|Im 10.|Im 15.|Die älteste Erwähnung steht in einem Kalender aus dem Jahr 354.
+c278|Wie hieß das Fort, das Kolumbus’ Leute aus dem gestrandeten Schiff bauten?|=|Der Name bedeutet schlicht „Weihnachten“.
+c279|Welches Foto machten Astronauten am 24. Dezember 1968 in der Mondumlaufbahn?|Den Erdaufgang|Einen Stiefelabdruck|Eine Flagge auf dem Mond|Eine Marsfinsternis|Es ist eines der berühmtesten Fotos aller Zeiten.
+c280|Wo standen Weihnachtskrippen, bevor sie in die Häuser kamen?|In Kirchen|Auf Schiffen|In Kasernen|In Theatern|In die Wohnstuben kamen sie erst in der Neuzeit so richtig.
+c281|Wie viele Jahre wächst ein zwei Meter hoher Weihnachtsbaum ungefähr?|Etwa 8–10|1 Jahr|2–3 Jahre|Etwa 50|Viel hängt von Art und Boden ab.
+c282|Wie wachsen Tannenzapfen am Ast?|Aufrecht nach oben|Nach unten hängend|Liegend am Stamm|Tannen haben keine|Bei der Fichte hängen die Zapfen.
+c283|Woran erkennt man beim Anfassen, dass es eine Tanne ist und keine Fichte?|Weiche, flache Nadeln|Stechende, kantige Nadeln|Sie hat keine Nadeln|Klebrige Nadeln|Die Fichte sticht, die Tanne nicht.
+c284|Woraus besteht der Weihrauch, den man in der Kirche riecht?|Aus Baumharz|Aus getrockneten Pilzen|Aus Bienenwachs|Aus gemahlenem Gestein|Es stammt von Weihrauchbäumen.
+c285|Welcher Vogel mit Haube frisst sich im Winter an Mistelbeeren satt?|Der Seidenschwanz|Der Specht|Die Amsel|Der Spatz|So verbreitet er ihre Samen.
+c286|Was ist der „erste Stern“ an Heiligabend oft in Wahrheit?|Ein Planet|Ein Komet|Der Mond|Ein Meteor|Meist ist es Venus oder Jupiter.
+c287|Welcher ist der hellste Stern am Nachthimmel, im Winter gut zu sehen?|Sirius|Der Polarstern|Beteigeuze|Wega|Er steht im Sternbild Großer Hund.
+c288|Wie heißt die Angst vor Schnee?|Chionophobie|Arachnophobie|Klaustrophobie|Akrophobie|„Chion“ heißt auf Griechisch Schnee.
+c289|Warum ist es im Iglu wärmer als draußen?|Schnee isoliert gut|Eis erzeugt Wärme|Es hat einen versteckten Kamin|Es ist schwarz angemalt|Im Schnee steckt jede Menge Luft.
+c290|Wie heißt die Zeit, in der die Sonne jenseits des Polarkreises gar nicht aufgeht?|Polarnacht|Finsternis|Polartag|Polarlicht|In Rovaniemi dauert der Tag um Weihnachten etwa zwei Stunden.
+c291|Wie heißen die bunten Lichter am Winterhimmel Lapplands?|Polarlicht|Regenbogen|Halo|Fata Morgana|Auf Finnisch heißen sie „Fuchsfeuer“.
+c292|Was macht an Frosttagen „Blumen“ auf die Scheibe?|Gefrorener Wasserdampf|Kalter Staub|Streusalz|Blütenstaub|An modernen, dichten Fenstern gibt es sie kaum noch.
+c293|Was für eine Eule ist Hedwig, der Liebling der Harry-Potter-Fans?|Eine Schnee-Eule|Ein Uhu|Ein Waldkauz|Eine Schleiereule|In der Natur lebt sie im hohen Norden.
+c294|Wie helfen breit gespreizte Hufe den Rentieren im Winter?|Sie sinken nicht im Schnee ein|Sie schwimmen schneller|Sie hören Grollen|Sie machen Feuer|Im Winter werden die Hufkanten scharf und halten auf dem Eis.
+c295|Was schützt den Karpfen und kommt als Glücksbringer ins Portemonnaie?|Schuppen|Flossen|Barteln|Gräten|Der Spiegelkarpfen hat nur ein paar davon.
+c296|Was muss man in den Ständer des Weihnachtsbaums nachgießen, damit er frisch bleibt?|Wasser|Öl|Milch|Essig|Am ersten Tag kann er sogar mehrere Liter trinken.
+c297|Welche Tanne ist in Polen als Weihnachtsbaum am beliebtesten?|Nordmanntanne|Koreatanne|Balsamtanne|Spanische Tanne|Sie behält ihre Nadeln lange.
+c298|Welche Farbe haben die Beeren der gewöhnlichen Mistel?|Weiß|Rot|Blau|Schwarz|Rote hat die Stechpalme.
+c299|Warum knirscht Schnee nur bei starkem Frost unter den Schuhen?|Die Kristalle brechen|Die Schuhe schrumpfen|Die Luft gefriert|Der Schnee schmilzt|Ist es wärmer, rutschen und schmelzen die Kristalle eher.
+c300|Wohin legte Maria das neugeborene Jesuskind?|In eine Krippe|In einen Korb|Auf einen Altar|In ein Boot|In der Herberge war kein Platz für sie.
+c301|Welcher Evangelist beschreibt den Besuch der Weisen aus dem Morgenland?|Matthäus|Markus|Lukas|Johannes|Die anderen Evangelien erwähnen sie nicht.
+c302|Wessen Stadt heißt Bethlehem in der Bibel?|Davids|Moses’|Salomos|Abrahams|Von dort stammte König David.
+c303|Was sagte der Engel den Hirten zuerst?|Fürchtet euch nicht|Löscht das Feuer|Lauft weg|Singt|Dann verkündete er ihnen große Freude.
+c304|Was geschah mit Zacharias, als er dem Engel nicht glaubte?|Er wurde stumm|Er wurde blind|Er schlief ein Jahr lang|Er bekam graue Haare|Nach der Geburt seines Sohnes Johannes konnte er wieder sprechen.
+c305|Wer nahm den kleinen Jesus im Tempel von Jerusalem auf den Arm?|Simeon|Pilatus|Nikodemus|Petrus|Ihm war versprochen, dass er nicht stirbt, bevor er den Messias sieht.
+c306|Wie erfuhren die Weisen, dass sie nicht zu Herodes zurückkehren sollen?|Im Traum|Aus einem Brief|Von den Hirten|Von Josef|Nach Hause gingen sie auf einem anderen Weg.
+c307|Welche Vögel opferte man bei der Darstellung Jesu im Tempel?|Turteltauben oder Tauben|Adler oder Falken|Hennen oder Hähne|Pfauen oder Fasane|Es war das Opfer armer Leute.
+c308|Wer war König von Judäa, als Jesus geboren wurde?|Herodes der Große|Salomo|Nero|Saul|Er fürchtete die Geburt eines neuen Königs.
+c309|In welchem Dokument erkannte Kanada den Weihnachtsmann im Scherz als Bürger an?|Im Reisepass|Im Führerschein|Im Schulzeugnis|Im Fahrradpass|2013 bekam er einen elektronischen Pass.
+c310|Welcher Ruf gehört zum amerikanischen Weihnachtsmann?|Ho, ho, ho!|Hipp, hipp, hurra!|Abrakadabra!|Ahoi!|Kanada baute ihn sogar in seine Postleitzahl ein: H0H 0H0.
+c311|In welcher Sprache heißt Santa Claus „Weihnachtsmann“?|Auf Deutsch|Auf Norwegisch|Auf Italienisch|Auf Tschechisch|Tja, diese Frage war ein Geschenk. Frohes Fest!
+c312|Als was verkleiden sich die Teilnehmer der „Santa Runs“ für den guten Zweck?|Als Weihnachtsmann|Als Rentier|Als Schneemann|Im Schlafanzug|Bei den größten Läufen sind Tausende dabei.
+c313|Zu welcher Pflanze gehören die stacheligen Blätter mit roten Beeren an englischen Kränzen?|Zur Stechpalme|Zum Efeu|Zum Weißdorn|Zum Wacholder|Auf Englisch heißt sie „holly“.
+c314|Welches Himmelsobjekt nannten Astronomen „Weihnachtsbaum“?|Einen Sternhaufen|Einen Marskrater|Einen Saturnmond|Einen Kometen|Er steht im Sternbild Einhorn.
+c315|Wie heißt der klassische britische Weihnachtspulli, manchmal sogar mit Lämpchen?|=|Einmal im Jahr trägt man ihn für einen guten Zweck.
+c316|Womit kocht man in Australien das Weihnachtsessen am Strand meistens?|Mit dem Grill|Mit dem Kamin|Mit einem Kessel auf dem Schlitten|Mit dem Brotofen|Auf Australisch heißt der Grill „barbie“.
+c317|Wie heißt Wichteln auf Englisch?|=|Man zieht einen Namen und macht dieser Person heimlich ein Geschenk.
+c318|Welche Form hat der schwedische Weihnachtsschmuck Julbock aus Stroh?|Ziegenbock|Elch|Pferd|Wal|Der größte steht in Gävle.
+c319|Wer erschien den Hirten in der Nacht von Jesu Geburt?|Ein Engel|Der Prophet Elija|Mose|Eine Taube|Kurz darauf kamen die himmlischen Heerscharen dazu.
+c320|Was führte die Weisen nach Bethlehem?|Ein Stern|Eine Feuersäule|Ein weißer Vogel|Die Karte des Herodes|Er blieb über dem Ort stehen, wo das Kind war.
+v001|„Stirb langsam“ beruht auf einem Roman.|Es ist „Nothing Lasts Forever“ von Roderick Thorp.
+v002|„Batmans Rückkehr“ von 1992 spielt in der Weihnachtszeit.|Gotham ist darin voller Schnee und Weihnachtsbäume.
+v003|„Iron Man 3“ spielt in den Sommerferien.|Der Film spielt rund um Weihnachten.
+v004|Es gibt einen weihnachtlichen Fernsehfilm mit den Helden aus „Star Wars“.|Er lief 1978, und lange Zeit schämte man sich dafür.
+v005|Das Haus aus „Kevin – Allein zu Haus“ gibt es wirklich.|Es steht in Winnetka, die Innenräume wurden teils im Studio nachgebaut.
+v006|Macaulay Culkin spielte Kevin in allen Filmen der Reihe.|Nur in den ersten beiden Teilen.
+v007|Kevins Cousin Fuller spielte ein echter Bruder von Macaulay Culkin.|Das ist Kieran Culkin, später Oscar-Preisträger.
+v008|„Ist das Leben nicht schön?“ war sofort ein riesiger Kassenerfolg.|Beliebt wurde der Film erst durch Wiederholungen im Fernsehen.
+v009|„Klaus“ ist ein abendfüllender Trickfilm und war für den Oscar nominiert.|Er verlor gegen „Toy Story 4“.
+v010|„Der Nussknacker“ galt sofort als Meisterwerk.|Die Premiere 1892 bekam gemischte Kritiken.
+v011|„Eine Weihnachtsgeschichte“ spielt in Paris.|Scrooge lebt und arbeitet in London.
+v012|Jim Carrey saß für die Rolle des Grinch viele Stunden in der Maske.|Ein Spezialist, der Agenten ausbildete, brachte ihm bei, das auszuhalten.
+v013|Die Schneeszene in „Der Zauberer von Oz“ entstand mit echtem Schnee.|Im alten Hollywood nahm man als Schnee unter anderem Asbest.
+v014|Die erste Verfilmung von „Eine Weihnachtsgeschichte“ stammt aus der Stummfilmzeit.|Gedreht wurde sie schon 1901.
+v015|Vom polnischen Weihnachtsfilm „Briefe an M.“ gibt es nur einen Teil.|Es gibt eine ganze Reihe.
+v016|„Stille Nacht“ steht auf Österreichs Liste des UNESCO-Kulturerbes.|Seit 2011.
+v017|„Last Christmas“ kam 1984 in Großbritannien sofort auf Platz eins.|Das gelang erst nach über 36 Jahren.
+v018|1984 lag „Do They Know It’s Christmas?“ vor „Last Christmas“.|George Michael sang bei beiden mit.
+v019|Papst Johannes Paul II. dichtete eigene Strophen zum polnischen Lied „Oj, maluśki“.|Berühmt ist ein Auftritt voller Scherze.
+v020|Frédéric Chopin schrieb die Melodie von „Stille Nacht“.|Sie stammt vom Österreicher Franz Xaver Gruber.
+v021|Der Refrain „Gloria in excelsis Deo“ wird auf Latein gesungen.|Er bedeutet „Ehre sei Gott in der Höhe“.
+v022|„White Christmas“ gehört zu den meistverkauften Singles der Geschichte.|Von Crosbys Version sollen es über 50 Millionen sein.
+v023|„Jingle Bells“ ist ein Volkslied aus England.|Geschrieben hat es der Amerikaner James Lord Pierpont.
+v024|Mariah Carey hat „All I Want for Christmas Is You“ mitgeschrieben.|Zusammen mit Walter Afanasieff.
+v025|Es gibt höchstens zwanzig polnische Weihnachtslieder.|Man kennt Hunderte.
+v026|„Feliz Navidad“ wird in zwei Sprachen gesungen.|Auf Spanisch und Englisch.
+v027|Der Grinch wohnt seit seiner Geburt mitten in Whoville.|Er haust in einer Höhle auf dem Berg über dem Städtchen.
+v028|In Schweden ist die heilige Lucia mit Licht verbunden.|Ihr Tag erhellt die dunkelste Zeit des Winters.
+v029|Krampus verteilt an Kinder die teuersten Geschenke.|Er erschreckt nur, die Geschenke bringt der Nikolaus.
+v030|In Österreich gibt es Umzüge mit verkleideten Krampussen.|Sie tragen handgeschnitzte Holzmasken.
+v031|Väterchen Frost fährt in einem Schlitten mit drei Pferden.|So ein Gespann heißt Troika.
+v032|Frosty heißt ein berühmtes Rentier.|Frosty ist ein Schneemann.
+v033|Rudolph war eines der Rentiere im Gedicht von 1823.|Erfunden wurde er erst 1939.
+v034|Die isländischen Yule Lads kommen einzeln zu den Kindern, Nacht für Nacht.|Der erste taucht in der Nacht zum 12. Dezember auf.
+v035|Befana kommt in der Nacht vor Heiligabend zu den Kindern.|Sie kommt in der Nacht vom 5. auf den 6. Januar.
+v036|Der heilige Nikolaus ist einer der Schutzpatrone Griechenlands.|In den Häfen stehen viele Nikolauskapellen, denn er beschützt die Seeleute.
+v037|Im finnischen Rovaniemi kann man den Weihnachtsmann auch im Sommer besuchen.|Sein Büro ist das ganze Jahr geöffnet.
+v038|Auf alten Bildern trug der Weihnachtsmann immer nur Rot.|Er kam auch in Grün, Braun und Blau daher.
+v039|Im Postamt von Rovaniemi landen Briefe an den Weihnachtsmann aus aller Welt.|Hunderttausende pro Jahr.
+v040|Der Name „Santa Claus“ kommt vom niederländischen Sinterklaas.|Niederländische Siedler nahmen den Brauch mit nach Amerika.
+v041|In Südkorea ist der 25. Dezember arbeitsfrei.|Im benachbarten Japan nicht.
+v042|Die Kopten in Ägypten feiern Weihnachten am 7. Januar.|Davor liegt eine lange Fastenzeit ohne tierische Produkte.
+v043|In Äthiopien isst man zu Weihnachten vor allem Rote-Bete-Suppe mit Teigtäschchen.|Dort regiert scharfer Eintopf mit Injera-Fladen. Die Suppe ist polnisch.
+v044|In Brasilien fällt Weihnachten in den Sommer.|Trotz der Hitze liegt in den Läden Kunstschnee.
+v045|In Spanien gibt es die Hauptgeschenke traditionell am Dreikönigstag.|Immer öfter auch schon an Heiligabend.
+v046|In Großbritannien packt man die Geschenke meist am Morgen des 25. Dezember aus.|In Polen gibt es sie schon an Heiligabend, genau wie in Deutschland.
+v047|Der Boxing Day hat seinen Namen von Boxkämpfen.|Es geht eher um Schachteln mit Gaben für Dienstboten und Arme.
+v048|In Finnland fahren die Busse am Nachmittag des Heiligabends öfter.|Alles steht still, und manche Linien fahren gar nicht.
+v049|Die Isländer begrüßen das neue Jahr als Erste auf der Welt.|Zuerst sind die Kiribati-Inseln im Pazifik dran.
+v050|Als Glücksbringer werfen die Dänen an Silvester Teller an die Türen ihrer Freunde.|Je mehr Scherben, desto mehr Freunde.
+v051|In Lappland leben mehr Kamele als Rentiere.|Rentiere gibt es dort ungefähr so viele wie Menschen.
+v052|In Deutschland ist der 26. Dezember ein normaler Arbeitstag.|Zum Glück nicht: Der zweite Weihnachtsfeiertag ist frei.
+v053|In vielen italienischen Häusern kommt das Jesuskind erst in der Heiligen Nacht in die Krippe.|Bis dahin bleibt die Krippe leer.
+v054|Barszcz, die Rote-Bete-Suppe zum polnischen Heiligabend, gehört mit Rindfleisch gekocht.|Traditionell ist sie an Heiligabend fleischlos.
+v055|Im polnischen Weihnachtskompott aus Dörrobst stecken oft geräucherte Pflaumen.|Ihnen verdankt es sein Raucharoma.
+v056|Der Karpfen ist in Polen heimisch, seit der Zeit der Dinosaurier.|Die Zucht verbreiteten dort im Mittelalter Mönche.
+v057|Lebkuchen verkaufte man anfangs auch in Apotheken.|Gewürze galten als Arznei.
+v058|Mandarinen sind Zitrusfrüchte.|Die leckersten kommen ausgerechnet im Winter zu uns.
+v059|Königin Elisabeth I. soll Gästen Lebkuchenfiguren serviert haben, die ihnen ähnlich sahen.|Das ist eine der ältesten Geschichten über solche Männchen.
+v060|Kutia ist ein Reisgericht, das die Japaner erfunden haben.|Es kommt aus Osteuropa: Weizen, Mohn und Honig.
+v061|Eggnog ist der amerikanische Name für ein hart gekochtes Ei.|Es ist ein süßes Getränk aus Milch und Ei.
+v062|Der polnische Kulig ist eine Schlittenfahrt.|So fuhr früher der Adel von Gutshof zu Gutshof.
+v063|Die erste Weihnachtskarte der Welt wurde in Krakau gedruckt.|Die erste kommerzielle Karte entstand in London.
+v064|Der erste Advent ist immer ein Sonntag.|Der Advent beginnt am vierten Sonntag vor Weihnachten.
+v065|Die berühmten Krakauer Krippen bestehen vor allem aus Lebkuchen.|Man baut sie aus Pappe, Holz und bunter Folie.
+v066|Das Heu unter der Tischdecke am polnischen Heiligabend erinnert an die Krippe von Bethlehem.|Früher sagte man damit auch die Zukunft voraus.
+v067|„Pasterka“ heißt in Polen ein Weihnachtsbaum, den Hirten bringen.|Das ist die Messe in der Weihnachtsnacht, die Hirtenmesse.
+v068|Den Krakauer Krippenwettbewerb gibt es seit 1937.|Mit einer Pause in den Kriegsjahren.
+v069|Den Weihnachtsfrieden von 1914 verkündeten die Generäle beider Seiten gemeinsam.|Die Soldaten fingen von selbst an, und ihre Kommandeure waren nicht erfreut.
+v070|Die ersten elektrischen Baumlichter waren teurer Luxus.|Deshalb brannten noch lange Kerzen.
+v071|Schon die alten Römer schmückten im Winter ihre Häuser mit grünen Zweigen.|Zum Beispiel bei den Saturnalien.
+v072|Christbaumkugeln wurden im 20. Jahrhundert in China erfunden.|Man blies sie im 19. Jahrhundert in Lauscha in Thüringen.
+v073|Im europäischen Winter ist die Erde am weitesten von der Sonne entfernt.|Anfang Januar ist sie ihr sogar am nächsten.
+v074|Frischer Schnee dämpft Geräusche.|Die Schallwellen bleiben zwischen den Flocken stecken.
+v075|Der Eisbär hat unter dem weißen Fell schwarze Haut.|Das Fell selbst besteht aus durchsichtigen Haaren.
+v076|Zwei Schneeflocken sind so gut wie nie identisch.|Jede fliegt auf einem etwas anderen Weg durch die Wolke.
+v077|Bernstein ist versteinertes Baumharz.|Der von der Ostsee ist über 30 Millionen Jahre alt.
+v078|Die Mistel ist ein Nadelbaum.|Sie ist ein Halbschmarotzer und wächst auf Ästen.
+v079|Das Markusevangelium beschreibt die Geburt Jesu ausführlich.|Es beginnt mit dem erwachsenen Jesus und Johannes dem Täufer.
+v080|Im Evangelium steht, dass die Weisen Könige waren.|Zu Königen machte sie erst die spätere Tradition.

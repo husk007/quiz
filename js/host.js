@@ -1,10 +1,11 @@
+import { ile, przeloz, przelozPytanie, t, tr, wyborJezyka } from './i18n.js';
 import { QUESTIONS } from './questions.js';
 import { czasCzytania, makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName } from './logic.js';
 import { doPoczytania, wczytajMape, wynikiPytan } from './czytelnia.js';
 import { czytajGre, przyciski, tekstOdpowiedzi, tekstPytania, tekstWyniku, uwagaGlosu, wlaczCzytanie } from './czytaj.js';
 import { openRoom } from './net.js';
 import { localPlayer } from './player.js';
-import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, joinUrl, keepAwake, lights, optionList, plural, qrSvg, setLights, store, toggleFull } from './ui.js';
+import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, joinUrl, keepAwake, lights, optionList, qrSvg, setLights, store, toggleFull } from './ui.js';
 
 const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
 const READ_MS = 4000;      // sam tekst pytania, zanim odsłonią się odpowiedzi
@@ -110,8 +111,8 @@ function closeGame(why = 'host') {
   };
   if (room) say();
   document.body.dataset.screen = 'closed';
-  app.innerHTML = `${lights()}<main class="card home"><h1>Gra zamknięta</h1><p>${why === '24h' ? closedText(why) : 'Gracze i telewizor zobaczą tę informację u siebie.'}</p>
-    <button class="btn gold big" id="new">Załóż nową grę</button><button class="btn ghost big" id="home">Strona główna</button>${credit}</main>`;
+  app.innerHTML = `${lights()}<main class="card home"><h1>${t`Gra zamknięta`}</h1><p>${why === '24h' ? closedText(why) : t`Gracze i telewizor zobaczą tę informację u siebie.`}</p>
+    <button class="btn gold big" id="new">${t`Załóż nową grę`}</button><button class="btn ghost big" id="home">${t`Strona główna`}</button>${credit}</main>`;
   $('#new').onclick = () => location.reload();
   $('#home').onclick = goHome;
 }
@@ -246,7 +247,7 @@ function tick() {
     if (everyone || now > S.deadline + GRACE_MS) reveal();
   } else if (S.screen === 'reveal' && isAuto()) {
     const el = $('#autoLeft');
-    if (el) el.textContent = `Dalej za ${Math.max(0, Math.ceil((S.nextAt - now) / 1000))} s`;
+    if (el) el.textContent = t`Dalej za ${Math.max(0, Math.ceil((S.nextAt - now) / 1000))} s`;
     if (now > S.nextAt) nextQuestion();
   }
   $('#net')?.classList.toggle('show', !net && now - startedAt > 9000);
@@ -263,46 +264,46 @@ function render() {
   document.body.dataset.screen = S.screen;
   app.innerHTML = { setup, lobby, read: game, question: game, reveal: game, end, final }[S.screen]();
   bind();
-  if (S.screen !== 'setup') czytajGre(payload());
+  if (S.screen !== 'setup') czytajGre(przeloz(payload()));
   updatePlayers();
   setLights(S.screen === 'question' ? Math.max(0, S.deadline - clock()) / totalMs() : 1);
 }
 
-const netWarning = `<p id="net" class="warn" role="alert">Brak połączenia z siecią gry. Sprawdź internet – jeśli Wi-Fi blokuje połączenie, przełącz się na dane komórkowe.</p>`;
+const netWarning = `<p id="net" class="warn" role="alert">${t`Brak połączenia z siecią gry. Sprawdź internet – jeśli Wi-Fi blokuje połączenie, przełącz się na dane komórkowe.`}</p>`;
 
-const nextLabel = (n) => `Dalej: zaproś graczy (${n} ${plural(n, 'pytanie', 'pytania', 'pytań')})`;
+const nextLabel = (n) => t`Dalej: zaproś graczy (${ile(n, 'pytania')})`;
 
 function poolHint() {
   const played = used().filter((id) => BY_ID.has(id)).length, left = QUESTIONS.length - played;
-  if (!played) return `<p class="hint">W puli jest ${QUESTIONS.length} pytań. Przy losowaniu nie powtórzą się także w kolejnych grach.</p>`;
-  return `<p class="hint">Zostało ${left} z ${QUESTIONS.length} pytań, których jeszcze nie było. Losowane są najpierw one. <button class="link" id="resetUsed">Przywróć całą pulę</button></p>`;
+  if (!played) return `<p class="hint">${t`W puli jest ${QUESTIONS.length} pytań. Przy losowaniu nie powtórzą się także w kolejnych grach.`}</p>`;
+  return `<p class="hint">${t`Zostało ${left} z ${QUESTIONS.length} pytań, których jeszcze nie było. Losowane są najpierw one.`} <button class="link" id="resetUsed">${t`Przywróć całą pulę`}</button></p>`;
 }
 
 const radio = (name, value, label, on) => `<label><input type="radio" name="${name}" value="${value}" ${on ? 'checked' : ''}><span>${label}</span></label>`;
 const planned = () => (S.cfg.play || S.cfg.mode === 'random' ? S.cfg.count : S.cfg.picked.length);
 
-const killLink = '<button class="link kill" data-kill>Zamknij grę</button>';
+const killLink = `<button class="link kill" data-kill>${t`Zamknij grę`}</button>`;
 
 function setup() {
   const c = S.cfg, n = planned(), random = c.play || c.mode === 'random';
   return `${lights()}<main class="card setup">
-    <h1>Przygotuj quiz</h1>${netWarning}
-    <fieldset><legend>Czy grasz razem z innymi?</legend><div class="seg">
-      ${radio('play', '1', 'Gram z wami', c.play)}${radio('play', '', 'Tylko prowadzę', !c.play)}
+    ${wyborJezyka()}<h1>${t`Przygotuj quiz`}</h1>${netWarning}
+    <fieldset><legend>${t`Czy grasz razem z innymi?`}</legend><div class="seg">
+      ${radio('play', '1', t`Gram z wami`, c.play)}${radio('play', '', t`Tylko prowadzę`, !c.play)}
     </div></fieldset>
-    ${c.play ? `<label class="field">Twoje imię <input id="hostName" class="wide" maxlength="16" autocomplete="off" value="${esc(c.hostName)}"></label>
+    ${c.play ? `<label class="field">${t`Twoje imię`} <input id="hostName" class="wide" maxlength="16" autocomplete="off" value="${esc(c.hostName)}"></label>
     <p class="hint" id="nameErr" role="alert"></p>
-    <p class="hint">Pytania są losowane i przełączają się same. Nie udostępniaj na telewizorze ekranu telefonu, bo wszyscy zobaczą Twoje odpowiedzi. Telewizor podłączysz w następnym kroku.</p>`
-    : `<fieldset><legend>Skąd wziąć pytania?</legend><div class="seg">
-      ${radio('mode', 'random', 'Losowo', random)}${radio('mode', 'manual', 'Wybieram sam(a)', !random)}
+    <p class="hint">${t`Pytania są losowane i przełączają się same. Nie udostępniaj na telewizorze ekranu telefonu, bo wszyscy zobaczą Twoje odpowiedzi. Telewizor podłączysz w następnym kroku.`}</p>`
+    : `<fieldset><legend>${t`Skąd wziąć pytania?`}</legend><div class="seg">
+      ${radio('mode', 'random', t`Losowo`, random)}${radio('mode', 'manual', t`Wybieram sam(a)`, !random)}
     </div></fieldset>`}
-    ${random ? `<label class="field">Liczba pytań <input id="count" type="number" inputmode="numeric" min="1" max="${QUESTIONS.length}" value="${n}"></label>` : ''}
-    <label class="field">Czas na odpowiedź (sekundy) <input id="time" type="number" inputmode="numeric" min="5" max="120" value="${c.time}"></label>
-    ${c.play ? '' : `<label class="check"><input id="auto" type="checkbox" ${c.auto ? 'checked' : ''}> Przechodź do następnego pytania automatycznie</label>`}
-    <label class="check"><input id="slow" type="checkbox" ${c.slow ? 'checked' : ''}> <span>Gra z czytaniem na głos<small>Czas rusza dopiero po odczytaniu pytania, a za szybkość nie ma dodatkowych punktów.</small></span></label>
+    ${random ? `<label class="field">${t`Liczba pytań`} <input id="count" type="number" inputmode="numeric" min="1" max="${QUESTIONS.length}" value="${n}"></label>` : ''}
+    <label class="field">${t`Czas na odpowiedź (sekundy)`} <input id="time" type="number" inputmode="numeric" min="5" max="120" value="${c.time}"></label>
+    ${c.play ? '' : `<label class="check"><input id="auto" type="checkbox" ${c.auto ? 'checked' : ''}> ${t`Przechodź do następnego pytania automatycznie`}</label>`}
+    <label class="check"><input id="slow" type="checkbox" ${c.slow ? 'checked' : ''}> <span>${t`Gra z czytaniem na głos`}<small>${t`Czas rusza dopiero po odczytaniu pytania, a za szybkość nie ma dodatkowych punktów.`}</small></span></label>
     ${poolHint()}
     ${random ? '' : picker()}
-    <div class="sticky"><button class="btn gold big" id="toLobby" ${n ? '' : 'disabled'}>${n ? nextLabel(n) : 'Zaznacz co najmniej jedno pytanie'}</button></div>
+    <div class="sticky"><button class="btn gold big" id="toLobby" ${n ? '' : 'disabled'}>${n ? nextLabel(n) : t`Zaznacz co najmniej jedno pytanie`}</button></div>
     ${S.gid || Object.keys(S.players).length ? `<p class="killrow">${killLink}</p>` : ''}
     ${credit}</main>`;
 }
@@ -313,7 +314,7 @@ function seatHost() {
   if (!c.play) { delete S.players[S.hostPid]; return true; }
   c.hostName = c.hostName.trim();
   if (!c.hostName) {
-    $('#nameErr').textContent = 'Wpisz swoje imię, żeby dołączyć do gry.';
+    $('#nameErr').textContent = t`Wpisz swoje imię, żeby dołączyć do gry.`;
     $('#hostName').focus();
     return false;
   }
@@ -327,65 +328,65 @@ function seatHost() {
 function picker() {
   const cats = [...new Set(QUESTIONS.map((q) => q.cat))];
   return `<section class="picker"><div class="row">
-      <input id="search" type="search" placeholder="Szukaj w pytaniach" aria-label="Szukaj w pytaniach" value="${esc(filter.text)}">
-      <select id="cat" aria-label="Kategoria"><option value="">Wszystkie kategorie</option>${cats.map((c) => `<option ${c === filter.cat ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select>
+      <input id="search" type="search" placeholder="${t`Szukaj w pytaniach`}" aria-label="${t`Szukaj w pytaniach`}" value="${esc(filter.text)}">
+      <select id="cat" aria-label="Kategoria"><option value="">${t`Wszystkie kategorie`}</option>${cats.map((c) => `<option value="${esc(c)}" ${c === filter.cat ? 'selected' : ''}>${esc(tr(c))}</option>`).join('')}</select>
     </div>
-    <label class="check"><input id="showAns" type="checkbox" ${filter.answers ? 'checked' : ''}> Pokaż poprawne odpowiedzi</label>
+    <label class="check"><input id="showAns" type="checkbox" ${filter.answers ? 'checked' : ''}> ${t`Pokaż poprawne odpowiedzi`}</label>
     <div id="list" class="list">${pickerList()}</div></section>`;
 }
 function pickerList() {
-  const picked = new Set(S.cfg.picked), t = filter.text.toLowerCase();
-  return QUESTIONS.filter((q) => (!filter.cat || q.cat === filter.cat) && q.q.toLowerCase().includes(t)).map((q) => `<label><input type="checkbox" value="${q.id}" ${picked.has(q.id) ? 'checked' : ''}>
-      <span>${esc(q.q)}${filter.answers ? `<em>${esc(q.options[q.correct])}</em>` : ''}<small>${esc(q.cat)} · ${q.type === 'tf' ? 'prawda/fałsz' : 'ABCD'} · ${['łatwe', 'średnie', 'trudne'][q.level - 1]}</small></span></label>`).join('') || '<p class="hint">Nic nie pasuje do wyszukiwania.</p>';
+  const picked = new Set(S.cfg.picked), szukane = filter.text.toLowerCase();
+  return QUESTIONS.filter((q) => !filter.cat || q.cat === filter.cat).map(przelozPytanie).filter((q) => q.q.toLowerCase().includes(szukane)).map((q) => `<label><input type="checkbox" value="${q.id}" ${picked.has(q.id) ? 'checked' : ''}>
+      <span>${esc(q.q)}${filter.answers ? `<em>${esc(q.options[q.correct])}</em>` : ''}<small>${esc(q.cat)} · ${q.type === 'tf' ? t`prawda/fałsz` : 'ABCD'} · ${[t`łatwe`, t`średnie`, t`trudne`][q.level - 1]}</small></span></label>`).join('') || `<p class="hint">${t`Nic nie pasuje do wyszukiwania.`}</p>`;
 }
 
 function lobby() {
   return `${lights()}<main class="lobby">
-    <section class="invite"><h1>Dołącz do gry!</h1>
+    <section class="invite"><h1>${t`Dołącz do gry!`}</h1>
       <div class="qr" id="qr">${qrSvg(joinUrl(S.code))}</div>
-      <p>Zeskanuj aparatem telefonu.<br>Kod gry: <b class="code">${S.code}</b></p></section>
-    <section class="crowd">${netWarning}<h2>Gracze: <span id="num">0</span></h2><ul id="players" class="chips"></ul>
-      <div class="actions"><button class="btn gold big" id="start">Start!</button>
-      <button class="btn ghost" id="back">Ustawienia</button><button class="btn ghost" id="full">Pełny ekran</button></div>${S.cfg.play ? '' : `<p class="hint">${przyciski(false)}</p>${uwagaGlosu()}`}${killLink}
-      <p class="hint tvhint">📺 Pytania i wyniki na telewizorze: otwórz tam <b>${esc(location.host + location.pathname.replace(/\/$/, ''))}</b>, wpisz kod gry i wybierz „Ekran na TV”.</p>${credit}</section></main>`;
+      <p>${t`Zeskanuj aparatem telefonu.`}<br>${t`Kod gry:`} <b class="code">${S.code}</b></p></section>
+    <section class="crowd">${netWarning}<h2>${t`Gracze:`} <span id="num">0</span></h2><ul id="players" class="chips"></ul>
+      <div class="actions"><button class="btn gold big" id="start">${t`Start!`}</button>
+      <button class="btn ghost" id="back">${t`Ustawienia`}</button><button class="btn ghost" id="full">${t`Pełny ekran`}</button></div>${S.cfg.play ? '' : `<p class="hint">${przyciski(false)}</p>${uwagaGlosu()}`}${killLink}
+      <p class="hint tvhint">📺 ${t`Pytania i wyniki na telewizorze: otwórz tam <b>${esc(location.host + location.pathname.replace(/\/$/, ''))}</b>, wpisz kod gry i wybierz „Ekran na TV”.`}</p>${credit}</section></main>`;
 }
 
 function game() {
-  const g = current(), q = BY_ID.get(g.id), shown = S.screen === 'reveal';
+  const g = current(), q = przelozPytanie(BY_ID.get(g.id)), shown = S.screen === 'reveal';
   const last = S.qi + 1 === S.order.length;
   return `${lights()}<main class="game ${S.screen}">
-    <header><span>Pytanie ${S.qi + 1} z ${S.order.length}</span><span class="cat">${esc(q.cat)}</span>
-      <span class="tools"><button class="link" id="showQr">⏸️ Kod QR</button>${przyciski()}<button class="link" id="full">Pełny ekran</button>${killLink}</span></header>
+    <header><span>${t`Pytanie ${S.qi + 1} z ${S.order.length}`}</span><span class="cat">${esc(q.cat)}</span>
+      <span class="tools"><button class="link" id="showQr">⏸️ ${t`Kod QR`}</button>${przyciski()}<button class="link" id="full">${t`Pełny ekran`}</button>${killLink}</span></header>
     <section class="stage">
       <div class="ask"><h1 class="${q.q.length > 85 ? 'long' : ''}">${esc(q.q)}</h1>${S.screen === 'question' ? `<div class="clock" id="clock" role="timer">${S.cfg.time}</div>` : ''}</div>
-      ${S.screen === 'read' ? '<p class="soon">Przygotujcie telefony…</p>' : optionList(g.options, shown ? g.correct : null, Object.values(S.answers).map((a) => a.c))}
+      ${S.screen === 'read' ? `<p class="soon">${t`Przygotujcie telefony…`}</p>` : optionList(przeloz({ question: BY_ID.get(g.id).q, options: g.options }).options, shown ? g.correct : null, Object.values(S.answers).map((a) => a.c))}
       ${shown ? `<p class="note">${esc(q.note)}</p>` : ''}
-      ${uwagaGlosu()}<div class="actions">${netWarning}${shown ? `<button class="btn gold big" id="next">${last ? 'Pokaż wyniki' : 'Następne pytanie'}</button>${S.cfg.auto ? pauseControls() : ''}` : S.screen === 'question' ? '<span class="hint" id="count"></span><button class="btn ghost" id="stop">Zakończ czas</button>' : ''}</div>
+      ${uwagaGlosu()}<div class="actions">${netWarning}${shown ? `<button class="btn gold big" id="next">${last ? t`Pokaż wyniki` : t`Następne pytanie`}</button>${S.cfg.auto ? pauseControls() : ''}` : S.screen === 'question' ? `<span class="hint" id="count"></span><button class="btn ghost" id="stop">${t`Zakończ czas`}</button>` : ''}</div>
     </section>
-    <aside><h2>Wyniki</h2><ol id="players" class="board"></ol></aside>
+    <aside><h2>${t`Wyniki`}</h2><ol id="players" class="board"></ol></aside>
   </main>`;
 }
 
-const pauseControls = () => `<button class="btn ghost" id="pause">${S.pausedAt === null ? 'Pauza' : 'Wznów'}</button>${S.pausedAt === null ? '<span class="hint" id="autoLeft"></span>' : '<span class="hint">⏸️ Pauza</span>'}`;
+const pauseControls = () => `<button class="btn ghost" id="pause">${S.pausedAt === null ? t`Pauza` : t`Wznów`}</button>${S.pausedAt === null ? '<span class="hint" id="autoLeft"></span>' : `<span class="hint">⏸️ ${t`Pauza`}</span>`}`;
 
-const endButtons = () => `<div class="actions"><button class="btn gold big" id="again">Zagraj jeszcze raz</button><button class="btn ghost" id="settings">Ustawienia</button><button class="btn ghost" id="showQr">Kod QR</button><button class="btn ghost" id="finish">Zakończ wieczór</button>${killLink}</div>`;
-const finalButtons = () => `<div class="actions"><button class="btn gold big" id="resume">Jednak gramy dalej</button><button class="btn ghost" id="quit">Zamknij pokój</button></div>`;
+const endButtons = () => `<div class="actions"><button class="btn gold big" id="again">${t`Zagraj jeszcze raz`}</button><button class="btn ghost" id="settings">${t`Ustawienia`}</button><button class="btn ghost" id="showQr">${t`Kod QR`}</button><button class="btn ghost" id="finish">${t`Zakończ wieczór`}</button>${killLink}</div>`;
+const finalButtons = () => `<div class="actions"><button class="btn gold big" id="resume">${t`Jednak gramy dalej`}</button><button class="btn ghost" id="quit">${t`Zamknij pokój`}</button></div>`;
 
 /** Pasek sterowania pod ekranem gracza, gdy mistrz też gra. */
 function hostBar() {
   const last = S.qi + 1 === S.order.length;
   const away = awayNames();
   const buttons = {
-    reveal: () => `<div class="actions"><button class="btn gold" id="next">${last ? 'Pokaż wyniki' : 'Dalej'}</button><button class="btn ghost" id="pause">${S.pausedAt === null ? 'Pauza' : 'Wznów'}</button><button class="btn ghost" id="showQr">Kod QR</button>${killLink}</div>`,
+    reveal: () => `<div class="actions"><button class="btn gold" id="next">${last ? t`Pokaż wyniki` : t`Dalej`}</button><button class="btn ghost" id="pause">${S.pausedAt === null ? t`Pauza` : t`Wznów`}</button><button class="btn ghost" id="showQr">${t`Kod QR`}</button>${killLink}</div>`,
     end: endButtons, final: finalButtons,
   }[S.screen];
-  return `<div class="bar">${netWarning}${inGame() && away.length ? `<p class="gone">📵 Nie ma: ${away.map(esc).join(', ')}. Kliknij „Kod QR”, żeby poczekać.</p>` : ''}${buttons ? buttons() : ''}${inGame() && !buttons ? `<div class="actions"><button class="btn ghost" id="showQr">Kod QR</button>${killLink}</div>` : ''}</div>`;
+  return `<div class="bar">${netWarning}${inGame() && away.length ? `<p class="gone">${t`📵 Nie ma: ${away.map(esc).join(', ')}. Kliknij „Kod QR”, żeby poczekać.`}</p>` : ''}${buttons ? buttons() : ''}${inGame() && !buttons ? `<div class="actions"><button class="btn ghost" id="showQr">${t`Kod QR`}</button>${killLink}</div>` : ''}</div>`;
 }
 
 const awayNames = () => Object.entries(S.players).filter(([pid]) => pid !== S.hostPid && Date.now() - (seen[pid] || 0) > AWAY_MS).map(([, p]) => p.name);
 const whoIsHere = () => {
   const away = awayNames();
-  return away.length ? `Jeszcze nie ma: ${away.join(', ')}` : 'Wszyscy są w grze';
+  return away.length ? t`Jeszcze nie ma: ${away.join(', ')}` : t`Wszyscy są w grze`;
 };
 
 /** Kod QR dostępny zawsze. W trakcie gry zatrzymuje ją, dopóki okno jest otwarte. */
@@ -394,8 +395,8 @@ function openQr() {
   pause(true);
   const d = document.createElement('dialog');
   d.id = 'dlg';
-  d.innerHTML = `<div class="qr">${qrSvg(joinUrl(S.code))}</div><p>Kod gry: <b class="code">${S.code}</b></p>${inGame() ? `<p class="who" id="who">${esc(whoIsHere())}</p><p class="hint">Gra stoi. Po powrocie trzeba wpisać to samo imię.</p>` : ''}
-    <button class="btn">${inGame() && S.pausedByQr ? 'Gramy dalej' : 'Zamknij'}</button>`;
+  d.innerHTML = `<div class="qr">${qrSvg(joinUrl(S.code))}</div><p>${t`Kod gry:`} <b class="code">${S.code}</b></p>${inGame() ? `<p class="who" id="who">${esc(whoIsHere())}</p><p class="hint">${t`Gra stoi. Po powrocie trzeba wpisać to samo imię.`}</p>` : ''}
+    <button class="btn">${inGame() && S.pausedByQr ? t`Gramy dalej` : t`Zamknij`}</button>`;
   d.onclose = () => { d.remove(); if (S.pausedByQr) resume(); };
   $('button', d).onclick = () => d.close();
   document.body.append(d);
@@ -407,15 +408,15 @@ const reads = () => doPoczytania(wynikiPytan(S.order.map((q) => BY_ID.get(q.id).
 
 function end() {
   const r = ranking();
-  return `${lights()}<main class="card end"><h1>${r.filter((p) => p.place === 1).length > 1 ? 'Mamy remis!' : r[0] ? `Wygrywa ${esc(r[0].name)}!` : 'Koniec gry'}</h1>
+  return `${lights()}<main class="card end"><h1>${r.filter((p) => p.place === 1).length > 1 ? t`Mamy remis!` : r[0] ? t`Wygrywa ${esc(r[0].name)}!` : t`Koniec gry`}</h1>
     ${finalTable(r, S.order.length)}
-    ${S.games > 1 ? `<h2>Klasyfikacja wieczoru</h2><p class="hint">Po ${S.games} grach: najpierw wygrane, potem suma punktów.</p>${eveningTable(evening())}` : ''}
+    ${S.games > 1 ? `<h2>${t`Klasyfikacja wieczoru`}</h2><p class="hint">${t`Po ${S.games} grach: najpierw wygrane, potem suma punktów.`}</p>${eveningTable(evening())}` : ''}
     ${endButtons()}${reads()}${credit}</main>`;
 }
 
 function final() {
-  if (!S.games) return `${lights()}<main class="card end"><h1>🎄 Dziękujemy za grę!</h1><p>Wesołych Świąt!</p>${finalButtons()}${credit}</main>`;
-  return `${lights()}<main class="card end"><h1>🎄 ${eveningTitle(evening())}</h1><p class="hint">Rozegrane gry: ${S.games}. Dziękujemy za wspólną zabawę!</p>
+  if (!S.games) return `${lights()}<main class="card end"><h1>🎄 ${t`Dziękujemy za grę!`}</h1><p>${t`Wesołych Świąt!`}</p>${finalButtons()}${credit}</main>`;
+  return `${lights()}<main class="card end"><h1>🎄 ${eveningTitle(evening())}</h1><p class="hint">${t`Rozegrane gry: ${S.games}. Dziękujemy za wspólną zabawę!`}</p>
     ${eveningTable(evening())}${finalButtons()}${reads()}${credit}</main>`;
 }
 
@@ -427,12 +428,12 @@ function updatePlayers() {
   if (S.screen === 'lobby') {
     $('#num').textContent = r.length;
     $('#start').disabled = !r.length;
-    el.innerHTML = Object.entries(S.players).map(([pid, p]) => `<li class="${online(pid) ? '' : 'away'}">${esc(p.name)}${pid === S.hostPid ? '<i class="you">(Ty)</i>' : `<button data-kick="${esc(pid)}" aria-label="Usuń gracza ${esc(p.name)}">×</button>`}</li>`).join('')
-      || '<li class="empty">Czekamy na pierwszego gracza…</li>';
+    el.innerHTML = Object.entries(S.players).map(([pid, p]) => `<li class="${online(pid) ? '' : 'away'}">${esc(p.name)}${pid === S.hostPid ? `<i class="you">${t`(Ty)`}</i>` : `<button data-kick="${esc(pid)}" aria-label="${t`Usuń gracza ${esc(p.name)}`}">×</button>`}</li>`).join('')
+      || `<li class="empty">${t`Czekamy na pierwszego gracza…`}</li>`;
   } else if (inGame() && el) {
-    el.innerHTML = r.map((p) => `<li class="${online(p.pid) ? '' : 'away'}"><b>${p.place}.</b><span>${esc(p.name)}</span>${S.screen === 'reveal' ? `<i>${p.delta ? '+' + p.delta : '–'}</i>` : S.answers[p.pid] ? '<i title="Odpowiedź oddana">✓</i>' : ''}<strong>${p.score}</strong></li>`).join('');
+    el.innerHTML = r.map((p) => `<li class="${online(p.pid) ? '' : 'away'}"><b>${p.place}.</b><span>${esc(p.name)}</span>${S.screen === 'reveal' ? `<i>${p.delta ? '+' + p.delta : '–'}</i>` : S.answers[p.pid] ? `<i title="${t`Odpowiedź oddana`}">✓</i>` : ''}<strong>${p.score}</strong></li>`).join('');
     const c = $('#count');
-    if (c) c.textContent = `Odpowiedzi: ${Object.keys(S.answers).length} z ${r.length}`;
+    if (c) c.textContent = t`Odpowiedzi: ${Object.keys(S.answers).length} z ${r.length}`;
   }
 }
 
@@ -463,7 +464,7 @@ function bind() {
     save();
     const n = S.cfg.picked.length;
     $('#toLobby').disabled = !n;
-    $('#toLobby').textContent = n ? nextLabel(n) : 'Zaznacz co najmniej jedno pytanie';
+    $('#toLobby').textContent = n ? nextLabel(n) : t`Zaznacz co najmniej jedno pytanie`;
   });
   on('#resetUsed', 'onclick', () => { localStorage.removeItem('husk-used'); render(); });
   on('#toLobby', 'onclick', () => { if (seatHost()) setScreen('lobby'); });
@@ -479,7 +480,7 @@ function bind() {
   on('#settings', 'onclick', () => { S.order = []; S.qi = -1; for (const p of Object.values(S.players)) Object.assign(p, { score: 0, delta: 0, right: 0 }); setScreen('setup'); });
   on('#quit', 'onclick', () => closeGame());
   on('[data-kill]', 'onclick', () => {
-    if (confirm('Zamknąć grę dla wszystkich? Nie będzie można do niej wrócić, a wyniki przepadną.')) closeGame();
+    if (confirm(t`Zamknąć grę dla wszystkich? Nie będzie można do niej wrócić, a wyniki przepadną.`)) closeGame();
   });
   on('#full', 'onclick', toggleFull);
   if (S.screen === 'lobby') on('#players', 'onclick', (e) => {

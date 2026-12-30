@@ -21,11 +21,11 @@ if (!LIVE) {
   const http = createServer().listen(PORT + 1, '127.0.0.1');
   new WebSocketServer({ server: http }).on('connection', (ws) => aedes.handle(createWebSocketStream(ws)));
   extra = `&broker=ws://localhost:${PORT + 1}`;
-  extraUlotny = `&broker=ws://localhost:${PORT + 2}`;
+  extraUlotny = `&broker=ws://localhost:${PORT + 5}`;
   // Pod następnym portem broker, który przekazuje wiadomości, ale ich nie zapamiętuje (jak publiczny EMQX)
   const ulotny = await require('aedes').Aedes.createBroker();
   ulotny.authorizePublish = (_c, packet, cb) => { packet.retain = false; cb(null); };
-  const http2 = createServer().listen(PORT + 2, '127.0.0.1');
+  const http2 = createServer().listen(PORT + 5, '127.0.0.1');
   new WebSocketServer({ server: http2 }).on('connection', (ws) => ulotny.handle(createWebSocketStream(ws)));
   if (process.env.FLAKY) {
     const subs = {};

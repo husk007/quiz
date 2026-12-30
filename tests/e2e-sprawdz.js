@@ -27,6 +27,7 @@ await play(async () => {
   const ala = await device('Ala', { width: 360, height: 640 });
   const olek = await device('Olek', { width: 1280, height: 720 }, false);
   await ala.goto(start);
+  await ala.locator('.tile').first().waitFor();
   assert.equal(await ala.locator('.tile').count(), 3);
   await noOverflow(ala, 'strona główna');
   await shot(ala, 'glowna');

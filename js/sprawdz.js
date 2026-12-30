@@ -94,6 +94,7 @@ const pytanie = () => {
 function ekran() {
   if (!S) return `<main class="card home">${wyborJezyka()}<h1>${t`Sprawdź się`}</h1>
     <p>${t`15 losowych pytań i 20 sekund na każde. Im szybsza dobra odpowiedź, tym więcej punktów.`}</p>
+    <div id="cel"></div>
     <button class="btn gold big" id="start">${t`Start!`}</button>
     <section id="ranking"></section>
     <button class="btn ghost big" id="home">${t`Strona główna`}</button>${credit}</main>`;
@@ -106,7 +107,7 @@ function ekran() {
       ${doPoczytania(zapamietane(S.gid))}${credit}`;
   }
   const p = pytanie(), tf = p.options.length === 2, odp = S.odp[S.qi];
-  const top = `<header class="me"><b>${t`Sprawdź się`}</b><span>${t`${suma()} pkt`}</span></header>
+  const top = `<header class="me"><b>${t`Sprawdź się`}</b><span>${t`${suma()} pkt`}<span id="prowadzi"></span></span></header>
     <div class="rzad"><p class="nr">${t`Pytanie ${S.qi + 1} z ${S.order.length}`}</p>${przyciski()}</div>${uwagaGlosu()}<h1 class="q" tabindex="-1">${esc(p.q)}</h1>`;
   if (S.faza === 'question') return `${top}<main class="pick ${tf ? 'tf' : 'abcd'}">${p.options.map((o, i) => `<button class="o${i}" data-c="${i}"><b ${tf ? 'aria-hidden="true"' : ''}>${tf ? (i ? '✗' : '✓') : LETTERS[i]}</b><span>${esc(o)}</span></button>`).join('')}</main>
     <p class="status" id="zegar"></p>`;
@@ -148,6 +149,8 @@ function czytaj() {
 const wstaw = (el, html) => { if (el && el.dataset.html !== html) { el.dataset.html = html; el.innerHTML = html; return true; } return false; };
 function odswiezRanking() {
   const rows = ranking(), stan = stanRankingu();
+  wstaw($('#cel'), rows.length ? `<p class="record">🏆 ${t`Do pobicia: ${rows[0].score} pkt (${esc(rows[0].name)})`}${rows.length < RANKING.miejsc ? '' : `<small>${t`Do pierwszej dziesiątki wystarczy ${rows.at(-1).score + 10} pkt.`}</small>`}</p>` : '');
+  wstaw($('#prowadzi'), rows.length ? ` / 🏆 ${t`${rows[0].score} pkt`}` : '');
   wstaw($('#ranking'), `<h2>${t`10 najlepszych wyników`}</h2>
     ${rows.length ? finalTable(rows.map((w, i) => ({ ...w, pid: w.id, place: i + 1 })), RANKING.pytan, S?.gid) : stan === 'ok' ? `<p class="hint">${t`Nie ma jeszcze żadnego wyniku. Pierwsze miejsce czeka!`}</p>` : ''}
     ${stan === 'czekaj' ? `<p class="hint">${t`Łączymy z rankingiem…`}</p>` : stan === 'brak' ? `<p class="hint">${t`Nie ma połączenia z rankingiem. Widać tylko wyniki zapamiętane na tym urządzeniu.`}</p>` : ''}`);

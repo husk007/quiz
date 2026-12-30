@@ -250,3 +250,4 @@ html,body{overscroll-behavior-y:none}
 #zapis .record{margin-top:1rem}#wpis label{display:block;margin:.7rem 0 .3rem}#wpis input{text-align:center}#wpis .btn{margin-top:.4rem;width:100%}
 .solo>.actions{justify-content:center;margin-top:1.2rem}
 .q:focus{outline:none}
+#cel .record{background:#fbe2a6;border-radius:14px;padding:.7rem 1rem;margin:1rem 0 0;font-weight:800;text-align:center}#cel small{display:block;font-weight:600}

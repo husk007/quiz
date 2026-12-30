@@ -187,6 +187,8 @@ export const NAPISY = {
   "Imię lub pseudonim": "Ім’я або псевдонім",
   "Zobaczą je wszyscy, którzy otworzą ranking.": "Його побачать усі, хто відкриє рейтинг.",
   "Zapisz w rankingu": "Зберегти в рейтингу",
+  "Do pobicia: {0} pkt ({1})": "Результат, який треба перевершити: {0} б. ({1})",
+  "Do pierwszej dziesiątki wystarczy {0} pkt.": "Щоб потрапити до першої десятки, вистачить {0} б.",
   "Język": "Мова",
   "Prawda": "Правда",
   "Fałsz": "Неправда",

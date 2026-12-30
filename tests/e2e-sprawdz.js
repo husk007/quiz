@@ -69,8 +69,12 @@ await play(async () => {
   // drugie urządzenie widzi wynik; brak odpowiedzi przez 20 sekund liczy się jako zero
   await olek.goto(`${base}?sprawdz=1${extra}`);
   await olek.locator('#ranking li', { hasText: 'Ala <b>' }).waitFor({ timeout: 40000 });
+  const rekord = (await olek.locator('#ranking li strong').first().textContent());
+  await olek.locator('#cel', { hasText: `Do pobicia: ${rekord} (Ala <b>)` }).waitFor(); // wynik do pobicia widać przed startem…
+  await shot(olek, 'sprawdz-cel');
   await olek.click('#start');
   await olek.locator('#zegar:not(:empty)').waitFor();
+  await olek.locator('#prowadzi', { hasText: rekord }).waitFor(); // …i w trakcie gry
   const t0 = Date.now();
   await olek.locator('.result h2', { hasText: 'Czas minął!' }).waitFor({ timeout: 25000 });
   assert.ok(Date.now() - t0 > 18000, 'za krótki czas');
@@ -101,6 +105,10 @@ await play(async () => {
   assert.equal(await ewa.getByText('Twój wynik jest w rankingu!').count(), 0);
   await ewa.goto(`${base}?sprawdz=1${extra}`);
   await ewa.getByText('Twój wynik jest w rankingu!').waitFor({ timeout: 40000 });
+  await ewa.click('#start');
+  await ewa.locator('#prowadzi:not(:empty)').waitFor();
+  await noOverflow(ewa, 'pytanie z wynikiem do pobicia');
+  await shot(ewa, 'sprawdz-prowadzi');
   await ala.locator('#ranking li', { hasText: 'Ewa' }).waitFor({ timeout: 40000 });
   console.log('✓ zapis potwierdza tylko broker, który naprawdę pamięta');
 });

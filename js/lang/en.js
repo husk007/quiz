@@ -187,6 +187,8 @@ export const NAPISY = {
   "Imię lub pseudonim": "Name or nickname",
   "Zobaczą je wszyscy, którzy otworzą ranking.": "Everyone who opens the leaderboard will see it.",
   "Zapisz w rankingu": "Save to the leaderboard",
+  "Do pobicia: {0} pkt ({1})": "Score to beat: {0} pts ({1})",
+  "Do pierwszej dziesiątki wystarczy {0} pkt.": "{0} pts will get you into the top 10.",
   "Język": "Language",
   "Prawda": "True",
   "Fałsz": "False",

@@ -187,6 +187,8 @@ export const NAPISY = {
   "Imię lub pseudonim": "Nombre o apodo",
   "Zobaczą je wszyscy, którzy otworzą ranking.": "Lo verán todas las personas que abran la clasificación.",
   "Zapisz w rankingu": "Guardar en la clasificación",
+  "Do pobicia: {0} pkt ({1})": "Resultado a batir: {0} pts ({1})",
+  "Do pierwszej dziesiątki wystarczy {0} pkt.": "Con {0} pts entras entre los 10 mejores.",
   "Język": "Idioma",
   "Prawda": "Verdadero",
   "Fałsz": "Falso",

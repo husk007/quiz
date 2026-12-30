@@ -174,7 +174,7 @@ export const NAPISY = {
   "Każdy odpowiada na swoim telefonie": "Кожен відповідає на своєму телефоні",
   "Sprawdź się": "Перевір себе",
   "15 pytań, 20 sekund na każde i ranking najlepszych": "15 питань, по 20 секунд на кожне та рейтинг найкращих",
-  "15 losowych pytań i 20 sekund na każde. Im szybsza dobra odpowiedź, tym więcej punktów.": "15 випадкових питань і 20 секунд на кожне. Що швидша правильна відповідь, то більше балів.",
+  "15 losowych pytań i 20 sekund na każde. Dobra odpowiedź w 2 sekundy to 1000 punktów, każda późniejsza daje ich trochę mniej.": "15 випадкових питань і 20 секунд на кожне. Правильна відповідь за 2 секунди дає 1000 балів, пізніше — трохи менше.",
   "10 najlepszych wyników": "10 найкращих результатів",
   "Łączymy z rankingiem…": "З’єднуємо з рейтингом…",
   "Nie ma połączenia z rankingiem. Widać tylko wyniki zapamiętane na tym urządzeniu.": "Немає з’єднання з рейтингом. Видно лише результати, збережені на цьому пристрої.",

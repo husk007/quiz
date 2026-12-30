@@ -174,7 +174,7 @@ export const NAPISY = {
   "Każdy odpowiada na swoim telefonie": "Everyone answers on their own phone",
   "Sprawdź się": "Test yourself",
   "15 pytań, 20 sekund na każde i ranking najlepszych": "15 questions, 20 seconds each, and a leaderboard",
-  "15 losowych pytań i 20 sekund na każde. Im szybsza dobra odpowiedź, tym więcej punktów.": "15 random questions, 20 seconds each. The faster you answer correctly, the more points you get.",
+  "15 losowych pytań i 20 sekund na każde. Dobra odpowiedź w 2 sekundy to 1000 punktów, każda późniejsza daje ich trochę mniej.": "15 random questions, 20 seconds each. A correct answer within 2 seconds earns 1000 points; later ones earn a little less.",
   "10 najlepszych wyników": "Top 10 scores",
   "Łączymy z rankingiem…": "Connecting to the leaderboard…",
   "Nie ma połączenia z rankingiem. Widać tylko wyniki zapamiętane na tym urządzeniu.": "Can’t reach the leaderboard. Showing only the scores saved on this device.",

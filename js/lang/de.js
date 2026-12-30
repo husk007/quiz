@@ -174,7 +174,7 @@ export const NAPISY = {
   "Każdy odpowiada na swoim telefonie": "Alle antworten auf dem eigenen Handy",
   "Sprawdź się": "Teste dich",
   "15 pytań, 20 sekund na każde i ranking najlepszych": "15 Fragen, je 20 Sekunden und eine Bestenliste",
-  "15 losowych pytań i 20 sekund na każde. Im szybsza dobra odpowiedź, tym więcej punktów.": "15 zufällige Fragen, je 20 Sekunden. Je schneller die richtige Antwort, desto mehr Punkte.",
+  "15 losowych pytań i 20 sekund na każde. Dobra odpowiedź w 2 sekundy to 1000 punktów, każda późniejsza daje ich trochę mniej.": "15 zufällige Fragen, je 20 Sekunden. Eine richtige Antwort in 2 Sekunden bringt 1000 Punkte, danach etwas weniger.",
   "10 najlepszych wyników": "Die 10 besten Ergebnisse",
   "Łączymy z rankingiem…": "Verbindung zur Bestenliste…",
   "Nie ma połączenia z rankingiem. Widać tylko wyniki zapamiętane na tym urządzeniu.": "Keine Verbindung zur Bestenliste. Du siehst nur die auf diesem Gerät gespeicherten Ergebnisse.",

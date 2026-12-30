@@ -38,9 +38,15 @@ export function prepare(q, rnd = Math.random) {
   return { id: q.id, options: order.map((i) => q.options[i]), correct: order.indexOf(q.correct) };
 }
 
-/** 500 pkt za poprawną odpowiedź + do 500 za szybkość (w grze z czytaniem bez premii). */
-export const points = (ms, total, slow = false) =>
-  500 + (slow ? 0 : Math.round((500 * (1 - Math.min(Math.max(ms, 0), total) / total)) / 10) * 10);
+/**
+ * 500 pkt za poprawną odpowiedź + do 500 za szybkość (w grze z czytaniem bez premii).
+ * Przez pierwsze `pelne` ms premia jest cała, potem maleje równo do zera na koniec czasu.
+ */
+export function points(ms, total, slow = false, pelne = 500) {
+  if (slow) return 500;
+  const spozniona = Math.min(Math.max(ms - pelne, 0) / (total - pelne), 1);
+  return 500 + Math.round((500 * (1 - spozniona)) / 10) * 10;
+}
 
 /** Ile trwa spokojne przeczytanie tekstu na głos (z zapasem na wolniejszy głos). */
 export const czasCzytania = (tekst) => 1500 + tekst.length * 95;
@@ -79,7 +85,7 @@ export function rankEvening(players) {
 }
 
 /** „Sprawdź się”: stałe zasady, żeby wyniki w rankingu dało się porównać. */
-export const RANKING = { pytan: 15, czas: 20, miejsc: 10 };
+export const RANKING = { pytan: 15, czas: 20, pelne: 2000, miejsc: 10 };
 const lepszy = (a, b) => b.score - a.score || b.right - a.right || a.at - b.at || (a.id < b.id ? -1 : 1); // przy remisie wyżej jest wcześniejszy
 
 /** Wpis z sieci może być czymkolwiek: przepuszczamy tylko wyniki, które da się osiągnąć w grze. */

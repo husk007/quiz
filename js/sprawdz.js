@@ -65,7 +65,7 @@ function odpowiedz(c) {
   const now = Date.now(), q = S.order[S.qi];
   if (c !== null && now >= S.deadline) c = null;
   const dobrze = c === q.correct;
-  S.odp.push({ c, pkt: dobrze ? points(CZAS_MS - (S.deadline - now), CZAS_MS) : 0 });
+  S.odp.push({ c, pkt: dobrze ? points(CZAS_MS - (S.deadline - now), CZAS_MS, false, RANKING.pelne) : 0 });
   S.faza = 'reveal';
   S.od = now;
   if (c !== null) navigator.vibrate?.(30);
@@ -93,7 +93,7 @@ const pytanie = () => {
 
 function ekran() {
   if (!S) return `<main class="card home">${wyborJezyka()}<h1>${t`Sprawdź się`}</h1>
-    <p>${t`15 losowych pytań i 20 sekund na każde. Im szybsza dobra odpowiedź, tym więcej punktów.`}</p>
+    <p>${t`15 losowych pytań i 20 sekund na każde. Dobra odpowiedź w 2 sekundy to 1000 punktów, każda późniejsza daje ich trochę mniej.`}</p>
     <div id="cel"></div>
     <button class="btn gold big" id="start">${t`Start!`}</button>
     <section id="ranking"></section>

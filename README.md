@@ -33,7 +33,7 @@ Od drugiej wspólnej gry widać też klasyfikację wieczoru: najpierw liczy się
 
 **Czytaj na głos** (przycisk przy numerze pytania, osobno na każdym telefonie, u prowadzącego i na telewizorze) czyta pytania, odpowiedzi i ciekawostki głosem wbudowanym w urządzenie. Bez tego przycisku te same komunikaty dostaje czytnik ekranu (VoiceOver, TalkBack, NVDA). Opcja **Gra z czytaniem na głos** w ustawieniach sprawia, że czas rusza dopiero po odczytaniu pytania, a za szybkość nie ma punktów.
 
-Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość. Remis oznacza to samo miejsce.
+Poprawna odpowiedź daje 500 punktów i do 500 dodatkowych za szybkość: komplet przez pierwsze pół sekundy, potem coraz mniej. Remis oznacza to samo miejsce.
 W jednej grze żadne pytanie się nie powtarza. W kolejnych grach losowane są najpierw pytania, których jeszcze nie było, także po zamknięciu pokoju. Pula odnawia się po 12 godzinach przerwy albo przyciskiem „Przywróć całą pulę” w ustawieniach.
 
 Lista 800 pytań z odpowiedziami: [PYTANIA.md](PYTANIA.md) (uwaga, spoiler!). Treść zmienia się w `js/questions.js`, `js/questions2.js` i `js/questions3.js`.
@@ -51,7 +51,7 @@ Gdy dojdzie nowe pytanie albo napis, `npm test` wskaże, czego brakuje w którym
 
 ## Sprawdź się
 
-Gra dla jednej osoby: 15 losowych pytań, 20 sekund na każde, punkty jak we wspólnej grze. Po odpowiedzi widać ciekawostkę, a następne pytanie rusza dopiero po kliknięciu. Odświeżenie strony nie przerywa gry ani nie zatrzymuje zegara.
+Gra dla jednej osoby: 15 losowych pytań, 20 sekund na każde, punkty jak we wspólnej grze, ale z pełnym 1000 za odpowiedź w ciągu 2 sekund. Po odpowiedzi widać ciekawostkę, a następne pytanie rusza dopiero po kliknięciu. Odświeżenie strony nie przerywa gry ani nie zatrzymuje zegara.
 
 Wynik z pierwszej dziesiątki można wpisać do **rankingu 10 najlepszych wyników**, wspólnego dla wszystkich urządzeń. Imię lub pseudonim widzi każdy, kto otworzy ranking.
 

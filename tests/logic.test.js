@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { QUESTIONS } from '../js/questions.js';
-import { grade, newRecord, cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName, miejsceWRankingu, scalRanking } from '../js/logic.js';
+import { grade, newRecord, cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName, miejsceWRankingu, RANKING, scalRanking } from '../js/logic.js';
 
 const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
@@ -73,7 +73,10 @@ test('mieszanie odpowiedzi zachowuje poprawną i używa każdej pozycji', () => 
 
 test('punkty zależą od szybkości', () => {
   assert.equal(points(0, 20000), 1000);
-  assert.equal(points(10000, 20000), 750);
+  assert.equal(points(10000, 20000), 760);
+  assert.equal(points(500, 20000), 1000); // wspólna gra: pół sekundy na pełną premię
+  assert.equal(points(1000, 20000), 990);
+  assert.deepEqual([0, 2000, 2500, 10000, 20000].map((ms) => points(ms, 20000, false, RANKING.pelne)), [1000, 1000, 990, 780, 500]); // „Sprawdź się”: dwie sekundy
   assert.equal(points(20000, 20000), 500);
   assert.equal(points(99999, 20000), 500);
   assert.equal(points(-5, 20000), 1000);

@@ -174,7 +174,7 @@ export const NAPISY = {
   "Każdy odpowiada na swoim telefonie": "Cada uno responde en su móvil",
   "Sprawdź się": "Ponte a prueba",
   "15 pytań, 20 sekund na każde i ranking najlepszych": "15 preguntas, 20 segundos para cada una y una clasificación",
-  "15 losowych pytań i 20 sekund na każde. Im szybsza dobra odpowiedź, tym więcej punktów.": "15 preguntas al azar y 20 segundos para cada una. Cuanto más rápido aciertes, más puntos.",
+  "15 losowych pytań i 20 sekund na każde. Dobra odpowiedź w 2 sekundy to 1000 punktów, każda późniejsza daje ich trochę mniej.": "15 preguntas al azar y 20 segundos para cada una. Si aciertas en 2 segundos, ganas 1000 puntos; más tarde, algo menos.",
   "10 najlepszych wyników": "Los 10 mejores resultados",
   "Łączymy z rankingiem…": "Conectando con la clasificación…",
   "Nie ma połączenia z rankingiem. Widać tylko wyniki zapamiętane na tym urządzeniu.": "No hay conexión con la clasificación. Solo se ven los resultados guardados en este dispositivo.",

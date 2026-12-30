@@ -156,6 +156,8 @@ function odswiezRanking() {
     ${stan === 'czekaj' ? `<p class="hint">${t`Łączymy z rankingiem…`}</p>` : stan === 'brak' ? `<p class="hint">${t`Nie ma połączenia z rankingiem. Widać tylko wyniki zapamiętane na tym urządzeniu.`}</p>` : ''}`);
   if (S?.faza !== 'end') return;
   const nowy = wstaw($('#zapis'), zapis(rows, stan));
+  // miejsce może się zmienić w trakcie pisania; przebudowa całego formularza schowałaby klawiaturę
+  wstaw($('#miejsce'), `🎉 ${t`Ten wynik daje ${miejsce(rows)}. miejsce w rankingu!`}`);
   const f = $('#wpis');
   if (!nowy || !f) return;
   f.onsubmit = (e) => {
@@ -169,16 +171,17 @@ function odswiezRanking() {
     komunikat(t`Zapisujemy wynik. Gdyby zabrakło internetu, wyślemy go przy następnej wizycie.`);
   };
 }
+const miejsce = (rows) => miejsceWRankingu(rows, { id: S.gid, score: suma(), right: dobre(), at: Date.now() });
+/** Formularz musi wychodzić co sekundę taki sam, żeby wstaw() go nie ruszało. */
 function zapis(rows, stan) {
   if (S.wyslany) {
     if (!rows.some((w) => w.id === S.gid)) return '';
     return `<p class="record">${wRankingu(S.gid) ? '🎉 ' + t`Twój wynik jest w rankingu!` : t`Zapisujemy wynik. Gdyby zabrakło internetu, wyślemy go przy następnej wizycie.`}</p>`;
   }
-  if (stan === 'czekaj' || !suma()) return '';
-  const miejsce = miejsceWRankingu(rows, { id: S.gid, score: suma(), right: dobre(), at: Date.now() });
-  if (miejsce > RANKING.miejsc) return `<p class="record">${t`Do pierwszej dziesiątki zabrakło ${rows.at(-1).score - suma() + 10} pkt.`}</p>`;
-  return `<form id="wpis" class="record"><p>🎉 ${t`Ten wynik daje ${miejsce}. miejsce w rankingu!`}</p>
-    <label for="imie">${t`Imię lub pseudonim`}</label><input id="imie" maxlength="16" autocomplete="off" required value="${esc($('#imie')?.value ?? store('husk-name') ?? '')}">
+  if ((stan === 'czekaj' && !$('#wpis')) || !suma()) return '';
+  if (miejsce(rows) > RANKING.miejsc) return `<p class="record">${t`Do pierwszej dziesiątki zabrakło ${rows.at(-1).score - suma() + 10} pkt.`}</p>`;
+  return `<form id="wpis" class="record"><p id="miejsce"></p>
+    <label for="imie">${t`Imię lub pseudonim`}</label><input id="imie" maxlength="16" autocomplete="off" required value="${esc(store('husk-name') ?? '')}">
     <p class="hint">${t`Zobaczą je wszyscy, którzy otworzą ranking.`}</p>
     <button class="btn">${t`Zapisz w rankingu`}</button></form>`;
 }

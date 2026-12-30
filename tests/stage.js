@@ -48,7 +48,8 @@ export async function device(name, viewport, mobile = true, locale = 'pl-PL') {
   const page = pages[name] = await ctx.newPage();
   page.on('pageerror', (e) => errors.push(`${name}: ${e.message}`));
   page.on('dialog', (d) => d.accept());
-  page.setDefaultTimeout(LIVE || process.env.FLAKY ? 45000 : 15000);
+  // zawodny broker gubi co drugą subskrypcję, a głuche łącze wraca po ok. 16 s: kilka prób pod rząd trwa ponad minutę
+  page.setDefaultTimeout(process.env.FLAKY ? 75000 : LIVE ? 45000 : 15000);
   return page;
 }
 export const shot = (page, name) => process.env.SHOTS && page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });

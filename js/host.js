@@ -67,7 +67,7 @@ function payload() {
     note: S.screen === 'reveal' ? BY_ID.get(q.id).note : null,
     next: S.screen === 'reveal' && isAuto() ? Math.max(0, S.nextAt - clock()) : null,
     paused: inGame() && S.pausedAt !== null, qr: S.pausedByQr,
-    games: S.games || 0, ttl: timeLeft(S),
+    games: S.games || 0, ttl: timeLeft(S), kto: pytany && Date.now() - pytany.at < 2000 ? pytany.pid : null,
     players: Object.entries(S.players).map(([pid, p]) => [pid, p.name, p.score, p.delta, S.answers[pid] ? S.answers[pid].c : null, p.right, p.wins || 0, p.total || 0]),
   };
 }
@@ -77,13 +77,17 @@ function payload() {
  * Najpierw chwilę słuchamy, czy poprzedni telefon na pewno zamilkł, bo to może być druga osoba o tym imieniu.
  */
 const asking = {}; // pid -> od kiedy prosi o dołączenie
+let pytany = null; // gracz, którego prosimy w stanie gry, żeby się odezwał
 function findTwin(m) {
   const name = uniqueName(m.name, []).toLowerCase();
   const twin = Object.keys(S.players).find((pid) => S.players[pid].name.toLowerCase() === name);
   if (!twin || twin === S.hostPid) return null;
   const since = asking[m.pid] ??= Date.now();
   if ((seen[twin] || 0) > since) return null;
-  return Date.now() - since < 7000 ? 'wait' : twin;
+  if (Date.now() - since >= 7000) return twin;
+  pytany = { pid: twin, at: Date.now() }; // sam nasłuch to za mało: przy słabym łączu dwa kolejne sygnały potrafią zginąć
+  broadcast();
+  return 'wait';
 }
 function takeOver(from, to) {
   S.players[to] = S.players[from];

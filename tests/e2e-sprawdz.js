@@ -1,6 +1,6 @@
 // „Sprawdź się”: strona główna, 15 pytań na czas, odświeżenie w trakcie i wspólny ranking na dwóch urządzeniach
 import assert from 'node:assert/strict';
-import { base, BY_TEXT, device, extra, extraUlotny, noOverflow, play, shot } from './stage.js';
+import { base, BY_TEXT, device, extra, extraUlotny, noOverflow, pisz, play, shot } from './stage.js';
 
 const start = base + extra.replace('&', '?');
 /** Odpowiada na wszystkie pytania; ile = tyle pierwszych dobrze. */
@@ -53,9 +53,7 @@ await play(async () => {
     }
   });
   await ala.getByText('Ten wynik daje 1. miejsce w rankingu!').waitFor();
-  await ala.fill('#imie', 'Ala <b>');
-  await ala.waitForTimeout(2500); // odświeżanie rankingu nie kasuje wpisywanego imienia
-  assert.equal(await ala.inputValue('#imie'), 'Ala <b>');
+  await pisz(ala, '#imie', 'Ala <b>'); // odświeżanie rankingu nie rusza wpisywanego imienia
   await shot(ala, 'sprawdz-koniec');
   await ala.click('#wpis button');
   await ala.getByText('Twój wynik jest w rankingu!').waitFor({ timeout: 40000 });
@@ -111,4 +109,29 @@ await play(async () => {
   await shot(ewa, 'sprawdz-prowadzi');
   await ala.locator('#ranking li', { hasText: 'Ewa' }).waitFor({ timeout: 40000 });
   console.log('✓ zapis potwierdza tylko broker, który naprawdę pamięta');
+
+  // w żadnym polu klawiatura nie chowa się w trakcie pisania
+  const iga = await device('Iga', { width: 360, height: 640 });
+  await iga.goto(`${base}?sprawdz=1${extraUlotny}`);
+  await iga.click('#start');
+  await runda(iga, 5);
+  await iga.getByText('Ten wynik daje 1. miejsce w rankingu!').waitFor();
+  await pisz(iga, '#imie', 'Iga', async () => { // ktoś lepszy zapisuje się w tej samej chwili
+    await iga.evaluate(() => import('./js/ranking.js').then((m) => m.dodajWynik({ id: 'ab'.repeat(12), name: 'Jan', score: 15000, right: 15, at: Date.now() })));
+    await iga.getByText('Ten wynik daje 2. miejsce w rankingu!').waitFor();
+  });
+  const pola = async (nazwa, adres, lista, przed = () => {}) => {
+    const p = await device(nazwa, { width: 360, height: 640 });
+    await p.goto(base + adres);
+    await przed(p);
+    for (const [sel, tekst] of lista) await pisz(p, sel, tekst);
+  };
+  await Promise.all([
+    pola('gracz', `?g=ABC234${extra}`, [['#name', 'Zosia']]),
+    pola('kod', `?gra=1${extra}`, [['#code', 'ABC234']]),
+    pola('mistrz', `?host=1${extra}`, [['#hostName', 'Zosia'], ['#count', '12'], ['#time', '30']], (p) => p.locator('label', { hasText: 'Gram z wami' }).click()),
+    pola('wybór pytań', `?host=1${extra}`, [['#search', 'kto']], (p) => p.locator('label', { hasText: 'Wybieram sam(a)' }).click()),
+    pola('czytelnia', 'czytelnia/', [['#szukaj', 'kto']]),
+  ]);
+  console.log('✓ klawiatura zostaje na miejscu we wszystkich polach');
 });

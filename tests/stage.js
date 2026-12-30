@@ -48,7 +48,8 @@ export async function device(name, viewport, mobile = true, locale = 'pl-PL') {
   const page = pages[name] = await ctx.newPage();
   page.on('pageerror', (e) => errors.push(`${name}: ${e.message}`));
   page.on('dialog', (d) => d.accept());
-  page.setDefaultTimeout(LIVE || process.env.FLAKY ? 45000 : 15000);
+  // zawodny broker gubi co drugą subskrypcję, a głuche łącze wraca po ok. 16 s: kilka prób pod rząd trwa ponad minutę
+  page.setDefaultTimeout(process.env.FLAKY ? 75000 : LIVE ? 45000 : 15000);
   return page;
 }
 export const shot = (page, name) => process.env.SHOTS && page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });
@@ -58,6 +59,20 @@ export const noOverflow = async (page, name) => {
 };
 export const board = (host) => host.$$eval('#players li', (l) => Object.fromEntries(l.map((x) => [x.querySelector('span').textContent, +x.querySelector('strong').textContent])));
 
+
+/** Pisze powoli jak na telefonie. Pole musi zostać tym samym elementem i cały czas aktywne, inaczej klawiatura się chowa. */
+export async function pisz(p, sel, tekst, wTrakcie = () => {}) {
+  await p.fill(sel, '');
+  const pole = await p.locator(sel).elementHandle();
+  await pole.evaluate((el) => { el.ucieczki = 0; el.addEventListener('blur', () => el.ucieczki++); });
+  await pole.focus();
+  const polowa = tekst.length >> 1;
+  await p.keyboard.type(tekst.slice(0, polowa), { delay: 2400 / tekst.length });
+  await wTrakcie();
+  await p.keyboard.type(tekst.slice(polowa), { delay: 2400 / tekst.length });
+  await p.waitForTimeout(1200);
+  assert.deepEqual(await pole.evaluate((el) => [el.isConnected, el === document.activeElement, el.ucieczki, el.value]), [true, true, 0, tekst], `${sel}: klawiatura schowała się w trakcie pisania`);
+}
 
 /** Na telewizorze nikt nie przewija: wszystko musi się zmieścić. */
 export const noFold = async (page, name) => {

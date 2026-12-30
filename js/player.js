@@ -84,7 +84,7 @@ function onState(s) {
     const row = mine();
     if (row) zapamietaj(s.gid, s.po, row[4] !== s.correct);
   }
-  if (!mine() && !s.kicked.includes(me.pid)) send();
+  if (s.kto === me.pid || (!mine() && !s.kicked.includes(me.pid))) send(); // kto = mistrz pyta, czy jeszcze tu jesteśmy
   draw();
   if (mine()) czytajGre(s, spokenResult());
 }

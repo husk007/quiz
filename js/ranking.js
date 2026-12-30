@@ -15,10 +15,16 @@ let lacza = [], zmiana = () => {}, start = 0, klucze = null;
 
 export const ranking = () => lista;
 /** 'ok' = mamy wyniki z sieci, 'czekaj' = jeszcze łączymy, 'brak' = nie ma połączenia. */
-export const stanRankingu = () => (lacza.some(gotowe) ? 'ok' : Date.now() - start > 12000 ? 'brak' : 'czekaj');
-/** Czy któryś broker potwierdził, że ma ten wynik. */
+export function stanRankingu() {
+  if (lacza.some((l) => l.ma)) return 'ok';
+  const ms = Date.now() - start;
+  if (ms > 5000 && !lista.length && lacza.some(gotowe)) return 'ok'; // połączeni, a listy nigdzie nie ma: ranking jest pusty
+  return ms > 12000 ? 'brak' : 'czekaj';
+}
+/** Czy któryś broker potwierdził, że zapamiętał ten wynik. */
 export const wRankingu = (id) => lacza.some((l) => l.ma?.has(id));
 
+// l.ma = wyniki zapamiętane przez brokera; null, dopóki broker nie oddał zapamiętanej listy (niektóre tylko przekazują wiadomości dalej)
 const gotowe = (l) => l.ma || (l.c.connected && l.sub && Date.now() - l.sub > CISZA_MS);
 
 function scal(wpisy) {
@@ -42,6 +48,8 @@ async function odeslij() {
   for (const l of doWyslania) { l.proby++; l.kiedy = now; }
   const tekst = await szyfruj(klucze.key, lista);
   for (const l of doWyslania) if (l.c.connected) l.c.publish(klucze.temat, tekst, { qos: 1, retain: true });
+  // ponowna subskrypcja każe brokerowi oddać to, co naprawdę zapamiętał
+  setTimeout(() => { for (const l of doWyslania) if (l.c.connected) l.c.subscribe(klucze.temat, { qos: 0 }); }, 800);
 }
 
 function polacz(url) {
@@ -55,11 +63,11 @@ function polacz(url) {
     c.subscribe(klucze.temat, { qos: 0 }, (err) => { if (!err) l.sub = Date.now(); });
   });
   c.on('error', () => {});
-  c.on('message', async (_temat, dane) => {
+  c.on('message', async (_temat, dane, pakiet) => {
     if (dane.length > 8000) return;
     try {
       const wpisy = scalRanking(await odszyfruj(klucze.key, dane.toString()));
-      l.ma = new Set(wpisy.map((w) => w.id));
+      if (pakiet.retain || l.ma) l.ma = new Set(wpisy.map((w) => w.id));
       scal(wpisy);
       zmiana();
     } catch { /* cudza lub uszkodzona wiadomość */ }

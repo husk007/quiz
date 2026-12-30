@@ -1,6 +1,6 @@
 // „Sprawdź się”: strona główna, 15 pytań na czas, odświeżenie w trakcie i wspólny ranking na dwóch urządzeniach
 import assert from 'node:assert/strict';
-import { base, BY_TEXT, device, extra, noOverflow, play, shot } from './stage.js';
+import { base, BY_TEXT, device, extra, extraUlotny, noOverflow, play, shot } from './stage.js';
 
 const start = base + extra.replace('&', '?');
 /** Odpowiada na wszystkie pytania; ile = tyle pierwszych dobrze. */
@@ -87,4 +87,19 @@ await play(async () => {
   await olek.click('#home');
   await olek.locator('.tile').first().waitFor();
   console.log('✓ limit 20 sekund i wspólny ranking na dwóch urządzeniach');
+
+  // broker, który nic nie zapamiętuje, nie potwierdza zapisu, a wynik trafia do rankingu przy następnej wizycie
+  const ewa = await device('Ewa', { width: 360, height: 640 });
+  await ewa.goto(`${base}?sprawdz=1${extraUlotny}`);
+  await ewa.click('#start');
+  await runda(ewa, 5);
+  await ewa.fill('#imie', 'Ewa');
+  await ewa.click('#wpis button');
+  await ewa.getByText('Zapisujemy wynik.').first().waitFor();
+  await ewa.waitForTimeout(6000);
+  assert.equal(await ewa.getByText('Twój wynik jest w rankingu!').count(), 0);
+  await ewa.goto(`${base}?sprawdz=1${extra}`);
+  await ewa.getByText('Twój wynik jest w rankingu!').waitFor({ timeout: 40000 });
+  await ala.locator('#ranking li', { hasText: 'Ewa' }).waitFor({ timeout: 40000 });
+  console.log('✓ zapis potwierdza tylko broker, który naprawdę pamięta');
 });

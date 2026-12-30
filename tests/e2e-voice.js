@@ -96,6 +96,7 @@ await play(async () => {
   await Promise.all([ola, tv].map((p) => czekaj(p, q.note.split(/(?<=[.!?…])\s/)[0])));
   assert.ok((await slychac(ola)).includes('Dobrze! Plus 500 punktów.'), 'w grze z czytaniem każda dobra odpowiedź to 500 punktów');
   assert.ok(!(await slychac(tv)).includes('Dobrze!'));
+  await ewa.locator('.result').waitFor(); // każde urządzenie dostaje wynik w swoim czasie
   assert.match(await text(ewa, '.sr'), /^Dobrze! Plus 500 punktów\. Poprawna odpowiedź: /);
   await shot(ola, 'glos-wynik');
   await mama.click('#showQr');

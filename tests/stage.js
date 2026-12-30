@@ -14,13 +14,19 @@ export const BY_TEXT = new Map(QUESTIONS.map((q) => [q.q, q]));
 const cleanup = [];
 export let base = process.env.BASE_URL;
 if (!base) { cleanup.push(await serve(PORT)); base = `http://localhost:${PORT}/`; }
-export let extra = '';
+export let extra = '', extraUlotny = '';
 if (!LIVE) {
   const aedes = await require('aedes').Aedes.createBroker();
   const { WebSocketServer, createWebSocketStream } = require('ws');
   const http = createServer().listen(PORT + 1, '127.0.0.1');
   new WebSocketServer({ server: http }).on('connection', (ws) => aedes.handle(createWebSocketStream(ws)));
   extra = `&broker=ws://localhost:${PORT + 1}`;
+  extraUlotny = `&broker=ws://localhost:${PORT + 5}`;
+  // Pod następnym portem broker, który przekazuje wiadomości, ale ich nie zapamiętuje (jak publiczny EMQX)
+  const ulotny = await require('aedes').Aedes.createBroker();
+  ulotny.authorizePublish = (_c, packet, cb) => { packet.retain = false; cb(null); };
+  const http2 = createServer().listen(PORT + 5, '127.0.0.1');
+  new WebSocketServer({ server: http2 }).on('connection', (ws) => ulotny.handle(createWebSocketStream(ws)));
   if (process.env.FLAKY) {
     const subs = {};
     // co druga subskrypcja danego kanału przepada bez śladu, a co piąta wiadomość ginie

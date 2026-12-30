@@ -20,7 +20,7 @@ await play(async () => {
   await p.goto(base);
   await noOverflow(p, 'strona główna');
   await shot(p, 'czyt-start');
-  await p.click('.shelf');
+  await p.click('#czytelnia');
   await p.waitForURL('**/quiz/czytelnia/');
   const karty = p.locator('.karty li:visible');
   assert.equal(await karty.count(), gotowe.length);
@@ -58,7 +58,7 @@ await play(async () => {
   assert.equal(await p.locator('.obok .next').count(), 0);
   await p.click('#powrot');
   await p.waitForURL(base);
-  await p.locator('#host').waitFor();
+  await p.locator('.tile').first().waitFor();
   assert.deepEqual(brak, []);
   console.log('✓ artykuły: śródtytuły, sąsiedzi i powrót do quizu');
 
@@ -120,7 +120,7 @@ await play(async () => {
     x.on('response', (r) => { if (r.status() >= 400) nieMa.push(r.url()); });
     await x.addInitScript(glosnik, kod);
     await x.goto(base);
-    await x.click('.shelf');
+    await x.click('#czytelnia');
     await x.waitForURL(`**/quiz/czytelnia/${k}/`);
     assert.equal(await x.locator('html').getAttribute('lang'), k);
     await noOverflow(x, `${k}: spis treści`);

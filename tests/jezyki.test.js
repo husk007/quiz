@@ -12,7 +12,7 @@ const miejsca = (s) => [...new Set(s.match(/\{\d\}/g))].sort().join();
 /** Wszystkie napisy t`…` z kodu gry, zapisane jak klucze: Pytanie {0} z {1}. */
 function klucze() {
   const wynik = new Set();
-  for (const f of ['host', 'player', 'tv', 'ui', 'start', 'czytaj', 'czytelnia']) {
+  for (const f of ['host', 'player', 'tv', 'ui', 'start', 'czytaj', 'czytelnia', 'sprawdz']) {
     const s = plik(f + '.js');
     for (const m of s.matchAll(/(?<![\w$.])t`/g)) {
       let i = m.index + 2, klucz = '', n = 0;

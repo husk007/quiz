@@ -160,9 +160,11 @@ await play(async () => {
   await players.Ala.reload(); // zamknięta gra nie wraca po odświeżeniu
   await players.Ala.getByText('Gra zamknięta').waitFor();
   await players.Ala.click('#home');
+  await players.Ala.click('#rodzina');
   await players.Ala.locator('#join').waitFor();
   await host.click('#home');
   await host.waitForURL((u) => !u.searchParams.has('host'));
+  await host.click('#rodzina');
   await host.getByText('Załóż grę', { exact: true }).waitFor();
   await host.goto(`${base}?host=1${extra}`);
   await host.getByText(`Zostało 0 z ${QUESTIONS.length} pytań`).waitFor();

@@ -44,6 +44,7 @@ await play(async () => {
   await Promise.all([solo, tv].map((p) => p.getByText('Gry zamykają się same po 24 godzinach.').waitFor()));
   await solo.evaluate((g) => localStorage.setItem('husk-game', JSON.stringify(g)), { code: 'ABCDEF', createdAt: Date.now() - 25 * 3600e3 });
   await solo.goto(base + extra.replace('&', '?'));
+  await solo.click('#rodzina');
   await solo.getByText('Załóż grę', { exact: true }).waitFor();
   await solo.click('#host');
   await solo.click('#toLobby');

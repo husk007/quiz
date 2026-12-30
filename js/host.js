@@ -5,6 +5,7 @@ import { doPoczytania, wczytajMape, wynikiPytan } from './czytelnia.js';
 import { czytajGre, przyciski, tekstOdpowiedzi, tekstPytania, tekstWyniku, uwagaGlosu, wlaczCzytanie } from './czytaj.js';
 import { openRoom } from './net.js';
 import { localPlayer } from './player.js';
+import { markUsed, used } from './zagrane.js';
 import { $, app, closedText, credit, esc, eveningTable, eveningTitle, finalTable, goHome, guardExit, joinUrl, keepAwake, lights, optionList, qrSvg, setLights, store, toggleFull } from './ui.js';
 
 const BY_ID = new Map(QUESTIONS.map((q) => [q.id, q]));
@@ -27,13 +28,6 @@ const filter = { text: '', cat: '', answers: false };
 
 let closed = false;
 const save = () => closed || store('husk-game', S);
-// Pytania zagrane na tym telefonie. Pamiętane także po zamknięciu pokoju, zapominane po 12 godzinach przerwy.
-const USED_MS = 12 * 3600 * 1000;
-function used() {
-  const u = store('husk-used');
-  return u && Date.now() - u.at < USED_MS ? u.ids : [];
-}
-const markUsed = (id) => store('husk-used', { at: Date.now(), ids: [...used().filter((x) => x !== id), id] });
 const clock = () => S.pausedAt ?? Date.now(); // w czasie pauzy zegar gry stoi
 const AWAY_MS = 10000; // tyle ciszy, zanim pokażemy, że ktoś wyszedł
 const current = () => S.order[S.qi];
@@ -348,7 +342,7 @@ function lobby() {
     <section class="crowd">${netWarning}<h2>${t`Gracze:`} <span id="num">0</span></h2><ul id="players" class="chips"></ul>
       <div class="actions"><button class="btn gold big" id="start">${t`Start!`}</button>
       <button class="btn ghost" id="back">${t`Ustawienia`}</button><button class="btn ghost" id="full">${t`Pełny ekran`}</button></div>${S.cfg.play ? '' : `<p class="hint">${przyciski(false)}</p>${uwagaGlosu()}`}${killLink}
-      <p class="hint tvhint">📺 ${t`Pytania i wyniki na telewizorze: otwórz tam <b>${esc(location.host + location.pathname.replace(/\/$/, ''))}</b>, wpisz kod gry i wybierz „Ekran na TV”.`}</p>${credit}</section></main>`;
+      <p class="hint tvhint">📺 ${t`Pytania i wyniki na telewizorze: otwórz tam <b>${esc(location.host + location.pathname.replace(/\/$/, ''))}</b>, kliknij „Quiz z rodziną i przyjaciółmi”, wpisz kod gry i wybierz „Ekran na TV”.`}</p>${credit}</section></main>`;
 }
 
 function game() {

@@ -38,9 +38,15 @@ export function prepare(q, rnd = Math.random) {
   return { id: q.id, options: order.map((i) => q.options[i]), correct: order.indexOf(q.correct) };
 }
 
-/** 500 pkt za poprawną odpowiedź + do 500 za szybkość (w grze z czytaniem bez premii). */
-export const points = (ms, total, slow = false) =>
-  500 + (slow ? 0 : Math.round((500 * (1 - Math.min(Math.max(ms, 0), total) / total)) / 10) * 10);
+/**
+ * 500 pkt za poprawną odpowiedź + do 500 za szybkość (w grze z czytaniem bez premii).
+ * Przez pierwsze `pelne` ms premia jest cała, potem maleje równo do zera na koniec czasu.
+ */
+export function points(ms, total, slow = false, pelne = 500) {
+  if (slow) return 500;
+  const spozniona = Math.min(Math.max(ms - pelne, 0) / (total - pelne), 1);
+  return 500 + Math.round((500 * (1 - spozniona)) / 10) * 10;
+}
 
 /** Ile trwa spokojne przeczytanie tekstu na głos (z zapasem na wolniejszy głos). */
 export const czasCzytania = (tekst) => 1500 + tekst.length * 95;
@@ -77,6 +83,25 @@ export function rankEvening(players) {
     return { ...p, place };
   });
 }
+
+/** „Sprawdź się”: stałe zasady, żeby wyniki w rankingu dało się porównać. */
+export const RANKING = { pytan: 15, czas: 20, pelne: 2000, miejsc: 10 };
+const lepszy = (a, b) => b.score - a.score || b.right - a.right || a.at - b.at || (a.id < b.id ? -1 : 1); // przy remisie wyżej jest wcześniejszy
+
+/** Wpis z sieci może być czymkolwiek: przepuszczamy tylko wyniki, które da się osiągnąć w grze. */
+function czystyWpis(w) {
+  const { id, name, score, right, at } = w || {};
+  const ok = /^[0-9a-f]{24}$/.test(id) && typeof name === 'string' && Number.isInteger(right) && right > 0 && right <= RANKING.pytan
+    && Number.isInteger(score) && score % 10 === 0 && score >= right * 500 && score <= right * 1000 && Number.isFinite(at) && at > 0;
+  return ok ? { id, name: uniqueName(name.replace(/\p{C}/gu, ''), []), score, right, at } : null;
+}
+/** Scala listy w jedną: bez powtórzeń, najlepsze 10. Kolejność scalania nie ma znaczenia, więc wszyscy dojdą do tej samej listy. */
+export function scalRanking(...listy) {
+  const byly = new Set();
+  return listy.flatMap((l) => (Array.isArray(l) ? l : [])).map(czystyWpis).filter(Boolean).sort(lepszy)
+    .filter((w) => !byly.has(w.id) && byly.add(w.id)).slice(0, RANKING.miejsc);
+}
+export const miejsceWRankingu = (lista, wpis) => lista.filter((w) => lepszy(w, wpis) < 0).length + 1;
 
 export const ROOM_MS = 24 * 3600 * 1000; // po tym czasie od założenia gra sama się zamyka
 export const timeLeft = (game, now = Date.now()) => Math.max(0, (game.createdAt || now) + ROOM_MS - now);

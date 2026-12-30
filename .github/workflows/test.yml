@@ -34,6 +34,11 @@ jobs:
         env:
           LIVE: ${{ matrix.broker == 'publiczny' && '1' || '' }}
           FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
+      - name: Sprawdź się i ranking
+        if: ${{ !cancelled() && matrix.broker != 'publiczny' }}
+        run: npm run e2e:sprawdz
+        env:
+          FLAKY: ${{ matrix.broker == 'zawodny' && '1' || '' }}
       - name: Zamykanie gry
         if: ${{ !cancelled() }}
         run: npm run e2e:koniec

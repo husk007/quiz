@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { QUESTIONS } from '../js/questions.js';
-import { grade, newRecord, cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName } from '../js/logic.js';
+import { grade, newRecord, cleanCode, makeCode, pickQuestions, points, prepare, rank, rankEvening, timeLeft, uniqueName, miejsceWRankingu, RANKING, scalRanking } from '../js/logic.js';
 
 const norm = (s) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
@@ -73,7 +73,10 @@ test('mieszanie odpowiedzi zachowuje poprawną i używa każdej pozycji', () => 
 
 test('punkty zależą od szybkości', () => {
   assert.equal(points(0, 20000), 1000);
-  assert.equal(points(10000, 20000), 750);
+  assert.equal(points(10000, 20000), 760);
+  assert.equal(points(500, 20000), 1000); // wspólna gra: pół sekundy na pełną premię
+  assert.equal(points(1000, 20000), 990);
+  assert.deepEqual([0, 2000, 2500, 10000, 20000].map((ms) => points(ms, 20000, false, RANKING.pelne)), [1000, 1000, 990, 780, 500]); // „Sprawdź się”: dwie sekundy
   assert.equal(points(20000, 20000), 500);
   assert.equal(points(99999, 20000), 500);
   assert.equal(points(-5, 20000), 1000);
@@ -124,4 +127,18 @@ test('gra żyje dobę od założenia', () => {
   assert.equal(timeLeft({ createdAt: 1000 }, 1000 + day - 1), 1);
   assert.equal(timeLeft({ createdAt: 1000 }, 1000 + 2 * day), 0);
   assert.equal(timeLeft({}, 5000), day); // zapis ze starszej wersji
+});
+
+test('ranking: scalanie, kolejność i odrzucanie niemożliwych wyników', () => {
+  const w = (n, score, right, at = n) => ({ id: n.toString(16).padStart(24, '0'), name: 'G' + n, score, right, at });
+  const a = [w(1, 9000, 10), w(2, 14000, 15)], b = [w(3, 9000, 10, 0.5), w(1, 9000, 10)];
+  assert.deepEqual(scalRanking(a, b).map((x) => x.name), ['G2', 'G3', 'G1']); // remis: wyżej wcześniejszy
+  assert.deepEqual(scalRanking(a, b), scalRanking(b, a));
+  const wiele = Array.from({ length: 14 }, (_, i) => w(i + 1, 5000 + i * 10, 10));
+  assert.equal(scalRanking(wiele).length, 10);
+  assert.equal(scalRanking(wiele)[0].score, 5130);
+  assert.deepEqual(scalRanking([w(1, 99990, 15), w(2, 15000, 14), w(3, 505, 1), w(4, 0, 0), w(5, 600, 16), null, 'x', { ...w(6, 600, 1), id: '<b>' }, { ...w(7, 600, 1), name: 7 }], 'x', null), []);
+  assert.equal(scalRanking([{ ...w(1, 600, 1), name: '\u202e' + 'x'.repeat(50) }])[0].name, 'x'.repeat(16));
+  assert.equal(miejsceWRankingu(scalRanking(a, b), w(9, 9000, 10)), 4);
+  assert.equal(miejsceWRankingu([], w(9, 500, 1)), 1);
 });

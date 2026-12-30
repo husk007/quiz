@@ -37,6 +37,7 @@ await play(async () => {
   // Telewizor dołącza kodem wpisanym na stronie głównej i nie jest graczem
   const tv = await device('TV', { width: 1280, height: 720 }, false);
   await tv.goto(base + extra.replace('&', '?'));
+  await tv.click('#rodzina');
   await tv.fill('#code', code);
   await tv.click('button[name=tv]');
   await tv.locator('.chips li', { hasText: 'Kuba' }).waitFor();

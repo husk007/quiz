@@ -4,9 +4,11 @@ Rodzinny quiz bożonarodzeniowy: pytania i wyniki na telefonie mistrza gry (lub 
 
 **Gra: https://husk007.github.io/quiz/**
 
-## Jak grać
+Na stronie głównej są trzy możliwości: **Quiz z rodziną i przyjaciółmi**, **Sprawdź się** i **Świąteczna Czytelnia**.
 
-1. Jedna osoba otwiera stronę, wybiera **Załóż grę** i decyduje:
+## Quiz z rodziną i przyjaciółmi
+
+1. Jedna osoba otwiera stronę, wybiera **Quiz z rodziną i przyjaciółmi**, potem **Załóż grę** i decyduje:
    - **Gram z wami**: wpisuje imię i odpowiada razem z innymi na swoim telefonie. Pytania są losowane i przełączają się same.
    - **Tylko prowadzę**: jej ekran pokazuje pytania i wyniki, najlepiej na telewizorze. Pytania mogą być losowe albo zaznaczone z listy.
 2. Ustawia liczbę pytań i czas.
@@ -25,7 +27,7 @@ Osoba, która założyła grę, w każdej chwili może kliknąć **Kod QR**. Gra
 
 ### Ekran na telewizorze
 
-Pytania i wyniki może pokazywać telewizor, a gra dalej działa na telefonie, na którym ją założono. W przeglądarce telewizora (albo komputera podłączonego do telewizora) otwórz stronę, wpisz kod gry i wybierz **Ekran na TV**. Pokazuje kod QR, pytania, odliczanie, wyniki i klasyfikację wieczoru. Odpowiedzi graczy nie zdradza przed czasem.
+Pytania i wyniki może pokazywać telewizor, a gra dalej działa na telefonie, na którym ją założono. W przeglądarce telewizora (albo komputera podłączonego do telewizora) otwórz stronę, kliknij **Quiz z rodziną i przyjaciółmi**, wpisz kod gry i wybierz **Ekran na TV**. Pokazuje kod QR, pytania, odliczanie, wyniki i klasyfikację wieczoru. Odpowiedzi graczy nie zdradza przed czasem.
 
 Od drugiej wspólnej gry widać też klasyfikację wieczoru: najpierw liczy się liczba wygranych gier, potem suma punktów. **Zakończ wieczór** pokazuje wszystkim zwycięzcę.
 
@@ -46,6 +48,16 @@ Tłumaczenia poprawia się w katalogu `js/lang`, a przy każdej zmianie trzeba p
 - `de.js` to przyciski i komunikaty: po lewej tekst polski, po prawej tłumaczenie. `{0}` i `{1}` to miejsca na liczby i imiona.
 
 Gdy dojdzie nowe pytanie albo napis, `npm test` wskaże, czego brakuje w którym języku.
+
+## Sprawdź się
+
+Gra dla jednej osoby: 15 losowych pytań, 20 sekund na każde, punkty jak we wspólnej grze. Po odpowiedzi widać ciekawostkę, a następne pytanie rusza dopiero po kliknięciu. Odświeżenie strony nie przerywa gry ani nie zatrzymuje zegara.
+
+Wynik z pierwszej dziesiątki można wpisać do **rankingu 10 najlepszych wyników**, wspólnego dla wszystkich urządzeń. Imię lub pseudonim widzi każdy, kto otworzy ranking.
+
+- Ranking działa bez serwera i opłat: lista jest zapamiętaną wiadomością na tych samych publicznych brokerach co gra. Każde urządzenie, które otworzy „Sprawdź się”, przechowuje kopię i uzupełnia nią brokery, które listę zgubiły.
+- To zabawa, a nie zabezpieczony system: publiczne brokery nie dają gwarancji, a ktoś znający się na programowaniu może dopisać zmyślony wynik.
+- Żeby zacząć ranking od zera (na przykład przez niestosowne imię), podbij `SEZON` w `js/ranking.js` i wszystkie `v=` w `index.html`, a potem uruchom `npm run czytelnia`.
 
 ## Świąteczna Czytelnia
 
@@ -79,6 +91,7 @@ npm test       # baza pytań, logika i Czytelnia
 npm run e2e    # cała gra: mistrz i trzech graczy w przeglądarce
 npm run e2e:gram  # cała gra, w której mistrz też odpowiada
 npm run e2e:powrot  # pauza z kodem QR i powrót gracza
+npm run e2e:sprawdz  # „Sprawdź się” i wspólny ranking na dwóch urządzeniach
 npm run e2e:koniec  # zamykanie gry, ręczne i po 24 godzinach
 npm run e2e:jezyki  # jedna gra w sześciu językach
 npm run e2e:czytelnia  # spis, artykuły, „Posłuchaj” i odnośniki po grze

@@ -12,6 +12,7 @@
     "e2e:czytelnia": "node tests/e2e-read.js",
     "e2e:glos": "node tests/e2e-voice.js",
     "e2e:jezyki": "node tests/e2e-lang.js",
+    "e2e:sprawdz": "node tests/e2e-sprawdz.js",
     "czytelnia": "node tests/make-czytelnia.js",
     "lista": "node tests/make-list.js"
   },

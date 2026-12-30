@@ -7,22 +7,34 @@ export const BROKERS = [
   'wss://test.mosquitto.org:8081/mqtt',
   'wss://mqtt.eclipseprojects.io:443/mqtt',
 ];
-const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+export const lokalnie = ['localhost', '127.0.0.1'].includes(location.hostname);
 // Podmiana brokera tylko lokalnie, na potrzeby testów
-const override = local && new URLSearchParams(location.search).get('broker');
-const urls = override ? override.split(',') : BROKERS;
+const override = lokalnie && new URLSearchParams(location.search).get('broker');
+export const urls = override ? override.split(',') : BROKERS;
 
 const enc = new TextEncoder(), dec = new TextDecoder();
 const toB64 = (u8) => { let s = ''; for (const b of u8) s += String.fromCharCode(b); return btoa(s); };
 const fromB64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
-async function derive(code) {
+export async function derive(code) {
   const base = await crypto.subtle.importKey('raw', enc.encode(code), 'PBKDF2', false, ['deriveBits']);
   const bits = new Uint8Array(await crypto.subtle.deriveBits(
     { name: 'PBKDF2', hash: 'SHA-256', salt: enc.encode('husk-quiz-v1'), iterations: 100000 }, base, 384));
   const key = await crypto.subtle.importKey('raw', bits.slice(0, 32), 'AES-GCM', false, ['encrypt', 'decrypt']);
   const room = Array.from(bits.slice(32), (b) => b.toString(16).padStart(2, '0')).join('');
   return { key, room };
+}
+
+export async function szyfruj(key, obj) {
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const body = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, enc.encode(JSON.stringify(obj))));
+  const packet = new Uint8Array(12 + body.length);
+  packet.set(iv); packet.set(body, 12);
+  return toB64(packet);
+}
+export async function odszyfruj(key, text) {
+  const raw = fromB64(text);
+  return JSON.parse(dec.decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, key, raw.slice(12))));
 }
 
 export async function openRoom(code, role, onMessage, onStatus) {
@@ -60,9 +72,8 @@ export async function openRoom(code, role, onMessage, onStatus) {
       const text = payload.toString();
       if (text === 'echo') return;
       try {
-        const raw = fromB64(text);
-        const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, key, raw.slice(12));
-        if (!closed) onMessage(JSON.parse(dec.decode(plain)));
+        const obj = await odszyfruj(key, text);
+        if (!closed) onMessage(obj);
       } catch { /* cudza lub uszkodzona wiadomość */ }
     });
     return link;
@@ -93,11 +104,7 @@ export async function openRoom(code, role, onMessage, onStatus) {
   return {
     close() { closed = true; drop(); },
     async send(obj) {
-      const iv = crypto.getRandomValues(new Uint8Array(12));
-      const body = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, enc.encode(JSON.stringify(obj))));
-      const packet = new Uint8Array(12 + body.length);
-      packet.set(iv); packet.set(body, 12);
-      const text = toB64(packet);
+      const text = await szyfruj(key, obj);
       for (const { c } of links) if (c.connected) c.publish(outTopic, text, { qos: 0 });
     },
   };

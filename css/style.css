@@ -220,8 +220,6 @@ html,body{overscroll-behavior-y:none}
 .tv .back{font-size:clamp(1.2rem,4vh,3rem);margin:1.5vh 0}
 
 /* Świąteczna Czytelnia: wejście ze strony głównej, dopisek przy ciekawostce i linki po grze */
-.shelf{display:block;margin-top:1.4rem;padding:.8rem 1rem;border:2px dashed #b9c8bd;border-radius:14px;color:var(--fir);text-decoration:none}
-.shelf b{display:block}.shelf small{font-size:.9rem;color:#4d6259}.shelf:hover b{text-decoration:underline}
 .result .chapter{margin-top:-.35rem;padding:0 1.1rem;font-size:.85rem;color:var(--mist)}
 .reads{background:var(--snow);color:var(--ink);border-radius:24px;padding:1rem 1.2rem;margin:1.2rem auto;width:min(94vw,42rem);text-align:left}
 .reads h2{font-size:1.5rem;color:var(--fir);margin:0}.reads ul{list-style:none;margin:.5rem 0;padding:0}
@@ -237,3 +235,18 @@ html,body{overscroll-behavior-y:none}
 /* wybór języka */
 .jezyk,.home .jezyk{display:flex;justify-content:flex-end;align-items:center;gap:.4rem;margin:0 0 .4rem}.wait .jezyk{justify-content:center;margin-top:.6rem}
 .jezyk select{width:auto;border:2px solid #b9c8bd;border-radius:10px;padding:.3rem .5rem;background:var(--snow);color:var(--ink);font-size:1rem;font-weight:700}
+
+/* Strona główna: trzy kafle do wyboru */
+.tiles{display:grid;gap:.8rem;margin-top:1.4rem}
+.tile{display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border-radius:16px;background:var(--red);color:#fff;text-decoration:none;box-shadow:0 4px 0 rgba(0,0,0,.28)}
+.tile:active{transform:translateY(3px);box-shadow:none}
+.tile>span{font-size:2rem;line-height:1;flex:none;width:2.4rem;text-align:center}
+.tile b{font-size:1.2rem;line-height:1.25;font-weight:800;min-width:0}.tile small{display:block;font-size:.95rem;font-weight:600;margin-top:.15rem}
+.tile:nth-child(2){background:var(--gold);color:#2b1c00}.tile:nth-child(3){background:var(--fir)}
+.tile:hover b{text-decoration:underline}.tile:hover small{display:inline-block}
+
+/* „Sprawdź się”: zapis wyniku i ranking */
+#ranking{margin-top:1.4rem;text-align:left}#ranking h2{color:var(--fir);font-size:1.6rem;margin:0}#ranking .final{margin:.6rem 0}
+#zapis .record{margin-top:1rem}#wpis label{display:block;margin:.7rem 0 .3rem}#wpis input{text-align:center}#wpis .btn{margin-top:.4rem;width:100%}
+.solo>.actions{justify-content:center;margin-top:1.2rem}
+.q:focus{outline:none}
